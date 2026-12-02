@@ -6,9 +6,10 @@
   "img": "systems/hitos/assets/icons/talent.svg",
   "system": {
     "categoria": "superior",
-    "atributo": "int",
-    "tiradaRequerida": true,
-    "fuente": "Cultos Innombrables, pág. 199"
+    "atributo": "vol",
+    "coste": "Entereza: M / CM de Estabilidad mental",
+    "fuente": "Cultos Innombrables, pág. 199",
+    "description": "<p>Encanta un lugar rodeado por un círculo de sal con una Piedra Primigenia grabada con una Aguja Mágica en el centro, cantando en una noche sin luna bajo las estrellas adecuadas. Al amanecer, el lugar desaparece en la niebla, separado del universo y sin que el tiempo pase para quienes estén dentro. Las noches sin luna con las mismas estrellas, la niebla vuelve a alzarse donde estaba.</p><p><b>Poder superior:</b> no se aprende como una habilidad; se ejecuta siguiendo instrucciones precisas (normalmente de un tomo) y cumpliendo sus condiciones. Tras la preparación, prueba de Voluntad + Ocultismo a la dificultad indicada. Si tiene éxito, quien lo realiza queda expuesto al pánico: prueba de Entereza, pierde M de Estabilidad mental si la supera y CM si falla. Si fracasa o no se siguen bien las instrucciones, no hay efecto ni pérdida, pero se pierden el tiempo y los materiales. Una pifia desata algo terrible. Varios cultistas pueden colaborar: basta un éxito, pero una sola pifia arruina el ritual. Memorizarlo cuesta un punto de habilidad (por cambio o mejora) tras semanas de estudio o cuatro o cinco ejecuciones con éxito.</p>"
   },
   "effects": [],
   "flags": {},

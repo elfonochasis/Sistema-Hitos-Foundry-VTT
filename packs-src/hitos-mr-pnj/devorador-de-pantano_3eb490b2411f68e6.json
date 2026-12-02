@@ -74,7 +74,7 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<p><b>Capacidades especiales:</b> Resistencia al daño. Consulta su descripción en Postapocalyptica: Mundo roto, pág. 339.</p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Resistencia al daño:</b> Sus escamas le dan RD 2.</li></ul><p><i>Fuente: Postapocalyptica: Mundo roto, pág. 339.</i></p>"
   },
   "items": [],
   "effects": [],

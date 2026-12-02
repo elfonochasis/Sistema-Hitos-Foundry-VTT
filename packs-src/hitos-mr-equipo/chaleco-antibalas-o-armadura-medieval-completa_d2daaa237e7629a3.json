@@ -8,7 +8,8 @@
     "rd": 8,
     "equipped": false,
     "aspectos": "Pesada; Incómoda",
-    "fuente": "Postapocalyptica: Mundo roto, pág. 115"
+    "fuente": "Postapocalyptica: Mundo roto, pág. 115",
+    "description": "<p>Protección pesada: muy eficaz, pero entorpece los movimientos.</p><p><b>RD:</b> 8 · aspectos «Pesada» e «Incómoda».</p><p><i>La Resistencia al Daño (RD) se resta de cada impacto recibido mientras la protección está equipada.</i></p>"
   },
   "effects": [],
   "flags": {},

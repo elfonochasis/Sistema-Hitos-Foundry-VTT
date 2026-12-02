@@ -6,9 +6,10 @@
   "img": "systems/hitos/assets/icons/talent.svg",
   "system": {
     "categoria": "superior",
-    "atributo": "int",
-    "tiradaRequerida": true,
-    "fuente": "Cultos Innombrables, pág. 194"
+    "atributo": "vol",
+    "coste": "Entereza: M / CM de Estabilidad mental",
+    "fuente": "Cultos Innombrables, pág. 194",
+    "description": "<p>Para los adoradores de Tulzscha es la comunión definitiva: convierte a la víctima en un reptante, un humanoide hecho de miles de gusanos, larvas e insectos, a cambio de su humanidad. Primero se obtiene el don de Tulzscha (un fuego verde que absorbe el calor y no proyecta sombras) quemando vivo a un sacrificio empapado en aceites alquímicos de embalsamamiento mientras se canta para mantenerlo vivo; el don aparece en su calavera y arde tantos minutos como puntos de Resistencia tuviera la víctima. Con ese fuego se prende a quien se quiere maldecir (solo quema carne viva, ignorando ropa o protecciones) entonando alabanzas. Si tiene éxito, la transformación es irreversible; puede hacerse sobre uno mismo, quizá con una prueba de Aguante a 15 para seguir cantando. Un PJ transformado deja de ser jugable. Complicación: el fuego de Tulzscha siempre está hambriento.</p><p><b>Poder superior:</b> no se aprende como una habilidad; se ejecuta siguiendo instrucciones precisas (normalmente de un tomo) y cumpliendo sus condiciones. Tras la preparación, prueba de Voluntad + Ocultismo a la dificultad indicada. Si tiene éxito, quien lo realiza queda expuesto al pánico: prueba de Entereza, pierde M de Estabilidad mental si la supera y CM si falla. Si fracasa o no se siguen bien las instrucciones, no hay efecto ni pérdida, pero se pierden el tiempo y los materiales. Una pifia desata algo terrible. Varios cultistas pueden colaborar: basta un éxito, pero una sola pifia arruina el ritual. Memorizarlo cuesta un punto de habilidad (por cambio o mejora) tras semanas de estudio o cuatro o cinco ejecuciones con éxito.</p>"
   },
   "effects": [],
   "flags": {},

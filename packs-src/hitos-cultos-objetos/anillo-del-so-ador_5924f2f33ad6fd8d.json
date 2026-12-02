@@ -9,7 +9,8 @@
     "valor": 10,
     "componentes": "Soñador 10",
     "atributo": "vol",
-    "fuente": "Cultos Innombrables, pág. 203"
+    "fuente": "Cultos Innombrables, pág. 203",
+    "description": "<p>Según el Necronomicón, regalo de Hypnos a Abdul Alhazred. Basta llevarlo al dormir o meditar para viajar por las Tierras del Sueño. Complicación: sirve a los propósitos de Hypnos.</p><p><b>Habilidad arcana:</b> Soñador 10.</p><p>El objeto usa su propia puntuación en la habilidad arcana indicada; quien lo emplea tira su Voluntad + esa puntuación y sufre las pérdidas de Estabilidad mental habituales.</p>"
   },
   "effects": [],
   "flags": {},

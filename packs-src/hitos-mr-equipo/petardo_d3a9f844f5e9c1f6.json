@@ -9,7 +9,7 @@
     "damage": "C",
     "aspectos": "Explosivo",
     "fuente": "Postapocalyptica: Mundo roto, pág. 117",
-    "description": "<p>Daño total C; daño parcial m si hay cobertura o se aleja.</p>"
+    "description": "<p>Explosivo improvisado o recuperado. Quien esté en el centro de la explosión sufre el daño total (C); quien tenga cobertura o consiga alejarse a tiempo recibe solo el daño parcial (m).</p>"
   },
   "effects": [],
   "flags": {},

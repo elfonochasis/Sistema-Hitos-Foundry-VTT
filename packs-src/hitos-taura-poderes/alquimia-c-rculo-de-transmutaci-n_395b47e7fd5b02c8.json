@@ -8,7 +8,7 @@
     "categoria": "alquimia",
     "atributo": "int",
     "fuente": "Taura, pág. 87",
-    "description": "<p>Lanzamiento libre: el jugador narra el efecto y el director fija su magnitud según la tabla de oro de los lanzamientos.</p>"
+    "description": "<p>La alquimia de círculo transmuta la materia dibujando el círculo adecuado y aportando los componentes. El jugador declara la transformación deseada y el director fija la dificultad según su magnitud y complejidad.</p><p><i>Lanzamiento libre: el jugador narra el efecto y el director fija su magnitud según la tabla de oro de los lanzamientos.</i></p>"
   },
   "effects": [],
   "flags": {},

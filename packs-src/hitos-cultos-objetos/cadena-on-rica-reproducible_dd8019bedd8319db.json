@@ -7,9 +7,10 @@
   "system": {
     "categoria": "objeto",
     "valor": 0,
-    "componentes": "Encadenar los sueños (se emplea para evitar que los dos encadenados puedan separarse. Puntuación variable se-gún la versión de la máquina, pudiendo ir de 1 a 10",
+    "componentes": "Encadenar los sueños (según la versión)",
     "atributo": "vol",
-    "fuente": "Cultos Innombrables, pág. 204"
+    "fuente": "Cultos Innombrables, pág. 204",
+    "description": "<p>Aparato eléctrico con cables que se colocan en la cabeza de dos personas. Mientras están conectados, si uno viaja a las Tierras del Sueño el otro va con él y no pueden separarse allí.</p><p><b>Habilidad arcana:</b> Encadenar los sueños (según la versión).</p>"
   },
   "effects": [],
   "flags": {},

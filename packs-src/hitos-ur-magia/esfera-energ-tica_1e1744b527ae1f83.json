@@ -10,7 +10,7 @@
     "damage": "C",
     "coste": "1 punto de cobertura",
     "fuente": "Unrealms, pág. 60",
-    "description": "<p>Proyectil de daño C; hay una variante explosiva que daña a los cercanos.</p>"
+    "description": "<p>Proyectil de daño C; hay una variante explosiva que daña a los cercanos.</p><p><i>Lanzar un glifo es una prueba de la habilidad arcana correspondiente y consume puntos de cobertura; un glifo mal ocultado puede alertar a la AIT.</i></p>"
   },
   "effects": [],
   "flags": {},

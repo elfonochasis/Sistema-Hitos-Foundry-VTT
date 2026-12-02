@@ -7,9 +7,10 @@
   "system": {
     "categoria": "objeto",
     "valor": 0,
-    "componentes": "Sentir lo arcano (puntuación variable según su calidad, habitualmente de 1 a 10).",
+    "componentes": "Sentir lo arcano (1-10 según su calidad)",
     "atributo": "vol",
-    "fuente": "Cultos Innombrables, pág. 206"
+    "fuente": "Cultos Innombrables, pág. 206",
+    "description": "<p>Espiral de hierro estelar de cualquier tamaño (anillo, colgante…). Avisa de actividad sobrenatural cercana con bruscos cambios de temperatura; un portador familiarizado con ella puede interpretar matices.</p><p><b>Habilidad arcana:</b> Sentir lo arcano (1-10 según su calidad).</p>"
   },
   "effects": [],
   "flags": {},

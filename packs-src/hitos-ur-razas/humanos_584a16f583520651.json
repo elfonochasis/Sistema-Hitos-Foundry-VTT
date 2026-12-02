@@ -8,10 +8,11 @@
     "tipo": "raza",
     "caracteristica": "Ninguna",
     "rasgoComun": "Dueño de su destino",
-    "rasgos": "Anodino, Dedos ágiles, Maniobra de combate adicional, Perseverante",
+    "rasgos": "Anodino, Dedos ágiles, Maniobra de combate adicional, Perseverante, Ojo",
     "taras": "",
-    "ejemplos": "",
-    "fuente": "Unrealms, pág. 26"
+    "ejemplos": "Adaptable, Apasionado, Imprevisible, Racista",
+    "fuente": "Unrealms, pág. 25",
+    "description": "<p>La inmensa mayoría de la población y la razón de ser de la Gran Farsa. Pueden ser cualquier cosa, y entre ellos nacen a veces los «ojos», capaces de ver a través del Entramado.</p><ul><li><b>Característica irreal:</b> Ninguna (2 puntos extra en creación, máximo 12).</li><li><b>Rasgo racial común:</b> Dueño de su destino — Empieza con 5 puntos de Drama.</li></ul><h3>Rasgos raciales (elige uno al crear; el resto se gana con la experiencia)</h3><ul><li><b>Anodino:</b> Apariencia corriente y fácil de olvidar: se cuela en casi cualquier parte y los testigos no logran describirlo.</li><li><b>Dedos ágiles:</b> Aspecto positivo en las pruebas de destreza manual.</li><li><b>Maniobra de combate adicional:</b> Recibe 4 puntos extra en una habilidad de Combate.</li><li><b>Perseverante:</b> +1 acumulativo por cada reintento de una prueba fallida (máximo la mitad de su Voluntad).</li><li><b>Ojo:</b> Solo humanos. Percibe la realidad tal como es, sin la cobertura del Entramado ni glifos de ilusión. Como rasgo extra cuesta 2 puntos de Drama.</li></ul><p><b>Aspectos típicos:</b> Adaptable, Apasionado, Imprevisible, Racista.</p><p><i>Los rasgos marcados con «requiere Drama» se activan gastando un punto dramático o agotando el aspecto. Cuando una tara da un aspecto negativo, se usa el dado m en las tiradas afectadas (o C si a la vez se activa un aspecto positivo).</i></p>"
   },
   "effects": [],
   "flags": {},

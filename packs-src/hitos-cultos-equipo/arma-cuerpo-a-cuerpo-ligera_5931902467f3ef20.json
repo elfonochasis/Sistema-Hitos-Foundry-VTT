@@ -8,7 +8,8 @@
     "kind": "cuerpo",
     "damage": "C",
     "aspectos": "Cuchillos, nudilleras, táser",
-    "fuente": "Cultos Innombrables, pág. 50"
+    "fuente": "Cultos Innombrables, pág. 50",
+    "description": "<p>Armas pequeñas y fáciles de ocultar: cuchillos, navajas, nudilleras o un táser.</p><p><b>Daño:</b> C. <b>Aspectos:</b> Cuchillos, nudilleras, táser.</p><p><i>Daño en notación Hitos: m (dado menor), C (central) y M (mayor) de la tirada de ataque, combinables (mM, CM, mCM). «+1d», «+2d»… añaden dados extra. Se suma la bonificación al daño del atacante y la RD del blanco lo reduce.</i></p>"
   },
   "effects": [],
   "flags": {},

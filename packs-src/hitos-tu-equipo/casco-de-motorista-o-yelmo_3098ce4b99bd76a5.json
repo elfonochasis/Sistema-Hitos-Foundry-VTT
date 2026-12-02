@@ -8,7 +8,8 @@
     "rd": 2,
     "equipped": false,
     "aspectos": "",
-    "fuente": "Trauma Unit, pág. 22"
+    "fuente": "Trauma Unit, pág. 22",
+    "description": "<p>Protección para la cabeza.</p><p><b>RD:</b> 2.</p><p><i>La Resistencia al Daño (RD) se resta de cada impacto recibido mientras la protección está equipada.</i></p>"
   },
   "effects": [],
   "flags": {},

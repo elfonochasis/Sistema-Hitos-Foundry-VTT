@@ -7,7 +7,8 @@
   "system": {
     "tipo": "linaje",
     "rasgos": "Soporta el calor; Peregrino del desierto; Estómago de acero",
-    "fuente": "Taura, pág. 37"
+    "fuente": "Taura, pág. 37",
+    "description": "<p>Habitantes de los desiertos del sur: soportan el calor, conocen las rutas de arena y digieren casi cualquier cosa.</p><p><b>Aspectos de linaje:</b> Soporta el calor; Peregrino del desierto; Estómago de acero.</p>"
   },
   "effects": [],
   "flags": {},

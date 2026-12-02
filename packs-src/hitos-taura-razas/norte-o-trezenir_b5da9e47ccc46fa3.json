@@ -7,7 +7,8 @@
   "system": {
     "tipo": "linaje",
     "rasgos": "Soporta el frío; Hecho a la montaña; Ojos rojos",
-    "fuente": "Taura, pág. 37"
+    "fuente": "Taura, pág. 37",
+    "description": "<p>Montañeses del norte acostumbrados al frío; sus ojos rojos perciben el espectro infrarrojo.</p><p><b>Aspectos de linaje:</b> Soporta el frío; Hecho a la montaña; Ojos rojos.</p>"
   },
   "effects": [],
   "flags": {},

@@ -95,7 +95,7 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<p><b>Capacidades especiales:</b> Conductor, Seguridad. Consulta su descripción en Trauma Unit, pág. 277.</p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Conductor:</b> Variante de conductor: +2 Reflejos (+2 Defensa e Iniciativa) y +4 a la habilidad de conducción.</li><li><b>Seguridad:</b> Variante de seguridad: +2 Fortaleza (+2 Aguante), +4 a una habilidad de combate (+2 Defensa) y +4 Paramilitar.</li></ul><p><i>Fuente: Trauma Unit, pág. 277.</i></p>"
   },
   "items": [],
   "effects": [],

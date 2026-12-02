@@ -9,7 +9,8 @@
     "valor": 6,
     "componentes": "Freír el sistema nervioso 6",
     "atributo": "vol",
-    "fuente": "Cultos Innombrables, pág. 203"
+    "fuente": "Cultos Innombrables, pág. 203",
+    "description": "<p>Arma construida por científicos humanos en los años cincuenta con tecnología mi-go; se hicieron pocas y acabaron en el mercado negro de lo oculto. Su helicoide con punta de piedra negra dispara el haz que fríe el sistema nervioso (daño mCM).</p><p><b>Habilidad arcana:</b> Freír el sistema nervioso 6.</p><p>El objeto usa su propia puntuación en la habilidad arcana indicada; quien lo emplea tira su Voluntad + esa puntuación y sufre las pérdidas de Estabilidad mental habituales.</p>"
   },
   "effects": [],
   "flags": {},

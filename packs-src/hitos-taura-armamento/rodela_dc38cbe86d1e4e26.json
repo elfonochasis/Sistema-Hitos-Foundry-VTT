@@ -10,7 +10,7 @@
     "fortaleza": "3",
     "tipo": "",
     "fuente": "Taura, pág. 66",
-    "description": "<p>Los escudos suman su bonificación a la Defensa.</p>"
+    "description": "<p>Escudo que se embraza en el brazo libre: suma +1 a la Defensa mientras se lleva y requiere Fortaleza 3 para manejarlo con soltura.</p>"
   },
   "effects": [],
   "flags": {},

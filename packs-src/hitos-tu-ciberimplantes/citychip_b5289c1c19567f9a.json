@@ -11,7 +11,8 @@
     "transhumanismo": 1,
     "rd": 0,
     "damage": "",
-    "fuente": "Trauma Unit, pág. 13"
+    "fuente": "Trauma Unit, pág. 13",
+    "description": "<p>El implante que llevan todos los ciudadanos: conexión permanente a la red, identificación y pagos. No cuesta Drama.</p><ul><li><b>Tipo:</b> Ciberimplante</li><li><b>Zona:</b> Cerebro</li><li><b>Beneficio:</b> Conexión a la red (sin coste de Drama)</li></ul><p><b>Transhumanismo:</b> cada ciberimplante suma su valor a la puntuación de Transhumanismo del personaje (los que causan daño suman un punto extra). Cuanto más alta, más cerca estará de sufrir ciberneurosis. El coste se paga en Drama como en las reglas generales de implantes.</p>"
   },
   "effects": [],
   "flags": {},

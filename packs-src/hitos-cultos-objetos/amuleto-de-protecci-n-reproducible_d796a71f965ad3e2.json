@@ -7,9 +7,10 @@
   "system": {
     "categoria": "objeto",
     "valor": 0,
-    "componentes": "Salvaguarda contra lo arcano (puntuación variable según la versión y calidad del amuleto).",
+    "componentes": "Salvaguarda contra lo arcano (según versión y calidad)",
     "atributo": "vol",
-    "fuente": "Cultos Innombrables, pág. 203"
+    "fuente": "Cultos Innombrables, pág. 203",
+    "description": "<p>Medallón de bronce de unos quince centímetros grabado con signos alrededor de un símbolo protector central. Escudo frente a poderes arcanos agresivos y criaturas de los Mitos. Complicación: ninguna protección es infalible.</p><p><b>Habilidad arcana:</b> Salvaguarda contra lo arcano (según versión y calidad).</p>"
   },
   "effects": [],
   "flags": {},

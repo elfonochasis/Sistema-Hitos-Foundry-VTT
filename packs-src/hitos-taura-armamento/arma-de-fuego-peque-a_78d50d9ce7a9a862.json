@@ -10,7 +10,7 @@
     "tipoDanio": "P",
     "fortaleza": "2-3",
     "fuente": "Taura, pág. 66",
-    "description": "<p>El nivel de daño puede variar según la calidad (m, C o M). Recargar un arma de fuego requiere un turno.</p>"
+    "description": "<p>Daño mM de tipo penetrante; requiere Fortaleza 2-3 para manejarla con soltura. El nivel de daño puede variar según la calidad del arma (m, C o M). Recargar un arma de fuego requiere un turno.</p>"
   },
   "effects": [],
   "flags": {},

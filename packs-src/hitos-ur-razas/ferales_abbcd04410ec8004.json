@@ -8,10 +8,11 @@
     "tipo": "raza",
     "caracteristica": "Reflejos",
     "rasgoComun": "Armadura natural (pelaje)",
-    "rasgos": "Fauces, Furia, Garras, No dejan huella, Olfato, Visión en la penumbra",
-    "taras": "Los animales lo odian u Olfato sensible",
+    "rasgos": "Fauces, Furia, Garras, No deja huella, Olfato, Visión en la penumbra",
+    "taras": "Los animales lo odian o Olfato sensible",
     "ejemplos": "Depredador, Gregario, Intimidante, Irascible, Violento",
-    "fuente": "Unrealms, pág. 25"
+    "fuente": "Unrealms, pág. 25",
+    "description": "<p>Humanoides felinos o caninos, cubiertos de pelo, con garras, hocico y cola: el origen de los licántropos y los berserkers. Piensan en términos de depredador y presa y buscan siempre ser el alfa.</p><ul><li><b>Característica irreal:</b> Reflejos (2 puntos extra en creación, máximo 12).</li><li><b>Rasgo racial común:</b> Armadura natural (pelaje) — Escamas, pelaje, quitina o piel endurecida: +2 a la RD salvo que se indique otra cosa.</li></ul><h3>Rasgos raciales (elige uno al crear; el resto se gana con la experiencia)</h3><ul><li><b>Fauces:</b> Cuernos, garras, fauces, aguijón o similar: ataca como con un arma ligera cuerpo a cuerpo (daño C salvo indicación).</li><li><b>Furia:</b> Lucha con una rabia sobrehumana: sin armas inflige daño C, como con un arma cuerpo a cuerpo.</li><li><b>Garras:</b> Cuernos, garras, fauces, aguijón o similar: ataca como con un arma ligera cuerpo a cuerpo (daño C salvo indicación).</li><li><b>No deja huella:</b> No deja rastro ni hace ruido al moverse: aspecto positivo en las pruebas de sigilo.</li><li><b>Olfato:</b> Usa el olfato como si fuera la vista: reconoce personas por el olor y se orienta a ciegas.</li><li><b>Visión en la penumbra:</b> Ve con claridad con la mínima luz, pero nada en oscuridad total.</li></ul><h3>Tara racial (una)</h3><ul><li><b>Los animales lo odian:</b> Los animales se alteran a su lado y pueden atacarle si está a menos de 5 m.</li><li><b>Olfato sensible:</b> Aspecto negativo ante olores fuertes.</li></ul><p><b>Aspectos típicos:</b> Depredador, Gregario, Intimidante, Irascible, Violento.</p><p><i>Los rasgos marcados con «requiere Drama» se activan gastando un punto dramático o agotando el aspecto. Cuando una tara da un aspecto negativo, se usa el dado m en las tiradas afectadas (o C si a la vez se activa un aspecto positivo).</i></p>"
   },
   "effects": [],
   "flags": {},

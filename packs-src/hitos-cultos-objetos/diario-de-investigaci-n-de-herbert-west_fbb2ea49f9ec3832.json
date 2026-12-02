@@ -7,9 +7,12 @@
   "system": {
     "categoria": "tomo",
     "valor": 2,
-    "componentes": "Suero reanimador de Herbert West",
+    "dificultad": "13",
+    "componentes": "Ninguna; Suero reanimador de Herbert West",
+    "aspectos": "Es muy convincente en sus tesis sobre resurrección; Para entenderlo se requieren avanzados conocimientos de química y medicina",
     "atributo": "int",
-    "fuente": "Cultos Innombrables, pág. 213"
+    "fuente": "Cultos Innombrables, pág. 213",
+    "description": "<p>Diario del cirujano de Arkham que investigó la resurrección hasta deshumanizarse; desapareció en 1921.</p><ul><li><b>Complejidad:</b> 13</li><li><b>Ocultismo:</b> 2</li><li><b>Habilidades arcanas:</b> Ninguna</li><li><b>Poderes superiores:</b> Suero reanimador de Herbert West</li></ul><p><b>Uso del tomo:</b> consultarlo exige horas de lectura y una prueba de Intelecto + Ocultismo (u otra habilidad adecuada) a una dificultad igual a su Complejidad; con éxito puede usarse su valor de Ocultismo en lugar del propio (con crítico, el máximo). Estudiar una habilidad arcana requiere Complejidad × puntuación horas y la misma prueba; después puede ejecutarse teniendo el tomo delante. Cada lectura o estudio hace perder m de Estabilidad mental. Los poderes superiores se realizan siguiendo sus instrucciones.</p>"
   },
   "effects": [],
   "flags": {},

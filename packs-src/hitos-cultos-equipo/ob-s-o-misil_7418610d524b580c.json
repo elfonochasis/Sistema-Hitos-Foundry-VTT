@@ -8,7 +8,8 @@
     "kind": "distancia",
     "damage": "mCM+3d",
     "aspectos": "Daño en área",
-    "fuente": "Cultos Innombrables, pág. 50"
+    "fuente": "Cultos Innombrables, pág. 50",
+    "description": "<p>Proyectiles de artillería o misiles con daño en área.</p><p><b>Daño:</b> mCM+3d. <b>Aspectos:</b> Daño en área.</p><p><i>Daño en notación Hitos: m (dado menor), C (central) y M (mayor) de la tirada de ataque, combinables (mM, CM, mCM). «+1d», «+2d»… añaden dados extra. Se suma la bonificación al daño del atacante y la RD del blanco lo reduce.</i></p>"
   },
   "effects": [],
   "flags": {},

@@ -11,7 +11,7 @@
     "coste": "Toxicidad 2",
     "atributo": "int",
     "fuente": "Taura, pág. 101",
-    "description": "<p>Reflejos aumentados</p>"
+    "description": "<p>Reflejos aumentados.</p><ul><li><b>Componentes:</b> 2 vitriolo, 2 rebis</li><li><b>Duración:</b> Corta</li><li><b>Toxicidad:</b> 2</li></ul><p><i>Elaborar la poción requiere los componentes indicados. Cada dosis tiene el valor de Toxicidad señalado, que se acumula en quien la bebe según las reglas de alquimia del manual.</i></p>"
   },
   "effects": [],
   "flags": {},

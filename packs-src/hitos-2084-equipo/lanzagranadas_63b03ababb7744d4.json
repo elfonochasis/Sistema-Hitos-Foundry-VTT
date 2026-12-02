@@ -8,7 +8,8 @@
     "kind": "distancia",
     "damage": "mCM",
     "aspectos": "Ruidoso; Las granadas se pueden lanzar a mano; Peligroso en manos de un novato",
-    "fuente": "2084, pág. 120"
+    "fuente": "2084, pág. 120",
+    "description": "<p>Dispara granadas a distancia con daño de área mCM. Sus proyectiles también pueden lanzarse a mano, y en manos inexpertas es un peligro para todos.</p>"
   },
   "effects": [],
   "flags": {},

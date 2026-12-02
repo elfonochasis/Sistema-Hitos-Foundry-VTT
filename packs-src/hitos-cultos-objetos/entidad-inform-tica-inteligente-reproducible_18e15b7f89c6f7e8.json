@@ -7,9 +7,10 @@
   "system": {
     "categoria": "objeto",
     "valor": 0,
-    "componentes": "Ninguna.",
+    "componentes": "Ninguna",
     "atributo": "vol",
-    "fuente": "Cultos Innombrables, pág. 206"
+    "fuente": "Cultos Innombrables, pág. 206",
+    "description": "<p>Cerebro (animal, humano u otro) conectado a un sistema informático mediante un punzón de hierro estelar con runas. Navega por ordenadores e Internet con gran eficacia; sus capacidades dependen del cerebro, que se degrada y solo sirve un número limitado de veces.</p><p><b>Habilidad arcana:</b> Ninguna.</p>"
   },
   "effects": [],
   "flags": {},

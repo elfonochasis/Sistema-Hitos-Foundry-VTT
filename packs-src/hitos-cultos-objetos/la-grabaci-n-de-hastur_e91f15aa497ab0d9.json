@@ -7,9 +7,12 @@
   "system": {
     "categoria": "tomo",
     "valor": 3,
-    "componentes": "Llamar a Hastur",
+    "dificultad": "21",
+    "componentes": "Ninguna; Llamar a Hastur",
+    "aspectos": "Es una grabación de principios de siglo de mala calidad; No tiene sonido; El final es enloquecedor",
     "atributo": "int",
-    "fuente": "Cultos Innombrables, pág. 215"
+    "fuente": "Cultos Innombrables, pág. 215",
+    "description": "<p>Rollo de película de principios del siglo XX que registra un ritual para traer a Hastur; sus últimos fotogramas muestran algo que podría ser él.</p><ul><li><b>Complejidad:</b> 21</li><li><b>Ocultismo:</b> 3</li><li><b>Habilidades arcanas:</b> Ninguna</li><li><b>Poderes superiores:</b> Llamar a Hastur</li></ul><p><b>Uso del tomo:</b> consultarlo exige horas de lectura y una prueba de Intelecto + Ocultismo (u otra habilidad adecuada) a una dificultad igual a su Complejidad; con éxito puede usarse su valor de Ocultismo en lugar del propio (con crítico, el máximo). Estudiar una habilidad arcana requiere Complejidad × puntuación horas y la misma prueba; después puede ejecutarse teniendo el tomo delante. Cada lectura o estudio hace perder m de Estabilidad mental. Los poderes superiores se realizan siguiendo sus instrucciones.</p>"
   },
   "effects": [],
   "flags": {},

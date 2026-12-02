@@ -9,7 +9,8 @@
     "valor": 6,
     "componentes": "Mirada de entropía 6",
     "atributo": "vol",
-    "fuente": "Cultos Innombrables, pág. 208"
+    "fuente": "Cultos Innombrables, pág. 208",
+    "description": "<p>Ojo reptiliano de un cristal casi irrompible. Quien lo coloca en lugar de uno de sus ojos puede provocar muerte y descomposición con la mirada.</p><p><b>Habilidad arcana:</b> Mirada de entropía 6.</p><p>El objeto usa su propia puntuación en la habilidad arcana indicada; quien lo emplea tira su Voluntad + esa puntuación y sufre las pérdidas de Estabilidad mental habituales.</p>"
   },
   "effects": [],
   "flags": {},

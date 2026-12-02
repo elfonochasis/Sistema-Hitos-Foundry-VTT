@@ -9,7 +9,8 @@
     "damage": "m",
     "tipoDanio": "A",
     "fortaleza": "1-2",
-    "fuente": "Taura, pág. 66"
+    "fuente": "Taura, pág. 66",
+    "description": "<p>Daño m de tipo aplastante; requiere Fortaleza 1-2 para manejarla con soltura. El nivel de daño puede variar según la calidad del arma (m, C o M).</p>"
   },
   "effects": [],
   "flags": {},

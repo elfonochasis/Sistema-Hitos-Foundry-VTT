@@ -10,7 +10,7 @@
     "damage": "",
     "coste": "1 punto de cobertura",
     "fuente": "Unrealms, pág. 60",
-    "description": "<p>Ralentiza el tiempo un asalto: +5 a una acción ofensiva.</p>"
+    "description": "<p>Ralentiza el tiempo un asalto: +5 a una acción ofensiva.</p><p><i>Lanzar un glifo es una prueba de la habilidad arcana correspondiente y consume puntos de cobertura; un glifo mal ocultado puede alertar a la AIT.</i></p>"
   },
   "effects": [],
   "flags": {},

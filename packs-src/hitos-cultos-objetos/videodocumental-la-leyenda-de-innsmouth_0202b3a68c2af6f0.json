@@ -7,14 +7,17 @@
   "system": {
     "categoria": "tomo",
     "valor": 3,
-    "componentes": "",
+    "dificultad": "7",
+    "componentes": "Ninguna; Ninguno",
+    "aspectos": "Contiene mucha información irrelevante o errónea; Muestra un altar de adoración a Dagon con petroglifos auténticos",
     "atributo": "int",
-    "fuente": "Cultos Innombrables, pág. 221"
+    "fuente": "Cultos Innombrables, pág. 221",
+    "description": "<p>Documental aficionado de 2005 de estudiantes de Miskatonic sobre Innsmouth; sus autores desaparecieron poco después.</p><ul><li><b>Complejidad:</b> 7</li><li><b>Ocultismo:</b> 3</li><li><b>Habilidades arcanas:</b> Ninguna</li><li><b>Poderes superiores:</b> Ninguno</li></ul><p><b>Uso del tomo:</b> consultarlo exige horas de lectura y una prueba de Intelecto + Ocultismo (u otra habilidad adecuada) a una dificultad igual a su Complejidad; con éxito puede usarse su valor de Ocultismo en lugar del propio (con crítico, el máximo). Estudiar una habilidad arcana requiere Complejidad × puntuación horas y la misma prueba; después puede ejecutarse teniendo el tomo delante. Cada lectura o estudio hace perder m de Estabilidad mental. Los poderes superiores se realizan siguiendo sus instrucciones.</p>"
   },
   "effects": [],
   "flags": {},
   "folder": null,
-  "sort": 4700,
+  "sort": 5800,
   "ownership": {
     "default": 0
   },

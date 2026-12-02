@@ -1,0 +1,29 @@
+{
+  "_id": "f30d13f20954442a",
+  "_key": "!items!f30d13f20954442a",
+  "name": "Libro de Eibon (fragmento hiperbóreo)",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/background.svg",
+  "system": {
+    "categoria": "tomo",
+    "valor": 15,
+    "dificultad": "20",
+    "componentes": "Caricia de Shub-Niggurath 4, Cuerpo informe 8, Ojos de gato 6, Salvaguarda contra lo arcano 6, Viaje onírico 7; Crear cristal de Yog-Sothoth, Duplicación, Runa mayor de Koth",
+    "aspectos": "El texto es una interminable alabanza a Tsathoggua; Escrito en hiperbóreo; Escrito con sangre de otro mundo sobre cuero de una criatura imposible",
+    "atributo": "int",
+    "fuente": "Cultos Innombrables, pág. 215",
+    "description": "<p>El fragmento más poderoso, en la lengua original.</p><ul><li><b>Complejidad:</b> 20</li><li><b>Ocultismo:</b> 15</li><li><b>Habilidades arcanas:</b> Caricia de Shub-Niggurath 4, Cuerpo informe 8, Ojos de gato 6, Salvaguarda contra lo arcano 6, Viaje onírico 7</li><li><b>Poderes superiores:</b> Crear cristal de Yog-Sothoth, Duplicación, Runa mayor de Koth</li></ul><p><b>Uso del tomo:</b> consultarlo exige horas de lectura y una prueba de Intelecto + Ocultismo (u otra habilidad adecuada) a una dificultad igual a su Complejidad; con éxito puede usarse su valor de Ocultismo en lugar del propio (con crítico, el máximo). Estudiar una habilidad arcana requiere Complejidad × puntuación horas y la misma prueba; después puede ejecutarse teniendo el tomo delante. Cada lectura o estudio hace perder m de Estabilidad mental. Los poderes superiores se realizan siguiendo sus instrucciones.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 4000,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

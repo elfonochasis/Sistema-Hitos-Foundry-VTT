@@ -89,7 +89,7 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<p><b>Capacidades especiales:</b> Cuerpo lunar. Consulta su descripción en Cultos Innombrables, pág. 130.</p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Cuerpo lunar:</b> Con una prueba fácil cambia de tamaño: transfiere entre Fortaleza y Reflejos (en cualquier sentido) tantos puntos como el dado menor.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 130.</i></p>"
   },
   "items": [
     {

@@ -9,7 +9,8 @@
     "damage": "CM",
     "alcance": "50 m (mCM a 5 m o menos)",
     "aspectos": "Letal en distancias cortas; Inútil contra objetivos lejanos; Es fácil impactar a quemarropa",
-    "fuente": "2084, pág. 119"
+    "fuente": "2084, pág. 119",
+    "description": "<p>Arma de dispersión: hace CM hasta unos 50 metros y sube a mCM a cinco metros o menos, pero pierde toda utilidad contra blancos lejanos.</p>"
   },
   "effects": [],
   "flags": {},

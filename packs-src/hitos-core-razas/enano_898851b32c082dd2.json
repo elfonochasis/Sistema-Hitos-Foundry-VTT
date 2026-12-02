@@ -10,7 +10,8 @@
     "rasgos": "Orientación subterránea, Longevidad",
     "taras": "Torpes marinos",
     "caracteristica": "Puntuaciones según el nivel de poder (ver tabla)",
-    "fuente": "Hitos: Guía Genérica, pág. 61"
+    "fuente": "Hitos: Guía Genérica, pág. 61",
+    "description": "<p>Gente robusta de las montañas y las minas, tenaz, artesana y de memoria larga para las ofensas.</p><h3>Rasgos raciales</h3><ul><li><b>Orientación subterránea:</b> nunca se pierde bajo tierra y sabe calcular profundidad, dirección y pendiente sin instrumentos.</li><li><b>Longevidad:</b> puede llegar a vivir unos cuatrocientos años.</li><li><b>Torpes marinos (tara):</b> lo pasan mal sobre el agua; navegar, nadar o luchar en un barco puede activarse como aspecto en contra.</li></ul><h3>Ajustes de creación</h3><p>Recibe 1 punto adicional de característica y 2 de habilidad. Empieza con 1 punto de Drama menos.</p><p><i>Los rasgos raciales funcionan como aspectos: se activan para repetir o mejorar una tirada cuando la situación los hace relevantes, y el director puede activar las taras en contra (concediendo Drama).</i></p>"
   },
   "effects": [],
   "flags": {},

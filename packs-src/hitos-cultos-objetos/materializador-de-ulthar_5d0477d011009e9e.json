@@ -9,7 +9,8 @@
     "valor": 5,
     "componentes": "Materializar objetos del «otro lado» 5",
     "atributo": "vol",
-    "fuente": "Cultos Innombrables, pág. 208"
+    "fuente": "Cultos Innombrables, pág. 208",
+    "description": "<p>Caja de madera tallada de 40×40×30 cm. Si alguien duerme en contacto con ella y entra en las Tierras del Sueño, la caja y su contenido le acompañan; funciona también a la inversa para traer objetos de allí, siempre que quepan y la caja pueda cerrarse.</p><p><b>Habilidad arcana:</b> Materializar objetos del «otro lado» 5.</p><p>El objeto usa su propia puntuación en la habilidad arcana indicada; quien lo emplea tira su Voluntad + esa puntuación y sufre las pérdidas de Estabilidad mental habituales.</p>"
   },
   "effects": [],
   "flags": {},

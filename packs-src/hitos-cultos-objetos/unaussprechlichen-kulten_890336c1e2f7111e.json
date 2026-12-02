@@ -6,15 +6,18 @@
   "img": "systems/hitos/assets/icons/background.svg",
   "system": {
     "categoria": "tomo",
-    "valor": 4,
-    "componentes": "Viaje onírico 1",
+    "valor": 10,
+    "dificultad": "11",
+    "componentes": "Signo de Koth 8, Signo de Voor 8, Signo rojo de Shude’Mell 8, Viaje onírico 6; Crear amuleto de protección, Forjar Aguja Mágica, Runa mayor de Koth, Fabricar polvo de Ibn Ghazi",
+    "aspectos": "La mayor enciclopedia sobre cultos arcanos que existe; Los datos clave aparecen bajo pseudónimos o de forma cifrada",
     "atributo": "int",
-    "fuente": "Cultos Innombrables, pág. 220"
+    "fuente": "Cultos Innombrables, pág. 220",
+    "description": "<p>El libro negro de Von Junzt (Düsseldorf, 1839), edición original alemana: la más difícil de conseguir y la más fiable.</p><ul><li><b>Complejidad:</b> 11</li><li><b>Ocultismo:</b> 10</li><li><b>Habilidades arcanas:</b> Signo de Koth 8, Signo de Voor 8, Signo rojo de Shude’Mell 8, Viaje onírico 6</li><li><b>Poderes superiores:</b> Crear amuleto de protección, Forjar Aguja Mágica, Runa mayor de Koth, Fabricar polvo de Ibn Ghazi</li></ul><p><b>Uso del tomo:</b> consultarlo exige horas de lectura y una prueba de Intelecto + Ocultismo (u otra habilidad adecuada) a una dificultad igual a su Complejidad; con éxito puede usarse su valor de Ocultismo en lugar del propio (con crítico, el máximo). Estudiar una habilidad arcana requiere Complejidad × puntuación horas y la misma prueba; después puede ejecutarse teniendo el tomo delante. Cada lectura o estudio hace perder m de Estabilidad mental. Los poderes superiores se realizan siguiendo sus instrucciones.</p>"
   },
   "effects": [],
   "flags": {},
   "folder": null,
-  "sort": 4600,
+  "sort": 5500,
   "ownership": {
     "default": 0
   },

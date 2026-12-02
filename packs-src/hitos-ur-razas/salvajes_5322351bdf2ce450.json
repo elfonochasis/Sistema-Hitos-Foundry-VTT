@@ -9,9 +9,10 @@
     "caracteristica": "Reflejos",
     "rasgoComun": "Inmortal",
     "rasgos": "Comunicación con animales y plantas, Dedos ágiles, No deja huella, Precisión, Visión en la penumbra",
-    "taras": "Necesidad solar o Negado para la arcano-tecnología",
+    "taras": "Necesidad solar o Negado para la arcanotecnología",
     "ejemplos": "Amante de la naturaleza, Andrógino, Desconfiado, Esbelto",
-    "fuente": "Unrealms, pág. 29"
+    "fuente": "Unrealms, pág. 29",
+    "description": "<p>Los elfos y seres feéricos de las leyendas: gráciles, ligados a la naturaleza y a menudo activistas. Huyeron de Escandinavia y fundaron en el Amazonas la poderosa nación de Veleidar.</p><ul><li><b>Característica irreal:</b> Reflejos (2 puntos extra en creación, máximo 12).</li><li><b>Rasgo racial común:</b> Inmortal — No envejece ni muere por causas naturales.</li></ul><h3>Rasgos raciales (elige uno al crear; el resto se gana con la experiencia)</h3><ul><li><b>Comunicación con animales y plantas:</b> Obtiene información sencilla de animales y plantas, tras ganarse su confianza con una prueba social.</li><li><b>Dedos ágiles:</b> Aspecto positivo en las pruebas de destreza manual.</li><li><b>No deja huella:</b> No deja rastro ni hace ruido al moverse: aspecto positivo en las pruebas de sigilo.</li><li><b>Precisión:</b> Tras apuntar al menos un asalto, puede repetir uno de sus dados en un ataque a distancia.</li><li><b>Visión en la penumbra:</b> Ve con claridad con la mínima luz, pero nada en oscuridad total.</li></ul><h3>Tara racial (una)</h3><ul><li><b>Necesidad solar:</b> Aspecto negativo cuando se aleja de la luz del sol.</li><li><b>Negado para la arcanotecnología:</b> La arcanotecnología le falla la mitad de las veces: aspecto negativo al usarla.</li></ul><p><b>Aspectos típicos:</b> Amante de la naturaleza, Andrógino, Desconfiado, Esbelto.</p><p><i>Los rasgos marcados con «requiere Drama» se activan gastando un punto dramático o agotando el aspecto. Cuando una tara da un aspecto negativo, se usa el dado m en las tiradas afectadas (o C si a la vez se activa un aspecto positivo).</i></p>"
   },
   "effects": [],
   "flags": {},

@@ -89,7 +89,7 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<p><b>Capacidades especiales:</b> Ofuscación de Yig. Consulta su descripción en Cultos Innombrables, pág. 260.</p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Ofuscación de Yig:</b> Su forma humana es una máscara que puede quitarse o cambiar por otra; imita a la perfección voz, gestos y costumbres humanas.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 260.</i></p>"
   },
   "items": [
     {

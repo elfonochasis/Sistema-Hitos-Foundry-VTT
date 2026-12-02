@@ -8,10 +8,11 @@
     "tipo": "raza",
     "caracteristica": "Fortaleza",
     "rasgoComun": "Herencia no humana",
-    "rasgos": "Cola, Furia, Miembros adicionales, Orientación subterránea, Visión en la penumbra,  Visión 360°",
+    "rasgos": "Cola, Furia, Miembros adicionales, Orientación subterránea, Visión en la penumbra, Visión 360°",
     "taras": "Beligerante o Marginado",
     "ejemplos": "Apestoso, Desconfiado, Inquietante, Introvertido, Hosco",
-    "fuente": "Unrealms, pág. 24"
+    "fuente": "Unrealms, pág. 24",
+    "description": "<p>Irreales de cualquier raza a los que el patrón del Entramado no consigue ocultar del todo. Su aspecto inquieta a los humanos, viven marginados en los peores barrios y la AIT los vigila de cerca.</p><ul><li><b>Característica irreal:</b> Fortaleza (2 puntos extra en creación, máximo 12).</li><li><b>Rasgo racial común:</b> Herencia no humana — Hereda un rasgo racial de la raza de su progenitor irreal.</li></ul><h3>Rasgos raciales (elige uno al crear; el resto se gana con la experiencia)</h3><ul><li><b>Cola:</b> Cola prensil (sujeta pero no manipula) que también sirve de arma natural de daño C.</li><li><b>Furia:</b> Lucha con una rabia sobrehumana: sin armas inflige daño C, como con un arma cuerpo a cuerpo.</li><li><b>Miembros adicionales:</b> Más brazos o piernas: lleva más cosas, actúa más rápido o hace cosas a la vez (como recargar gratis); se pacta con el director.</li><li><b>Orientación subterránea:</b> Bajo tierra siempre sabe la hora del día, dónde está el norte y cómo volver.</li><li><b>Visión en la penumbra:</b> Ve con claridad con la mínima luz, pero nada en oscuridad total.</li><li><b>Visión 360°:</b> Campo visual completo: es casi imposible sorprenderle.</li></ul><h3>Tara racial (una)</h3><ul><li><b>Beligerante:</b> Resuelve todo a golpes o a tiros; recibe un aspecto negativo cuando debe contenerse.</li><li><b>Marginado:</b> Recibe una segunda complicación que el director usa sin darle Drama.</li></ul><p><b>Aspectos típicos:</b> Apestoso, Desconfiado, Inquietante, Introvertido, Hosco.</p><p><i>Los rasgos marcados con «requiere Drama» se activan gastando un punto dramático o agotando el aspecto. Cuando una tara da un aspecto negativo, se usa el dado m en las tiradas afectadas (o C si a la vez se activa un aspecto positivo).</i></p>"
   },
   "effects": [],
   "flags": {},

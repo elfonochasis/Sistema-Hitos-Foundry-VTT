@@ -95,7 +95,7 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<p><b>Capacidades especiales:</b> Transformación. Consulta su descripción en Hitos: Guía Genérica, pág. 213.</p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Transformación:</b> Habilidad de mutación con valor 8 que le permite alterar su cuerpo a voluntad.</li></ul><p><i>Fuente: Hitos: Guía Genérica, pág. 213.</i></p>"
   },
   "items": [],
   "effects": [],

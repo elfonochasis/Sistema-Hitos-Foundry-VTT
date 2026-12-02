@@ -11,7 +11,7 @@
     "coste": "Toxicidad 3",
     "atributo": "int",
     "fuente": "Taura, pág. 101",
-    "description": "<p>Recuperas 3 puntos de Fatiga</p>"
+    "description": "<p>Recuperas 3 puntos de Fatiga.</p><ul><li><b>Componentes:</b> 1 vitriolo, 1 rebis, 2 azogue</li><li><b>Duración:</b> Instantáneo</li><li><b>Toxicidad:</b> 3</li></ul><p><i>Elaborar la poción requiere los componentes indicados. Cada dosis tiene el valor de Toxicidad señalado, que se acumula en quien la bebe según las reglas de alquimia del manual.</i></p>"
   },
   "effects": [],
   "flags": {},

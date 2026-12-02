@@ -7,9 +7,12 @@
   "system": {
     "categoria": "tomo",
     "valor": 6,
-    "componentes": "Enviar pesadillas 1; Crear amuleto de protección",
+    "dificultad": "19",
+    "componentes": "Enviar pesadillas 1, Leer las estrellas 2, Ojos del abismo 2, Viaje onírico 4; Crear amuleto de protección, Forjar Aguja Mágica",
+    "aspectos": "Es una pieza del plan de Van Weyden para lograr la inmortalidad; Mirarlo durante mucho tiempo altera la percepción y produce inquietud",
     "atributo": "int",
-    "fuente": "Cultos Innombrables, pág. 212"
+    "fuente": "Cultos Innombrables, pág. 212",
+    "description": "<p>Retablo de Van Weyden con un paisaje casi alienígena lleno de figuras; sus detalles ocultan instrucciones alquímicas y quien lo contempla mucho cree ver que se mueve.</p><ul><li><b>Complejidad:</b> 19</li><li><b>Ocultismo:</b> 6</li><li><b>Habilidades arcanas:</b> Enviar pesadillas 1, Leer las estrellas 2, Ojos del abismo 2, Viaje onírico 4</li><li><b>Poderes superiores:</b> Crear amuleto de protección, Forjar Aguja Mágica</li></ul><p><b>Uso del tomo:</b> consultarlo exige horas de lectura y una prueba de Intelecto + Ocultismo (u otra habilidad adecuada) a una dificultad igual a su Complejidad; con éxito puede usarse su valor de Ocultismo en lugar del propio (con crítico, el máximo). Estudiar una habilidad arcana requiere Complejidad × puntuación horas y la misma prueba; después puede ejecutarse teniendo el tomo delante. Cada lectura o estudio hace perder m de Estabilidad mental. Los poderes superiores se realizan siguiendo sus instrucciones.</p>"
   },
   "effects": [],
   "flags": {},

@@ -7,9 +7,12 @@
   "system": {
     "categoria": "tomo",
     "valor": 6,
-    "componentes": "El aliento del dios helado 3; Forjar Aguja Mágica",
+    "dificultad": "9",
+    "componentes": "El aliento del dios helado 3, Llamada al infinito 1, Salvaguarda contra lo arcano 3, Signo de Koth 2, Signo de Voor 2, Signo rojo de Shude’Mell 3, Tentáculos de súcubo 2, Susurros 2; Forjar Aguja Mágica, Forjar espiral de hierro estelar, Crear amuleto de protección, Runa mayor de Koth",
+    "aspectos": "Contiene mucha superchería sin fundamento; Contiene muchas referencias y claves para entender otras obras anteriores; Algunos pasajes fueron censurados por su autor",
     "atributo": "int",
-    "fuente": "Cultos Innombrables, pág. 213"
+    "fuente": "Cultos Innombrables, pág. 213",
+    "description": "<p>Escrito en francés en 1702 por el conde d'Erlette y condenado por la Iglesia; quedan muy pocos ejemplares y nunca se tradujo.</p><ul><li><b>Complejidad:</b> 9</li><li><b>Ocultismo:</b> 6</li><li><b>Habilidades arcanas:</b> El aliento del dios helado 3, Llamada al infinito 1, Salvaguarda contra lo arcano 3, Signo de Koth 2, Signo de Voor 2, Signo rojo de Shude’Mell 3, Tentáculos de súcubo 2, Susurros 2</li><li><b>Poderes superiores:</b> Forjar Aguja Mágica, Forjar espiral de hierro estelar, Crear amuleto de protección, Runa mayor de Koth</li></ul><p><b>Uso del tomo:</b> consultarlo exige horas de lectura y una prueba de Intelecto + Ocultismo (u otra habilidad adecuada) a una dificultad igual a su Complejidad; con éxito puede usarse su valor de Ocultismo en lugar del propio (con crítico, el máximo). Estudiar una habilidad arcana requiere Complejidad × puntuación horas y la misma prueba; después puede ejecutarse teniendo el tomo delante. Cada lectura o estudio hace perder m de Estabilidad mental. Los poderes superiores se realizan siguiendo sus instrucciones.</p>"
   },
   "effects": [],
   "flags": {},

@@ -8,7 +8,8 @@
     "kind": "distancia",
     "damage": "mM",
     "aspectos": "Deja su huella en las balas; Munición limitada; Se puede esconder",
-    "fuente": "2084, pág. 119"
+    "fuente": "2084, pág. 119",
+    "description": "<p>El arma corta de dotación de los cascos azules. Cada bala queda registrada a nombre de su portador, así que usarla deja rastro, y la munición se entrega con cuentagotas.</p>"
   },
   "effects": [],
   "flags": {},

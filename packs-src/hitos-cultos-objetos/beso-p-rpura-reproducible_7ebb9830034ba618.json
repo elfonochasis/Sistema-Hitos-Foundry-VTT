@@ -9,7 +9,8 @@
     "valor": 3,
     "componentes": "Viaje onírico 3",
     "atributo": "vol",
-    "fuente": "Cultos Innombrables, pág. 204"
+    "fuente": "Cultos Innombrables, pág. 204",
+    "description": "<p>Droga verdosa y pestilente de origen vegetal que tiñe de púrpura los labios. Solo algunos miembros del culto ¡Salvemos la Tierra! conocen la receta. Envía temporalmente la mente del consumidor a las Tierras del Sueño.</p><p><b>Habilidad arcana:</b> Viaje onírico 3.</p><p>El objeto usa su propia puntuación en la habilidad arcana indicada; quien lo emplea tira su Voluntad + esa puntuación y sufre las pérdidas de Estabilidad mental habituales.</p>"
   },
   "effects": [],
   "flags": {},

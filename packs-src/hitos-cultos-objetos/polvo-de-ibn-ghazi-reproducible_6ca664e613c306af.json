@@ -7,9 +7,10 @@
   "system": {
     "categoria": "objeto",
     "valor": 0,
-    "componentes": "Signo de Voor (puntuación variable según su calidad, ha-bitualmente entre 1 y 10).",
+    "componentes": "Signo de Voor (1-10 según su calidad)",
     "atributo": "vol",
-    "fuente": "Cultos Innombrables, pág. 209"
+    "fuente": "Cultos Innombrables, pág. 209",
+    "description": "<p>Polvo alquímico que revela lo oculto, incluso lo invisible por medios mágicos; cada uso consume un pellizco. Su magia puede delatar la posición y naturaleza de quien lo usa ante criaturas sobrenaturales.</p><p><b>Habilidad arcana:</b> Signo de Voor (1-10 según su calidad).</p>"
   },
   "effects": [],
   "flags": {},

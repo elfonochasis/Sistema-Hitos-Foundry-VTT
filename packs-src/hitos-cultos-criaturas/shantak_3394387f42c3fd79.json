@@ -74,7 +74,7 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<p><b>Capacidades especiales:</b> Orientarse en las estrellas. Consulta su descripción en Cultos Innombrables, pág. 153.</p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Orientarse en las estrellas:</b> Siempre sabe llevar a su amo al destino que desea, sin indicaciones, y sobrevive en el vacío.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 153.</i></p>"
   },
   "items": [
     {

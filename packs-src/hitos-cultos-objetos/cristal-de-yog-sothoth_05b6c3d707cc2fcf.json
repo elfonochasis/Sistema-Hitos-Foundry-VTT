@@ -9,7 +9,8 @@
     "valor": 6,
     "componentes": "Ventana a lugares y tiempos lejanos 6",
     "atributo": "vol",
-    "fuente": "Cultos Innombrables, pág. 204"
+    "fuente": "Cultos Innombrables, pág. 204",
+    "description": "<p>Cristal circular y opaco, también llamado «cristal de Leng». Trazando dibujos cabalísticos y pensando en el momento y lugar deseados, se convierte en una ventana a otros tiempos, mundos o universos. Si la prueba falla la ventana se abre igualmente, pero a otro lugar, lo que puede ser muy peligroso.</p><p><b>Habilidad arcana:</b> Ventana a lugares y tiempos lejanos 6.</p><p>El objeto usa su propia puntuación en la habilidad arcana indicada; quien lo emplea tira su Voluntad + esa puntuación y sufre las pérdidas de Estabilidad mental habituales.</p>"
   },
   "effects": [],
   "flags": {},

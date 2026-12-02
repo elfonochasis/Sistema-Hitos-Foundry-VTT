@@ -8,7 +8,8 @@
     "kind": "distancia",
     "damage": "mCM",
     "aspectos": "Daño en área",
-    "fuente": "Unrealms, pág. 47"
+    "fuente": "Unrealms, pág. 47",
+    "description": "<p>Armamento pesado o explosivo que puede afectar a una zona.</p><p><b>Daño:</b> mCM. <b>Aspectos:</b> Daño en área.</p><p><i>Daño en notación Hitos: m (dado menor), C (central) y M (mayor) de la tirada de ataque, combinables (mM, CM, mCM). «+1d», «+2d»… añaden dados extra. Se suma la bonificación al daño del atacante y la RD del blanco lo reduce.</i></p>"
   },
   "effects": [],
   "flags": {},

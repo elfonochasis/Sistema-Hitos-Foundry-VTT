@@ -7,14 +7,17 @@
   "system": {
     "categoria": "tomo",
     "valor": 8,
-    "componentes": "Intuición mi-go 4; Generar entidad informática inteligente",
+    "dificultad": "17",
+    "componentes": "Intuición mi-go 4, Voces en el vacío 8; Generar entidad informática inteligente, Fabricar arma de rayos mi-go",
+    "aspectos": "Combina conocimientos técnicos con complejos rituales arcanos; Racionaliza lo arcano con la tecnología; Parte de su contenido está cifrado; Anotaciones demenciales en los márgenes",
     "atributo": "int",
-    "fuente": "Cultos Innombrables, pág. 220"
+    "fuente": "Cultos Innombrables, pág. 220",
+    "description": "<p>Más de cuatro mil páginas de experimentos para unir tecnología moderna y poderes arcanos, con referencias a los mi-go.</p><ul><li><b>Complejidad:</b> 17</li><li><b>Ocultismo:</b> 8</li><li><b>Habilidades arcanas:</b> Intuición mi-go 4, Voces en el vacío 8</li><li><b>Poderes superiores:</b> Generar entidad informática inteligente, Fabricar arma de rayos mi-go</li></ul><p><b>Uso del tomo:</b> consultarlo exige horas de lectura y una prueba de Intelecto + Ocultismo (u otra habilidad adecuada) a una dificultad igual a su Complejidad; con éxito puede usarse su valor de Ocultismo en lugar del propio (con crítico, el máximo). Estudiar una habilidad arcana requiere Complejidad × puntuación horas y la misma prueba; después puede ejecutarse teniendo el tomo delante. Cada lectura o estudio hace perder m de Estabilidad mental. Los poderes superiores se realizan siguiendo sus instrucciones.</p>"
   },
   "effects": [],
   "flags": {},
   "folder": null,
-  "sort": 4300,
+  "sort": 5200,
   "ownership": {
     "default": 0
   },

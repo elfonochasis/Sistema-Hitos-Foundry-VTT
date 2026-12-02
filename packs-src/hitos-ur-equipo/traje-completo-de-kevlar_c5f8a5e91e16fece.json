@@ -8,7 +8,8 @@
     "rd": 10,
     "equipped": false,
     "aspectos": "Pesada; Incómoda",
-    "fuente": "Unrealms, pág. 47"
+    "fuente": "Unrealms, pág. 47",
+    "description": "<p>Protección integral de uso militar o policial; pesada e incómoda.</p><p><b>RD:</b> 10 · aspectos «Pesada» e «Incómoda».</p><p><i>La Resistencia al Daño (RD) se resta de cada impacto recibido mientras la protección está equipada.</i></p>"
   },
   "effects": [],
   "flags": {},

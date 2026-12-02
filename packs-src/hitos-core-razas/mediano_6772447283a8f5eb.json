@@ -10,7 +10,8 @@
     "rasgos": "Sigilo",
     "taras": "Hambre",
     "caracteristica": "Puntuaciones según el nivel de poder (ver tabla)",
-    "fuente": "Hitos: Guía Genérica, pág. 62"
+    "fuente": "Hitos: Guía Genérica, pág. 62",
+    "description": "<p>Gente menuda, hogareña y sorprendentemente escurridiza cuando la situación lo pide.</p><h3>Rasgos raciales</h3><ul><li><b>Sigilo:</b> pasar desapercibido es su segunda naturaleza; suma +2 en las tiradas enfrentadas para ocultarse o moverse sin ser oído.</li><li><b>Hambre (tara):</b> necesita comer con frecuencia y en abundancia; pasar sin comida es un aspecto en contra perfecto.</li></ul><h3>Ajustes de creación</h3><p>Tiene 2 puntos menos de característica, pero empieza con 1 punto de Drama adicional.</p><p><i>Los rasgos raciales funcionan como aspectos: se activan para repetir o mejorar una tirada cuando la situación los hace relevantes, y el director puede activar las taras en contra (concediendo Drama).</i></p>"
   },
   "effects": [],
   "flags": {},

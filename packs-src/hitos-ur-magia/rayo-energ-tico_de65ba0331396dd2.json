@@ -10,7 +10,7 @@
     "damage": "M",
     "coste": "1 punto de cobertura",
     "fuente": "Unrealms, pág. 60",
-    "description": "<p>Ataque a distancia: Reflejos + habilidad contra la Defensa del blanco.</p>"
+    "description": "<p>Ataque a distancia: Reflejos + habilidad contra la Defensa del blanco.</p><p><i>Lanzar un glifo es una prueba de la habilidad arcana correspondiente y consume puntos de cobertura; un glifo mal ocultado puede alertar a la AIT.</i></p>"
   },
   "effects": [],
   "flags": {},

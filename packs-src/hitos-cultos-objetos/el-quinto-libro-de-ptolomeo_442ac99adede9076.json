@@ -7,9 +7,12 @@
   "system": {
     "categoria": "tomo",
     "valor": 5,
-    "componentes": "Leer las estrellas 10",
+    "dificultad": "16",
+    "componentes": "Leer las estrellas 10, Signo de Voor 4; Ninguno",
+    "aspectos": "Escrito en griego antiguo; Comprenderlo requiere cálculos matemáticos astronómicos; Las estrellas pueden ser muy ambiguas; Ellos llegaron de las estrellas",
     "atributo": "int",
-    "fuente": "Cultos Innombrables, pág. 214"
+    "fuente": "Cultos Innombrables, pág. 214",
+    "description": "<p>Quinto libro secreto del Tetrabiblios, sobre alineaciones y conjunciones estelares y sus efectos.</p><ul><li><b>Complejidad:</b> 16</li><li><b>Ocultismo:</b> 5</li><li><b>Habilidades arcanas:</b> Leer las estrellas 10, Signo de Voor 4</li><li><b>Poderes superiores:</b> Ninguno</li></ul><p><b>Uso del tomo:</b> consultarlo exige horas de lectura y una prueba de Intelecto + Ocultismo (u otra habilidad adecuada) a una dificultad igual a su Complejidad; con éxito puede usarse su valor de Ocultismo en lugar del propio (con crítico, el máximo). Estudiar una habilidad arcana requiere Complejidad × puntuación horas y la misma prueba; después puede ejecutarse teniendo el tomo delante. Cada lectura o estudio hace perder m de Estabilidad mental. Los poderes superiores se realizan siguiendo sus instrucciones.</p>"
   },
   "effects": [],
   "flags": {},

@@ -78,7 +78,7 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<p><b>Capacidades especiales:</b> Ser uno con la oscuridad. Consulta su descripción en Cultos Innombrables, pág. 127.</p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Ser uno con la oscuridad:</b> Lejos de la luz directa se vuelve casi imperceptible para todos los sentidos: no hace ruido ni desprende olor, y aparece o desaparece a voluntad (los testigos pierden Estabilidad como ante un uso menor de habilidad arcana).</li></ul><p><i>Fuente: Cultos Innombrables, pág. 127.</i></p>"
   },
   "items": [
     {

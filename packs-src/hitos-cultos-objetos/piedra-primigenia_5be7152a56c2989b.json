@@ -7,9 +7,10 @@
   "system": {
     "categoria": "objeto",
     "valor": 0,
-    "componentes": "Ninguna.",
+    "componentes": "Ninguna",
     "atributo": "vol",
-    "fuente": "Cultos Innombrables, pág. 208"
+    "fuente": "Cultos Innombrables, pág. 208",
+    "description": "<p>Bloques semejantes al granito pero mucho más duros y resistentes al tiempo; poderosos canalizadores mágicos imprescindibles en muchos poderes superiores. Casi imposibles de grabar sin una Aguja Mágica.</p><p><b>Habilidad arcana:</b> Ninguna.</p>"
   },
   "effects": [],
   "flags": {},

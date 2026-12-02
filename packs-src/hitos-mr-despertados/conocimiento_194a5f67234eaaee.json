@@ -8,7 +8,8 @@
     "categoria": "tecnochamanismo",
     "dificultad": "14 (dos tiradas)",
     "atributo": "vol",
-    "fuente": "Postapocalyptica: Mundo roto, pág. 177"
+    "fuente": "Postapocalyptica: Mundo roto, pág. 177",
+    "description": "<p>Diagnostica una máquina: qué hace, qué le falla y qué haría falta para repararla. Si antes se ha realizado una «Mecacomunión» con el aparato, basta un solo éxito y la dificultad baja en 2.</p><ul><li><b>Dificultad:</b> 14 (dos éxitos)</li><li><b>Duración del ritual:</b> 60 min</li></ul><p><b>Activación:</b> la tirada es Voluntad + la habilidad de Memoria Ancestral adecuada. Los pequeños usos (fuerces) cuestan un punto dramático y dejan al tecnochamán con el aspecto «Agotado». Los rituales cuestan un punto dramático, exigen el tiempo indicado y al terminar dejan el aspecto «Exhausto». Si un ritual se usa para dañar, el daño básico es m y cada +2 a la dificultad lo sube una categoría.</p>"
   },
   "effects": [],
   "flags": {},

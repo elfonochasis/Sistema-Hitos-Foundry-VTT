@@ -8,7 +8,8 @@
     "kind": "distancia",
     "damage": "mCM+2d",
     "aspectos": "Contra vehículos",
-    "fuente": "Cultos Innombrables, pág. 50"
+    "fuente": "Cultos Innombrables, pág. 50",
+    "description": "<p>Artillería de gran calibre contra blindados y fortificaciones.</p><p><b>Daño:</b> mCM+2d. <b>Aspectos:</b> Contra vehículos.</p><p><i>Daño en notación Hitos: m (dado menor), C (central) y M (mayor) de la tirada de ataque, combinables (mM, CM, mCM). «+1d», «+2d»… añaden dados extra. Se suma la bonificación al daño del atacante y la RD del blanco lo reduce.</i></p>"
   },
   "effects": [],
   "flags": {},

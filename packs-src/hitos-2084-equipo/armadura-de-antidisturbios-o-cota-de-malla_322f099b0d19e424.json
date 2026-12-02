@@ -8,7 +8,8 @@
     "rd": 4,
     "equipped": false,
     "aspectos": "",
-    "fuente": "2084, pág. 59"
+    "fuente": "2084, pág. 59",
+    "description": "<p>Protección corporal pensada para el cuerpo a cuerpo.</p><p><b>RD:</b> 4.</p><p><i>La Resistencia al Daño (RD) se resta de cada impacto recibido mientras la protección está equipada.</i></p>"
   },
   "effects": [],
   "flags": {},

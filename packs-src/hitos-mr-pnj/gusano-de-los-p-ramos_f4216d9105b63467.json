@@ -66,7 +66,7 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<p><b>Capacidades especiales:</b> Resistencia al daño. Consulta su descripción en Postapocalyptica: Mundo roto, pág. 341.</p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Resistencia al daño:</b> Su cuerpo blando absorbe los impactos (RD 1). Se cuela en el cuerpo de quien lo toca: detectarlo a tiempo exige Intelecto + Percepción a 20. En dos días puede dominar a la víctima (salvo que supere una tirada a 14) o se multiplica hasta matarla en cinco días.</li></ul><p><i>Fuente: Postapocalyptica: Mundo roto, pág. 341.</i></p>"
   },
   "items": [],
   "effects": [],

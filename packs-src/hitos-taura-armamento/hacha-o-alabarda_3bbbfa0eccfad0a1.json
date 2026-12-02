@@ -9,7 +9,8 @@
     "damage": "M",
     "tipoDanio": "L",
     "fortaleza": "3-5",
-    "fuente": "Taura, pág. 66"
+    "fuente": "Taura, pág. 66",
+    "description": "<p>Daño M de tipo lacerante; requiere Fortaleza 3-5 para manejarla con soltura. El nivel de daño puede variar según la calidad del arma (m, C o M).</p>"
   },
   "effects": [],
   "flags": {},

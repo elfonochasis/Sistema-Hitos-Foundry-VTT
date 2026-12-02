@@ -9,7 +9,8 @@
     "valor": 10,
     "componentes": "Don Rojo 10",
     "atributo": "vol",
-    "fuente": "Cultos Innombrables, pág. 206"
+    "fuente": "Cultos Innombrables, pág. 206",
+    "description": "<p>Ídolo del tamaño de un puño de piedra roja con bordes afilados, encontrado en Vietnam y origen del culto de los Segadores Rojos. Ansía sangre y sacrificios; a cambio otorga capacidades físicas sobrehumanas y deseo de violencia, y se comunica con sus adoradores mediante sueños y susurros.</p><p><b>Habilidad arcana:</b> Don Rojo 10.</p><p>El objeto usa su propia puntuación en la habilidad arcana indicada; quien lo emplea tira su Voluntad + esa puntuación y sufre las pérdidas de Estabilidad mental habituales.</p>"
   },
   "effects": [],
   "flags": {},

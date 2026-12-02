@@ -9,7 +9,8 @@
     "damage": "C",
     "tipoDanio": "L",
     "fortaleza": "1-3",
-    "fuente": "Taura, pág. 66"
+    "fuente": "Taura, pág. 66",
+    "description": "<p>Daño C de tipo lacerante; requiere Fortaleza 1-3 para manejarla con soltura. El nivel de daño puede variar según la calidad del arma (m, C o M).</p>"
   },
   "effects": [],
   "flags": {},

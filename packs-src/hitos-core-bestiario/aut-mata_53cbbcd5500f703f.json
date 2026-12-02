@@ -70,7 +70,7 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<p><b>Capacidades especiales:</b> Metálico. Consulta su descripción en Hitos: Guía Genérica, pág. 178.</p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Metálico:</b> Hecho de hojalata, pesa y resiste más de lo que su tamaño sugiere: RD 3.</li></ul><p><i>Fuente: Hitos: Guía Genérica, pág. 178.</i></p>"
   },
   "items": [],
   "effects": [],

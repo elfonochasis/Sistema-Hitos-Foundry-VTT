@@ -78,7 +78,7 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<p><b>Capacidades especiales:</b> Llamar bestia lunar, Maldición de Leng. Consulta su descripción en Cultos Innombrables, pág. 141.</p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Llamar bestia lunar:</b> Convoca a las bestias lunares, se comunica con ellas y las mantiene a raya para que no le ataquen, aunque no puede darles órdenes.</li><li><b>Maldición de Leng:</b> Magia que deforma el cuerpo de la víctima con llagas y laceraciones (las bestias lunares son inmunes); también permite forjar dagas de Leng y realizar invocaciones peligrosas, incluida la de las arañas de Leng.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 141.</i></p>"
   },
   "items": [
     {

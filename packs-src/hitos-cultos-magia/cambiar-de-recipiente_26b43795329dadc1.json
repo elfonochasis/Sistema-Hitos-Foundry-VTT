@@ -6,9 +6,10 @@
   "img": "systems/hitos/assets/icons/talent.svg",
   "system": {
     "categoria": "superior",
-    "atributo": "int",
-    "tiradaRequerida": true,
-    "fuente": "Cultos Innombrables, pág. 194"
+    "atributo": "vol",
+    "coste": "Entereza: M / CM de Estabilidad mental",
+    "fuente": "Cultos Innombrables, pág. 194",
+    "description": "<p>Transfiere la mente del cultista a otro cuerpo vivo y consciente para burlar la vejez. Se realiza en una habitación sin puertas ni ventanas durante una conjunción planetaria concreta, recitando fórmulas mientras se quema incienso de Leng. Con éxito se libra una prueba enfrentada de Voluntad + Ocultismo entre ambas mentes: el ganador se queda con el cuerpo y el perdedor queda encerrado en su mente (o aniquilado si pifia o el rival saca crítico). El cuerpo antiguo muere. El personaje toma FOR y REF de la víctima y conserva VOL e INT; mantiene sus conocimientos y pierde los de la víctima.</p><p><b>Poder superior:</b> no se aprende como una habilidad; se ejecuta siguiendo instrucciones precisas (normalmente de un tomo) y cumpliendo sus condiciones. Tras la preparación, prueba de Voluntad + Ocultismo a la dificultad indicada. Si tiene éxito, quien lo realiza queda expuesto al pánico: prueba de Entereza, pierde M de Estabilidad mental si la supera y CM si falla. Si fracasa o no se siguen bien las instrucciones, no hay efecto ni pérdida, pero se pierden el tiempo y los materiales. Una pifia desata algo terrible. Varios cultistas pueden colaborar: basta un éxito, pero una sola pifia arruina el ritual. Memorizarlo cuesta un punto de habilidad (por cambio o mejora) tras semanas de estudio o cuatro o cinco ejecuciones con éxito.</p>"
   },
   "effects": [],
   "flags": {},

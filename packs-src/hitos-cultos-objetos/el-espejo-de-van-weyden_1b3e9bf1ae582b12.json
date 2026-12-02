@@ -9,7 +9,8 @@
     "valor": 7,
     "componentes": "Reflejar la Verdad 7",
     "atributo": "vol",
-    "fuente": "Cultos Innombrables, pág. 205"
+    "fuente": "Cultos Innombrables, pág. 205",
+    "description": "<p>Espejo de tocador del siglo XVI con dos hechizos: uno muestra en el reflejo lo invisible, lo oculto mágicamente o lo que viene de otra dimensión; el otro enloquece con imágenes terribles a quien se mire. Ambos se parecen tanto que un error de pronunciación puede activar el equivocado.</p><p><b>Habilidad arcana:</b> Reflejar la Verdad 7.</p><p>El objeto usa su propia puntuación en la habilidad arcana indicada; quien lo emplea tira su Voluntad + esa puntuación y sufre las pérdidas de Estabilidad mental habituales.</p>"
   },
   "effects": [],
   "flags": {},

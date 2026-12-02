@@ -89,7 +89,7 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<p><b>Capacidades especiales:</b> Puntos de magia, Ustible. Consulta su descripción en Hitos: Guía Genérica, pág. 224.</p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Puntos de magia:</b> Dispone de 10 puntos de magia para alimentar sus hechizos del Tejido.</li><li><b>Ustible:</b> Su ustible (el foco de su magia) son los tatuajes y escarificaciones que cubren su piel.</li></ul><p><i>Fuente: Hitos: Guía Genérica, pág. 224.</i></p>"
   },
   "items": [],
   "effects": [],

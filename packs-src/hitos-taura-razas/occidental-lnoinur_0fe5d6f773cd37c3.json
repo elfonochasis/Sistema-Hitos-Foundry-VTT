@@ -7,7 +7,8 @@
   "system": {
     "tipo": "linaje",
     "rasgos": "Buena orientación; Superviviente; Ojos de gato",
-    "fuente": "Taura, pág. 37"
+    "fuente": "Taura, pág. 37",
+    "description": "<p>Gente de las tierras de poniente: se orientan con facilidad, sobreviven en cualquier parte y ven de noche como los gatos.</p><p><b>Aspectos de linaje:</b> Buena orientación; Superviviente; Ojos de gato.</p>"
   },
   "effects": [],
   "flags": {},

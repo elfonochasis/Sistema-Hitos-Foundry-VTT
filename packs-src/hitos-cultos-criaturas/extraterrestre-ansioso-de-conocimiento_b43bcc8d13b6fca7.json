@@ -82,7 +82,7 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<p><b>Capacidades especiales:</b> Tecnología avanzada, Vuelo espacial. Consulta su descripción en Cultos Innombrables, pág. 147.</p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Tecnología avanzada:</b> Su ciencia es indistinguible de la magia: con materiales, laboratorio y tiempo pueden reproducir el efecto de cualquier habilidad arcana que el director considere oportuna.</li><li><b>Vuelo espacial:</b> Viajan por el espacio a velocidades cercanas a la de la luz una vez fuera de la atmósfera.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 147.</i></p>"
   },
   "items": [
     {

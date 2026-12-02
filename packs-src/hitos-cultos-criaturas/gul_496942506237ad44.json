@@ -89,7 +89,7 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<p><b>Capacidades especiales:</b> Acoger nuevos miembros, Criatura de la cripta. Consulta su descripción en Cultos Innombrables, pág. 138.</p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Acoger nuevos miembros:</b> Quien conviva demasiado con los gules hace cada semana una prueba de Estabilidad Mental enfrentada a esta habilidad (que gana +1 por semana extra); cada fallo suma un punto de Degeneración en el camino a convertirse en gul.</li><li><b>Criatura de la cripta:</b> Comiendo cadáveres recupera 1 punto de Resistencia por turno, hasta la Fortaleza del difunto si es reciente o la mitad si lleva tiempo muerto.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 138.</i></p>"
   },
   "items": [
     {

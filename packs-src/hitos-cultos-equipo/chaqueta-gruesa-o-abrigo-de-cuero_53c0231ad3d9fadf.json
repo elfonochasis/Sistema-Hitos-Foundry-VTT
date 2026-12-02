@@ -8,7 +8,8 @@
     "rd": 1,
     "equipped": false,
     "aspectos": "",
-    "fuente": "Cultos Innombrables, pág. 50"
+    "fuente": "Cultos Innombrables, pág. 50",
+    "description": "<p>Ropa recia que amortigua golpes y arañazos.</p><p><b>RD:</b> 1.</p><p><i>La Resistencia al Daño (RD) se resta de cada impacto recibido mientras la protección está equipada.</i></p>"
   },
   "effects": [],
   "flags": {},

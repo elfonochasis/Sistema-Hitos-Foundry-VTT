@@ -7,7 +7,8 @@
   "system": {
     "kind": "distancia",
     "damage": "mCM",
-    "fuente": "2084, pág. 120"
+    "fuente": "2084, pág. 120",
+    "description": "<p>Explosivo de mano que proyecta metralla: daño mCM a todos los que estén en la zona de la explosión.</p>"
   },
   "effects": [],
   "flags": {},

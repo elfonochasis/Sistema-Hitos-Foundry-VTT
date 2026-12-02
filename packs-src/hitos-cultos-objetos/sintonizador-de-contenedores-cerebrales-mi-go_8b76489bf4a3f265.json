@@ -9,7 +9,8 @@
     "valor": 4,
     "componentes": "Extraer información del cerebro 4",
     "atributo": "vol",
-    "fuente": "Cultos Innombrables, pág. 209"
+    "fuente": "Cultos Innombrables, pág. 209",
+    "description": "<p>Dispositivo que se conecta a los cilindros mi-go donde se conservan cerebros extraídos y estimula sus sentidos para comunicarse con ellos y extraer su información.</p><p><b>Habilidad arcana:</b> Extraer información del cerebro 4.</p><p>El objeto usa su propia puntuación en la habilidad arcana indicada; quien lo emplea tira su Voluntad + esa puntuación y sufre las pérdidas de Estabilidad mental habituales.</p>"
   },
   "effects": [],
   "flags": {},
