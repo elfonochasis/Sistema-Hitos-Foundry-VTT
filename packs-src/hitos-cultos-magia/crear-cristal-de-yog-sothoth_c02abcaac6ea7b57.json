@@ -1,0 +1,25 @@
+{
+  "_id": "c02abcaac6ea7b57",
+  "_key": "!items!c02abcaac6ea7b57",
+  "name": "Crear cristal de Yog-Sothoth",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "superior",
+    "atributo": "int",
+    "tiradaRequerida": true,
+    "fuente": "Cultos Innombrables, pág. 196"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 4100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

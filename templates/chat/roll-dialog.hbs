@@ -1,0 +1,45 @@
+<div class="hitos-roll-dialog">
+  {{#if showAttribute}}
+  <div class="form-group">
+    <label>{{localize "Hitos.Roll.Atributo"}}</label>
+    <select name="atributo">
+      {{#each attrs}}<option value="{{key}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
+    </select>
+  </div>
+  {{/if}}
+  {{#if showNature}}
+  <div class="form-group">
+    <label>{{localize "Hitos.Naturaleza.Titulo"}}</label>
+    <select name="naturaleza">
+      <option value="">{{localize "Hitos.Naturaleza.ninguna"}}</option>
+      {{#each natures}}<option value="{{key}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
+    </select>
+  </div>
+  {{/if}}
+  <div class="form-group">
+    <label>{{localize "Hitos.Roll.Mod"}}</label>
+    <input type="number" name="modificador" value="0"/>
+  </div>
+  {{#if showUnaware}}
+  <div class="form-group">
+    <label>{{localize "Hitos.Roll.ObjetivoDesprevenido"}}</label>
+    <input type="checkbox" name="desprevenido"/>
+  </div>
+  {{/if}}
+  {{#if taura}}
+  <div class="form-group">
+    <label>{{localize "Hitos.Roll.AccionFisica"}}</label>
+    <input type="checkbox" name="fisica" {{#if physical}}checked{{/if}}/>
+  </div>
+  <div class="form-group">
+    <label>{{localize "Hitos.Roll.AccionSocial"}}</label>
+    <input type="checkbox" name="social" {{#if social}}checked{{/if}}/>
+  </div>
+  {{else}}
+  <div class="form-group">
+    <label>{{localize "Hitos.Roll.AplicarHeridas"}} ({{hitosSigned penalty}})</label>
+    <input type="checkbox" name="penalizar" checked/>
+  </div>
+  {{/if}}
+  <p class="hitos-hint">{{localize "Hitos.Roll.Ayuda"}}</p>
+</div>

@@ -1,0 +1,115 @@
+{
+  "_id": "a705e019aeb77187",
+  "_key": "!actors!a705e019aeb77187",
+  "name": "Fuente de Arena",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Sombra de arena",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Esbelta"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "Movimientos felinos"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Fría"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Práctica"
+      }
+    },
+    "habilidades": {
+      "subterfugio": {
+        "value": 4,
+        "concept": "Sigilosa"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Disparar desde la distancia"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Vigilar la caravana"
+      },
+      "ffisica": {
+        "value": 6,
+        "concept": "Chantajear"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Despreciar a los demás"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Secretos de la caravana"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Sombra de Arena"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 16,
+      "des": 14
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 315",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4000,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Fuente de Arena",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

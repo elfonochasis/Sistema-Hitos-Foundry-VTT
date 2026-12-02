@@ -1,0 +1,28 @@
+{
+  "_id": "14886426aa4a62e6",
+  "_key": "!items!14886426aa4a62e6",
+  "name": "Insectoides",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "Fortaleza o Reflejos",
+    "rasgoComun": "Armadura natural quitinosa",
+    "rasgos": "Alas planeadoras, Arma natural (aguijón), Arma natural (miembros aserrados), Difícil de matar, Miembros adicionales, Trepar cual arácnido o Visión 360°",
+    "taras": "Carácter difícil o Sustancia exterminadora",
+    "ejemplos": "Cazador, Gregario, Hiperactivo, Inquietante, Inquieto, Nervioso",
+    "fuente": "Unrealms, pág. 26"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

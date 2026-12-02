@@ -1,0 +1,152 @@
+{
+  "_id": "0096e21853f930c4",
+  "_key": "!actors!0096e21853f930c4",
+  "name": "Hombre de Leng",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Soldado de las bestias lunares",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Fornido"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "4   Entrenado en combate"
+      },
+      "vol": {
+        "value": 2,
+        "concept": "Degenerado"
+      },
+      "int": {
+        "value": 2,
+        "concept": "No piensa, obedece"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Lanza"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Intimidar"
+      },
+      "subterfugio": {
+        "value": 2,
+        "concept": "Moverse en silencio"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Montar guardia"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 3,
+    "defensa": {
+      "normal": 13,
+      "des": 10
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "Lanza +8 (M+2)",
+    "terror": "Desasosiego (fácil, 0/1).",
+    "fuente": "Cultos Innombrables, pág. 140",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "08defe962ccd9609",
+      "_key": "!actors.items!0096e21853f930c4.08defe962ccd9609",
+      "name": "Lanza",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "M",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 140",
+        "description": "<p>Ataque del perfil: +8 (M+2).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    },
+    {
+      "_id": "8e6865bedc6d5ed4",
+      "_key": "!actors.items!0096e21853f930c4.8e6865bedc6d5ed4",
+      "name": "Protección natural",
+      "type": "armor",
+      "img": "systems/hitos/assets/icons/armor.svg",
+      "system": {
+        "rd": 3,
+        "equipped": true,
+        "fuente": "Cultos Innombrables, pág. 140"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 1000,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Hombre de Leng",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

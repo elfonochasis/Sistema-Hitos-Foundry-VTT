@@ -1,0 +1,129 @@
+{
+  "_id": "f751819b10b04bf4",
+  "_key": "!actors!f751819b10b04bf4",
+  "name": "Bibliotecario",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Sedentario"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Tarda en reaccionar"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Prefiere los libros a las personas"
+      },
+      "int": {
+        "value": 6,
+        "concept": "Aprende con los libros"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 4,
+        "concept": "Vista cansada"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Ocultar información"
+      },
+      "ffisica": {
+        "value": 2,
+        "concept": "Lento"
+      },
+      "combate": {
+        "value": 2,
+        "concept": "Proteger la Colección como sea"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Erudito"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Mundo Antiguo"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "Lenguas antiguas"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Cuidado y mantenimiento de su Colección",
+        "categoria": "otra",
+        "valor": 6,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 10,
+      "des": 8
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 329",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "entereza": {
+      "value": 7
+    },
+    "estabilidadMental": {
+      "value": 0,
+      "max": 21
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4700,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Bibliotecario",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

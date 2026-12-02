@@ -1,0 +1,26 @@
+{
+  "_id": "a377241a00e6901c",
+  "_key": "!items!a377241a00e6901c",
+  "name": "Saducismus Triumphatus",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/background.svg",
+  "system": {
+    "categoria": "tomo",
+    "valor": 3,
+    "componentes": "Salvaguarda contra lo arcano 2",
+    "atributo": "int",
+    "fuente": "Cultos Innombrables, pág. 220"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 4400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "ef1c301085a2a223",
+  "_key": "!items!ef1c301085a2a223",
+  "name": "Humano",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "rasgoComun": "",
+    "rasgos": "",
+    "taras": "",
+    "caracteristica": "Puntuaciones según el nivel de poder (ver tabla)",
+    "fuente": "Hitos: Guía Genérica, pág. 58"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

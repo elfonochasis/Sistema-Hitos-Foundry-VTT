@@ -1,0 +1,115 @@
+{
+  "_id": "2c09ff9163fac27f",
+  "_key": "!actors!2c09ff9163fac27f",
+  "name": "Peter Grammer",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Cuerpo parcheado"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Manos hábiles"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Poca paciencia"
+      },
+      "int": {
+        "value": 7,
+        "concept": "Muy bueno en lo suyo"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 5,
+        "concept": "Revisión exhaustiva"
+      },
+      "ffisica": {
+        "value": 2,
+        "concept": "Cojera"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Herramientas integradas"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Conseguir piezas"
+      },
+      "interaccion": {
+        "value": 7,
+        "concept": "Causar respeto"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Música arcaica (siglo xx)"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Profesor de mecánica"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 14,
+      "des": 12
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 78",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 600,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Peter Grammer",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "_id": "fc0f85d8bdd16124",
+  "_key": "!actors!fc0f85d8bdd16124",
+  "name": "Melek",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Tecnochamán consentido",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Robusto"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "Insensible al dolor"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Autoritario"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Lógico"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 2,
+        "concept": "Armas ocultas por el cuerpo"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Buscar quien le obedezca"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Dar órdenes"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Aguanta despierto lo que haga falta"
+      },
+      "subterfugio": {
+        "value": 2,
+        "concept": "Interrogar creativamente"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Chanchullos de poder"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "Armero"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Forja",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      },
+      {
+        "nombre": "Soldador",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      },
+      {
+        "nombre": "Intuye los secretos de la fusión con la máquina",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 14,
+      "des": 12
+    },
+    "iniciativa": 8,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 219",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Melek",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

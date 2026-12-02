@@ -1,0 +1,28 @@
+{
+  "_id": "efe875d56b864a72",
+  "_key": "!items!efe875d56b864a72",
+  "name": "Chip de orientación visoespacial",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Cerebro",
+    "beneficio": "+1 a Reflejos y +2 a Percepción",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "",
+    "fuente": "Trauma Unit, pág. 13"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "_id": "864ee7f5c26024d1",
+  "_key": "!actors!864ee7f5c26024d1",
+  "name": "Brendan Prince",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 6,
+        "concept": "Cuerpo perfecto"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "Dedos ágiles"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "No cree en el fracaso"
+      },
+      "int": {
+        "value": 6,
+        "concept": "Buena memoria"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 6,
+        "concept": "Nada escapa a su escrutinio"
+      },
+      "combate": {
+        "value": 7,
+        "concept": "Nunca se cansa"
+      },
+      "percepcion": {
+        "value": 7,
+        "concept": "Noquear"
+      },
+      "subterfugio": {
+        "value": 7,
+        "concept": "Manipular la verdad"
+      },
+      "interaccion": {
+        "value": 6,
+        "concept": "Políticamente correcto"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Un poco de todo"
+      },
+      "profesion": {
+        "value": 8,
+        "concept": "Cibertécnico"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 9
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 27,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 18,
+      "des": 16
+    },
+    "iniciativa": 9,
+    "danio": {
+      "cuerpo": 3,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 177",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3400,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Brendan Prince",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

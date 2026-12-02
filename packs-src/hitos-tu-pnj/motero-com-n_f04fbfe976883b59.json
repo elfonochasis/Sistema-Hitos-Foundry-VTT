@@ -1,0 +1,115 @@
+{
+  "_id": "f04fbfe976883b59",
+  "_key": "!actors!f04fbfe976883b59",
+  "name": "Motero común",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 5,
+        "concept": "Buenos músculos"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Siempre sobre dos ruedas"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Sigue al líder"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Sin estudios"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 5,
+        "concept": "Buena vista"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Mala dieta"
+      },
+      "combate": {
+        "value": 6,
+        "concept": "Palos y cadenas"
+      },
+      "subterfugio": {
+        "value": 2,
+        "concept": "Poco discreto"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Bravucón malhablado"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "La interestatal 94"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Mecánico"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 7
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 21,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 15,
+      "des": 13
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 263",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3700,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Motero común",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

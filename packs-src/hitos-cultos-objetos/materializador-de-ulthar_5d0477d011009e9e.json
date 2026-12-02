@@ -1,0 +1,26 @@
+{
+  "_id": "5d0477d011009e9e",
+  "_key": "!items!5d0477d011009e9e",
+  "name": "Materializador de Ulthar",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 5,
+    "componentes": "Materializar objetos del «otro lado» 5",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 208"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

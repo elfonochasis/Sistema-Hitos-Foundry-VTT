@@ -1,0 +1,26 @@
+{
+  "_id": "b54eb43708306586",
+  "_key": "!items!b54eb43708306586",
+  "name": "Cultes des Goules",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/background.svg",
+  "system": {
+    "categoria": "tomo",
+    "valor": 6,
+    "componentes": "El aliento del dios helado 3; Forjar Aguja Mágica",
+    "atributo": "int",
+    "fuente": "Cultos Innombrables, pág. 213"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

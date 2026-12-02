@@ -1,0 +1,107 @@
+{
+  "_id": "e49a9509c3fa2cf7",
+  "_key": "!actors!e49a9509c3fa2cf7",
+  "name": "Artesano",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Currar muchas horas"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "Trabajar con las manos"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Aguantar el cansancio"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Práctico"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Armas improvisadas"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Regatear"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Dolores crónicos"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Fijarse en los acabados"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Vender sus mercancías"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 0,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 328",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4400,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Artesano",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

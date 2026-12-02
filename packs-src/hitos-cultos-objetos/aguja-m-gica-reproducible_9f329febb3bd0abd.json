@@ -1,0 +1,26 @@
+{
+  "_id": "9f329febb3bd0abd",
+  "_key": "!items!9f329febb3bd0abd",
+  "name": "Aguja Mágica (reproducible)",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 0,
+    "componentes": "Grabar símbolos mágicos (puntuación variable según su calidad, habitualmente de 1 a 10).",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 203"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

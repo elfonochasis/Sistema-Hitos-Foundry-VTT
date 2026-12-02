@@ -1,0 +1,122 @@
+{
+  "_id": "07fb42da8395b502",
+  "_key": "!actors!07fb42da8395b502",
+  "name": "Leidi",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Verdadera mujer libre de Promontorio",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Es alta para ser mujer"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Movimientos suaves"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Aura serena"
+      },
+      "int": {
+        "value": 6,
+        "concept": "Rinde mejor sin presiones"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 4,
+        "concept": "Oído fino"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Ocultar pequeños objetos en su cuerpo"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Manos algo agarrotadas a causa del trabajo"
+      },
+      "combate": {
+        "value": 2,
+        "concept": "Daga envenenada"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Hablar con las plantas"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Pierde la noción del tiempo entre sus plantas"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "Plantas venenosas y sus usos"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Dedicada a mejorar las cosechas",
+        "categoria": "otra",
+        "valor": 7,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 13,
+      "des": 11
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 302",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3400,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Leidi",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

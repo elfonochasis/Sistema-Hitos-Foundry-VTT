@@ -1,0 +1,28 @@
+{
+  "_id": "313b2edc908ee641",
+  "_key": "!items!313b2edc908ee641",
+  "name": "Semihumanos",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "Cualquiera",
+    "rasgoComun": "Herencia no humana",
+    "rasgos": "Dedos ágiles, Maniobra de combate adicional, Perseverante, Visión en la penumbra",
+    "taras": "Una de su herencia no humana o Vida complicada",
+    "ejemplos": "Acomplejado, Autodidacta, Desconfiado, Nómada, Paria",
+    "fuente": "Unrealms, pág. 30"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1200,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

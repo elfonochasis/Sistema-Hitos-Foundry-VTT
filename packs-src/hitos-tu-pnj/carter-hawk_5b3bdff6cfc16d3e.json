@@ -1,0 +1,115 @@
+{
+  "_id": "5b3bdff6cfc16d3e",
+  "_key": "!actors!5b3bdff6cfc16d3e",
+  "name": "Carter Hawk",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Constitución robusta"
+      },
+      "ref": {
+        "value": 8,
+        "concept": "As de los cielos"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "No se da por vencido"
+      },
+      "int": {
+        "value": 6,
+        "concept": "Vista de halcón"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 8,
+        "concept": "Combate aéreo"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Músculos de acero"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Mejor desde lo alto"
+      },
+      "subterfugio": {
+        "value": 2,
+        "concept": "Siempre va de cara"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Políticamente incorrecto"
+      },
+      "cultura": {
+        "value": 9,
+        "concept": "Máquinas voladoras"
+      },
+      "profesion": {
+        "value": 9,
+        "concept": "Piloto instintivo"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 21,
+      "des": 19
+    },
+    "iniciativa": 11,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 2
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 133",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1900,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Carter Hawk",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

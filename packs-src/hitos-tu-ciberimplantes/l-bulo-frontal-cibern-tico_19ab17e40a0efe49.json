@@ -1,0 +1,28 @@
+{
+  "_id": "19ab17e40a0efe49",
+  "_key": "!items!19ab17e40a0efe49",
+  "name": "Lóbulo frontal cibernético",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Cerebro",
+    "beneficio": "+2 a Intelecto",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "",
+    "fuente": "Trauma Unit, pág. 13"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

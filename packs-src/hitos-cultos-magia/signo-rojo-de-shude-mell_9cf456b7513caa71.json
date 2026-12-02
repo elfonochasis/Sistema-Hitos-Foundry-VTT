@@ -1,0 +1,24 @@
+{
+  "_id": "9cf456b7513caa71",
+  "_key": "!items!9cf456b7513caa71",
+  "name": "Signo rojo de Shude’Mell",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "arcana",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 192"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 3100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

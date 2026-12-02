@@ -1,0 +1,142 @@
+{
+  "_id": "e821d3332b7870cc",
+  "_key": "!actors!e821d3332b7870cc",
+  "name": "Zoog",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Roedor del Bosque Encantado",
+    "atributos": {
+      "for": {
+        "value": 1,
+        "concept": "Diminuto"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "6   En constante movimiento"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Apariencia amigable"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Prudente"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 8,
+        "concept": "Moverse muy rápido"
+      },
+      "combate": {
+        "value": 4,
+        "concept": "Mordisco"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Atento a su entorno"
+      },
+      "subterfugio": {
+        "value": 7,
+        "concept": "Permanecer oculto"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Aspecto inofensivo"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Conocimiento de los sueños"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "Sonidos chirriantes"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 2
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 6,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 19,
+      "des": 16
+    },
+    "iniciativa": 8,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "Mordisco +10 (m+1)",
+    "terror": "Estupor (media, 1/m).",
+    "fuente": "Cultos Innombrables, pág. 155",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "especial": "<p><b>Capacidades especiales:</b> Conocimiento de los sueños. Consulta su descripción en Cultos Innombrables, pág. 155.</p>"
+  },
+  "items": [
+    {
+      "_id": "fc8679caa5904852",
+      "_key": "!actors.items!e821d3332b7870cc.fc8679caa5904852",
+      "name": "Mordisco",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "m",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 155",
+        "description": "<p>Ataque del perfil: +10 (m+1).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 2500,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Zoog",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "_id": "cf813a12b3053ab1",
+  "_key": "!items!cf813a12b3053ab1",
+  "name": "Ojos de gato",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "arcana",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 191"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2200,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

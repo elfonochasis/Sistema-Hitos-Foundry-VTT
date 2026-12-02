@@ -1,0 +1,26 @@
+{
+  "_id": "dd8019bedd8319db",
+  "_key": "!items!dd8019bedd8319db",
+  "name": "Cadena Onírica (reproducible)",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 0,
+    "componentes": "Encadenar los sueños (se emplea para evitar que los dos encadenados puedan separarse. Puntuación variable se-gún la versión de la máquina, pudiendo ir de 1 a 10",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 204"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

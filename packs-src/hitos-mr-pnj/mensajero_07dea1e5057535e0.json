@@ -1,0 +1,122 @@
+{
+  "_id": "07dea1e5057535e0",
+  "_key": "!actors!07dea1e5057535e0",
+  "name": "Mensajero",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 5,
+        "concept": "Piernas fuertes"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "Corredor"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Con el objetivo en mente"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Leer y escribir"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 5,
+        "concept": "Correr durante horas"
+      },
+      "combate": {
+        "value": 4,
+        "concept": "Evitar combates"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Pasar desapercibido"
+      },
+      "subterfugio": {
+        "value": 6,
+        "concept": "Encontrar el mejor camino"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Recitar mensajes memorizados"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "El mundo exterior"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Rutas y asentamientos en varios días a la redonda"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 16,
+      "des": 14
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 332",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "entereza": {
+      "value": 4
+    },
+    "estabilidadMental": {
+      "value": 0,
+      "max": 12
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 5200,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Mensajero",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

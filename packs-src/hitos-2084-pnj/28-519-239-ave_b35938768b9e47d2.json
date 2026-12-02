@@ -1,0 +1,168 @@
+{
+  "_id": "b35938768b9e47d2",
+  "_key": "!actors!b35938768b9e47d2",
+  "name": "28 519 239 «ave»",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Espíritu libre",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Recia"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Inquieta"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "Indómita"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Pensamiento paralelo"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 5,
+        "concept": "Permanecer alerta"
+      },
+      "interaccion": {
+        "value": 6,
+        "concept": "Labia"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Salir por patas"
+      },
+      "combate": {
+        "value": 4,
+        "concept": "Resistirse a la autoridad"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Intrusión no autorizada"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Ha leído libros prohibidos"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "Operaria de limpieza"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Destilar alcohol",
+        "categoria": "otra",
+        "valor": 2,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 13,
+      "des": 11
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 1
+    },
+    "ataques": "Sin armas +7 (m+1)",
+    "terror": "",
+    "fuente": "2084, pág. 190",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "hito1": {
+      "value": "Cree que vio de refilón, aunque no está segura, a unos cascos azules cargando cadáveres en una furgoneta",
+      "spent": false
+    },
+    "hito2": {
+      "value": "Encontró un libro abandonado con el que aprendió a destilar licor",
+      "spent": false
+    },
+    "hito3": {
+      "value": "Se saltó un toque de queda y pasó una noche a la intem- perie en los límites de la ciudad",
+      "spent": false
+    },
+    "hito4": {
+      "value": "Su madre cree en Dios, pero no es algo que se pueda contar",
+      "spent": false
+    },
+    "complicacion": {
+      "value": "Está más apegada a su madre de lo que el sistema vería con buenos ojos",
+      "spent": false
+    }
+  },
+  "items": [
+    {
+      "_id": "ff14f3b8e84e9153",
+      "_key": "!actors.items!b35938768b9e47d2.ff14f3b8e84e9153",
+      "name": "Sin armas",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "m",
+        "aspectos": "",
+        "fuente": "2084, pág. 190",
+        "description": "<p>Ataque del perfil: +7 (m+1).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 1900,
+  "flags": {
+    "hitos": {
+      "game": "2084"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "28 519 239 «ave»",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

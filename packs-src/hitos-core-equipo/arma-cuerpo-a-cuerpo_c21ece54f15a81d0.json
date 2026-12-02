@@ -1,0 +1,25 @@
+{
+  "_id": "c21ece54f15a81d0",
+  "_key": "!items!c21ece54f15a81d0",
+  "name": "Arma cuerpo a cuerpo",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "cuerpo",
+    "damage": "M",
+    "aspectos": "Espadas, hachas, bates, porras",
+    "fuente": "Hitos: Guía Genérica, pág. 41"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

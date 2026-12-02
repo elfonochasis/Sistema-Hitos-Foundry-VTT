@@ -1,0 +1,26 @@
+{
+  "_id": "6ca664e613c306af",
+  "_key": "!items!6ca664e613c306af",
+  "name": "Polvo de Ibn Ghazi (reproducible)",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 0,
+    "componentes": "Signo de Voor (puntuación variable según su calidad, ha-bitualmente entre 1 y 10).",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 209"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

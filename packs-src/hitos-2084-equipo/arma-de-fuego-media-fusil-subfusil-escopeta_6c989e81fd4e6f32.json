@@ -1,0 +1,25 @@
+{
+  "_id": "6c989e81fd4e6f32",
+  "_key": "!items!6c989e81fd4e6f32",
+  "name": "Arma de fuego media (fusil, subfusil, escopeta)",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "CM",
+    "aspectos": "Ruidosa",
+    "fuente": "2084, pág. 59"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

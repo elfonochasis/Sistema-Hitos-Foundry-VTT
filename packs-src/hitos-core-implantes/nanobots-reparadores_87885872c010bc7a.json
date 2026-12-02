@@ -1,0 +1,29 @@
+{
+  "_id": "87885872c010bc7a",
+  "_key": "!items!87885872c010bc7a",
+  "name": "Nanobots reparadores",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Riñones / hígado",
+    "tipo": "implante",
+    "beneficio": "+2 a las tiradas de Aguante",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "",
+    "fuente": "Hitos: Guía Genérica, pág. 84"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1600,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

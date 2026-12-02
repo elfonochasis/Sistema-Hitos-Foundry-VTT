@@ -1,0 +1,24 @@
+{
+  "_id": "0fe5d6f773cd37c3",
+  "_key": "!items!0fe5d6f773cd37c3",
+  "name": "Occidental (Lnoinur)",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "linaje",
+    "rasgos": "Buena orientación; Superviviente; Ojos de gato",
+    "fuente": "Taura, pág. 37"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

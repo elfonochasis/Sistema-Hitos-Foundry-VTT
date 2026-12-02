@@ -1,0 +1,26 @@
+{
+  "_id": "1609404cd5088df9",
+  "_key": "!items!1609404cd5088df9",
+  "name": "El relato de Bartolomeo Corsi",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/background.svg",
+  "system": {
+    "categoria": "tomo",
+    "valor": 6,
+    "componentes": "",
+    "atributo": "int",
+    "fuente": "Cultos Innombrables, pág. 214"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 3500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

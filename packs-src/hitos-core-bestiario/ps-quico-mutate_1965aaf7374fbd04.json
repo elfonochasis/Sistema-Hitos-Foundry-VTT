@@ -1,0 +1,129 @@
+{
+  "_id": "1965aaf7374fbd04",
+  "_key": "!actors!1965aaf7374fbd04",
+  "name": "Psíquico mutate",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Colono mutado",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Enjuto"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Veloz"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Terco"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Del montón"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 3,
+        "concept": "Pelea de cantina"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Ojo avizor"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Acarrear contenedores"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Hoy no quiero empezar el turno"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Básico"
+      },
+      "cultura": {
+        "value": 2,
+        "concept": "Informativos televisados"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Reparación de sistema de aire"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Minería",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      },
+      {
+        "nombre": "Rabia descontrolada",
+        "categoria": "otra",
+        "valor": 5,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 13,
+      "des": 11
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 213",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "especial": "<p><b>Capacidades especiales:</b> Transformación. Consulta su descripción en Hitos: Guía Genérica, pág. 213.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1800,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Psíquico mutate",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

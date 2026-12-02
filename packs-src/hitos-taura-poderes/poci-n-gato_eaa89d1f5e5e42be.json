@@ -1,0 +1,28 @@
+{
+  "_id": "eaa89d1f5e5e42be",
+  "_key": "!items!eaa89d1f5e5e42be",
+  "name": "Poción: Gato",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "alquimia",
+    "componentes": "2 vitriolo, 2 azogue, 1 cinabrio",
+    "duracion": "Larga",
+    "coste": "Toxicidad 2",
+    "atributo": "int",
+    "fuente": "Taura, pág. 101",
+    "description": "<p>Siempre cae de pie</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

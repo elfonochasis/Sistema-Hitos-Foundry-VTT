@@ -1,0 +1,28 @@
+{
+  "_id": "f44d3e880ccf13c4",
+  "_key": "!items!f44d3e880ccf13c4",
+  "name": "Oído artificial",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Oído",
+    "beneficio": "+1 a Percepción con el oído / Oír más lejos o frecuencias inaudibles / Nueva habilidad",
+    "complicacion": "Distraído / Ruido de estática / Sensible a los golpes fuertes",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "fuente": "Postapocalyptica: Mundo roto, pág. 132"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

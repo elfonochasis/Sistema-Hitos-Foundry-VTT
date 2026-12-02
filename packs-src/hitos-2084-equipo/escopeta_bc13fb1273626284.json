@@ -1,0 +1,26 @@
+{
+  "_id": "bc13fb1273626284",
+  "_key": "!items!bc13fb1273626284",
+  "name": "Escopeta",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "CM",
+    "alcance": "50 m (mCM a 5 m o menos)",
+    "aspectos": "Letal en distancias cortas; Inútil contra objetivos lejanos; Es fácil impactar a quemarropa",
+    "fuente": "2084, pág. 119"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

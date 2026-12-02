@@ -1,0 +1,25 @@
+{
+  "_id": "f36c56f100db80fe",
+  "_key": "!items!f36c56f100db80fe",
+  "name": "Cañón pesado",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "mCM+2d",
+    "aspectos": "Contra vehículos",
+    "fuente": "Unrealms, pág. 47"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "_id": "be0ba584a7f62950",
+  "_key": "!actors!be0ba584a7f62950",
+  "name": "Cucaracha Gigante",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 1,
+        "concept": "Caparazón duro"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Vuelo torpe"
+      },
+      "vol": {
+        "value": 1,
+        "concept": "Superviviente"
+      },
+      "int": {
+        "value": 0,
+        "concept": "Mente enjambre"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 5,
+        "concept": "Corretear entre basura"
+      },
+      "combate": {
+        "value": 6,
+        "concept": "Mordisco infeccioso"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Oler comida"
+      },
+      "subterfugio": {
+        "value": 7,
+        "concept": "Oculto entre las sombras"
+      },
+      "interaccion": {
+        "value": 6,
+        "concept": "Bicho repugnante"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 1
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 3,
+      "consolidated": 0
+    },
+    "rd": 3,
+    "defensa": {
+      "normal": 14,
+      "des": 12
+    },
+    "iniciativa": 3,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "Mordisco +9 (m+1)",
+    "terror": "",
+    "fuente": "2084, pág. 146",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "a3f3863df2f1c6b7",
+      "_key": "!actors.items!be0ba584a7f62950.a3f3863df2f1c6b7",
+      "name": "Mordisco",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "m",
+        "aspectos": "",
+        "fuente": "2084, pág. 146",
+        "description": "<p>Ataque del perfil: +9 (m+1).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    },
+    {
+      "_id": "cf64bde351ed688b",
+      "_key": "!actors.items!be0ba584a7f62950.cf64bde351ed688b",
+      "name": "Protección natural",
+      "type": "armor",
+      "img": "systems/hitos/assets/icons/armor.svg",
+      "system": {
+        "rd": 3,
+        "equipped": true,
+        "fuente": "2084, pág. 146"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 300,
+  "flags": {
+    "hitos": {
+      "game": "2084"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Cucaracha Gigante",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

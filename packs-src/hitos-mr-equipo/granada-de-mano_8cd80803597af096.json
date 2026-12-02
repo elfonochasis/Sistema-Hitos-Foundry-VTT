@@ -1,0 +1,26 @@
+{
+  "_id": "8cd80803597af096",
+  "_key": "!items!8cd80803597af096",
+  "name": "Granada de mano",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "C+M",
+    "aspectos": "Explosivo",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 117",
+    "description": "<p>Daño total C+M; daño parcial M si hay cobertura o se aleja.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

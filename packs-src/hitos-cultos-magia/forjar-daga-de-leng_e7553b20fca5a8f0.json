@@ -1,0 +1,25 @@
+{
+  "_id": "e7553b20fca5a8f0",
+  "_key": "!items!e7553b20fca5a8f0",
+  "name": "Forjar daga de Leng",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "superior",
+    "atributo": "int",
+    "tiradaRequerida": true,
+    "fuente": "Cultos Innombrables, pág. 198"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 4800,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

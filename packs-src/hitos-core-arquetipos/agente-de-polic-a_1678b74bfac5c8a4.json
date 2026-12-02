@@ -1,0 +1,128 @@
+{
+  "_id": "1678b74bfac5c8a4",
+  "_key": "!actors!1678b74bfac5c8a4",
+  "name": "Agente de policía",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "detective",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "En buena forma"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Más papeleo que acción"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Ha visto de todo"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Intuitivo"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Galería de tiro"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Pruebas físicas"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Conducir hasta el lugar del crimen"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "El traje abre muchas puertas"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Interrogatorio"
+      },
+      "cultura": {
+        "value": 1,
+        "concept": "Rudimentos de medicina forense"
+      },
+      "profesion": {
+        "value": 1,
+        "concept": "Aficionado a la lectura"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Trabajo policial",
+        "categoria": "otra",
+        "valor": 5,
+        "spent": false
+      },
+      {
+        "nombre": "Libro 3 / Capítulo 14",
+        "categoria": "otra",
+        "valor": 232,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 232",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 100,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Agente de policía",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "_id": "636c2b4e97404f37",
+  "_key": "!actors!636c2b4e97404f37",
+  "name": "Cortacabelleras",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Puro nervio"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Cortes precisos"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Perseguidor"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Seguir a Pontiac"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 4,
+        "concept": "Correr sin descanso"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Sombra acechante"
+      },
+      "combate": {
+        "value": 7,
+        "concept": "Cortar cabelleras"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Seguir rastros"
+      },
+      "interaccion": {
+        "value": 1,
+        "concept": "Algonquino"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Hazañas del jefe Pontiac"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Cazador"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 17,
+      "des": 15
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 267",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4400,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Cortacabelleras",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

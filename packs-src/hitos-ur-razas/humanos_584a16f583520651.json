@@ -1,0 +1,28 @@
+{
+  "_id": "584a16f583520651",
+  "_key": "!items!584a16f583520651",
+  "name": "Humanos",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "Ninguna",
+    "rasgoComun": "Dueño de su destino",
+    "rasgos": "Anodino, Dedos ágiles, Maniobra de combate adicional, Perseverante",
+    "taras": "",
+    "ejemplos": "",
+    "fuente": "Unrealms, pág. 26"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

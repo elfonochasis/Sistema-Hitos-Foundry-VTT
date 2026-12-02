@@ -1,0 +1,128 @@
+{
+  "_id": "d2ba89a0e7a47270",
+  "_key": "!actors!d2ba89a0e7a47270",
+  "name": "Nima",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Apasionada en sus últimos momentos",
+    "atributos": {
+      "for": {
+        "value": 2,
+        "concept": "La enfermedad la está matando"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "El dolor la frena"
+      },
+      "vol": {
+        "value": 7,
+        "concept": "Yendo a por todas"
+      },
+      "int": {
+        "value": 4,
+        "concept": "De las más inteligentes de la tribu"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 3,
+        "concept": "Trepar a los árboles"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Mentir sobre su salud"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Buscar vegetales comestibles"
+      },
+      "combate": {
+        "value": 2,
+        "concept": "Ha conocido tiempos mejores"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "Arrojar piedras"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Leer los rostros"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "Hablar con claridad"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "La tribu",
+        "categoria": "otra",
+        "valor": 5,
+        "spent": false
+      },
+      {
+        "nombre": "Cocinar",
+        "categoria": "otra",
+        "valor": 5,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 270",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2400,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Nima",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "_id": "ddcc23dc15caef41",
+  "_key": "!actors!ddcc23dc15caef41",
+  "name": "Miembro de la familia Baki",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Consumido"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Miembros retorcidos"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Ambición desmedida"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Conocimiento de las dos dimensiones"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 6,
+        "concept": "¡Ataca a su ustible!"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Taichi"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Cambios en el Tejido"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Siempre en segundo plano"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "Ni una palabra de más"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Calles de Tokio"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Servir mesas"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Protecciones del Tejido",
+        "categoria": "otra",
+        "valor": 6,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 15,
+      "des": 13
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 224",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "especial": "<p><b>Capacidades especiales:</b> Puntos de magia, Ustible. Consulta su descripción en Hitos: Guía Genérica, pág. 224.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2100,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Miembro de la familia Baki",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

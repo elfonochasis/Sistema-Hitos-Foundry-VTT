@@ -1,0 +1,26 @@
+{
+  "_id": "442ac99adede9076",
+  "_key": "!items!442ac99adede9076",
+  "name": "El quinto libro de Ptolomeo",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/background.svg",
+  "system": {
+    "categoria": "tomo",
+    "valor": 5,
+    "componentes": "Leer las estrellas 10",
+    "atributo": "int",
+    "fuente": "Cultos Innombrables, pág. 214"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 3400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

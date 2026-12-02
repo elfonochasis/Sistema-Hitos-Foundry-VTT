@@ -1,0 +1,25 @@
+{
+  "_id": "d2daaa237e7629a3",
+  "_key": "!items!d2daaa237e7629a3",
+  "name": "Chaleco antibalas o armadura medieval completa",
+  "type": "armor",
+  "img": "systems/hitos/assets/icons/armor.svg",
+  "system": {
+    "rd": 8,
+    "equipped": false,
+    "aspectos": "Pesada; Incómoda",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 115"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

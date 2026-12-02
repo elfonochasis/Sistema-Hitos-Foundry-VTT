@@ -1,0 +1,103 @@
+{
+  "_id": "ee68f38844623a19",
+  "_key": "!actors!ee68f38844623a19",
+  "name": "Esqueleto",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Huesos reanimados",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Fuerza sobrenatural"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Rígido"
+      },
+      "vol": {
+        "value": 0,
+        "concept": ""
+      },
+      "int": {
+        "value": 0,
+        "concept": ""
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 3,
+        "concept": "Vista sin ojos"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Inspirar miedo"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Hasta el fin de los días"
+      },
+      "combate": {
+        "value": 3,
+        "concept": "Tajos incansables"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 3
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 9,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 3,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 180",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 300,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Esqueleto",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

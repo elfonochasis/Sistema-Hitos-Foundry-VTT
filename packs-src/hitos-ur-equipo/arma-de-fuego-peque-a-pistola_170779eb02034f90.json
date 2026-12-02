@@ -1,0 +1,25 @@
+{
+  "_id": "170779eb02034f90",
+  "_key": "!items!170779eb02034f90",
+  "name": "Arma de fuego pequeña (pistola)",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "mM",
+    "aspectos": "Se puede esconder",
+    "fuente": "Unrealms, pág. 47"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "_id": "8e0077f48a4bbd0d",
+  "_key": "!actors!8e0077f48a4bbd0d",
+  "name": "Benito Bertomez",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Pasado pandillero"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Aún sabe moverse"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "Siempre adelante"
+      },
+      "int": {
+        "value": 6,
+        "concept": "Hombre de recursos"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Dar cuatro tiros"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Olfato para los negocios"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Está echando barriga"
+      },
+      "subterfugio": {
+        "value": 9,
+        "concept": "Embaucar"
+      },
+      "interaccion": {
+        "value": 6,
+        "concept": "Discreción ante todo"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Anatomía"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Pompas fúnebres"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 12,
+      "des": 10
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 84",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 700,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Benito Bertomez",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

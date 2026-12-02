@@ -1,0 +1,25 @@
+{
+  "_id": "5768b299106756ea",
+  "_key": "!items!5768b299106756ea",
+  "name": "Ataque sin armas",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "cuerpo",
+    "damage": "m",
+    "aspectos": "Puños; Patadas",
+    "fuente": "Cultos Innombrables, pág. 50"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "_id": "cf5ab1bffd15ff4a",
+  "_key": "!actors!cf5ab1bffd15ff4a",
+  "name": "Xars Gapid",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Explorador marcado por lo extraño",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Ha crecido sobre una moto"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "Síndrome de la pata inquieta"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Presencia inquietante con la máscara"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Curioso"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 5,
+        "concept": "Rebuscar cosas de valor"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Camuflarse en el entorno"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "Regatear por combustible"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Leve cojera"
+      },
+      "combate": {
+        "value": 4,
+        "concept": "Experto en fintas"
+      },
+      "cultura": {
+        "value": 2,
+        "concept": "Contar su extraña experiencia"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "El mundo exterior"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Explorador",
+        "categoria": "otra",
+        "valor": 5,
+        "spent": false
+      },
+      {
+        "nombre": "Conducir motos",
+        "categoria": "otra",
+        "valor": 5,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 15,
+      "des": 13
+    },
+    "iniciativa": 8,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 283",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2700,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Xars Gapid",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

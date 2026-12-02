@@ -1,0 +1,18 @@
+<div class="hitos-aspect-dialog">
+  <p><b>{{localize "Hitos.Roll.Elegir"}}</b></p>
+  <div class="hitos-dice hitos-dice--pick">
+    {{#each dice}}
+    <label class="hitos-die-pick">
+      <input type="checkbox" name="keep" value="{{@index}}"/>
+      <span class="hitos-die">{{this}}</span>
+    </label>
+    {{/each}}
+  </div>
+  <p><b>{{localize "Hitos.Roll.Afectar"}}</b></p>
+  <div class="hitos-row">
+    <label><input type="radio" name="afectar" value="1" checked/> {{localize "Hitos.Roll.Positivamente"}}</label>
+    <label><input type="radio" name="afectar" value="-1"/> {{localize "Hitos.Roll.Negativamente"}}</label>
+  </div>
+  <label class="hitos-check"><input type="checkbox" name="gastar" checked/> {{localize "Hitos.Aspecto.Gastar"}}</label>
+  <p class="hitos-hint">{{localize "Hitos.Aspecto.Ayuda"}}</p>
+</div>

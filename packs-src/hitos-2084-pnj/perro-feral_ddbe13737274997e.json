@@ -1,0 +1,156 @@
+{
+  "_id": "ddbe13737274997e",
+  "_key": "!actors!ddbe13737274997e",
+  "name": "Perro Feral",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Mandíbulas de hierro"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Corre deprisa"
+      },
+      "vol": {
+        "value": 2,
+        "concept": "Rabioso"
+      },
+      "int": {
+        "value": 1,
+        "concept": "Le mueve el instinto"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 3,
+        "concept": "Correr tras su presa"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Morder y no soltar"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Olfato preciso"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Acechar"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Gruñir"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 1,
+    "defensa": {
+      "normal": 14,
+      "des": 12
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 0
+    },
+    "ataques": "Mordisco +9 (C+2)",
+    "terror": "",
+    "fuente": "2084, pág. 148",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "2fa4756864e74ab5",
+      "_key": "!actors.items!ddbe13737274997e.2fa4756864e74ab5",
+      "name": "Mordisco",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "C",
+        "aspectos": "",
+        "fuente": "2084, pág. 148",
+        "description": "<p>Ataque del perfil: +9 (C+2).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    },
+    {
+      "_id": "b95a465793324ed7",
+      "_key": "!actors.items!ddbe13737274997e.b95a465793324ed7",
+      "name": "Protección natural",
+      "type": "armor",
+      "img": "systems/hitos/assets/icons/armor.svg",
+      "system": {
+        "rd": 1,
+        "equipped": true,
+        "fuente": "2084, pág. 148"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 600,
+  "flags": {
+    "hitos": {
+      "game": "2084"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Perro Feral",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

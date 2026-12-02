@@ -1,0 +1,25 @@
+{
+  "_id": "38fe9f6f9b98f914",
+  "_key": "!items!38fe9f6f9b98f914",
+  "name": "Suero reanimador de Herbert West",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "superior",
+    "atributo": "int",
+    "tiradaRequerida": true,
+    "fuente": "Cultos Innombrables, pág. 201"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 5900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

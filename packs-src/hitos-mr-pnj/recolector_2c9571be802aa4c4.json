@@ -1,0 +1,122 @@
+{
+  "_id": "2c9571be802aa4c4",
+  "_key": "!actors!2c9571be802aa4c4",
+  "name": "Recolector",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Mover escombros"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Reaccionar a tiempo"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Valiente"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Sopesar la situación"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Armas antiguas"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Esquivar desprendimientos"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Encontrar viejos yacimientos"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Trocar la mercancía al mejor precio"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Jerga recolectora"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Mundo exterior"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Planificar sus excursiones"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 14,
+      "des": 12
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 333",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "entereza": {
+      "value": 6
+    },
+    "estabilidadMental": {
+      "value": 0,
+      "max": 18
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 5400,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Recolector",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "01fe9c5b62bcf78e",
+  "_key": "!items!01fe9c5b62bcf78e",
+  "name": "Piedra de los Muertos",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 4,
+    "componentes": "Interrogar a los muertos 4",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 208"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

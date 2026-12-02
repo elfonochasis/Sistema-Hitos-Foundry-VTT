@@ -1,0 +1,115 @@
+{
+  "_id": "48c79e056813aba2",
+  "_key": "!actors!48c79e056813aba2",
+  "name": "Ben A. Ackerman",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Problemas de corazón"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Entrado en años"
+      },
+      "vol": {
+        "value": 7,
+        "concept": "Atado por su palabra"
+      },
+      "int": {
+        "value": 7,
+        "concept": "Charlatán"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 2,
+        "concept": "Otros golpean por mí"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Ojo biónico"
+      },
+      "ffisica": {
+        "value": 2,
+        "concept": "Siempre en ascensor"
+      },
+      "subterfugio": {
+        "value": 8,
+        "concept": "Tasar a la baja"
+      },
+      "interaccion": {
+        "value": 7,
+        "concept": "Marear la perdiz"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Judaísmo"
+      },
+      "profesion": {
+        "value": 9,
+        "concept": "Prestamista"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 10,
+      "des": 8
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 65",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 200,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Ben A. Ackerman",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

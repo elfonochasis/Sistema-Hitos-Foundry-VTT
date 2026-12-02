@@ -1,0 +1,129 @@
+{
+  "_id": "3a7d6f962a996ef0",
+  "_key": "!actors!3a7d6f962a996ef0",
+  "name": "Krant Delcamino",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Comerciante necesitado",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Huesos grandes"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Leves temblores en manos"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "Autoritario"
+      },
+      "int": {
+        "value": 5,
+        "concept": "Práctico"
+      }
+    },
+    "habilidades": {
+      "interaccion": {
+        "value": 6,
+        "concept": "Cerrar tratos"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Vive en la carretera"
+      },
+      "combate": {
+        "value": 3,
+        "concept": "Revólver"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Algo miope"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Exagera la calidad de su mercancía"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Acostumbrado a mandar"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "Carreteras y caminos"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Conducir",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 7
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 21,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 12,
+      "des": 10
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 364",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "entereza": {
+      "value": 8
+    },
+    "estabilidadMental": {
+      "value": 0,
+      "max": 24
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 7600,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Krant Delcamino",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

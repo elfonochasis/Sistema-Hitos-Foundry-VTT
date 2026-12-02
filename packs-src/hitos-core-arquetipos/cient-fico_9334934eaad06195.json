@@ -1,0 +1,115 @@
+{
+  "_id": "9334934eaad06195",
+  "_key": "!actors!9334934eaad06195",
+  "name": "Científico",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 2,
+        "concept": "Enclenque"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Preciso"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Demasiada pasión por lo suyo"
+      },
+      "int": {
+        "value": 7,
+        "concept": "Calculadora humana"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 1,
+        "concept": "Arma improvisada"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Esconderse si hay problemas"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Evacuar edificio"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Jerga científica"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Argumento lógico"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Bioquímica"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Computación"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 10,
+      "des": 8
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 0,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 237",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1300,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Científico",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

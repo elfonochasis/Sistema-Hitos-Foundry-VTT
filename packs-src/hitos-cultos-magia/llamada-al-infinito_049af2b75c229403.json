@@ -1,0 +1,24 @@
+{
+  "_id": "049af2b75c229403",
+  "_key": "!items!049af2b75c229403",
+  "name": "Llamada al infinito",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "arcana",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 191"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1700,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

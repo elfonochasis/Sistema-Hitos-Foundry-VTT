@@ -1,0 +1,27 @@
+{
+  "_id": "b1e4d9e8459097c0",
+  "_key": "!items!b1e4d9e8459097c0",
+  "name": "Escudo repujado",
+  "type": "armor",
+  "img": "systems/hitos/assets/icons/armor.svg",
+  "system": {
+    "rd": 0,
+    "defensa": 2,
+    "fortaleza": "4",
+    "tipo": "",
+    "fuente": "Taura, pág. 66",
+    "description": "<p>Los escudos suman su bonificación a la Defensa.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1600,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

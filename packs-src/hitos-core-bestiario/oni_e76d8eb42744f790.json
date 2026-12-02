@@ -1,0 +1,139 @@
+{
+  "_id": "e76d8eb42744f790",
+  "_key": "!actors!e76d8eb42744f790",
+  "name": "Oni",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Demonio oriental",
+    "atributos": {
+      "for": {
+        "value": 13,
+        "concept": "Brutal"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Antinaturalmente rápido"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Testarudo"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Despistado"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 6,
+        "concept": "Aplastar"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Vigilar territorio"
+      },
+      "ffisica": {
+        "value": 8,
+        "concept": "Montaña de músculos"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Si puedo levantarlo, puedo lanzarlo"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "Siempre de frente"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Cuento alrededor de la hoguera"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "Grandes sagas"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 15
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 45,
+      "consolidated": 0
+    },
+    "rd": 4,
+    "defensa": {
+      "normal": 18,
+      "des": 16
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 4,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 185",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "5cc3c9e2bd0aa9ba",
+      "_key": "!actors.items!e76d8eb42744f790.5cc3c9e2bd0aa9ba",
+      "name": "Protección natural",
+      "type": "armor",
+      "img": "systems/hitos/assets/icons/armor.svg",
+      "system": {
+        "rd": 4,
+        "equipped": true,
+        "fuente": "Hitos: Guía Genérica, pág. 185"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 1300,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Oni",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

@@ -1,27 +1,37 @@
 {
   "id": "hitos",
-  "type": "system",
   "title": "Hitos",
-  "description": "Implementación del sistema Hitos de Nosolorol para Foundry VTT.",
-  "version": "1.3.0",
+  "description": "Sistema Hitos de Nosolorol para Foundry VTT. Incluye un selector para jugar a Hitos: Guía Genérica, Cultos Innombrables, 2084, Postapocalíptica: Mundo roto, Trauma Unit, Unrealms, Taura y Las Corrientes del Tiempo, con hojas y compendios adaptados a cada juego.",
+  "version": "2.0.0",
   "compatibility": {
     "minimum": "13",
-    "verified": "13"
+    "verified": "14"
   },
   "authors": [
     {
-      "name": "Nosolorol",
-      "url": "",
-      "discord": ""
+      "name": "Nosolorol (sistema Hitos, OGL)"
+    },
+    {
+      "name": "elfonochasis",
+      "url": "https://github.com/elfonochasis"
     }
   ],
-  "esmodules": ["module/hitos.js"],
-  "styles": ["css/hitos.css"],
+  "esmodules": [
+    "module/hitos.mjs"
+  ],
+  "styles": [
+    "css/hitos.css"
+  ],
   "languages": [
     {
       "lang": "es",
-      "name": "Spanish",
+      "name": "Español",
       "path": "lang/es.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
     },
     {
       "lang": "fr",
@@ -30,18 +40,619 @@
     },
     {
       "lang": "ca",
-      "name": "Catalán",
+      "name": "Català",
       "path": "lang/ca.json"
     }
   ],
-  "packs": [],
-  "grid": {
-    "distance": 5,
-    "units": "ft"
+  "documentTypes": {
+    "Actor": {
+      "character": {
+        "htmlFields": [
+          "biografia",
+          "descripcion",
+          "extras",
+          "notas"
+        ]
+      },
+      "npc": {
+        "htmlFields": [
+          "biografia",
+          "descripcion",
+          "extras",
+          "notas",
+          "especial"
+        ]
+      },
+      "vehicle": {
+        "htmlFields": [
+          "biografia",
+          "descripcion",
+          "extras",
+          "notas"
+        ]
+      },
+      "organization": {
+        "htmlFields": [
+          "biografia",
+          "descripcion",
+          "extras",
+          "notas"
+        ]
+      }
+    },
+    "Item": {
+      "item": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "weapon": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "armor": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "poder": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "implante": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "raza": {
+        "htmlFields": [
+          "description"
+        ]
+      }
+    }
   },
-  "primaryTokenAttribute": "health",
-  "secondaryTokenAttribute": "power",
+  "packs": [
+    {
+      "name": "hitos-guia",
+      "label": "Hitos · Guía del sistema",
+      "path": "packs/hitos-guia",
+      "type": "JournalEntry",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "comun"
+        }
+      }
+    },
+    {
+      "name": "hitos-core-equipo",
+      "label": "Hitos · Equipo",
+      "path": "packs/hitos-core-equipo",
+      "type": "Item",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "core"
+        }
+      }
+    },
+    {
+      "name": "hitos-core-implantes",
+      "label": "Hitos · Implantes y mutaciones",
+      "path": "packs/hitos-core-implantes",
+      "type": "Item",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "core"
+        }
+      }
+    },
+    {
+      "name": "hitos-core-razas",
+      "label": "Hitos · Razas",
+      "path": "packs/hitos-core-razas",
+      "type": "Item",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "core"
+        }
+      }
+    },
+    {
+      "name": "hitos-core-bestiario",
+      "label": "Hitos · Bestiario y PNJ de ambientaciones",
+      "path": "packs/hitos-core-bestiario",
+      "type": "Actor",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "core"
+        }
+      }
+    },
+    {
+      "name": "hitos-core-arquetipos",
+      "label": "Hitos · Personajes arquetípicos",
+      "path": "packs/hitos-core-arquetipos",
+      "type": "Actor",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "core"
+        }
+      }
+    },
+    {
+      "name": "hitos-cultos-equipo",
+      "label": "Cultos · Armas y protecciones",
+      "path": "packs/hitos-cultos-equipo",
+      "type": "Item",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "cultos"
+        }
+      }
+    },
+    {
+      "name": "hitos-cultos-magia",
+      "label": "Cultos · Habilidades arcanas y poderes superiores",
+      "path": "packs/hitos-cultos-magia",
+      "type": "Item",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "cultos"
+        }
+      }
+    },
+    {
+      "name": "hitos-cultos-objetos",
+      "label": "Cultos · Objetos con poderes y tomos",
+      "path": "packs/hitos-cultos-objetos",
+      "type": "Item",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "cultos"
+        }
+      }
+    },
+    {
+      "name": "hitos-cultos-criaturas",
+      "label": "Cultos · Criaturas de los Mitos",
+      "path": "packs/hitos-cultos-criaturas",
+      "type": "Actor",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "cultos"
+        }
+      }
+    },
+    {
+      "name": "hitos-cultos-pnj",
+      "label": "Cultos · PNJ de las aventuras",
+      "path": "packs/hitos-cultos-pnj",
+      "type": "Actor",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "cultos"
+        }
+      }
+    },
+    {
+      "name": "hitos-2084-equipo",
+      "label": "2084 · Equipo",
+      "path": "packs/hitos-2084-equipo",
+      "type": "Item",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "2084"
+        }
+      }
+    },
+    {
+      "name": "hitos-2084-pnj",
+      "label": "2084 · Ciudadanos, anticiudadanos y fauna",
+      "path": "packs/hitos-2084-pnj",
+      "type": "Actor",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "2084"
+        }
+      }
+    },
+    {
+      "name": "hitos-mr-equipo",
+      "label": "Mundo roto · Armas y protecciones",
+      "path": "packs/hitos-mr-equipo",
+      "type": "Item",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "mundoroto"
+        }
+      }
+    },
+    {
+      "name": "hitos-mr-implantes",
+      "label": "Mundo roto · Implantes",
+      "path": "packs/hitos-mr-implantes",
+      "type": "Item",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "mundoroto"
+        }
+      }
+    },
+    {
+      "name": "hitos-mr-despertados",
+      "label": "Mundo roto · Dones de los Despertados",
+      "path": "packs/hitos-mr-despertados",
+      "type": "Item",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "mundoroto"
+        }
+      }
+    },
+    {
+      "name": "hitos-mr-pnj",
+      "label": "Mundo roto · Arquetipos, bestias y PNJ",
+      "path": "packs/hitos-mr-pnj",
+      "type": "Actor",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "mundoroto"
+        }
+      }
+    },
+    {
+      "name": "hitos-tu-equipo",
+      "label": "Trauma Unit · Equipo",
+      "path": "packs/hitos-tu-equipo",
+      "type": "Item",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "traumaunit"
+        }
+      }
+    },
+    {
+      "name": "hitos-tu-ciberimplantes",
+      "label": "Trauma Unit · Ciberimplantes",
+      "path": "packs/hitos-tu-ciberimplantes",
+      "type": "Item",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "traumaunit"
+        }
+      }
+    },
+    {
+      "name": "hitos-tu-pnj",
+      "label": "Trauma Unit · Personajes y antagonistas",
+      "path": "packs/hitos-tu-pnj",
+      "type": "Actor",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "traumaunit"
+        }
+      }
+    },
+    {
+      "name": "hitos-ur-equipo",
+      "label": "Unrealms · Armas y protecciones",
+      "path": "packs/hitos-ur-equipo",
+      "type": "Item",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "unrealms"
+        }
+      }
+    },
+    {
+      "name": "hitos-ur-razas",
+      "label": "Unrealms · Razas irreales",
+      "path": "packs/hitos-ur-razas",
+      "type": "Item",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "unrealms"
+        }
+      }
+    },
+    {
+      "name": "hitos-ur-magia",
+      "label": "Unrealms · Glifos oficiales",
+      "path": "packs/hitos-ur-magia",
+      "type": "Item",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "unrealms"
+        }
+      }
+    },
+    {
+      "name": "hitos-taura-razas",
+      "label": "Taura · Razas y linajes",
+      "path": "packs/hitos-taura-razas",
+      "type": "Item",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "taura"
+        }
+      }
+    },
+    {
+      "name": "hitos-taura-armamento",
+      "label": "Taura · Armamento y armaduras",
+      "path": "packs/hitos-taura-armamento",
+      "type": "Item",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "taura"
+        }
+      }
+    },
+    {
+      "name": "hitos-taura-poderes",
+      "label": "Taura · Alquimia y estilos de lucha",
+      "path": "packs/hitos-taura-poderes",
+      "type": "Item",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "taura"
+        }
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Sistema Hitos",
+      "sorting": "m",
+      "color": "#222222",
+      "folders": [
+        {
+          "name": "Hitos · Guía",
+          "sorting": "m",
+          "color": "#444444",
+          "packs": [
+            "hitos-guia"
+          ]
+        },
+        {
+          "name": "Hitos: Guía Genérica",
+          "sorting": "m",
+          "color": "#0f6b74",
+          "packs": [
+            "hitos-core-equipo",
+            "hitos-core-implantes",
+            "hitos-core-razas",
+            "hitos-core-bestiario",
+            "hitos-core-arquetipos"
+          ]
+        },
+        {
+          "name": "Cultos Innombrables",
+          "sorting": "m",
+          "color": "#3a4a1e",
+          "packs": [
+            "hitos-cultos-equipo",
+            "hitos-cultos-magia",
+            "hitos-cultos-objetos",
+            "hitos-cultos-criaturas",
+            "hitos-cultos-pnj"
+          ]
+        },
+        {
+          "name": "2084",
+          "sorting": "m",
+          "color": "#2a6ebb",
+          "packs": [
+            "hitos-2084-equipo",
+            "hitos-2084-pnj"
+          ]
+        },
+        {
+          "name": "Postapocalyptica: Mundo roto",
+          "sorting": "m",
+          "color": "#b5531c",
+          "packs": [
+            "hitos-mr-equipo",
+            "hitos-mr-implantes",
+            "hitos-mr-despertados",
+            "hitos-mr-pnj"
+          ]
+        },
+        {
+          "name": "Trauma Unit",
+          "sorting": "m",
+          "color": "#c2185b",
+          "packs": [
+            "hitos-tu-equipo",
+            "hitos-tu-ciberimplantes",
+            "hitos-tu-pnj"
+          ]
+        },
+        {
+          "name": "Unrealms",
+          "sorting": "m",
+          "color": "#5b3f99",
+          "packs": [
+            "hitos-ur-equipo",
+            "hitos-ur-razas",
+            "hitos-ur-magia"
+          ]
+        },
+        {
+          "name": "Taura",
+          "sorting": "m",
+          "color": "#8c5a2b",
+          "packs": [
+            "hitos-taura-razas",
+            "hitos-taura-armamento",
+            "hitos-taura-poderes"
+          ]
+        }
+      ],
+      "packs": []
+    }
+  ],
+  "grid": {
+    "distance": 1.5,
+    "units": "m"
+  },
+  "primaryTokenAttribute": "resistencia",
+  "secondaryTokenAttribute": "estabilidadMental",
+  "initiative": "3d10dh1kh1 + @iniciativa",
+  "flags": {
+    "hotReload": {
+      "extensions": [
+        "css",
+        "hbs",
+        "json"
+      ],
+      "paths": [
+        "css",
+        "templates",
+        "lang"
+      ]
+    }
+  },
   "url": "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT",
   "manifest": "https://raw.githubusercontent.com/elfonochasis/Sistema-Hitos-Foundry-VTT/main/system.json",
-  "download": "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/archive/refs/tags/v1.3.0.zip"
+  "download": "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/archive/refs/tags/v2.0.0.zip",
+  "readme": "README.md"
 }

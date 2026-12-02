@@ -1,0 +1,128 @@
+{
+  "_id": "5d29ca2d66848e5a",
+  "_key": "!actors!5d29ca2d66848e5a",
+  "name": "Somsan",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "La Voz en el Camino",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Músculos resistentes"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "Reacción rápida"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "Líder nato"
+      },
+      "int": {
+        "value": 5,
+        "concept": "Sabe lo que se hace"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 6,
+        "concept": "Lucha nómada"
+      },
+      "interaccion": {
+        "value": 6,
+        "concept": "Negociar"
+      },
+      "percepcion": {
+        "value": 2,
+        "concept": "Mirada fría"
+      },
+      "ffisica": {
+        "value": 6,
+        "concept": "Bueno trepando"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Vara"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Encontrar viejas sendas"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "Ganarse la confianza de extraños"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Rutas",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      },
+      {
+        "nombre": "Conducir",
+        "categoria": "otra",
+        "valor": 2,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 7
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 21,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 16,
+      "des": 14
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 243",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1200,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Somsan",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

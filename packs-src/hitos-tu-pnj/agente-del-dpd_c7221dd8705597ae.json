@@ -1,0 +1,115 @@
+{
+  "_id": "c7221dd8705597ae",
+  "_key": "!actors!c7221dd8705597ae",
+  "name": "Agente del DPD",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Mandíbula cuadrada"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Ponerse a cubierto"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Paciente"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Protocolario"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Arma reglamentaria"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Atento a los detalles"
+      },
+      "ffisica": {
+        "value": 2,
+        "concept": "Pies planos"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Modus operandi de criminales"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Interrogar testigos"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Calles de Detroit"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "Rellenar informes"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 12,
+      "des": 10
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 261",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3500,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Agente del DPD",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

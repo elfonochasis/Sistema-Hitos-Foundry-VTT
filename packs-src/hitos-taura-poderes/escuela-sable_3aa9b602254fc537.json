@@ -1,0 +1,26 @@
+{
+  "_id": "3aa9b602254fc537",
+  "_key": "!items!3aa9b602254fc537",
+  "name": "Escuela: Sable",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "estilo",
+    "atributo": "ref",
+    "tiradaRequerida": false,
+    "fuente": "Taura, pág. 74",
+    "description": "<p>Estilo de esgrima con sus tretas propias; consulta la tabla de la escuela en el manual.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1600,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

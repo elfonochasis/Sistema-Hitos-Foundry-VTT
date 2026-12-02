@@ -1,0 +1,115 @@
+{
+  "_id": "260d5c2e8a9c43cc",
+  "_key": "!actors!260d5c2e8a9c43cc",
+  "name": "Duke Hauser",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 8,
+        "concept": "Gargantuesco"
+      },
+      "ref": {
+        "value": 7,
+        "concept": "Inténtalo, yo soy más rápido"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "No me vas a convencer"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Los problemas le ofuscan"
+      }
+    },
+    "habilidades": {
+      "subterfugio": {
+        "value": 4,
+        "concept": "Esconder cadáveres"
+      },
+      "interaccion": {
+        "value": 6,
+        "concept": "Intimidante"
+      },
+      "ffisica": {
+        "value": 7,
+        "concept": "Ganador de Breaking Chains"
+      },
+      "combate": {
+        "value": 8,
+        "concept": "¿Por qué me obligas a hacerte esto?"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Descubrir puntos débiles"
+      },
+      "cultura": {
+        "value": 2,
+        "concept": "Hay 215 huesos en el cuerpo humano, y ese es uno"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Guardaespaldas"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 9
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 27,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 20,
+      "des": 18
+    },
+    "iniciativa": 8,
+    "danio": {
+      "cuerpo": 4,
+      "distancia": 2
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 104",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1100,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Duke Hauser",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

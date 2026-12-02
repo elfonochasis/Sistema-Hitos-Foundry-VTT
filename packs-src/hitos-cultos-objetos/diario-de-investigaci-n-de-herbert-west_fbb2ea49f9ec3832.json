@@ -1,0 +1,26 @@
+{
+  "_id": "fbb2ea49f9ec3832",
+  "_key": "!items!fbb2ea49f9ec3832",
+  "name": "Diario de investigación de Herbert West",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/background.svg",
+  "system": {
+    "categoria": "tomo",
+    "valor": 2,
+    "componentes": "Suero reanimador de Herbert West",
+    "atributo": "int",
+    "fuente": "Cultos Innombrables, pág. 213"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 3300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

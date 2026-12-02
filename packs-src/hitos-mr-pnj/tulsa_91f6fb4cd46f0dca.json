@@ -1,0 +1,122 @@
+{
+  "_id": "91f6fb4cd46f0dca",
+  "_key": "!actors!91f6fb4cd46f0dca",
+  "name": "Tulsa",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Criadora veterana",
+    "atributos": {
+      "for": {
+        "value": 5,
+        "concept": "Brazos fuertes"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Atenta a los pequeños"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "No da su brazo a torcer"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Centrada en su labor"
+      }
+    },
+    "habilidades": {
+      "subterfugio": {
+        "value": 4,
+        "concept": "Conseguir que los niños la obedezcan con pequeños engaños"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Criadora curtida en mil batallas"
+      },
+      "combate": {
+        "value": 3,
+        "concept": "Proteger a los débiles"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Analizar a las personas"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Enseñar a los pequeños con metáforas"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Alumna de la gran Maltusa"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Criar a pequeños"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Dar el pecho",
+        "categoria": "otra",
+        "valor": 2,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 7
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 21,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 10,
+      "des": 8
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 271",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2500,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Tulsa",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

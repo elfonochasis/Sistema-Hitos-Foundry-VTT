@@ -1,0 +1,25 @@
+{
+  "_id": "bb6cf639cc775318",
+  "_key": "!items!bb6cf639cc775318",
+  "name": "Cañón pesado",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "mCM+2d",
+    "aspectos": "Contra vehículos",
+    "fuente": "Cultos Innombrables, pág. 50"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "0371b3fe3872bf75",
+  "_key": "!items!0371b3fe3872bf75",
+  "name": "Cánticos del dhole",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/background.svg",
+  "system": {
+    "categoria": "tomo",
+    "valor": 2,
+    "componentes": "Grito de ultratumba 5; Llamar a Hastur",
+    "atributo": "int",
+    "fuente": "Cultos Innombrables, pág. 212"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

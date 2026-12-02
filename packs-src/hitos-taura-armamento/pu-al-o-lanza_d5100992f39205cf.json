@@ -1,0 +1,26 @@
+{
+  "_id": "d5100992f39205cf",
+  "_key": "!items!d5100992f39205cf",
+  "name": "Puñal o lanza",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "cuerpo",
+    "damage": "C",
+    "tipoDanio": "L",
+    "fortaleza": "1-3",
+    "fuente": "Taura, pág. 66"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

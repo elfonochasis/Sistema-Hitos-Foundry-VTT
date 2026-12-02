@@ -1,0 +1,115 @@
+{
+  "_id": "de80f54f85cc620c",
+  "_key": "!actors!de80f54f85cc620c",
+  "name": "Motero",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Buenos músculos"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Siempre sobre dos ruedas"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Sigue al líder"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Sin estudios"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Traficante de armas"
+      },
+      "ffisica": {
+        "value": 6,
+        "concept": "Su moto es su vida"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Cadenas y palos"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Distingue el modelo de moto a una milla"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "Poco discreto"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Bravucón malhablado"
+      },
+      "profesion": {
+        "value": 2,
+        "concept": "Las autopistas son su casa"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 15,
+      "des": 13
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 244",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2800,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Motero",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

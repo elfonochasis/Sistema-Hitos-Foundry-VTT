@@ -1,0 +1,26 @@
+{
+  "_id": "4bd3e2b29a4642e9",
+  "_key": "!items!4bd3e2b29a4642e9",
+  "name": "Ataque sin armas o cachiporra",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "cuerpo",
+    "damage": "m",
+    "tipoDanio": "A",
+    "fortaleza": "1-2",
+    "fuente": "Taura, pág. 66"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

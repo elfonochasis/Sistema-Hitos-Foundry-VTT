@@ -1,0 +1,25 @@
+{
+  "_id": "434209dffdd8b043",
+  "_key": "!items!434209dffdd8b043",
+  "name": "Arma de fuego pequeña (pistola)",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "m+M",
+    "aspectos": "Se puede esconder",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 115"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

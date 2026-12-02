@@ -1,0 +1,28 @@
+<section class="tab hitos-tab {{tab.cssClass}}" data-group="primary" data-tab="stats">
+  <section class="hitos-panel">
+    <h3 class="hitos-panel__title">{{localize "Hitos.Atributos"}}</h3>
+    <div class="hitos-attributes">
+      {{#each attributes}}
+      <div class="hitos-attribute {{#if spent}}spent{{/if}}">
+        <a class="hitos-attribute__label rollable" data-action="rollAttribute" data-key="{{key}}">{{label}}</a>
+        <input class="hitos-attribute__value" type="number" name="system.atributos.{{key}}.value" value="{{value}}"/>
+        <input class="hitos-aspect {{#if spent}}spent{{/if}}" type="text" name="system.atributos.{{key}}.concept" value="{{concept}}"
+          placeholder="{{localize 'Hitos.Rasgo'}}" data-spent-path="system.atributos.{{key}}.spent"/>
+      </div>
+      {{/each}}
+    </div>
+  </section>
+  <section class="hitos-panel">
+    <h3 class="hitos-panel__title">{{localize "Hitos.Estadisticas"}}</h3>
+    <div class="hitos-combat-grid">
+      <label class="hitos-combat-stat"><span>{{localize "Hitos.Vehiculo.Blindaje"}}</span><input type="number" name="system.caracteristicas.blindaje" value="{{system.caracteristicas.blindaje}}"/></label>
+      <label class="hitos-combat-stat"><span>{{localize "Hitos.Defensa"}}</span><input type="number" name="system.caracteristicas.defensa" value="{{system.caracteristicas.defensa}}"/></label>
+      <label class="hitos-combat-stat"><span>{{localize "Hitos.Vehiculo.Armamento"}}</span><input type="number" name="system.caracteristicas.armamento" value="{{system.caracteristicas.armamento}}"/></label>
+      <label class="hitos-combat-stat"><span>{{localize "Hitos.Aguante"}}</span><input type="number" name="system.caracteristicas.aguante" value="{{system.caracteristicas.aguante}}"/></label>
+      <label class="hitos-combat-stat"><span>{{localize "Hitos.Vehiculo.Integridad"}}</span><input type="number" name="system.caracteristicas.resistencais" value="{{system.caracteristicas.resistencais}}"/></label>
+    </div>
+    <label class="hitos-field hitos-field--wide"><span>{{localize "Hitos.Tripulantes"}}</span><input type="text" name="system.tripulantes" value="{{system.tripulantes}}"/></label>
+    <label class="hitos-field hitos-field--wide"><span>{{localize "Hitos.Especial"}}</span><textarea name="system.especial" rows="3">{{system.especial}}</textarea></label>
+  </section>
+  {{> "hitos.hitos-block"}}
+</section>

@@ -1,0 +1,130 @@
+{
+  "_id": "7c944f38d5a1177b",
+  "_key": "!actors!7c944f38d5a1177b",
+  "name": "Hemóforo",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Sanguijuela hambrienta",
+    "atributos": {
+      "for": {
+        "value": 1,
+        "concept": "Pequeño tamaño"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "6   Pasmosamente rápido"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "Nunca se da por vencido"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Actúa por instinto"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 4,
+        "concept": "Corretear"
+      },
+      "percepcion": {
+        "value": 8,
+        "concept": "Detectar presa"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Chupar la sangre"
+      },
+      "subterfugio": {
+        "value": 12,
+        "concept": "Pasar desapercibido"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 16,
+      "des": 13
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "Morder +11 (m+1)",
+    "terror": "Estupor (media, 1/m).",
+    "fuente": "Cultos Innombrables, pág. 139",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "especial": "<p><b>Capacidades especiales:</b> Chupar la sangre. Consulta su descripción en Cultos Innombrables, pág. 139.</p>"
+  },
+  "items": [
+    {
+      "_id": "03e3cdc375e5c663",
+      "_key": "!actors.items!7c944f38d5a1177b.03e3cdc375e5c663",
+      "name": "Morder",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "m",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 139",
+        "description": "<p>Ataque del perfil: +11 (m+1).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 900,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Hemóforo",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

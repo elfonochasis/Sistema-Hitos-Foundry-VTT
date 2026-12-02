@@ -1,0 +1,29 @@
+{
+  "_id": "0e3be7f4faec45f3",
+  "_key": "!items!0e3be7f4faec45f3",
+  "name": "Branquias",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Pulmones",
+    "tipo": "mutacion",
+    "beneficio": "Respira bajo el agua",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "",
+    "fuente": "Hitos: Guía Genérica, pág. 84"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

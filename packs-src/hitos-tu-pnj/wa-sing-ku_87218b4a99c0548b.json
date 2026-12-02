@@ -1,0 +1,115 @@
+{
+  "_id": "87218b4a99c0548b",
+  "_key": "!actors!87218b4a99c0548b",
+  "name": "Wa-Sing Ku",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Cuerpo nervudo"
+      },
+      "ref": {
+        "value": 7,
+        "concept": "El camino del puño interceptor"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "Nadie puede pararme"
+      },
+      "int": {
+        "value": 5,
+        "concept": "No hay problema sin solución"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 5,
+        "concept": "Casi sin grasa"
+      },
+      "combate": {
+        "value": 7,
+        "concept": "Gatillo fácil"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Scanners oculares"
+      },
+      "subterfugio": {
+        "value": 7,
+        "concept": "Tráfico de drogas"
+      },
+      "interaccion": {
+        "value": 6,
+        "concept": "Aquí se hace lo que yo diga"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Drogas de diseño"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "Hostelero"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 7
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 21,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 19,
+      "des": 17
+    },
+    "iniciativa": 9,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 76",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 500,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Wa-Sing Ku",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

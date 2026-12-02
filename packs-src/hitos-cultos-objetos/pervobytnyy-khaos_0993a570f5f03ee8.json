@@ -1,0 +1,26 @@
+{
+  "_id": "0993a570f5f03ee8",
+  "_key": "!items!0993a570f5f03ee8",
+  "name": "Pervobytnyy Khaos",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/background.svg",
+  "system": {
+    "categoria": "tomo",
+    "valor": 6,
+    "componentes": "Leer la telaraña del caos 8; Invocar a Azathoth (según esta versión se necesita reali-zar seis sacrificios humanos en el interior del círculo de un acelerador de partículas en funcionamiento. Además, ",
+    "atributo": "int",
+    "fuente": "Cultos Innombrables, pág. 219"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 4200,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

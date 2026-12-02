@@ -1,0 +1,107 @@
+{
+  "_id": "5ff289b6ca6ff4f5",
+  "_key": "!actors!5ff289b6ca6ff4f5",
+  "name": "Yeti",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Bestia legendaria",
+    "atributos": {
+      "for": {
+        "value": 10,
+        "concept": "Vivir en la montaña"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Grande y lento"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Calmado"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Intuitivo"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Defenderse"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Ocultarse en la nieve"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Vivir en el frío"
+      },
+      "percepcion": {
+        "value": 2,
+        "concept": "No abominable, sino adorable"
+      },
+      "interaccion": {
+        "value": 6,
+        "concept": "Conoce la montaña como la palma de su mano"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 11
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 33,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 12,
+      "des": 10
+    },
+    "iniciativa": 3,
+    "danio": {
+      "cuerpo": 3,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 185",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1400,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Yeti",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

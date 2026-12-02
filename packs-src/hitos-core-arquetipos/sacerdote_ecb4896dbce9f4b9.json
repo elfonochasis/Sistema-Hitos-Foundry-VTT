@@ -1,0 +1,115 @@
+{
+  "_id": "ecb4896dbce9f4b9",
+  "_key": "!actors!ecb4896dbce9f4b9",
+  "name": "Sacerdote",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Orondo"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Envejecido"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Hombre de fe"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Sabio"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 3,
+        "concept": "Vigilia"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Pozo de sabiduría"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Mentira piadosa"
+      },
+      "ffisica": {
+        "value": 1,
+        "concept": "¡Haya paz!"
+      },
+      "combate": {
+        "value": 3,
+        "concept": "Hijo, no me mientas"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Sermonear"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "Poner la otra mejilla"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 7,
+      "des": 5
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 0,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 247",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3800,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Sacerdote",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

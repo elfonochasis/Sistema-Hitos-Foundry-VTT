@@ -1,0 +1,111 @@
+{
+  "_id": "0c3f39685cf018e3",
+  "_key": "!actors!0c3f39685cf018e3",
+  "name": "Quarterback",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Musculitos"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Corre hacia la victoria"
+      },
+      "vol": {
+        "value": 2,
+        "concept": "Espíritu ganador"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Nunca ganará un premio Nobel"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 3,
+        "concept": "Visión de juego"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Intimidar a los empollones"
+      },
+      "ffisica": {
+        "value": 1000,
+        "concept": "abdominales al día"
+      },
+      "combate": {
+        "value": 4,
+        "concept": "Avanzar muchas yardas"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Inventar excusas para faltar a clase"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Pase preciso"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 13,
+      "des": 11
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 247",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3600,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Quarterback",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

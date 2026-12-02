@@ -1,0 +1,29 @@
+{
+  "_id": "b516d832ae4d5023",
+  "_key": "!items!b516d832ae4d5023",
+  "name": "Reserva interna de oxígeno",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Pulmones",
+    "tipo": "implante",
+    "beneficio": "No necesita respirar",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "",
+    "fuente": "Hitos: Guía Genérica, pág. 84"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

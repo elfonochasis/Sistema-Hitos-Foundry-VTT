@@ -1,0 +1,25 @@
+{
+  "_id": "48b314bd6009dc0b",
+  "_key": "!items!48b314bd6009dc0b",
+  "name": "Arma cuerpo a cuerpo",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "cuerpo",
+    "damage": "M",
+    "aspectos": "Espadas, hachas, bates, porras",
+    "fuente": "Trauma Unit, pág. 22"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

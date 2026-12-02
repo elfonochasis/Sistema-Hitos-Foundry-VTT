@@ -1,0 +1,115 @@
+{
+  "_id": "d1f711e756c06013",
+  "_key": "!actors!d1f711e756c06013",
+  "name": "Alfa",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 5,
+        "concept": "Metabolismo perfecto"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Dinámico"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Indolente"
+      },
+      "int": {
+        "value": 5,
+        "concept": "Diligente"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 5,
+        "concept": "Sentidos desarrollados"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Bien formado"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Muy fuerte para su tamaño"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Casi no hace ruido"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Sociable"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Muy buena memoria"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "Empleado corporativo"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 7
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 21,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 15,
+      "des": 13
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 14",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Alfa",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "_id": "bbfc7c76e30ad2cf",
+  "_key": "!items!bbfc7c76e30ad2cf",
+  "name": "Doppelgänger",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "Intelecto o Reflejos",
+    "rasgoComun": "Cambio del propio aspecto",
+    "rasgos": "Anodino, Camuflaje, Memoria eidética, Políglota, Telepatía, Visión en la penumbra",
+    "taras": "Los animales lo odian o Vida complicada",
+    "ejemplos": "Curioso, Engañoso, Esquivo, Manipulador, Nómada",
+    "fuente": "Unrealms, pág. 32"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

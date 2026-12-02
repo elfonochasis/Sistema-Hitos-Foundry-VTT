@@ -1,0 +1,115 @@
+{
+  "_id": "def467c3968c9cd5",
+  "_key": "!actors!def467c3968c9cd5",
+  "name": "Vernabette Miller",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 5,
+        "concept": "Infatigable"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "Movimientos gráciles"
+      },
+      "vol": {
+        "value": 7,
+        "concept": "Seguridad intimidante"
+      },
+      "int": {
+        "value": 6,
+        "concept": "Extenso vocabulario"
+      }
+    },
+    "habilidades": {
+      "cultura": {
+        "value": 6,
+        "concept": "Cuerpo escultural"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Habituada al trato al público"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Pacifista"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Leer las expresiones"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Aprovechar los fallos del contrincante"
+      },
+      "subterfugio": {
+        "value": 6,
+        "concept": "Zoología"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Directora del zoo"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 8
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 24,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 17,
+      "des": 15
+    },
+    "iniciativa": 9,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 148",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2700,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Vernabette Miller",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

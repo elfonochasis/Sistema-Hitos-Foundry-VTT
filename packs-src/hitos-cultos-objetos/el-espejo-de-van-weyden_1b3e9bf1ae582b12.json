@@ -1,0 +1,26 @@
+{
+  "_id": "1b3e9bf1ae582b12",
+  "_key": "!items!1b3e9bf1ae582b12",
+  "name": "El espejo de Van Weyden",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 7,
+    "componentes": "Reflejar la Verdad 7",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 205"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

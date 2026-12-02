@@ -1,0 +1,115 @@
+{
+  "_id": "dae8364d01504200",
+  "_key": "!actors!dae8364d01504200",
+  "name": "Agente del DCDP",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Contundente"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Certero"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Implacable"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Perspicaz"
+      }
+    },
+    "habilidades": {
+      "interaccion": {
+        "value": 7,
+        "concept": "Abatir amenaza"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Desplegarse"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Identificar sospechoso"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Registro exhaustivo"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Pedir documentación"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Bandas tras la Valla"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "Seguir órdenes"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 17,
+      "des": 15
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 261",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3600,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Agente del DCDP",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

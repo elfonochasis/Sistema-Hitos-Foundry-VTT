@@ -1,0 +1,190 @@
+{
+  "_id": "b831940a1afdca5a",
+  "_key": "!actors!b831940a1afdca5a",
+  "name": "Antiguo",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Miembro de una civilización extinta",
+    "atributos": {
+      "for": {
+        "value": 13,
+        "concept": "Robusto"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "6   ¿Cómo puede moverse tan rápido?"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Afán por crear"
+      },
+      "int": {
+        "value": 5,
+        "concept": "Incomprensible"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 3,
+        "concept": "Volar lentamente"
+      },
+      "combate": {
+        "value": 6,
+        "concept": "Arma de energía"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Comunicarse por silbidos"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Ver en la oscuridad"
+      },
+      "subterfugio": {
+        "value": 2,
+        "concept": "Esconderse con dificultad"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Topetazo con tentáculo"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Poseen la Verdad"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 14
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 42,
+      "consolidated": 0
+    },
+    "rd": 5,
+    "defensa": {
+      "normal": 17,
+      "des": 14
+    },
+    "iniciativa": 8,
+    "danio": {
+      "cuerpo": 4,
+      "distancia": 1
+    },
+    "ataques": "Tentáculo +11 (C+4), Arma de energía +12 (mM+1)",
+    "terror": "Miedo (media, m/M).",
+    "fuente": "Cultos Innombrables, pág. 128",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "especial": "<p><b>Capacidades especiales:</b> Poseen la Verdad. Consulta su descripción en Cultos Innombrables, pág. 128.</p>"
+  },
+  "items": [
+    {
+      "_id": "57f7ccf6ca9776b5",
+      "_key": "!actors.items!b831940a1afdca5a.57f7ccf6ca9776b5",
+      "name": "Tentáculo",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "C",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 128",
+        "description": "<p>Ataque del perfil: +11 (C+4).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    },
+    {
+      "_id": "ada44e5e227c0da2",
+      "_key": "!actors.items!b831940a1afdca5a.ada44e5e227c0da2",
+      "name": "Arma de energía",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "distancia",
+        "damage": "mM",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 128",
+        "description": "<p>Ataque del perfil: +12 (mM+1).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    },
+    {
+      "_id": "39ad463198d9c645",
+      "_key": "!actors.items!b831940a1afdca5a.39ad463198d9c645",
+      "name": "Protección natural",
+      "type": "armor",
+      "img": "systems/hitos/assets/icons/armor.svg",
+      "system": {
+        "rd": 5,
+        "equipped": true,
+        "fuente": "Cultos Innombrables, pág. 128"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 100,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Antiguo",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

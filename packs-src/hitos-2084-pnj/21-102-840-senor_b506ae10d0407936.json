@@ -1,0 +1,187 @@
+{
+  "_id": "b506ae10d0407936",
+  "_key": "!actors!b506ae10d0407936",
+  "name": "21 102 840 «senor»",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Delegado de Ciudad 22",
+    "atributos": {
+      "for": {
+        "value": 1,
+        "concept": "Los estragos de la edad"
+      },
+      "ref": {
+        "value": 1,
+        "concept": "Principio de Parkinson"
+      },
+      "vol": {
+        "value": 7,
+        "concept": "Ha dejado a mucha gente por el camino"
+      },
+      "int": {
+        "value": 7,
+        "concept": "Astuto"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 2,
+        "concept": "Disparar por la espalda"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Conserva la visión"
+      },
+      "ffisica": {
+        "value": 2,
+        "concept": "Hace mucho que superó sus pruebas físicas"
+      },
+      "subterfugio": {
+        "value": 7,
+        "concept": "Parecer entrañable e inofensivo"
+      },
+      "interaccion": {
+        "value": 7,
+        "concept": "Figura de autoridad"
+      },
+      "cultura": {
+        "value": 8,
+        "concept": "Conocedor del sistema"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "Juegos de poder"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 8,
+      "des": 6
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 0,
+      "distancia": 0
+    },
+    "ataques": "Sin armas +3 (m), Pistola +3 (mM)",
+    "terror": "",
+    "fuente": "2084, pág. 180",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "hito1": {
+      "value": "Conserva la esperanza de ser clonado",
+      "spent": false
+    },
+    "hito2": {
+      "value": "Le frustra no haber llegado a ser secretario general",
+      "spent": false
+    },
+    "hito3": {
+      "value": "Disfruta viendo ejecuciones y sesiones de tortura",
+      "spent": false
+    },
+    "hito4": {
+      "value": "Perdió a toda su familia en la guerra",
+      "spent": false
+    },
+    "complicacion": {
+      "value": "Cree que todos en su entorno ansían robarle el puesto",
+      "spent": false
+    },
+    "especial": "<p><b>Capacidades especiales:</b> Sector 8, Sector 9, Sector 10. Consulta su descripción en 2084, pág. 180.</p>"
+  },
+  "items": [
+    {
+      "_id": "859865c9c4ffb692",
+      "_key": "!actors.items!b506ae10d0407936.859865c9c4ffb692",
+      "name": "Sin armas",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "m",
+        "aspectos": "",
+        "fuente": "2084, pág. 180",
+        "description": "<p>Ataque del perfil: +3 (m).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    },
+    {
+      "_id": "69eed3f7f61e7007",
+      "_key": "!actors.items!b506ae10d0407936.69eed3f7f61e7007",
+      "name": "Pistola",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "distancia",
+        "damage": "mM",
+        "aspectos": "",
+        "fuente": "2084, pág. 180",
+        "description": "<p>Ataque del perfil: +3 (mM).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 1000,
+  "flags": {
+    "hitos": {
+      "game": "2084"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "21 102 840 «senor»",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

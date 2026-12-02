@@ -1,0 +1,24 @@
+{
+  "_id": "836a89e692cf8f18",
+  "_key": "!items!836a89e692cf8f18",
+  "name": "Caricia de Shub-Niggurath",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "arcana",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 190"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "_id": "723f5c1d68a81208",
+  "_key": "!actors!723f5c1d68a81208",
+  "name": "El Duque de Bronce (Alexey Sauce)",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Noble superpoderoso",
+    "atributos": {
+      "for": {
+        "value": 7,
+        "concept": "Tendones de acero"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Reacciones bruscas"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Gran resentimiento"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Negligente"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Duelo a espada"
+      },
+      "interaccion": {
+        "value": 20,
+        "concept": "Presencia amedrentadora"
+      },
+      "cultura": {
+        "value": 2,
+        "concept": "Leyes tributarias de los Siete Valles"
+      },
+      "ffisica": {
+        "value": 2,
+        "concept": "Baile de salón"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Desconfiado"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Arrogante"
+      },
+      "profesion": {
+        "value": 2,
+        "concept": "Heráldica de las casas nobles"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Desfile a caballo",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 9
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 27,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 14,
+      "des": 12
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 227",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2200,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "El Duque de Bronce (Alexey Sauce)",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

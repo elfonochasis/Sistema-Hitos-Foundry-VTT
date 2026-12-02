@@ -1,0 +1,28 @@
+{
+  "_id": "f3622b9fb93c2175",
+  "_key": "!items!f3622b9fb93c2175",
+  "name": "Respirador subacuático",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Sistema respiratorio",
+    "beneficio": "Respira bajo el agua",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "",
+    "fuente": "Trauma Unit, pág. 13"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

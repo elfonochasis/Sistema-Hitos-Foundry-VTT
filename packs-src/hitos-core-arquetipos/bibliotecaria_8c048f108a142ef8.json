@@ -1,0 +1,111 @@
+{
+  "_id": "8c048f108a142ef8",
+  "_key": "!actors!8c048f108a142ef8",
+  "name": "Bibliotecaria",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 2,
+        "concept": "Menuda"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Tranquila"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Paciente"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Lee mucho"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 4,
+        "concept": "Buscar libros"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Andar en silencio"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Cultura general"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Subir escaleras"
+      },
+      "combate": {
+        "value": 1,
+        "concept": "Colleja"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "Mandar callar"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 3
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 9,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 0,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 234",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 800,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Bibliotecaria",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

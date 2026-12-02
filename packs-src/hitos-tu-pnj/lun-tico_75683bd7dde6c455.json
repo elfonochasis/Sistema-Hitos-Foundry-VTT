@@ -1,0 +1,115 @@
+{
+  "_id": "75683bd7dde6c455",
+  "_key": "!actors!75683bd7dde6c455",
+  "name": "Lunático",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Incansable"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Errático"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Imprevisible"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Irreflexivo"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Armas puntiagudas o ruidosas"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "Aterrorizar"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Curtido por el Yermo"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Localizar nuevas presas"
+      },
+      "subterfugio": {
+        "value": 6,
+        "concept": "Merodear"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Vehículos a motor"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Mecánica"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 14,
+      "des": 12
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 265",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3900,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Lunático",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

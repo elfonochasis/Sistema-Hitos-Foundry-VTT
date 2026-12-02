@@ -1,0 +1,24 @@
+{
+  "_id": "27d835a0909bfede",
+  "_key": "!items!27d835a0909bfede",
+  "name": "Signo de Voor",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "arcana",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 192"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

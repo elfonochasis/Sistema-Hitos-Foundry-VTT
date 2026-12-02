@@ -1,0 +1,115 @@
+{
+  "_id": "da15072cb8f7ea3f",
+  "_key": "!actors!da15072cb8f7ea3f",
+  "name": "Morador",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Monstruoso"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Rápido"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Lo que sea para sobrevivir"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Práctico"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 4,
+        "concept": "Moverse rápidamente"
+      },
+      "combate": {
+        "value": 4,
+        "concept": "Luchar con sus congéneres"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Detectar peligros"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Esconderse y engañar"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Discutir"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Ciudad"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Habilidad adicional"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 13,
+      "des": 11
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 345",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 7100,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Morador",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "_id": "f9a1eb935e0add66",
+  "_key": "!items!f9a1eb935e0add66",
+  "name": "Modulador de voz",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Laringe",
+    "tipo": "implante",
+    "beneficio": "+2 a Interacción y Subterfugio con la voz",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "",
+    "fuente": "Hitos: Guía Genérica, pág. 84"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

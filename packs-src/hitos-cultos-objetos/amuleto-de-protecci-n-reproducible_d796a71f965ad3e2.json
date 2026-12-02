@@ -1,0 +1,26 @@
+{
+  "_id": "d796a71f965ad3e2",
+  "_key": "!items!d796a71f965ad3e2",
+  "name": "Amuleto de protección (reproducible)",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 0,
+    "componentes": "Salvaguarda contra lo arcano (puntuación variable según la versión y calidad del amuleto).",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 203"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

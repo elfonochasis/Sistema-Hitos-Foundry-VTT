@@ -1,0 +1,26 @@
+{
+  "_id": "57acfd40c301da8b",
+  "_key": "!items!57acfd40c301da8b",
+  "name": "Tríptico de los horrores (tríptico)",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/background.svg",
+  "system": {
+    "categoria": "tomo",
+    "valor": 2,
+    "componentes": "Puerta Onírica",
+    "atributo": "int",
+    "fuente": "Cultos Innombrables, pág. 220"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 4500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

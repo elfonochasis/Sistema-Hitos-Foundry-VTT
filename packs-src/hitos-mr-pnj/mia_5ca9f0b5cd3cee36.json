@@ -1,0 +1,122 @@
+{
+  "_id": "5ca9f0b5cd3cee36",
+  "_key": "!actors!5ca9f0b5cd3cee36",
+  "name": "Mia",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Salvaje civilizada contra su voluntad",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Nacida libre"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "Asustadiza"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Sometida"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Deprimida"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 4,
+        "concept": "Anhela correr libre"
+      },
+      "combate": {
+        "value": 4,
+        "concept": "Se defiende bien con armas cortas"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Vigilar desde las ventanillas"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Fingir ante su esposo"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Estarse calladita"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "El mundo a cielo abierto"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "Ser una buena esposa"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 15,
+      "des": 13
+    },
+    "iniciativa": 8,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 367",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "entereza": {
+      "value": 5
+    },
+    "estabilidadMental": {
+      "value": 0,
+      "max": 15
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 7700,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Mia",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

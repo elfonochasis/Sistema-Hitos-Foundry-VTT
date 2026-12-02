@@ -1,0 +1,29 @@
+{
+  "_id": "1f6bccf5ce0f6f13",
+  "_key": "!items!1f6bccf5ce0f6f13",
+  "name": "Servomotores",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Brazo",
+    "tipo": "implante",
+    "beneficio": "+2 a Reflejos",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "",
+    "fuente": "Hitos: Guía Genérica, pág. 84"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1800,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

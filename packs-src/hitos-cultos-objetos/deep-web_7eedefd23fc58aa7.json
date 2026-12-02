@@ -1,0 +1,26 @@
+{
+  "_id": "7eedefd23fc58aa7",
+  "_key": "!items!7eedefd23fc58aa7",
+  "name": "Deep web",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/background.svg",
+  "system": {
+    "categoria": "tomo",
+    "valor": 10,
+    "componentes": "Caricia de Shub-Niggurath 4; Crear Cristal de Yog-Sothoth",
+    "atributo": "int",
+    "fuente": "Cultos Innombrables, pág. 215"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 3800,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

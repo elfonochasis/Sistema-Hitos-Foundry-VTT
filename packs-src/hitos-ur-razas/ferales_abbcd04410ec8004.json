@@ -1,0 +1,28 @@
+{
+  "_id": "abbcd04410ec8004",
+  "_key": "!items!abbcd04410ec8004",
+  "name": "Ferales",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "Reflejos",
+    "rasgoComun": "Armadura natural (pelaje)",
+    "rasgos": "Fauces, Furia, Garras, No dejan huella, Olfato, Visión en la penumbra",
+    "taras": "Los animales lo odian u Olfato sensible",
+    "ejemplos": "Depredador, Gregario, Intimidante, Irascible, Violento",
+    "fuente": "Unrealms, pág. 25"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

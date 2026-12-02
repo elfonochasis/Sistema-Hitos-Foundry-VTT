@@ -1,0 +1,159 @@
+{
+  "_id": "35a4aabeae9aae36",
+  "_key": "!actors!35a4aabeae9aae36",
+  "name": "Miembro menor del culto en busca de su gran",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Miembro menor del culto en busca de su gran",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "No descuida su físico"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "3   Siempre alerta"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "6   Sabe ganarse a la gente"
+      },
+      "int": {
+        "value": 8,
+        "concept": "Encuentra relaciones poco evidente"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 3,
+        "concept": "Sale a correr con frecuencia"
+      },
+      "combate": {
+        "value": 3,
+        "concept": "Nociones de defensa personal"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Transmite confianza"
+      },
+      "subterfugio": {
+        "value": 6,
+        "concept": "No se le escapa ningún detalle"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "No le gusta llamar la atención"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Autodidacta con talento"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "Chanchullos en Internet"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Lo que su culto le cuenta en sueños",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 8
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "Mm +6 (mM)",
+    "terror": "",
+    "fuente": "Cultos Innombrables, pág. 255",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "entereza": {
+      "value": 10
+    },
+    "estabilidadMental": {
+      "value": 0,
+      "max": 30,
+      "degeneracion": {
+        "value": 0,
+        "description": ""
+      }
+    }
+  },
+  "items": [
+    {
+      "_id": "d201c988e0a6c254",
+      "_key": "!actors.items!35a4aabeae9aae36.d201c988e0a6c254",
+      "name": "Mm",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "mM",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 255",
+        "description": "<p>Ataque del perfil: +6 (mM).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Miembro menor del culto en busca de su gran",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

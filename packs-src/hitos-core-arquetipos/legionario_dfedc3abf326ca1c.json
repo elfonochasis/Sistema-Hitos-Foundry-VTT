@@ -1,0 +1,122 @@
+{
+  "_id": "dfedc3abf326ca1c",
+  "_key": "!actors!dfedc3abf326ca1c",
+  "name": "Legionario",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Camina o revienta"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Marcha en formación"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Resignado"
+      },
+      "int": {
+        "value": 2,
+        "concept": "En el ejército verás mundo, decían"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Lanza y escudo"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Vigilancia en la muralla"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Levantar empalizadas"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Caminar día y noche"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Conseguir ración doble de rancho"
+      },
+      "cultura": {
+        "value": 2,
+        "concept": "Congraciarse con el mando"
+      },
+      "profesion": {
+        "value": 2,
+        "concept": "Montar a caballo"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Libro 3 / Capítulo 14",
+        "categoria": "otra",
+        "valor": 242,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 13,
+      "des": 11
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 242",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2200,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Legionario",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

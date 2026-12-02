@@ -1,0 +1,27 @@
+{
+  "_id": "cc1f2d7a1ed7fb6c",
+  "_key": "!items!cc1f2d7a1ed7fb6c",
+  "name": "Homúnculos",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "+1 a elección",
+    "rasgos": "Talento: dos habilidades sobrehumanas obligatorias",
+    "taras": "Aspecto: Sin alma. Secuela: una lacra física o mental",
+    "ejemplos": "Época: Presente",
+    "fuente": "Taura, pág. 35"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

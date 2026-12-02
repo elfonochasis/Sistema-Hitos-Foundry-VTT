@@ -1,0 +1,127 @@
+{
+  "_id": "73e7b817b2672513",
+  "_key": "!actors!73e7b817b2672513",
+  "name": "Robot guardián",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Androide de combate",
+    "atributos": {
+      "for": {
+        "value": 6,
+        "concept": "Muro de metal"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Servomotores hidráulicos"
+      },
+      "vol": {
+        "value": 0,
+        "concept": ""
+      },
+      "int": {
+        "value": 1,
+        "concept": "No computable"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 5,
+        "concept": "Disparo disuasorio"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Retener multitudes"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Sensores de movimiento"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Identificación de miembros directivos de la empresa"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 5,
+    "defensa": {
+      "normal": 13,
+      "des": 11
+    },
+    "iniciativa": 3,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 184",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "2ccb5bf59b899456",
+      "_key": "!actors.items!73e7b817b2672513.2ccb5bf59b899456",
+      "name": "Protección natural",
+      "type": "armor",
+      "img": "systems/hitos/assets/icons/armor.svg",
+      "system": {
+        "rd": 5,
+        "equipped": true,
+        "fuente": "Hitos: Guía Genérica, pág. 184"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 1100,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Robot guardián",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

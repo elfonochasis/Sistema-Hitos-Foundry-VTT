@@ -1,0 +1,26 @@
+{
+  "_id": "05b6c3d707cc2fcf",
+  "_key": "!items!05b6c3d707cc2fcf",
+  "name": "Cristal de Yog-Sothoth",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 6,
+    "componentes": "Ventana a lugares y tiempos lejanos 6",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 204"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

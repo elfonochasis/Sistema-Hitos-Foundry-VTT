@@ -1,0 +1,164 @@
+{
+  "_id": "5171a8f3e2582fb3",
+  "_key": "!actors!5171a8f3e2582fb3",
+  "name": "Gato de Saturno",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Felino enigmático",
+    "atributos": {
+      "for": {
+        "value": 5,
+        "concept": "Del tamaño de una pantera"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "4   Algo más lento que un gato"
+      },
+      "vol": {
+        "value": 2,
+        "concept": "5   Enigmático"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Inteligencia casi humana"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 5,
+        "concept": "Zarpazo"
+      },
+      "percepcion": {
+        "value": 8,
+        "concept": "Todos los sentidos"
+      },
+      "subterfugio": {
+        "value": 7,
+        "concept": "Se mueve en silencio"
+      },
+      "cultura": {
+        "value": 2,
+        "concept": "Saber de más allá de las estrellas"
+      },
+      "ffisica": {
+        "value": 6,
+        "concept": "Movimientos felinos"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Parece que maúlla"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Odia a los gatos"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 1,
+    "defensa": {
+      "normal": 15,
+      "des": 12
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 0
+    },
+    "ataques": "Zarpazo +9 (M+2)",
+    "terror": "Estupor (media, 1/m).",
+    "fuente": "Cultos Innombrables, pág. 133",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "2b827a3da6a99db7",
+      "_key": "!actors.items!5171a8f3e2582fb3.2b827a3da6a99db7",
+      "name": "Zarpazo",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "M",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 133",
+        "description": "<p>Ataque del perfil: +9 (M+2).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    },
+    {
+      "_id": "ec13009eb7401256",
+      "_key": "!actors.items!5171a8f3e2582fb3.ec13009eb7401256",
+      "name": "Protección natural",
+      "type": "armor",
+      "img": "systems/hitos/assets/icons/armor.svg",
+      "system": {
+        "rd": 1,
+        "equipped": true,
+        "fuente": "Cultos Innombrables, pág. 133"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 500,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Gato de Saturno",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

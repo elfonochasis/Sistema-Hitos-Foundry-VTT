@@ -1,0 +1,25 @@
+{
+  "_id": "63b03ababb7744d4",
+  "_key": "!items!63b03ababb7744d4",
+  "name": "Lanzagranadas",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "mCM",
+    "aspectos": "Ruidoso; Las granadas se pueden lanzar a mano; Peligroso en manos de un novato",
+    "fuente": "2084, pág. 120"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

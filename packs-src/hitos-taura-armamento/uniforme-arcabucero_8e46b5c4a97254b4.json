@@ -1,0 +1,27 @@
+{
+  "_id": "8e46b5c4a97254b4",
+  "_key": "!items!8e46b5c4a97254b4",
+  "name": "Uniforme arcabucero",
+  "type": "armor",
+  "img": "systems/hitos/assets/icons/armor.svg",
+  "system": {
+    "rd": 2,
+    "defensa": 0,
+    "fortaleza": "3",
+    "tipo": "L",
+    "fuente": "Taura, pág. 66",
+    "description": "<p>La Protección de Armadura (PA) se suma al Aguante y resta la mitad a la Defensa; contra otros tipos de daño cuenta la mitad.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

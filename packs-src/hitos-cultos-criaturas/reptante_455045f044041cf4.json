@@ -1,0 +1,112 @@
+{
+  "_id": "455045f044041cf4",
+  "_key": "!actors!455045f044041cf4",
+  "name": "Reptante",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Reptante",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Enjambre vivo"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "2  Lento pero imparable"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "6  Nunca ceja en su empeño"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Ansia de conocimiento"
+      }
+    },
+    "habilidades": {},
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 10,
+      "des": 7
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "Sin armas +5 (m+1)",
+    "terror": "Miedo (media, m/M).",
+    "fuente": "Cultos Innombrables, pág. 151",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "8dcca9139f0b28d3",
+      "_key": "!actors.items!455045f044041cf4.8dcca9139f0b28d3",
+      "name": "Sin armas",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "m",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 151",
+        "description": "<p>Ataque del perfil: +5 (m+1).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 2100,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Reptante",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

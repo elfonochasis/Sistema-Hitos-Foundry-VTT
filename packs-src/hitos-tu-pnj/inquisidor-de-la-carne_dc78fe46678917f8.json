@@ -1,0 +1,115 @@
+{
+  "_id": "dc78fe46678917f8",
+  "_key": "!actors!dc78fe46678917f8",
+  "name": "Inquisidor de la carne",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Enérgico"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Fiable"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "Idólatra"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Proselitista"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 6,
+        "concept": "Detectar implantes"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Teología"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "De buen ver"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Purgar al impuro"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Emboscada"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Caer bien"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Tácticas paramilitares"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 13,
+      "des": 11
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 268",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4600,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Inquisidor de la carne",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

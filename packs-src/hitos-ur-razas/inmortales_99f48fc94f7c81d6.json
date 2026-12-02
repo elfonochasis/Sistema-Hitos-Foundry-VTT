@@ -1,0 +1,28 @@
+{
+  "_id": "99f48fc94f7c81d6",
+  "_key": "!items!99f48fc94f7c81d6",
+  "name": "Inmortales",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "Intelecto",
+    "rasgoComun": "Inmortal",
+    "rasgos": "Afinidad con la arcanotecnología, Anodino, Memoria eidética, Recuerdo de vidas pasadas, Telepatía",
+    "taras": "Cuadriculado o Vida complicada",
+    "ejemplos": "Calmado, Desapasionado, Observador, Previsor, Reflexivo",
+    "fuente": "Unrealms, pág. 26"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

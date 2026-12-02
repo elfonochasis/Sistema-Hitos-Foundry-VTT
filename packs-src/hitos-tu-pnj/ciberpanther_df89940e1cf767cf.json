@@ -1,0 +1,115 @@
+{
+  "_id": "df89940e1cf767cf",
+  "_key": "!actors!df89940e1cf767cf",
+  "name": "Ciberpanther",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Un torbellino"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Feroz"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Férrea determinación"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Cargado de ideales"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 6,
+        "concept": "Autodefensa"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Vigilante"
+      },
+      "subterfugio": {
+        "value": 6,
+        "concept": "Acechar"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Intimidar"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Forzudo"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Primeros auxilios"
+      },
+      "profesion": {
+        "value": 1,
+        "concept": "Cuidar a los desfavorecidos"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 15,
+      "des": 13
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 266",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4200,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Ciberpanther",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

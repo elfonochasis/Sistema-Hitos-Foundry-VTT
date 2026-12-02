@@ -1,0 +1,29 @@
+{
+  "_id": "30af2684c656c13a",
+  "_key": "!items!30af2684c656c13a",
+  "name": "Colmillos afilados",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Mandíbula",
+    "tipo": "mutacion",
+    "beneficio": "Mordiscos de daño C",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "C",
+    "fuente": "Hitos: Guía Genérica, pág. 84"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

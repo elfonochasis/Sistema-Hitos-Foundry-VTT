@@ -1,0 +1,100 @@
+{
+  "_id": "33c2b64cd8b2535a",
+  "_key": "!actors!33c2b64cd8b2535a",
+  "name": "Oso",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 10,
+        "concept": "Bestia enorme"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Lento"
+      },
+      "vol": {
+        "value": 1,
+        "concept": "Defender su osera"
+      },
+      "int": {
+        "value": 0,
+        "concept": ""
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Zarpazo y mordisco"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Buscar alimento"
+      },
+      "ffisica": {
+        "value": 6,
+        "concept": "Vive en un entorno salvaje"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 10
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 30,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 14,
+      "des": 12
+    },
+    "iniciativa": 3,
+    "danio": {
+      "cuerpo": 3,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 347",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "especial": "<p><b>Capacidades especiales:</b> Resistencia al daño. Consulta su descripción en Postapocalyptica: Mundo roto, pág. 347.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 7300,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Oso",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

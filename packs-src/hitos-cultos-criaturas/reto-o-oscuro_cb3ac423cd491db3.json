@@ -1,0 +1,164 @@
+{
+  "_id": "cb3ac423cd491db3",
+  "_key": "!actors!cb3ac423cd491db3",
+  "name": "Retoño Oscuro",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Guardián de la Madre",
+    "atributos": {
+      "for": {
+        "value": 16,
+        "concept": "Árbol andante"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "3   Camina despacio"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Inamovible"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Sirven a la Madre"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 6,
+        "concept": "Tentáculos aplastantes"
+      },
+      "interaccion": {
+        "value": 6,
+        "concept": "Aterrorizar acólitos"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Detectar incauto"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Camuflarse en el bosque"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "La sabiduría de la Madre"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Mole en movimiento"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Caricia de Shub-Niggurath"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 18
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 54,
+      "consolidated": 0
+    },
+    "rd": 10,
+    "defensa": {
+      "normal": 14,
+      "des": 11
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 5,
+      "distancia": 0
+    },
+    "ataques": "Aplastar +9 (CM+5)",
+    "terror": "Miedo (media, m/M).",
+    "fuente": "Cultos Innombrables, pág. 152",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "5ca37418b580cda3",
+      "_key": "!actors.items!cb3ac423cd491db3.5ca37418b580cda3",
+      "name": "Aplastar",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "CM",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 152",
+        "description": "<p>Ataque del perfil: +9 (CM+5).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    },
+    {
+      "_id": "a2183721612b3124",
+      "_key": "!actors.items!cb3ac423cd491db3.a2183721612b3124",
+      "name": "Protección natural",
+      "type": "armor",
+      "img": "systems/hitos/assets/icons/armor.svg",
+      "system": {
+        "rd": 10,
+        "equipped": true,
+        "fuente": "Cultos Innombrables, pág. 152"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 2200,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Retoño Oscuro",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

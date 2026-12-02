@@ -1,0 +1,29 @@
+{
+  "_id": "b961df498dc6ec1e",
+  "_key": "!items!b961df498dc6ec1e",
+  "name": "Tímpano de grafeno",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Oído",
+    "tipo": "implante",
+    "beneficio": "Oye frecuencias imperceptibles",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "",
+    "fuente": "Hitos: Guía Genérica, pág. 84"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "_id": "d6b117b3545d5610",
+  "_key": "!actors!d6b117b3545d5610",
+  "name": "Abogado de éxito",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Se mantiene en forma"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Rápida respuesta"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Ganador nato"
+      },
+      "int": {
+        "value": 5,
+        "concept": "Se quiere demasiado"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 6,
+        "concept": "Buscar jurisprudencia favorable"
+      },
+      "ffisica": {
+        "value": 2,
+        "concept": "El partido de squash de los sábados"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Picapleitos"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Interrogar testigos"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "Conduce un cochazo"
+      },
+      "cultura": {
+        "value": 2,
+        "concept": "Chapuzas domésticas"
+      },
+      "profesion": {
+        "value": 2,
+        "concept": "Lidiar con clientes descontentos"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 13,
+      "des": 11
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 232",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Abogado de éxito",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

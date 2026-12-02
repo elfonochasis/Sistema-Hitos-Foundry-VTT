@@ -1,0 +1,26 @@
+{
+  "_id": "60654a5d088db4d8",
+  "_key": "!items!60654a5d088db4d8",
+  "name": "Proyecto Hacedor",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/background.svg",
+  "system": {
+    "categoria": "tomo",
+    "valor": 8,
+    "componentes": "Intuición mi-go 4; Generar entidad informática inteligente",
+    "atributo": "int",
+    "fuente": "Cultos Innombrables, pág. 220"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 4300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "_id": "7947bf8e616eb9f6",
+  "_key": "!actors!7947bf8e616eb9f6",
+  "name": "Mafioso caldeo",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 6,
+        "concept": "Contundente"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Diestro"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Religioso"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Convencido"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 5,
+        "concept": "En forma"
+      },
+      "combate": {
+        "value": 8,
+        "concept": "Dar palizas"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Registrar"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Actividades ilegales"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Dar miedo"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Oriente Medio"
+      },
+      "profesion": {
+        "value": 1,
+        "concept": "Jerarquía interna"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 7
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 21,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 16,
+      "des": 14
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 3,
+      "distancia": 2
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 269",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4800,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Mafioso caldeo",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

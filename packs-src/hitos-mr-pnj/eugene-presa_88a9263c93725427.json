@@ -1,0 +1,134 @@
+{
+  "_id": "88a9263c93725427",
+  "_key": "!actors!88a9263c93725427",
+  "name": "Eugene Presa",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Artista ambicioso",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Bajito"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Tranquilo"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Inspirado"
+      },
+      "int": {
+        "value": 6,
+        "concept": "Abstracto"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 1,
+        "concept": "Armas improvisadas"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Ver más allá de lo mundano"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Resultar encantador"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Resistir colgado de una cuerda durante horas"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Daga"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Detallista"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Expresarse de manera confusa para confundir al oyente"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Arte",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      },
+      {
+        "nombre": "Pintar",
+        "categoria": "otra",
+        "valor": 7,
+        "spent": false
+      },
+      {
+        "nombre": "Ingeniería del agua",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 228",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 700,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Eugene Presa",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "_id": "3ccf24e888d53e67",
+  "_key": "!items!3ccf24e888d53e67",
+  "name": "Susurros",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "arcana",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 192"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 3300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

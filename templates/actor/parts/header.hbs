@@ -1,0 +1,50 @@
+<header class="hitos-header">
+  <div class="hitos-header__portrait">
+    <img src="{{actor.img}}" alt="{{actor.name}}" data-action="editImage" data-edit="img" title="{{actor.name}}"/>
+  </div>
+  <div class="hitos-header__main">
+    <div class="hitos-header__game" title="{{gameName}}">{{gameShort}}</div>
+    <input class="hitos-header__name" name="name" type="text" value="{{actor.name}}" placeholder="{{localize 'Hitos.Nombre'}}" {{#unless editable}}disabled{{/unless}}/>
+    <div class="hitos-header__fields">
+      <label class="hitos-field hitos-field--wide">
+        <span>{{localize "Hitos.Concepto"}}</span>
+        <input type="text" name="system.concepto" value="{{system.concepto}}" placeholder="{{localize 'Hitos.ConceptoEjemplo'}}"/>
+      </label>
+      {{#if (hitosEq actor.type "organization")}}
+      <label class="hitos-field hitos-field--wide">
+        <span>{{localize "Hitos.Motivacion"}}</span>
+        <input type="text" name="system.motivacion" value="{{system.motivacion}}"/>
+      </label>
+      {{else}}
+      <label class="hitos-field hitos-field--wide">
+        <span>{{localize "Hitos.Cita"}}</span>
+        <input type="text" name="system.cita" value="{{system.cita}}" placeholder="{{localize 'Hitos.CitaEjemplo'}}"/>
+      </label>
+      {{/if}}
+      {{#if (or gameConfig.races taura)}}{{#if system.atributos.for}}
+      <label class="hitos-field">
+        <span>{{localize "Hitos.Raza.raza"}}</span>
+        <input type="text" name="system.raza" value="{{system.raza}}"/>
+      </label>
+      {{#if taura}}
+      <label class="hitos-field">
+        <span>{{localize "Hitos.Raza.linaje"}}</span>
+        <input type="text" name="system.linaje" value="{{system.linaje}}"/>
+      </label>
+      {{/if}}
+      {{/if}}{{/if}}
+    </div>
+  </div>
+  <div class="hitos-header__drama">
+    <span class="hitos-header__drama-label">{{localize "Hitos.Drama"}}</span>
+    <div class="hitos-drama">
+      <a class="hitos-drama__btn" data-action="dramaStep" data-delta="-1" title="{{localize 'Hitos.GastarPunto'}}"><i class="fa-solid fa-minus"></i></a>
+      <input class="hitos-drama__value" type="number" name="system.drama.value" value="{{system.drama.value}}" title="{{localize 'Hitos.PuntosDramaticos'}}"/>
+      <a class="hitos-drama__btn" data-action="dramaStep" data-delta="1" title="{{localize 'Hitos.GanarPunto'}}"><i class="fa-solid fa-plus"></i></a>
+    </div>
+    <label class="hitos-drama__max" title="{{localize 'Hitos.DramaPuntuacion'}}">
+      <a data-action="resetDrama" title="{{localize 'Hitos.ReiniciarDrama'}}"><i class="fa-solid fa-rotate"></i></a>
+      <input type="number" name="system.drama.max" value="{{system.drama.max}}"/>
+    </label>
+  </div>
+</header>

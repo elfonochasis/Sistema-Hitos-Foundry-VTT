@@ -1,0 +1,115 @@
+{
+  "_id": "30b7818498621cf0",
+  "_key": "!actors!30b7818498621cf0",
+  "name": "Incursor del Yermo",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 8,
+        "concept": "Puro músculo"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Instintos asesinos"
+      },
+      "vol": {
+        "value": 2,
+        "concept": "Demente"
+      },
+      "int": {
+        "value": 1,
+        "concept": "Descerebrado"
+      }
+    },
+    "habilidades": {
+      "cultura": {
+        "value": 5,
+        "concept": "Ley del Yerno"
+      },
+      "ffisica": {
+        "value": 8,
+        "concept": "Abrirse camino"
+      },
+      "combate": {
+        "value": 8,
+        "concept": "Desmembrar"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Nueva presa"
+      },
+      "subterfugio": {
+        "value": 1,
+        "concept": "Un libro abierto"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "¡Waaa!"
+      },
+      "profesion": {
+        "value": 1,
+        "concept": "Desterrado"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 9
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 27,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 18,
+      "des": 16
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 4,
+      "distancia": 2
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 272",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 5100,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Incursor del Yermo",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

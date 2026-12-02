@@ -1,0 +1,25 @@
+{
+  "_id": "e318d117c26e53c3",
+  "_key": "!items!e318d117c26e53c3",
+  "name": "Artes místicas",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "artemistica",
+    "atributo": "vol",
+    "fuente": "Taura, pág. 87",
+    "description": "<p>Lanzamiento libre: el jugador narra el efecto y el director fija su magnitud según la tabla de oro de los lanzamientos.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1800,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

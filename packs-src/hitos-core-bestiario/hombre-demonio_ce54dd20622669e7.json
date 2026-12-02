@@ -1,0 +1,115 @@
+{
+  "_id": "ce54dd20622669e7",
+  "_key": "!actors!ce54dd20622669e7",
+  "name": "Hombre-demonio",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Humano mutado por poderes demoníacos",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Fuerza de poseso"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Miembros retorcidos"
+      },
+      "vol": {
+        "value": 2,
+        "concept": "Tormento eterno"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Visión borrosa de la realidad"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 5,
+        "concept": "Entrenado a golpe de látigo"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Buscar almas inocentes"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "Ladrar órdenes"
+      },
+      "cultura": {
+        "value": 1,
+        "concept": "Burocracia y normas del Potectorado"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Furia berserker"
+      },
+      "subterfugio": {
+        "value": 2,
+        "concept": "Pedir clemencia"
+      },
+      "profesion": {
+        "value": 2,
+        "concept": "Legislación del Protectorado"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 14,
+      "des": 12
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 180",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 400,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Hombre-demonio",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

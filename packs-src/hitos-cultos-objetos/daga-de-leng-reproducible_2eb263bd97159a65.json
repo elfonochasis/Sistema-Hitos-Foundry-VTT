@@ -1,0 +1,26 @@
+{
+  "_id": "2eb263bd97159a65",
+  "_key": "!items!2eb263bd97159a65",
+  "name": "Daga de Leng (reproducible)",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 0,
+    "componentes": "Herir lo inmaterial (puntuación variable según su calidad, habitualmente de 1 a 10).",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 205"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

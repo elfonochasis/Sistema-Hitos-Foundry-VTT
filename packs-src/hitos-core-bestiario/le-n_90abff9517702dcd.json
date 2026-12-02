@@ -1,0 +1,103 @@
+{
+  "_id": "90abff9517702dcd",
+  "_key": "!actors!90abff9517702dcd",
+  "name": "León",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Rey de la selva",
+    "atributos": {
+      "for": {
+        "value": 8,
+        "concept": "Depredador natural"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "Moverse en terreno abierto"
+      },
+      "vol": {
+        "value": 1,
+        "concept": "La supervivencia de la manada"
+      },
+      "int": {
+        "value": 0,
+        "concept": ""
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Abalanzarse"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Observar sin ser visto"
+      },
+      "ffisica": {
+        "value": 6,
+        "concept": "Con garras y dientes"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Encontrar comida"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 8
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 24,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 17,
+      "des": 15
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 3,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 181",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 600,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "León",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_id": "61434201cbc3faa2",
+  "_key": "!items!61434201cbc3faa2",
+  "name": "Evocador de cenizas",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "superior",
+    "atributo": "int",
+    "tiradaRequerida": true,
+    "fuente": "Cultos Innombrables, pág. 196"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 4300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

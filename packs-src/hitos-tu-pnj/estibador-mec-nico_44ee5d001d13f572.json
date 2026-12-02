@@ -1,0 +1,99 @@
+{
+  "_id": "44ee5d001d13f572",
+  "_key": "!actors!44ee5d001d13f572",
+  "name": "Estibador mecánico",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 10,
+        "concept": "Pesado"
+      },
+      "ref": {
+        "value": 8,
+        "concept": "Preciso"
+      },
+      "vol": {
+        "value": 0,
+        "concept": ""
+      },
+      "int": {
+        "value": 1,
+        "concept": "Seguir protocolos"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 6,
+        "concept": "Percepción espacial"
+      },
+      "ffisica": {
+        "value": 10,
+        "concept": "Cargar grandes pesos"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Palas hidraúlicas"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 10
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 30,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 23,
+      "des": 21
+    },
+    "iniciativa": 8,
+    "danio": {
+      "cuerpo": 3,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 137",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2100,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Estibador mecánico",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

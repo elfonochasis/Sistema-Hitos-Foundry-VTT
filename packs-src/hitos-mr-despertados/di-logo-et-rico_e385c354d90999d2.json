@@ -1,0 +1,25 @@
+{
+  "_id": "e385c354d90999d2",
+  "_key": "!items!e385c354d90999d2",
+  "name": "Diálogo etérico",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "tecnochamanismo",
+    "dificultad": "12",
+    "atributo": "vol",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 177"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

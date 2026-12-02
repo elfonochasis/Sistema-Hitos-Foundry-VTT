@@ -1,0 +1,122 @@
+{
+  "_id": "7fcea52e41da5af0",
+  "_key": "!actors!7fcea52e41da5af0",
+  "name": "Piloto comercial",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Vida sana"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Bien coordinado"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Disciplinado"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Formación superior"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 1,
+        "concept": "No se mete en peleas desde el instituto"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Ver entre las nubes"
+      },
+      "ffisica": {
+        "value": 2,
+        "concept": "Negociar el turno de vuelos"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Aviones comerciales"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Gimnasio en los días libres"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Regalos a través de la aduana"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "El jet lag se pasa mejor con la televisión"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Navegación",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 12,
+      "des": 10
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 246",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3400,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Piloto comercial",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "_id": "a9e76999bec0c3b8",
+  "_key": "!items!a9e76999bec0c3b8",
+  "name": "Ojo artificial",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Ojo",
+    "beneficio": "+1 a Percepción con la vista / Visión infrarroja o térmica / Nueva habilidad",
+    "complicacion": "Picor constante / Zumbido molesto / Demasiado caliente",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "fuente": "Postapocalyptica: Mundo roto, pág. 132"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

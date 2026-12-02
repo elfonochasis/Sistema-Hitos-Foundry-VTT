@@ -1,0 +1,160 @@
+{
+  "_id": "e7ed45ce211530f0",
+  "_key": "!actors!e7ed45ce211530f0",
+  "name": "Horrendo Cazador",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Depredador fotosensible",
+    "atributos": {
+      "for": {
+        "value": 11,
+        "concept": "¡Es enorme!"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "5   Demasiado rápido para su tamaño"
+      },
+      "vol": {
+        "value": 8,
+        "concept": "Perseguidor implacable"
+      },
+      "int": {
+        "value": 5,
+        "concept": "Si te busca te encuentra"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 5,
+        "concept": "Vuelo"
+      },
+      "combate": {
+        "value": 6,
+        "concept": "Dientes muy afilados"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Chillido estridente"
+      },
+      "subterfugio": {
+        "value": 2,
+        "concept": "Silencioso en la oscuridad"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Comprender habla humana"
+      },
+      "cultura": {
+        "value": 7,
+        "concept": "Localizar a su presa"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 15
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 45,
+      "consolidated": 0
+    },
+    "rd": 8,
+    "defensa": {
+      "normal": 16,
+      "des": 13
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 4,
+      "distancia": 0
+    },
+    "ataques": "Mordisco +11 (mM+4)",
+    "terror": "Pánico (difícil, C/CM).",
+    "fuente": "Cultos Innombrables, pág. 144",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "357dd443f946eb19",
+      "_key": "!actors.items!e7ed45ce211530f0.357dd443f946eb19",
+      "name": "Mordisco",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "mM",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 144",
+        "description": "<p>Ataque del perfil: +11 (mM+4).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    },
+    {
+      "_id": "2c68b8a055bf9a5b",
+      "_key": "!actors.items!e7ed45ce211530f0.2c68b8a055bf9a5b",
+      "name": "Protección natural",
+      "type": "armor",
+      "img": "systems/hitos/assets/icons/armor.svg",
+      "system": {
+        "rd": 8,
+        "equipped": true,
+        "fuente": "Cultos Innombrables, pág. 144"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 1600,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Horrendo Cazador",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

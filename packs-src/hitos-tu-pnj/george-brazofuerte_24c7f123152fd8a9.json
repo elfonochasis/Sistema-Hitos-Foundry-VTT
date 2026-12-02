@@ -1,0 +1,115 @@
+{
+  "_id": "24c7f123152fd8a9",
+  "_key": "!actors!24c7f123152fd8a9",
+  "name": "George «Brazofuerte»",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 8,
+        "concept": "Enorme"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Rápido para su tamaño"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Carismático"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Corto de miras"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 3,
+        "concept": "Problemas de oído"
+      },
+      "ffisica": {
+        "value": 2,
+        "concept": "Problemas de cardio"
+      },
+      "combate": {
+        "value": 8,
+        "concept": "Brazo mecánico"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Carreteras secundarias"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Sonrisa atemorizadora"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Lo sabe todo sobre motocicletas"
+      },
+      "profesion": {
+        "value": 8,
+        "concept": "Neuroimplantes"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 10
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 30,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 17,
+      "des": 15
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 4,
+      "distancia": 2
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 264",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3800,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "George «Brazofuerte»",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

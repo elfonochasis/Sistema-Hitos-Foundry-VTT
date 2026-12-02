@@ -1,0 +1,115 @@
+{
+  "_id": "ea181209ef370cfb",
+  "_key": "!actors!ea181209ef370cfb",
+  "name": "Friki de lo oculto",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Mala alimentación"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Obeso"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Paranoico"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Un poco miope"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 6,
+        "concept": "Detectar conspiración"
+      },
+      "ffisica": {
+        "value": 2,
+        "concept": "A veces hace pesas"
+      },
+      "combate": {
+        "value": 1,
+        "concept": "Patear"
+      },
+      "subterfugio": {
+        "value": 1,
+        "concept": "Titubear con las mujeres"
+      },
+      "interaccion": {
+        "value": 6,
+        "concept": "Discutir en los foros"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "La verdad está ahí fuera"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Piratear ordenador"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 9,
+      "des": 7
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 242",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2100,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Friki de lo oculto",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

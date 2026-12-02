@@ -1,0 +1,28 @@
+{
+  "_id": "34dfaad1c55c3396",
+  "_key": "!items!34dfaad1c55c3396",
+  "name": "Mano mecánica",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Mano",
+    "beneficio": "Daño cuerpo a cuerpo C / Ignora RD del oponente / Nueva habilidad",
+    "complicacion": "Poca precisión / Dedos agarrotados / Chirridos agudos",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "fuente": "Postapocalyptica: Mundo roto, pág. 132"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

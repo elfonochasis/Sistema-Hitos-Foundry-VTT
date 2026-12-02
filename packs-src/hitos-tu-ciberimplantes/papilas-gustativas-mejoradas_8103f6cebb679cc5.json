@@ -1,0 +1,28 @@
+{
+  "_id": "8103f6cebb679cc5",
+  "_key": "!items!8103f6cebb679cc5",
+  "name": "Papilas gustativas mejoradas",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Boca",
+    "beneficio": "Analizar sustancias y detectar venenos",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "",
+    "fuente": "Trauma Unit, pág. 13"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

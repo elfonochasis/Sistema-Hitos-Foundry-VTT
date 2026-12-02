@@ -1,0 +1,28 @@
+{
+  "_id": "3b3bfc905b8e2dd3",
+  "_key": "!items!3b3bfc905b8e2dd3",
+  "name": "Poción: Torbellino",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "alquimia",
+    "componentes": "1 vitriolo, 1 rebis, 1 azogue",
+    "duracion": "Larga",
+    "coste": "Toxicidad 3",
+    "atributo": "int",
+    "fuente": "Taura, pág. 101",
+    "description": "<p>+3 al ataque, −3 a la Defensa</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

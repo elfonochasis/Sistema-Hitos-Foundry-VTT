@@ -1,0 +1,29 @@
+{
+  "_id": "0131317fc9ea4efd",
+  "_key": "!items!0131317fc9ea4efd",
+  "name": "Placa pectoral",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Caja torácica",
+    "tipo": "implante",
+    "beneficio": "RD 4",
+    "coste": 2,
+    "transhumanismo": 1,
+    "rd": 4,
+    "damage": "",
+    "fuente": "Hitos: Guía Genérica, pág. 84"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1200,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

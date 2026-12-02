@@ -1,0 +1,25 @@
+{
+  "_id": "27351d0baad5b438",
+  "_key": "!items!27351d0baad5b438",
+  "name": "Mecacomunión",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "tecnochamanismo",
+    "dificultad": "13",
+    "atributo": "vol",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 177"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

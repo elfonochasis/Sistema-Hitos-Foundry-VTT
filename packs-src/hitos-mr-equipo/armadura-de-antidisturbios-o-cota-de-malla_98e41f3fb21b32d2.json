@@ -1,0 +1,25 @@
+{
+  "_id": "98e41f3fb21b32d2",
+  "_key": "!items!98e41f3fb21b32d2",
+  "name": "Armadura de antidisturbios o cota de malla",
+  "type": "armor",
+  "img": "systems/hitos/assets/icons/armor.svg",
+  "system": {
+    "rd": 4,
+    "equipped": false,
+    "aspectos": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 115"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

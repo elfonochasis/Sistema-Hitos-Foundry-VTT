@@ -1,0 +1,24 @@
+{
+  "_id": "cceed22f7ccb92f3",
+  "_key": "!items!cceed22f7ccb92f3",
+  "name": "Tocado por Nodens",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "arcana",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 193"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 3400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

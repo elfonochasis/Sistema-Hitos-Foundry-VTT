@@ -1,0 +1,25 @@
+{
+  "_id": "56ae1c9049b42473",
+  "_key": "!items!56ae1c9049b42473",
+  "name": "Obús o misil",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "mCM+3d",
+    "aspectos": "Daño en área",
+    "fuente": "Hitos: Guía Genérica, pág. 41"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

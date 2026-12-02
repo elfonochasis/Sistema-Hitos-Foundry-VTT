@@ -1,0 +1,140 @@
+{
+  "_id": "59a26ccf76a27a18",
+  "_key": "!actors!59a26ccf76a27a18",
+  "name": "Mitra Piedra",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Cazadora con un gran destino",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Fibrosa"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "Dura"
+      },
+      "vol": {
+        "value": 7,
+        "concept": "Dispuesta a la mejora"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Práctica"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Cuchillo"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Visión periférica"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Permanecer quieta y en silencio"
+      },
+      "cultura": {
+        "value": 2,
+        "concept": "Transmitir sus conocimientos"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Los años no pasan en balde"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Arco"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "Mujer de pocas palabras"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Mundo animal",
+        "categoria": "otra",
+        "valor": 5,
+        "spent": false
+      },
+      {
+        "nombre": "Rastrear",
+        "categoria": "percepcion",
+        "valor": 4,
+        "spent": false
+      },
+      {
+        "nombre": "Despellejar",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      },
+      {
+        "nombre": "Identificar plantas",
+        "categoria": "otra",
+        "valor": 1,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 7
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 21,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 16,
+      "des": 14
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 226",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 400,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Mitra Piedra",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

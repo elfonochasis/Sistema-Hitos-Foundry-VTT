@@ -1,0 +1,26 @@
+{
+  "_id": "ba77468592220074",
+  "_key": "!items!ba77468592220074",
+  "name": "Autorretrato de Van Weyden (óleo sobre tabla)",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/background.svg",
+  "system": {
+    "categoria": "tomo",
+    "valor": 8,
+    "componentes": "Enviar pesadillas 3; Crear amuleto de protección",
+    "atributo": "int",
+    "fuente": "Cultos Innombrables, pág. 212"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2800,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

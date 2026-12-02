@@ -1,0 +1,115 @@
+{
+  "_id": "1b8b7cab821321be",
+  "_key": "!actors!1b8b7cab821321be",
+  "name": "Superespía",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 5,
+        "concept": "Fibroso"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Siempre al límite"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "No conoce el miedo"
+      },
+      "int": {
+        "value": 5,
+        "concept": "Nunca se queda sin ideas"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 7,
+        "concept": "Licencia para matar"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Maestro del disfraz"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Seductor nato"
+      },
+      "ffisica": {
+        "value": 6,
+        "concept": "Acrobacias imposibles"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Una sombra en la noche"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "El alma de la fiesta"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Conducción temeraria"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 7
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 21,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 17,
+      "des": 15
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 3,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 249",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4200,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Superespía",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

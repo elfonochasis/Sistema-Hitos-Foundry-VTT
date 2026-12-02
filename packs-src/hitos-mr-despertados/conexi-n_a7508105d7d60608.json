@@ -1,0 +1,25 @@
+{
+  "_id": "a7508105d7d60608",
+  "_key": "!items!a7508105d7d60608",
+  "name": "Conexión",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "tecnochamanismo",
+    "dificultad": "14",
+    "atributo": "vol",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 177"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

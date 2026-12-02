@@ -1,0 +1,27 @@
+{
+  "_id": "be579ce94697acbc",
+  "_key": "!items!be579ce94697acbc",
+  "name": "Chokka",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "rasgoComun": "Apariencia amistosa",
+    "rasgos": "Apariencia amistosa, Pequeños, Biología diferente",
+    "taras": "",
+    "caracteristica": "Puntuaciones según el nivel de poder (ver tabla)",
+    "fuente": "Hitos: Guía Genérica, pág. 65"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

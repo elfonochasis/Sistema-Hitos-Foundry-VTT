@@ -1,0 +1,25 @@
+{
+  "_id": "3e9a5d60d44bc054",
+  "_key": "!items!3e9a5d60d44bc054",
+  "name": "Generar entidad informática inteligente",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "superior",
+    "atributo": "int",
+    "tiradaRequerida": true,
+    "fuente": "Cultos Innombrables, pág. 198"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 5000,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

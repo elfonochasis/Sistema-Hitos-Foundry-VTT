@@ -1,0 +1,25 @@
+{
+  "_id": "769eeb4776367cba",
+  "_key": "!items!769eeb4776367cba",
+  "name": "Maldición de la sangre",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "superior",
+    "atributo": "int",
+    "tiradaRequerida": true,
+    "fuente": "Cultos Innombrables, pág. 200"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 5400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

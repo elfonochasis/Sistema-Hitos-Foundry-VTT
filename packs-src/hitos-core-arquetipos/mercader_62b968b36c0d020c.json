@@ -1,0 +1,122 @@
+{
+  "_id": "62b968b36c0d020c",
+  "_key": "!actors!62b968b36c0d020c",
+  "name": "Mercader",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Espalda de cargar sacos"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Moverse sin perder una venta"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Tozudo"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Bueno cambiando de divisa"
+      }
+    },
+    "habilidades": {
+      "interaccion": {
+        "value": 5,
+        "concept": "Negociación a cara de perro"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Carga y descarga de mercancías"
+      },
+      "combate": {
+        "value": 2,
+        "concept": "Vara de avellano"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Inventario"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Báscula romana"
+      },
+      "cultura": {
+        "value": 2,
+        "concept": "Tradiciones locales"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Logística"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Estimar costes",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 244",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2700,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Mercader",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

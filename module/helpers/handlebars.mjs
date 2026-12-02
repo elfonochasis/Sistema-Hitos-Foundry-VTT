@@ -1,0 +1,31 @@
+/** Ayudantes de Handlebars y plantillas parciales. */
+export function registerHandlebars() {
+  const H = Handlebars;
+  H.registerHelper("hitosSigned", n => {
+    n = Number(n) || 0;
+    return n >= 0 ? `+${n}` : `−${Math.abs(n)}`;
+  });
+  H.registerHelper("hitosEq", (a, b) => a === b);
+  H.registerHelper("hitosIncludes", (arr, v) => Array.isArray(arr) && arr.includes(v));
+  H.registerHelper("hitosAdd", (a, b) => (Number(a) || 0) + (Number(b) || 0));
+  H.registerHelper("hitosStrip", html => String(html ?? "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim());
+
+  // Ayudantes antiguos conservados por compatibilidad con plantillas de usuarios.
+  H.registerHelper("math", (l, op, r) => {
+    l = parseFloat(l); r = parseFloat(r);
+    return { "+": l + r, "-": l - r, "*": l * r, "/": l / r, "%": l % r }[op];
+  });
+  H.registerHelper("concat", (...args) => args.slice(0, -1).filter(a => typeof a !== "object").join(""));
+  H.registerHelper("toLowerCase", s => String(s ?? "").toLowerCase());
+  H.registerHelper("times", (n, block) => {
+    let out = "";
+    for (let i = 0; i < n; i++) out += block.fn(i);
+    return out;
+  });
+
+  return foundry.applications.handlebars.loadTemplates({
+    "hitos.item-row": "systems/hitos/templates/actor/parts/item-row.hbs",
+    "hitos.aspect": "systems/hitos/templates/actor/parts/aspect.hbs",
+    "hitos.hitos-block": "systems/hitos/templates/actor/parts/hitos-block.hbs"
+  });
+}

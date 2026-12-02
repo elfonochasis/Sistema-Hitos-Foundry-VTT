@@ -1,0 +1,115 @@
+{
+  "_id": "6f08848728f17367",
+  "_key": "!actors!6f08848728f17367",
+  "name": "Cultista",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 2,
+        "concept": "Enclenque"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Sorprendentemente rápido"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Inestable"
+      },
+      "int": {
+        "value": 5,
+        "concept": "Se alimenta de libros"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 3,
+        "concept": "Correr más que los demás sectarios"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Ver más allá"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Moverse en las sombras"
+      },
+      "combate": {
+        "value": 3,
+        "concept": "Daga sacrificial"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Vendedor de materiales de pintura"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Miembro respetable de la comunidad"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Mitos y leyendas ocultas"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 3
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 9,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 12,
+      "des": 10
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 237",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1400,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Cultista",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

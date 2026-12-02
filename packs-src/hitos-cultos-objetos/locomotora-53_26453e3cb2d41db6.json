@@ -1,0 +1,26 @@
+{
+  "_id": "26453e3cb2d41db6",
+  "_key": "!items!26453e3cb2d41db6",
+  "name": "Locomotora 53",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 7,
+    "componentes": "Viajar a las Tierras del Sueño 7",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 207"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1800,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

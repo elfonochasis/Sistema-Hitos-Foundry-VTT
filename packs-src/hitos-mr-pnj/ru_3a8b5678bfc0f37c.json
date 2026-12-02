@@ -1,0 +1,122 @@
+{
+  "_id": "3a8b5678bfc0f37c",
+  "_key": "!actors!3a8b5678bfc0f37c",
+  "name": "Ru",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "La Niña Anunciada",
+    "atributos": {
+      "for": {
+        "value": 1,
+        "concept": "Delicada"
+      },
+      "ref": {
+        "value": 1,
+        "concept": "Carácter tranquilo"
+      },
+      "vol": {
+        "value": 7,
+        "concept": "Predestinada"
+      },
+      "int": {
+        "value": 7,
+        "concept": "Una inteligencia sobrenatural"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 5,
+        "concept": "Una mirada que traspasa el alma"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Grácil y perfecta"
+      },
+      "combate": {
+        "value": 0,
+        "concept": "Nunca se muestra hostil"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "No ser encontrada por aquellos que desean apro- vecharse de ella"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Intensa mirada cautivadora"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Aconsejar sabiamente a los que acuden a ella"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Su misión en el mundo"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Niña pequeña",
+        "categoria": "otra",
+        "valor": 7,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 10,
+      "des": 8
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 0,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 297",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3300,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Ru",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

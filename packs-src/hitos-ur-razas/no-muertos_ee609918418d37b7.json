@@ -1,0 +1,28 @@
+{
+  "_id": "ee609918418d37b7",
+  "_key": "!items!ee609918418d37b7",
+  "name": "No muertos",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "Fortaleza",
+    "rasgoComun": "Autonomía",
+    "rasgos": "Arma natural (fauces), Devorar, Difícil de matar, Infravisión, Orientación bajo tierra, Robusto",
+    "taras": "Hedor putrefacto o Sustancia exterminadora",
+    "ejemplos": "Baja autoestima, Callado, Desconfiado, Olor a descomposición, Inquietante",
+    "fuente": "Unrealms, pág. 29"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

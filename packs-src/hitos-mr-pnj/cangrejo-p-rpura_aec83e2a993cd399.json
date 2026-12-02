@@ -1,0 +1,100 @@
+{
+  "_id": "aec83e2a993cd399",
+  "_key": "!actors!aec83e2a993cd399",
+  "name": "Cangrejo Púrpura",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Duro caparazón"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Ágil en entornos húmedos"
+      },
+      "vol": {
+        "value": 1,
+        "concept": "Eliminar rivales en su territorio"
+      },
+      "int": {
+        "value": 0,
+        "concept": ""
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Incansable luchador"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Agarre con pinzas"
+      },
+      "percepcion": {
+        "value": 2,
+        "concept": "Defender su territorio"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 3
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 9,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 2,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 337",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "especial": "<p><b>Capacidades especiales:</b> Reducción de daño. Consulta su descripción en Postapocalyptica: Mundo roto, pág. 337.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 6100,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Cangrejo Púrpura",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

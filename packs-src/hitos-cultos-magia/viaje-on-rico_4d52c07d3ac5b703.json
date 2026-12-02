@@ -1,0 +1,24 @@
+{
+  "_id": "4d52c07d3ac5b703",
+  "_key": "!items!4d52c07d3ac5b703",
+  "name": "Viaje onírico",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "arcana",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 193"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 3600,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

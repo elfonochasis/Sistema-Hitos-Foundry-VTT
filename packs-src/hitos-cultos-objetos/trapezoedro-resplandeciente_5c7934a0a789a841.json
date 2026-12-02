@@ -1,0 +1,26 @@
+{
+  "_id": "5c7934a0a789a841",
+  "_key": "!items!5c7934a0a789a841",
+  "name": "Trapezoedro Resplandeciente",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 0,
+    "componentes": "",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 209"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2600,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

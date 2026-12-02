@@ -1,0 +1,141 @@
+{
+  "_id": "337fb7c298047f15",
+  "_key": "!actors!337fb7c298047f15",
+  "name": "Cable",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 2,
+        "concept": "Endeble"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Pies ligeros"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Difícil de amedrentar"
+      },
+      "int": {
+        "value": 6,
+        "concept": "Piensa en todo"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 3,
+        "concept": "Sabe defenderse"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Videovigilancia"
+      },
+      "cultura": {
+        "value": 7,
+        "concept": "Burocracia"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Alejarse del lugar"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Doble juego"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Averiguar intenciones"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Reparar trastos"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 12,
+      "des": 10
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "Sin armas +6 (m+1)",
+    "terror": "",
+    "fuente": "2084, pág. 187",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "ae11c9266f325836",
+      "_key": "!actors.items!337fb7c298047f15.ae11c9266f325836",
+      "name": "Sin armas",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "m",
+        "aspectos": "",
+        "fuente": "2084, pág. 187",
+        "description": "<p>Ataque del perfil: +6 (m+1).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 1400,
+  "flags": {
+    "hitos": {
+      "game": "2084"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Cable",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

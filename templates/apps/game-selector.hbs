@@ -1,0 +1,19 @@
+<section class="hitos-selector-body">
+  <p class="hitos-selector-intro">{{localize "Hitos.Selector.Intro"}}</p>
+  <div class="hitos-selector-grid">
+    {{#each games}}
+    <button type="button" class="hitos-game-card hitos-theme-{{theme}} {{#if active}}active{{/if}}"
+      data-action="choose" data-game="{{id}}" {{#unless ../isGM}}disabled{{/unless}}>
+      <span class="hitos-game-card__banner">
+        <span class="hitos-game-card__title">{{label}}</span>
+        <span class="hitos-game-card__tagline">{{tagline}}</span>
+      </span>
+      <span class="hitos-game-card__body">
+        {{#each features}}<span class="hitos-chip">{{this}}</span>{{/each}}
+      </span>
+      {{#if active}}<span class="hitos-game-card__active"><i class="fa-solid fa-check"></i> {{localize "Hitos.Selector.Activo"}}</span>{{/if}}
+    </button>
+    {{/each}}
+  </div>
+  <p class="hitos-selector-note">{{localize "Hitos.Selector.Note"}}</p>
+</section>

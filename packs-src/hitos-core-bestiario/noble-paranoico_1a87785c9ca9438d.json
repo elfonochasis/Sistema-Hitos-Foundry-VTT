@@ -1,0 +1,122 @@
+{
+  "_id": "1a87785c9ca9438d",
+  "_key": "!actors!1a87785c9ca9438d",
+  "name": "Noble paranoico",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Fibroso"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Muy delgado"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Suspicaz"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Meditabundo"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 5,
+        "concept": "Oído fino"
+      },
+      "ffisica": {
+        "value": 2,
+        "concept": "Desnutrido"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Estrangulamiento por la espalda"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Parece alegre de tener compañía"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Educado"
+      },
+      "cultura": {
+        "value": 2,
+        "concept": "La Isla"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "La Revolución"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Luthier",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 12,
+      "des": 10
+    },
+    "iniciativa": 3,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 220",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2000,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Noble paranoico",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

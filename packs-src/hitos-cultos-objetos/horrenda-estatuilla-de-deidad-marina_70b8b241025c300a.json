@@ -1,0 +1,26 @@
+{
+  "_id": "70b8b241025c300a",
+  "_key": "!items!70b8b241025c300a",
+  "name": "Horrenda estatuilla de deidad marina",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 6,
+    "componentes": "Marca de Innsmouth 6",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 206"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "0aa45fc9477f1634",
+  "_key": "!items!0aa45fc9477f1634",
+  "name": "Cóctel molotov",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "m+C",
+    "aspectos": "Explosivo",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 117",
+    "description": "<p>Daño total m+C; daño parcial C si hay cobertura o se aleja.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

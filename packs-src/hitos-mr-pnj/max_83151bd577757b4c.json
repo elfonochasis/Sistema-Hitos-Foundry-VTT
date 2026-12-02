@@ -1,0 +1,122 @@
+{
+  "_id": "83151bd577757b4c",
+  "_key": "!actors!83151bd577757b4c",
+  "name": "Max",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Líder forajido demente",
+    "atributos": {
+      "for": {
+        "value": 7,
+        "concept": "Descomunal"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Ágil para su tamaño"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "Despiadado"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Justito"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 3,
+        "concept": "Un solo ojo"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Engañar"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Negociar"
+      },
+      "ffisica": {
+        "value": 6,
+        "concept": "Usar su músculo"
+      },
+      "combate": {
+        "value": 6,
+        "concept": "Brazo mecánico"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "El mundo exterior"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Líder"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Incursor",
+        "categoria": "otra",
+        "valor": 6,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 10
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 30,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 15,
+      "des": 13
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 3,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 275",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2600,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Max",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

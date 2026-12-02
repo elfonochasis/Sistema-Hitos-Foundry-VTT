@@ -1,0 +1,25 @@
+{
+  "_id": "5c7ff11193829f57",
+  "_key": "!items!5c7ff11193829f57",
+  "name": "Chaleco de kevlar o loriga",
+  "type": "armor",
+  "img": "systems/hitos/assets/icons/armor.svg",
+  "system": {
+    "rd": 6,
+    "equipped": false,
+    "aspectos": "",
+    "fuente": "Unrealms, pág. 47"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

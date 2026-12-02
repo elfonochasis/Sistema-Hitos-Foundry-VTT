@@ -1,0 +1,115 @@
+{
+  "_id": "c34e783734c7242b",
+  "_key": "!actors!c34e783734c7242b",
+  "name": "Jacob Berzt",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 5,
+        "concept": "Corpulento"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Movimientos calculados"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Paranoico"
+      },
+      "int": {
+        "value": 6,
+        "concept": "Profesional"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 2,
+        "concept": "Odia sudar"
+      },
+      "combate": {
+        "value": 4,
+        "concept": "Utilizar su peso"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Ciberóptico"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Seguridad digital"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "¡Evacuen el perímetro!"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Química avanzada"
+      },
+      "profesion": {
+        "value": 8,
+        "concept": "Equipo de contención de torio"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 13,
+      "des": 11
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 144",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2500,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Jacob Berzt",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

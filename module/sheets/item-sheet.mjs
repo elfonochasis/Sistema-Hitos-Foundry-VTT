@@ -1,0 +1,59 @@
+import { currentGame } from "../config/games.mjs";
+
+const { HandlebarsApplicationMixin } = foundry.applications.api;
+const { ItemSheetV2 } = foundry.applications.sheets;
+const TextEditor = foundry.applications.ux.TextEditor.implementation;
+
+export class HitosItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
+  static DEFAULT_OPTIONS = {
+    classes: ["hitos", "sheet", "item"],
+    position: { width: 560, height: 560 },
+    window: { resizable: true },
+    form: { submitOnChange: true }
+  };
+
+  static PARTS = {
+    header: { template: "systems/hitos/templates/item/header.hbs" },
+    body: { template: "systems/hitos/templates/item/body.hbs", scrollable: [""] }
+  };
+
+  /** @override */
+  _initializeApplicationOptions(options) {
+    options = super._initializeApplicationOptions(options);
+    const g = currentGame();
+    options.classes.push(`hitos-theme-${g.theme}`, `hitos-engine-${g.engine}`, `hitos-item-${options.document?.type ?? "item"}`);
+    return options;
+  }
+
+  /** @override */
+  async _prepareContext(options) {
+    const context = await super._prepareContext(options);
+    const item = this.item;
+    const g = currentGame();
+    const toOptions = obj => Object.fromEntries(Object.entries(obj).map(([k, v]) => [k, game.i18n.localize(v)]));
+    Object.assign(context, {
+      item,
+      system: item.system,
+      type: item.type,
+      typeLabel: game.i18n.localize(`TYPES.Item.${item.type}`),
+      editable: this.isEditable,
+      taura: g.engine === "taura",
+      config: CONFIG.HITOS,
+      fields: item.system.schema.fields,
+      weaponKinds: toOptions(CONFIG.HITOS.weaponKind),
+      damageTypes: toOptions(CONFIG.HITOS.damageTypes),
+      powerCategories: toOptions(CONFIG.HITOS.powerCategories),
+      attributes: { "": "—", for: game.i18n.localize("Hitos.FOR"), ref: game.i18n.localize("Hitos.REF"), vol: game.i18n.localize("Hitos.VOL"), int: game.i18n.localize("Hitos.INT") },
+      implantTypes: { implante: game.i18n.localize("Hitos.Implante.implante"), mutacion: game.i18n.localize("Hitos.Implante.mutacion") },
+      raceTypes: { raza: game.i18n.localize("Hitos.Raza.raza"), linaje: game.i18n.localize("Hitos.Raza.linaje") },
+      isWeapon: item.type === "weapon",
+      isArmor: item.type === "armor",
+      isPower: item.type === "poder",
+      isImplant: item.type === "implante",
+      isRace: item.type === "raza",
+      isGear: item.type === "item",
+      enrichedDescription: await TextEditor.enrichHTML(item.system.description, { relativeTo: item, secrets: item.isOwner })
+    });
+    return context;
+  }
+}

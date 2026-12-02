@@ -1,0 +1,115 @@
+{
+  "_id": "ad645e9c322eac56",
+  "_key": "!actors!ad645e9c322eac56",
+  "name": "Caballero",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Luchó en una batalla famosa"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Aprendió rápido el arte de la batalla"
+      },
+      "vol": {
+        "value": 2,
+        "concept": "Debilidad por la belleza"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Ha leído libros religiosos y de caballerías"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Ir con la armadura a cuestas"
+      },
+      "percepcion": {
+        "value": 2,
+        "concept": "Ver a través del yelmo"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Lanza de torneo"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Espada de cruzado"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "Declamó un poema a su amada"
+      },
+      "cultura": {
+        "value": 2,
+        "concept": "Gigas y cantatas"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "¡Al galope!"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 13,
+      "des": 11
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 235",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 900,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Caballero",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

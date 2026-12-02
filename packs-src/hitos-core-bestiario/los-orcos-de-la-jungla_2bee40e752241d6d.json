@@ -1,0 +1,86 @@
+{
+  "_id": "2bee40e752241d6d",
+  "_key": "!actors!2bee40e752241d6d",
+  "name": "los orcos de la jungla",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Salvaje goblinoide",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Brazos nervudos"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Velocidad animal"
+      },
+      "vol": {
+        "value": 2,
+        "concept": "Feral"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Primario"
+      }
+    },
+    "habilidades": {},
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 13,
+      "des": 11
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 228",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2400,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "los orcos de la jungla",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

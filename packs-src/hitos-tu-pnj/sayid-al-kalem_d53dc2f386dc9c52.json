@@ -1,0 +1,115 @@
+{
+  "_id": "d53dc2f386dc9c52",
+  "_key": "!actors!d53dc2f386dc9c52",
+  "name": "Sayid Al-Kalem",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 5,
+        "concept": "Vigoroso"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Expeditivo"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Contumaz"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Fanático"
+      }
+    },
+    "habilidades": {
+      "interaccion": {
+        "value": 6,
+        "concept": "Imponer su autoridad"
+      },
+      "ffisica": {
+        "value": 2,
+        "concept": "Come demasiado"
+      },
+      "combate": {
+        "value": 7,
+        "concept": "Ensuciarse"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Miope"
+      },
+      "subterfugio": {
+        "value": 6,
+        "concept": "Pedir y cobrarse favores"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Amante de la tradición"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Criminal"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 7
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 21,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 17,
+      "des": 15
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 3,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 114",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1300,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Sayid Al-Kalem",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

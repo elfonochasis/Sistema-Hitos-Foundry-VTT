@@ -1,0 +1,115 @@
+{
+  "_id": "6e8bd550f4b30fde",
+  "_key": "!actors!6e8bd550f4b30fde",
+  "name": "Yonquis",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 5,
+        "concept": "Fibrosos"
+      },
+      "ref": {
+        "value": 7,
+        "concept": "La droga los hace rápidos"
+      },
+      "vol": {
+        "value": 2,
+        "concept": "Necesito otro chute"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Mente débil"
+      }
+    },
+    "habilidades": {
+      "interaccion": {
+        "value": 1,
+        "concept": "Negocios sucios"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Carne de cañón"
+      },
+      "combate": {
+        "value": 6,
+        "concept": "Apalear"
+      },
+      "percepcion": {
+        "value": 1,
+        "concept": "Dispersos"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Hurto"
+      },
+      "cultura": {
+        "value": 2,
+        "concept": "De poca confianza"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "Drogas"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 18,
+      "des": 16
+    },
+    "iniciativa": 8,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 276",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 5900,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Yonquis",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

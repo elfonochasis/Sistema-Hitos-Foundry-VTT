@@ -1,0 +1,13 @@
+{
+  "name": "hitos-foundry-vtt",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Herramientas de desarrollo del sistema Hitos para Foundry VTT",
+  "type": "module",
+  "scripts": {
+    "packs": "node tools/compile-packs.mjs ."
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^3.0.0"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "5be7152a56c2989b",
+  "_key": "!items!5be7152a56c2989b",
+  "name": "Piedra Primigenia",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 0,
+    "componentes": "Ninguna.",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 208"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2200,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

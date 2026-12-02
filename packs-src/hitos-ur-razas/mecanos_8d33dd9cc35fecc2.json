@@ -1,0 +1,28 @@
+{
+  "_id": "8d33dd9cc35fecc2",
+  "_key": "!items!8d33dd9cc35fecc2",
+  "name": "Mecanos",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "Intelecto",
+    "rasgoComun": "Autonomía",
+    "rasgos": "Afinidad con la arcanotecnología, Armadura natural (cuerpo mecánico), Difícil de matar, Memoria eidética, Miembros adicionales, Robusto",
+    "taras": "Carácter difícil o Los animales lo odian",
+    "ejemplos": "Fiable, Insensible, Lógico, Previsible, Seguro de sí mismo",
+    "fuente": "Unrealms, pág. 28"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

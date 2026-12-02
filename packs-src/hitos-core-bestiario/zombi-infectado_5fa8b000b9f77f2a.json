@@ -1,0 +1,99 @@
+{
+  "_id": "5fa8b000b9f77f2a",
+  "_key": "!actors!5fa8b000b9f77f2a",
+  "name": "Zombi infectado",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Ciudadano infectado con el virus T",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Descarga de adrenalina"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "¡Corre por tu vida!"
+      },
+      "vol": {
+        "value": 0,
+        "concept": ""
+      },
+      "int": {
+        "value": 0,
+        "concept": ""
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 5,
+        "concept": "Correr más que tú"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Matarte antes de que te des cuenta"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Te encontrará"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 24,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 15,
+      "des": 13
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 186",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1600,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Zombi infectado",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

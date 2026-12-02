@@ -1,0 +1,122 @@
+{
+  "_id": "773657ea5ea1ebaa",
+  "_key": "!actors!773657ea5ea1ebaa",
+  "name": "Agente de policía",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "patrullero",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Curtido"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Barriga prominente"
+      },
+      "vol": {
+        "value": 2,
+        "concept": "Desencantado"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Comido por la rutina"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 3,
+        "concept": "Persecución"
+      },
+      "combate": {
+        "value": 3,
+        "concept": "Pedirte que bajes el arma"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Arrestar al sospechoso"
+      },
+      "subterfugio": {
+        "value": 2,
+        "concept": "Noche en vela"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "Discutir sobre hockey"
+      },
+      "cultura": {
+        "value": 2,
+        "concept": "RCP"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "Patrullar las calles"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Rellenar informes",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 3,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 233",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 300,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Agente de policía",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "0202b3a68c2af6f0",
+  "_key": "!items!0202b3a68c2af6f0",
+  "name": "Videodocumental La leyenda de Innsmouth",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/background.svg",
+  "system": {
+    "categoria": "tomo",
+    "valor": 3,
+    "componentes": "",
+    "atributo": "int",
+    "fuente": "Cultos Innombrables, pág. 221"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 4700,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

@@ -1,0 +1,7 @@
+<nav class="sheet-tabs tabs hitos-tabs" data-group="primary">
+  {{#each tabs}}
+  <a class="item {{cssClass}}" data-action="tab" data-group="{{group}}" data-tab="{{id}}">
+    {{#if icon}}<i class="{{icon}}"></i>{{/if}} <span>{{localize label}}</span>
+  </a>
+  {{/each}}
+</nav>

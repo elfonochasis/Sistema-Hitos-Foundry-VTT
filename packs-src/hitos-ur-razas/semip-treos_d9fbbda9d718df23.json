@@ -1,0 +1,28 @@
+{
+  "_id": "d9fbbda9d718df23",
+  "_key": "!items!d9fbbda9d718df23",
+  "name": "Semipétreos",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "Fortaleza",
+    "rasgoComun": "Armadura natural",
+    "rasgos": "Daño pasivo, Difícil de matar, Furia, Maniobra de combate adicional, Puños pétreos, Robusto",
+    "taras": "Beligerante o Enorme",
+    "ejemplos": "Cabeza de roca, Enorme, Inquietante, Intimidante, Simplón",
+    "fuente": "Unrealms, pág. 30"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_id": "a15d72f2efc0fa6b",
+  "_key": "!items!a15d72f2efc0fa6b",
+  "name": "Arma de fuego media (fusil, subfusil, escopeta)",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "CM",
+    "aspectos": "Ruidosa",
+    "fuente": "Unrealms, pág. 47"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "_id": "d354cdb4b16c9a62",
+  "_key": "!actors!d354cdb4b16c9a62",
+  "name": "Mary Mejiesku",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "La calle es dura"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Lenta"
+      },
+      "vol": {
+        "value": 7,
+        "concept": "Dura de mollera"
+      },
+      "int": {
+        "value": 5,
+        "concept": "Sibilina"
+      }
+    },
+    "habilidades": {
+      "cultura": {
+        "value": 2,
+        "concept": "Cree saber de todo"
+      },
+      "ffisica": {
+        "value": 6,
+        "concept": "Hace running todos los días"
+      },
+      "combate": {
+        "value": 3,
+        "concept": "Dar coces como una mula"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Mirarse el ombligo"
+      },
+      "subterfugio": {
+        "value": 6,
+        "concept": "Marear la perdiz"
+      },
+      "interaccion": {
+        "value": 8,
+        "concept": "Hablar por la espalda de los demás"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Estafadora"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 7
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 21,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 13,
+      "des": 11
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 97",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 900,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Mary Mejiesku",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

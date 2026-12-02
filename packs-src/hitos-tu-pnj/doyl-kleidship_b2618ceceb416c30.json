@@ -1,0 +1,115 @@
+{
+  "_id": "b2618ceceb416c30",
+  "_key": "!actors!b2618ceceb416c30",
+  "name": "Doyl Kleidship",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Escuálido"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Lento"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Siempre consigue su objetivo"
+      },
+      "int": {
+        "value": 9,
+        "concept": "No hay ordenador que no pueda hackear"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 5,
+        "concept": "Detectar trampas informáticas"
+      },
+      "subterfugio": {
+        "value": 7,
+        "concept": "Esconder un rastro en la red"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Conocimientos históricos y técnicos de informática"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "No sale de casa ni para comprar"
+      },
+      "combate": {
+        "value": 2,
+        "concept": "Videojuegos de guerra"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Socialización rudimentaria"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Estafador informático"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 10,
+      "des": 8
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 278",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 6200,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Doyl Kleidship",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "_id": "a8c5d226b1ea1510",
+  "_key": "!actors!a8c5d226b1ea1510",
+  "name": "Iniciado en los sacrificios al Ídolo Rojo",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Iniciado en los sacrificios al Ídolo Rojo",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "La ira alimenta su fuerza"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "3   Quien golpea primero golpea dos veces"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Solo obedezco al Ídolo Rojo"
+      },
+      "int": {
+        "value": 2,
+        "concept": "La violencia es la respuesta correcta"
+      }
+    },
+    "habilidades": {},
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 13,
+      "des": 10
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "Garras +8 (C+2), Bate de aluminio +8 (M+2), Pistola +8 (mM+1)",
+    "terror": "",
+    "fuente": "Cultos Innombrables, pág. 265",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "entereza": {
+      "value": 4
+    },
+    "estabilidadMental": {
+      "value": 0,
+      "max": 12,
+      "degeneracion": {
+        "value": 3,
+        "description": "Dientes convertidos en colmillos y uñas, en garras"
+      }
+    }
+  },
+  "items": [
+    {
+      "_id": "2ea7b8baff4680c4",
+      "_key": "!actors.items!a8c5d226b1ea1510.2ea7b8baff4680c4",
+      "name": "Garras",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "C",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 265",
+        "description": "<p>Ataque del perfil: +8 (C+2).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    },
+    {
+      "_id": "c49d8e1729c8dfd8",
+      "_key": "!actors.items!a8c5d226b1ea1510.c49d8e1729c8dfd8",
+      "name": "Bate de aluminio",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "M",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 265",
+        "description": "<p>Ataque del perfil: +8 (M+2).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    },
+    {
+      "_id": "d68f6c28b77ae9d6",
+      "_key": "!actors.items!a8c5d226b1ea1510.d68f6c28b77ae9d6",
+      "name": "Pistola",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "distancia",
+        "damage": "mM",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 265",
+        "description": "<p>Ataque del perfil: +8 (mM+1).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 400,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Iniciado en los sacrificios al Ídolo Rojo",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

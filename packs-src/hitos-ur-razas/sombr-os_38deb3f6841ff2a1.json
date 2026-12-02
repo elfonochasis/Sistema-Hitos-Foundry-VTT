@@ -1,0 +1,28 @@
+{
+  "_id": "38deb3f6841ff2a1",
+  "_key": "!items!38deb3f6841ff2a1",
+  "name": "Sombríos",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "Reflejos o Voluntad",
+    "rasgoComun": "Devorar",
+    "rasgos": "Arma natural (fauces), Arma natural (garras), Inmortal, No deja huella, Ocultarse en las sombras, Visión en la oscuridad",
+    "taras": "Criatura de la noche o Sustancia exterminadora",
+    "ejemplos": "Encantador, Hambre incontenible, Intimidante, Nocturno, Seguro de sí mismo",
+    "fuente": "Unrealms, pág. 31"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "_id": "72594190c621b912",
+  "_key": "!actors!72594190c621b912",
+  "name": "Karessa",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Mecamujer maquinal",
+    "atributos": {
+      "for": {
+        "value": 5,
+        "concept": "Acorazada"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Demasiado metal"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Centrada"
+      },
+      "int": {
+        "value": 7,
+        "concept": "Mente máquina"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 3,
+        "concept": "Huesos cansados"
+      },
+      "combate": {
+        "value": 3,
+        "concept": "Brazo mecánico"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Cosas pequeñas"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Manipular ayudantes"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "Pedir resultados"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "El Corazón"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Mantenimiento y reparación"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Pensamiento binario",
+        "categoria": "otra",
+        "valor": 7,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 7
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 21,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 231",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 900,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Karessa",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

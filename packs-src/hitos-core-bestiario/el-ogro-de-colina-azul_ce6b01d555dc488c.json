@@ -1,0 +1,122 @@
+{
+  "_id": "ce6b01d555dc488c",
+  "_key": "!actors!ce6b01d555dc488c",
+  "name": "El Ogro de Colina Azul",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Cabecilla rebelde",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Nervudo (18 Músculos como rocas)"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Vigilante"
+      },
+      "vol": {
+        "value": 2,
+        "concept": "Indisciplinado"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Pragmático"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 6,
+        "concept": "Buen ojo para la tasación"
+      },
+      "interaccion": {
+        "value": 6,
+        "concept": "Comercio de contrabando"
+      },
+      "ffisica": {
+        "value": 6,
+        "concept": "Huir de la guardia"
+      },
+      "combate": {
+        "value": 8,
+        "concept": "Abrazo del oso"
+      },
+      "subterfugio": {
+        "value": 7,
+        "concept": "Mercaderías"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Diplomático"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "Quién es quién en Colina Azul"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Cartografiar bosques",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 16,
+      "des": 14
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 3,
+      "distancia": 2
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 228",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2300,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "El Ogro de Colina Azul",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

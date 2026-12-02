@@ -1,0 +1,28 @@
+{
+  "_id": "b23cb0a7c93eb868",
+  "_key": "!items!b23cb0a7c93eb868",
+  "name": "Pupila cibernética",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Ojo",
+    "beneficio": "Visión infrarroja o térmica",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "",
+    "fuente": "Trauma Unit, pág. 13"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

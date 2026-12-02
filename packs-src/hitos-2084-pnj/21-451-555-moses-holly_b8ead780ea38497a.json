@@ -1,0 +1,161 @@
+{
+  "_id": "b8ead780ea38497a",
+  "_key": "!actors!b8ead780ea38497a",
+  "name": "21 451 555 «moses Holly»",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Anticiudadano encubierto",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Nacido de parto natural"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Con los cinco sentidos"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Audaz"
+      },
+      "int": {
+        "value": 5,
+        "concept": "Carencias de conocimiento"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Le enseñaron a pelear"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Observador"
+      },
+      "subterfugio": {
+        "value": 7,
+        "concept": "Tapadera perfecta"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Carisma natural"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Infancia en la naturaleza"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Lo que ha aprendido del sistema"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "Eficiente con el papeleo"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 12,
+      "des": 10
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 1
+    },
+    "ataques": "Sin armas +7 (m+1)",
+    "terror": "",
+    "fuente": "2084, pág. 143",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "hito1": {
+      "value": "No pasó ningún examen de ciudadanía",
+      "spent": false
+    },
+    "hito2": {
+      "value": "Creció en el exterior, acogido por una célula de anticiudadanos",
+      "spent": false
+    },
+    "hito3": {
+      "value": "No sabe qué pasó con sus compañeros",
+      "spent": false
+    },
+    "hito4": {
+      "value": "Odia el numerus clausus con todas sus fuerzas",
+      "spent": false
+    },
+    "complicacion": {
+      "value": "Su identidad es falsa y no tiene licencia",
+      "spent": false
+    }
+  },
+  "items": [
+    {
+      "_id": "e648341b33b46ed7",
+      "_key": "!actors.items!b8ead780ea38497a.e648341b33b46ed7",
+      "name": "Sin armas",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "m",
+        "aspectos": "",
+        "fuente": "2084, pág. 143",
+        "description": "<p>Ataque del perfil: +7 (m+1).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 200,
+  "flags": {
+    "hitos": {
+      "game": "2084"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "21 451 555 «moses Holly»",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

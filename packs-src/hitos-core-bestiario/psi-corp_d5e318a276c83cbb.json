@@ -1,0 +1,158 @@
+{
+  "_id": "d5e318a276c83cbb",
+  "_key": "!actors!d5e318a276c83cbb",
+  "name": "Psi-corp",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Comando psíquico",
+    "atributos": {
+      "for": {
+        "value": 5,
+        "concept": "Hombros anchos"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Muy ágil para ser tan grande"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Disciplinado"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Astuto"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 4,
+        "concept": "Detector de movimiento"
+      },
+      "combate": {
+        "value": 2,
+        "concept": "Obediente"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Levantamiento de pesas"
+      },
+      "subterfugio": {
+        "value": 6,
+        "concept": "Fuego cruzado"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Brusco"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Trayectorias en el Sistema Solar"
+      },
+      "profesion": {
+        "value": 2,
+        "concept": "Mantenimiento de armadura modelo IV"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Transportes blindados",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      },
+      {
+        "nombre": "Autorregulación corporal",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      },
+      {
+        "nombre": "Muro de la voluntad",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 7
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 21,
+      "consolidated": 0
+    },
+    "rd": 8,
+    "defensa": {
+      "normal": 15,
+      "des": 13
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 213",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "bfd01b4777d0c642",
+      "_key": "!actors.items!d5e318a276c83cbb.bfd01b4777d0c642",
+      "name": "Protección natural",
+      "type": "armor",
+      "img": "systems/hitos/assets/icons/armor.svg",
+      "system": {
+        "rd": 8,
+        "equipped": true,
+        "fuente": "Hitos: Guía Genérica, pág. 213"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 1700,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Psi-corp",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

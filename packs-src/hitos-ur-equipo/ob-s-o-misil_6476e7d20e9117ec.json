@@ -1,0 +1,25 @@
+{
+  "_id": "6476e7d20e9117ec",
+  "_key": "!items!6476e7d20e9117ec",
+  "name": "Obús o misil",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "mCM+3d",
+    "aspectos": "Daño en área",
+    "fuente": "Unrealms, pág. 47"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

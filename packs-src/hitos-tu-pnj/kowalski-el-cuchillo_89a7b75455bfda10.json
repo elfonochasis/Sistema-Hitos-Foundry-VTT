@@ -1,0 +1,115 @@
+{
+  "_id": "89a7b75455bfda10",
+  "_key": "!actors!89a7b75455bfda10",
+  "name": "Kowalski el Cuchillo",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 6,
+        "concept": "Barrigón"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Mano firme"
+      },
+      "vol": {
+        "value": 8,
+        "concept": "Jamás claudica"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Despiadado"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 7,
+        "concept": "Cuchillos y hojas cortantes"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "En baja forma"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Huelo a los polis a la legua"
+      },
+      "subterfugio": {
+        "value": 6,
+        "concept": "Sobornos"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Parecer inofensivo"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Barrios bajos"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Contrabandista"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 10
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 30,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 17,
+      "des": 15
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 3,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 271",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 5000,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Kowalski el Cuchillo",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

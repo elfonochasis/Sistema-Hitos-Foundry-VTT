@@ -1,0 +1,133 @@
+{
+  "_id": "de89eecf19faf58f",
+  "_key": "!actors!de89eecf19faf58f",
+  "name": "Paloma",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 1,
+        "concept": "Más grandes que sus antecesoras"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Levantan el vuelo rápido"
+      },
+      "vol": {
+        "value": 1,
+        "concept": "Asustadizas"
+      },
+      "int": {
+        "value": 0,
+        "concept": "Estúpidas"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 4,
+        "concept": "Volar"
+      },
+      "combate": {
+        "value": 1,
+        "concept": "Picotazo"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Buscar en la basura"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Arrullo desagradable"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Llenarlo todo de excrementos tóxicos"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 1
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 3,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 12,
+      "des": 10
+    },
+    "iniciativa": 3,
+    "danio": {
+      "cuerpo": 0,
+      "distancia": 0
+    },
+    "ataques": "Picotazo +4 (m)",
+    "terror": "",
+    "fuente": "2084, pág. 147",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "68ae5b9976d02afa",
+      "_key": "!actors.items!de89eecf19faf58f.68ae5b9976d02afa",
+      "name": "Picotazo",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "m",
+        "aspectos": "",
+        "fuente": "2084, pág. 147",
+        "description": "<p>Ataque del perfil: +4 (m).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 400,
+  "flags": {
+    "hitos": {
+      "game": "2084"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Paloma",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

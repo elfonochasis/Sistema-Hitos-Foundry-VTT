@@ -1,0 +1,138 @@
+{
+  "_id": "793bdc24a9c3209d",
+  "_key": "!actors!793bdc24a9c3209d",
+  "name": "Sacerdote de las bestias lunares",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Sacerdote de las bestias lunares",
+    "atributos": {
+      "for": {
+        "value": 2,
+        "concept": "Débil"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "3   Preciso"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Disciplinado"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Astuto"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 2,
+        "concept": "Eludir golpe"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Comerciar"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Escudriñar"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Conocimiento de Leng"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Llamar bestia lunar"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Maldición de Leng"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 10,
+      "des": 7
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "Sin armas +5 (m+1)",
+    "terror": "Desasosiego (fácil, 0/1).",
+    "fuente": "Cultos Innombrables, pág. 141",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "especial": "<p><b>Capacidades especiales:</b> Llamar bestia lunar, Maldición de Leng. Consulta su descripción en Cultos Innombrables, pág. 141.</p>"
+  },
+  "items": [
+    {
+      "_id": "2396c1a2ea35572e",
+      "_key": "!actors.items!793bdc24a9c3209d.2396c1a2ea35572e",
+      "name": "Sin armas",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "m",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 141",
+        "description": "<p>Ataque del perfil: +5 (m+1).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 1100,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Sacerdote de las bestias lunares",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

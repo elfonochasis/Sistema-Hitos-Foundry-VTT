@@ -1,0 +1,26 @@
+{
+  "_id": "7ebb9830034ba618",
+  "_key": "!items!7ebb9830034ba618",
+  "name": "Beso púrpura (reproducible)",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 3,
+    "componentes": "Viaje onírico 3",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 204"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

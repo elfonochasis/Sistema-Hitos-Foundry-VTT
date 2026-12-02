@@ -1,0 +1,26 @@
+{
+  "_id": "a61b58813f33853c",
+  "_key": "!items!a61b58813f33853c",
+  "name": "Manuscritos pnakóticos",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/background.svg",
+  "system": {
+    "categoria": "tomo",
+    "valor": 11,
+    "componentes": "Pasadizo de Yog-Sothoth 7; Cambiar de recipiente",
+    "atributo": "int",
+    "fuente": "Cultos Innombrables, pág. 217"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 4000,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

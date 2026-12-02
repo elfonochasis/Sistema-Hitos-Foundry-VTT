@@ -1,0 +1,193 @@
+{
+  "_id": "12bfaeda84b1b074",
+  "_key": "!actors!12bfaeda84b1b074",
+  "name": "21 512 191 «günter»",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Tabernero clandestino",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "No pasa hambre"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Leve cojera"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Sonrisa falsa"
+      },
+      "int": {
+        "value": 5,
+        "concept": "Permanentemente alerta"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 3,
+        "concept": "Disparar por la espalda"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Conserva la visión"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Hace mucho que superó sus pruebas físicas"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Parecer entrañable e inofensivo"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Figura de autoridad"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Conocedor del sistema"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "Juegos de poder"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Conseguir contrabando",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "Sin armas +6 (m+1), Pistola +6 (mM)",
+    "terror": "",
+    "fuente": "2084, pág. 182",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "hito1": {
+      "value": "Tiene algunos cascos azules en nómina",
+      "spent": false
+    },
+    "hito2": {
+      "value": "Una lesión de rodilla le impide correr",
+      "spent": false
+    },
+    "hito3": {
+      "value": "Oficialmente trabaja como administrativo de logística",
+      "spent": false
+    },
+    "hito4": {
+      "value": "En su local se oyen muchas conversaciones",
+      "spent": false
+    },
+    "complicacion": {
+      "value": "Su actividad es claramente ilegal",
+      "spent": false
+    }
+  },
+  "items": [
+    {
+      "_id": "16608ff9b7a0979a",
+      "_key": "!actors.items!12bfaeda84b1b074.16608ff9b7a0979a",
+      "name": "Sin armas",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "m",
+        "aspectos": "",
+        "fuente": "2084, pág. 182",
+        "description": "<p>Ataque del perfil: +6 (m+1).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    },
+    {
+      "_id": "d5099fe485dda209",
+      "_key": "!actors.items!12bfaeda84b1b074.d5099fe485dda209",
+      "name": "Pistola",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "distancia",
+        "damage": "mM",
+        "aspectos": "",
+        "fuente": "2084, pág. 182",
+        "description": "<p>Ataque del perfil: +6 (mM).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 1100,
+  "flags": {
+    "hitos": {
+      "game": "2084"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "21 512 191 «günter»",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

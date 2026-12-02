@@ -1,0 +1,128 @@
+{
+  "_id": "10b4723729d875d5",
+  "_key": "!actors!10b4723729d875d5",
+  "name": "Aidak Tuercas",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Tecnochamana extranjera maestra de gremio",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Piernas fuertes"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Movimientos precisos"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Gran determinación"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Se fija y aprende"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 3,
+        "concept": "Improvisar golpes"
+      },
+      "percepcion": {
+        "value": 7,
+        "concept": "Detectar el don en los demás"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Acostumbrada al trabajo duro"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Despistada"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Encontrar lo que necesita entre sus bolsillos"
+      },
+      "cultura": {
+        "value": 2,
+        "concept": "Fomenta el aura de misterio que la rodea"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Presencia extravagante"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Autodidacta",
+        "categoria": "otra",
+        "valor": 6,
+        "spent": false
+      },
+      {
+        "nombre": "Reparaciones",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 12,
+      "des": 10
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 256",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1800,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Aidak Tuercas",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

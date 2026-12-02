@@ -1,0 +1,111 @@
+{
+  "_id": "50ea46791eae7379",
+  "_key": "!actors!50ea46791eae7379",
+  "name": "Operario estándar de 2084",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Curtido por el trabajo"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Eficiente en sus tareas"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Desanimad"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Sabe lo que le conviene"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 3,
+        "concept": "Defenderse a duras penas"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Conocimiento de las normas"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Duras condiciones físicas"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Evitar que el Casco Azul se enfade"
+      },
+      "subterfugio": {
+        "value": 2,
+        "concept": "Alejarse de los problemas"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Desempeñar sus funciones"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 245",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3200,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Operario estándar de 2084",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

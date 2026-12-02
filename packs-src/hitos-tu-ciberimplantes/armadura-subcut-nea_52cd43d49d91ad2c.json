@@ -1,0 +1,28 @@
+{
+  "_id": "52cd43d49d91ad2c",
+  "_key": "!items!52cd43d49d91ad2c",
+  "name": "Armadura subcutánea",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Piel",
+    "beneficio": "RD 2",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 2,
+    "damage": "",
+    "fuente": "Trauma Unit, pág. 13"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

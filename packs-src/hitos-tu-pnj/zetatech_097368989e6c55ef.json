@@ -1,0 +1,115 @@
+{
+  "_id": "097368989e6c55ef",
+  "_key": "!actors!097368989e6c55ef",
+  "name": "ZetaTech",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Fibroso"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Peligroso"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "Testarudo"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Impulsivo"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 6,
+        "concept": "Contrabando de implantes y armas inteligentes"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Musculado"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Cuerno de chivo (AK-47)"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Calar a los gringos"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "No me chingues, wey"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Reguetón"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Paramilitar"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 7
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 21,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 16,
+      "des": 14
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 279",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 6300,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "ZetaTech",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

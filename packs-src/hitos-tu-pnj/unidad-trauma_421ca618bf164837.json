@@ -1,0 +1,129 @@
+{
+  "_id": "421ca618bf164837",
+  "_key": "!actors!421ca618bf164837",
+  "name": "Unidad Trauma",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Entrenado"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Capaz"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Constante"
+      },
+      "int": {
+        "value": 5,
+        "concept": "Instruido"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 5,
+        "concept": "Entrenamiento semanal"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Defensa personal"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "No perder detalle"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Retorcer la verdad"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Decirte lo que quieres oír"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Calles de Detroit"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "*"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Intelecto (+1 Iniciativa y Humanidad);",
+        "categoria": "otra",
+        "valor": 2,
+        "spent": false
+      },
+      {
+        "nombre": "Médico",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 15,
+      "des": 13
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 277",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "especial": "<p><b>Capacidades especiales:</b> Conductor, Seguridad. Consulta su descripción en Trauma Unit, pág. 277.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 6100,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Unidad Trauma",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

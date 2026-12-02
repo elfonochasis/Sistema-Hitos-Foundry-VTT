@@ -1,0 +1,26 @@
+{
+  "_id": "86af576e63df840d",
+  "_key": "!items!86af576e63df840d",
+  "name": "Manguera antidisturbios",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "C",
+    "aspectos": "Funciona con agua; No tiene demasiado alcance; De muy cerca puede ser letal",
+    "fuente": "2084, pág. 120",
+    "description": "<p>El blanco supera Fortaleza o Reflejos a 15 o cae. Manejarla exige Fortaleza + Forma física a 15.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

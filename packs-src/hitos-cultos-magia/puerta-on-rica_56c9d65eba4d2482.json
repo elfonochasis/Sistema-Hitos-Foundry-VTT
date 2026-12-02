@@ -1,0 +1,25 @@
+{
+  "_id": "56c9d65eba4d2482",
+  "_key": "!items!56c9d65eba4d2482",
+  "name": "Puerta Onírica",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "superior",
+    "atributo": "int",
+    "tiradaRequerida": true,
+    "fuente": "Cultos Innombrables, pág. 200"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 5500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

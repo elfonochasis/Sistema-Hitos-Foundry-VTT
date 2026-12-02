@@ -1,0 +1,28 @@
+{
+  "_id": "cbfe4f41ed9ee10d",
+  "_key": "!items!cbfe4f41ed9ee10d",
+  "name": "Órganos duplicados artificiales",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Riñones e hígado",
+    "beneficio": "Un punto dramático elimina una complicación física recién adquirida",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "",
+    "fuente": "Trauma Unit, pág. 13"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1700,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

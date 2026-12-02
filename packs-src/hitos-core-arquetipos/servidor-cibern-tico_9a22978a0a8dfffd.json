@@ -1,0 +1,115 @@
+{
+  "_id": "9a22978a0a8dfffd",
+  "_key": "!actors!9a22978a0a8dfffd",
+  "name": "Servidor cibernético",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 6,
+        "concept": "Miembros cibernéticos"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Rigidez"
+      },
+      "vol": {
+        "value": 0,
+        "concept": ""
+      },
+      "int": {
+        "value": 1,
+        "concept": "Formateado mental"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 2,
+        "concept": "Buscar objetivo de su programación"
+      },
+      "cultura": {
+        "value": 1,
+        "concept": "Protocolos y normativas de actuación"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Tareas pesadas"
+      },
+      "combate": {
+        "value": 2,
+        "concept": "Taladro implantado"
+      },
+      "subterfugio": {
+        "value": 1,
+        "concept": "Musitar palabras"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Soldadura"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "Mecánica"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 2,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 248",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3900,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Servidor cibernético",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

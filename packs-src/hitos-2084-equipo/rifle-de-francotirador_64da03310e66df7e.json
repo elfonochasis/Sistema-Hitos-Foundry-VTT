@@ -1,0 +1,27 @@
+{
+  "_id": "64da03310e66df7e",
+  "_key": "!items!64da03310e66df7e",
+  "name": "Rifle de francotirador",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "CM",
+    "alcance": "2 km",
+    "aspectos": "Disparo localizado; El blanco debe estar quieto; Cadencia de fuego lenta",
+    "fuente": "2084, pág. 119",
+    "description": "<p>Apuntar un minuto da el aspecto temporal «Disparo localizado».</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2200,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

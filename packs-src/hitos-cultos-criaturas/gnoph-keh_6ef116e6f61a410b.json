@@ -1,0 +1,161 @@
+{
+  "_id": "6ef116e6f61a410b",
+  "_key": "!actors!6ef116e6f61a410b",
+  "name": "Gnoph-keh",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Morador de la tundra",
+    "atributos": {
+      "for": {
+        "value": 11,
+        "concept": "Embestida mortal"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Muy rápido"
+      },
+      "vol": {
+        "value": 8,
+        "concept": "Impresionante"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Tiene múltiples recursos"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 7,
+        "concept": "Correr con seis patas"
+      },
+      "combate": {
+        "value": 6,
+        "concept": "Cornear y desgarrar"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Olfato"
+      },
+      "subterfugio": {
+        "value": 8,
+        "concept": "Camuflarse en la nieve"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "El saber de Rhan-Tegoth"
+      },
+      "interaccion": {
+        "value": 10,
+        "concept": "Provocar ventisca"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 15
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 45,
+      "consolidated": 0
+    },
+    "rd": 3,
+    "defensa": {
+      "normal": 16,
+      "des": 13
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 4,
+      "distancia": 0
+    },
+    "ataques": "Cornada +10 (M+4)",
+    "terror": "Estupor (media, 1/m).",
+    "fuente": "Cultos Innombrables, pág. 134",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "especial": "<p><b>Capacidades especiales:</b> Provocar ventisca. Consulta su descripción en Cultos Innombrables, pág. 134.</p>"
+  },
+  "items": [
+    {
+      "_id": "38d69724feda41fb",
+      "_key": "!actors.items!6ef116e6f61a410b.38d69724feda41fb",
+      "name": "Cornada",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "M",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 134",
+        "description": "<p>Ataque del perfil: +10 (M+4).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    },
+    {
+      "_id": "a595768c8947d6f9",
+      "_key": "!actors.items!6ef116e6f61a410b.a595768c8947d6f9",
+      "name": "Protección natural",
+      "type": "armor",
+      "img": "systems/hitos/assets/icons/armor.svg",
+      "system": {
+        "rd": 3,
+        "equipped": true,
+        "fuente": "Cultos Innombrables, pág. 134"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 600,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Gnoph-keh",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

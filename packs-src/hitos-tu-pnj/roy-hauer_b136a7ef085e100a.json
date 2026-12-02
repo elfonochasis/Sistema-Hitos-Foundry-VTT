@@ -1,0 +1,115 @@
+{
+  "_id": "b136a7ef085e100a",
+  "_key": "!actors!b136a7ef085e100a",
+  "name": "Roy Hauer",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 5,
+        "concept": "Grande"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Las cosas con calma"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "De aquí no me muevo"
+      },
+      "int": {
+        "value": 6,
+        "concept": "Por encima de la media"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 2,
+        "concept": "Puños como jamones"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Saber el valor de las cosas"
+      },
+      "interaccion": {
+        "value": 6,
+        "concept": "Regatear"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Cargar mercancía"
+      },
+      "percepcion": {
+        "value": 7,
+        "concept": "Cae bien a todo el mundo"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Conoce a todo el mundo"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Comerciante"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 7
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 21,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 13,
+      "des": 11
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 152",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2900,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Roy Hauer",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

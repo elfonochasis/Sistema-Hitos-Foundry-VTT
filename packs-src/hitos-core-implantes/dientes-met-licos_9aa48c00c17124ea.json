@@ -1,0 +1,29 @@
+{
+  "_id": "9aa48c00c17124ea",
+  "_key": "!items!9aa48c00c17124ea",
+  "name": "Dientes metálicos",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Mandíbula",
+    "tipo": "implante",
+    "beneficio": "Mordiscos de daño C",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "C",
+    "fuente": "Hitos: Guía Genérica, pág. 84"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

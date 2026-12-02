@@ -1,0 +1,27 @@
+{
+  "_id": "eac4c72a287300a2",
+  "_key": "!items!eac4c72a287300a2",
+  "name": "Armadura dinámica",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "glifo",
+    "atributo": "vol",
+    "damage": "",
+    "coste": "1 punto de cobertura",
+    "fuente": "Unrealms, pág. 60",
+    "description": "<p>+2 a la RD durante tres asaltos; se pierde al recibir un impacto.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

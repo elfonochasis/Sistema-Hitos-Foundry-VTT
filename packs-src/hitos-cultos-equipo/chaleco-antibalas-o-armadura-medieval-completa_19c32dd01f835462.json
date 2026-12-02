@@ -1,0 +1,25 @@
+{
+  "_id": "19c32dd01f835462",
+  "_key": "!items!19c32dd01f835462",
+  "name": "Chaleco antibalas o armadura medieval completa",
+  "type": "armor",
+  "img": "systems/hitos/assets/icons/armor.svg",
+  "system": {
+    "rd": 8,
+    "equipped": false,
+    "aspectos": "Pesada; Incómoda",
+    "fuente": "Cultos Innombrables, pág. 50"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

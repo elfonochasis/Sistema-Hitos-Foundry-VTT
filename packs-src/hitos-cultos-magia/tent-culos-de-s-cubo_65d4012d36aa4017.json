@@ -1,0 +1,24 @@
+{
+  "_id": "65d4012d36aa4017",
+  "_key": "!items!65d4012d36aa4017",
+  "name": "Tentáculos de súcubo",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "arcana",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 192"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "_id": "ede88b001ec5fbff",
+  "_key": "!actors!ede88b001ec5fbff",
+  "name": "Mahmut",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Bibliotecario obsesionado",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Acostumbrado a interiores"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Vida sedentaria"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "Determinado a traducir su Colección"
+      },
+      "int": {
+        "value": 5,
+        "concept": "Absorbe conocimiento con la lectura"
+      }
+    },
+    "habilidades": {
+      "subterfugio": {
+        "value": 2,
+        "concept": "Ocultar su tartamudez a ratos"
+      },
+      "cultura": {
+        "value": 7,
+        "concept": "Bibliotecario"
+      },
+      "ffisica": {
+        "value": 2,
+        "concept": "Fofo"
+      },
+      "combate": {
+        "value": 2,
+        "concept": "Huir del peligro"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Encontrar mercaderes"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Tartamudea"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Mundo Antiguo"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Lenguas muertas",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      },
+      {
+        "nombre": "Traducir escritos",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      },
+      {
+        "nombre": "Conservación de documentos",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 9,
+      "des": 7
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 308",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3600,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Mahmut",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

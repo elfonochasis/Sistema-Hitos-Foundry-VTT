@@ -1,0 +1,28 @@
+{
+  "_id": "5322351bdf2ce450",
+  "_key": "!items!5322351bdf2ce450",
+  "name": "Salvajes",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "Reflejos",
+    "rasgoComun": "Inmortal",
+    "rasgos": "Comunicación con animales y plantas, Dedos ágiles, No deja huella, Precisión, Visión en la penumbra",
+    "taras": "Necesidad solar o Negado para la arcano-tecnología",
+    "ejemplos": "Amante de la naturaleza, Andrógino, Desconfiado, Esbelto",
+    "fuente": "Unrealms, pág. 29"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

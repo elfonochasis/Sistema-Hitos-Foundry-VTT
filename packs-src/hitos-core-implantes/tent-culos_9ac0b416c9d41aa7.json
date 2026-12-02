@@ -1,0 +1,29 @@
+{
+  "_id": "9ac0b416c9d41aa7",
+  "_key": "!items!9ac0b416c9d41aa7",
+  "name": "Tentáculos",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Brazo",
+    "tipo": "mutacion",
+    "beneficio": "+2 a Forma física y Combate; acción extra con un punto dramático",
+    "coste": 2,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "",
+    "fuente": "Hitos: Guía Genérica, pág. 84"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

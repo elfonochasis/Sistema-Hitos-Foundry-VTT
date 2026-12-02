@@ -1,0 +1,25 @@
+{
+  "_id": "5931902467f3ef20",
+  "_key": "!items!5931902467f3ef20",
+  "name": "Arma cuerpo a cuerpo ligera",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "cuerpo",
+    "damage": "C",
+    "aspectos": "Cuchillos, nudilleras, táser",
+    "fuente": "Cultos Innombrables, pág. 50"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

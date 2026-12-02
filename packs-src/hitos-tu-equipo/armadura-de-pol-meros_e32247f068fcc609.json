@@ -1,0 +1,25 @@
+{
+  "_id": "e32247f068fcc609",
+  "_key": "!items!e32247f068fcc609",
+  "name": "Armadura de polímeros",
+  "type": "armor",
+  "img": "systems/hitos/assets/icons/armor.svg",
+  "system": {
+    "rd": 8,
+    "aspectos": "Ligera",
+    "fuente": "Trauma Unit, pág. 26",
+    "description": "<p>RD 8; contra armas de fuego que no sean de polímeros solo un tercio.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1700,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

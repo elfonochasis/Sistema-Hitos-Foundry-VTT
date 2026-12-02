@@ -1,0 +1,28 @@
+{
+  "_id": "284f9ce3beca3f8d",
+  "_key": "!items!284f9ce3beca3f8d",
+  "name": "Placa pectoral",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Placa",
+    "beneficio": "RD 4 / Compartimentos / Nueva habilidad",
+    "complicacion": "Rigidez / Frío interior / Dolores punzantes",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 4,
+    "fuente": "Postapocalyptica: Mundo roto, pág. 132"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

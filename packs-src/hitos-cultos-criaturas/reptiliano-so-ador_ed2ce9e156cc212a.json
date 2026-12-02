@@ -1,0 +1,161 @@
+{
+  "_id": "ed2ce9e156cc212a",
+  "_key": "!actors!ed2ce9e156cc212a",
+  "name": "Reptiliano soñador",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Reptiliano soñador",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "La forma primitiva"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "4   Hipnótico"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "La vida es sueño"
+      },
+      "int": {
+        "value": 5,
+        "concept": "Consciencia paralela"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Mordisco venenoso"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Movimiento antinatural"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Discernir la realidad"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "No sabes si es real"
+      },
+      "interaccion": {
+        "value": 8,
+        "concept": "Soñar"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Enviar pesadillas"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 2,
+    "defensa": {
+      "normal": 14,
+      "des": 11
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "Escupir veneno +8 (0 y veneno: dificultad 15, m/mM)",
+    "terror": "Estupor (media, 1/m).",
+    "fuente": "Cultos Innombrables, pág. 143",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "especial": "<p><b>Capacidades especiales:</b> Soñar, Enviar pesadillas. Consulta su descripción en Cultos Innombrables, pág. 143.</p>"
+  },
+  "items": [
+    {
+      "_id": "2017ca90f85418fa",
+      "_key": "!actors.items!ed2ce9e156cc212a.2017ca90f85418fa",
+      "name": "Escupir veneno",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "distancia",
+        "damage": "0",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 143",
+        "description": "<p>Ataque del perfil: +8 (0 y veneno: dificultad 15, m/mM).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    },
+    {
+      "_id": "b0afce44ea197e5b",
+      "_key": "!actors.items!ed2ce9e156cc212a.b0afce44ea197e5b",
+      "name": "Protección natural",
+      "type": "armor",
+      "img": "systems/hitos/assets/icons/armor.svg",
+      "system": {
+        "rd": 2,
+        "equipped": true,
+        "fuente": "Cultos Innombrables, pág. 143"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 1500,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Reptiliano soñador",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

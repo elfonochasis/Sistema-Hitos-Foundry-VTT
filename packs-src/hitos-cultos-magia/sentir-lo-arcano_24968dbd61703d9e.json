@@ -1,0 +1,24 @@
+{
+  "_id": "24968dbd61703d9e",
+  "_key": "!items!24968dbd61703d9e",
+  "name": "Sentir lo arcano",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "arcana",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 192"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2700,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "_id": "a50a30e793df180b",
+  "_key": "!actors!a50a30e793df180b",
+  "name": "Enfermera",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Entrada en carnes"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Ha puesto muchas inyecciones"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Paciencia exquisita"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Tiene claras sus funciones"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 4,
+        "concept": "Recorrerse el hospital de lado a lado"
+      },
+      "combate": {
+        "value": 2,
+        "concept": "Jeringuilla con tranquilizante"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Síntomas y fármacos"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Colar medicamento en la comida"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Autoridad"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Entender lo que quiere el paciente"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 12,
+      "des": 10
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 238",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1800,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Enfermera",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

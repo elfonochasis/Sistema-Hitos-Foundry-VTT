@@ -1,0 +1,115 @@
+{
+  "_id": "ff9caf910b1619e3",
+  "_key": "!actors!ff9caf910b1619e3",
+  "name": "Ellen Green",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Cuerpo menudo"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Flexible"
+      },
+      "vol": {
+        "value": 7,
+        "concept": "Descarada"
+      },
+      "int": {
+        "value": 10,
+        "concept": "Superdotada"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 4,
+        "concept": "Corre cinco kilómetros al día para no beber"
+      },
+      "percepcion": {
+        "value": 8,
+        "concept": "Ojo clínico"
+      },
+      "combate": {
+        "value": 4,
+        "concept": "Clinton le enseñó un par de cosas"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Pies ligeros"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Dice lo que no debe cuando no debe"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Melómana"
+      },
+      "profesion": {
+        "value": 10,
+        "concept": "Doctora de Trauma"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 13,
+      "des": 11
+    },
+    "iniciativa": 9,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 176",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3300,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Ellen Green",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

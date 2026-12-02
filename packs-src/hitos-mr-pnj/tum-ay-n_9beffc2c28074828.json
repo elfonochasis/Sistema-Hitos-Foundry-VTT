@@ -1,0 +1,134 @@
+{
+  "_id": "9beffc2c28074828",
+  "_key": "!actors!9beffc2c28074828",
+  "name": "Tum Ayún",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Bibliotecario predicador",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Delgado"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Algo lento"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "Ensimismado"
+      },
+      "int": {
+        "value": 5,
+        "concept": "Fantasioso"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 5,
+        "concept": "Salir a correr cada mañana"
+      },
+      "combate": {
+        "value": 1,
+        "concept": "Nunca ha tenido que pelear"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Ve mal de lejos"
+      },
+      "subterfugio": {
+        "value": 2,
+        "concept": "Susurros de advertencia"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "Merodear"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Predicar por las calles"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "El Mundo de Hierro"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Su versión del pasado",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      },
+      {
+        "nombre": "Leer y escribir Lengua Antigua",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      },
+      {
+        "nombre": "Clasificación de libros",
+        "categoria": "otra",
+        "valor": 5,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 12,
+      "des": 10
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 254",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1600,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Tum Ayún",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

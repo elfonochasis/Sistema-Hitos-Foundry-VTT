@@ -1,0 +1,115 @@
+{
+  "_id": "1f160a2f81863c8b",
+  "_key": "!actors!1f160a2f81863c8b",
+  "name": "Seguridad barata",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 6,
+        "concept": "Intimidante"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Certero"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "Me pagan para esto"
+      },
+      "int": {
+        "value": 1,
+        "concept": "Lo que quiera el jefe"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 8,
+        "concept": "Musculación"
+      },
+      "combate": {
+        "value": 8,
+        "concept": "Patear traseros"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Perceptivo"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Se conoce las tretas"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "Acompáñeme a la salida"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Bioimplantes"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "Mercenario"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 9
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 27,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 18,
+      "des": 16
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 3,
+      "distancia": 2
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 273",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 5200,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Seguridad barata",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

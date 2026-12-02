@@ -1,0 +1,27 @@
+{
+  "_id": "f386574e95110dc5",
+  "_key": "!items!f386574e95110dc5",
+  "name": "Humanos",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "Ninguna",
+    "rasgos": "Libre acceso a metamagia, estilos de lucha y tecnología",
+    "taras": "",
+    "ejemplos": "Época: Cualquier época",
+    "fuente": "Taura, pág. 35"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_id": "c09fb8d2168068d5",
+  "_key": "!items!c09fb8d2168068d5",
+  "name": "Cañón pesado",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "mCM+2d",
+    "aspectos": "Contra vehículos",
+    "fuente": "2084, pág. 59"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

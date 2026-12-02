@@ -1,0 +1,122 @@
+{
+  "_id": "a07c70018afe88d2",
+  "_key": "!actors!a07c70018afe88d2",
+  "name": "Enterrador",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Llueva o haga sol"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Dedos largos"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Habla con los cadáveres"
+      },
+      "int": {
+        "value": 2,
+        "concept": "No sabe cerrar la boca"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 4,
+        "concept": "Detectar intrusos en la noche"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Cavar"
+      },
+      "combate": {
+        "value": 3,
+        "concept": "Palazo"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Hurtar joyas a los muertos"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "Tratar con los familiares"
+      },
+      "cultura": {
+        "value": 2,
+        "concept": "Identificar cadáver"
+      },
+      "profesion": {
+        "value": 1,
+        "concept": "Coche fúnebre"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Libro 3 / Capítulo 14",
+        "categoria": "otra",
+        "valor": 238,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 12,
+      "des": 10
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 238",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1700,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Enterrador",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

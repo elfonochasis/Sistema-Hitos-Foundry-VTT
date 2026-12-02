@@ -1,0 +1,177 @@
+{
+  "_id": "9ea9fb6722e78a97",
+  "_key": "!actors!9ea9fb6722e78a97",
+  "name": "Lloigor",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Acechador invisible",
+    "atributos": {
+      "for": {
+        "value": 17,
+        "concept": "Tetradimensional"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "3   Se mueve de forma extraña"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Adicto a absorber mentes"
+      },
+      "int": {
+        "value": 7,
+        "concept": "Incapaz de olvidar"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 7,
+        "concept": "Forma de reptil"
+      },
+      "combate": {
+        "value": 3,
+        "concept": "Garras y mordiscos"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Percepción alienígena"
+      },
+      "subterfugio": {
+        "value": 6,
+        "concept": "Contacto mental"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 19
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 57,
+      "consolidated": 0
+    },
+    "rd": 8,
+    "defensa": {
+      "normal": 15,
+      "des": 12
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 5,
+      "distancia": 0
+    },
+    "ataques": "Garras +6 (M+5), Vórtice de energía +8 (CM+1)",
+    "terror": "Miedo (media, m/M).",
+    "fuente": "Cultos Innombrables, pág. 146",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "5e1b560c9af86428",
+      "_key": "!actors.items!9ea9fb6722e78a97.5e1b560c9af86428",
+      "name": "Garras",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "M",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 146",
+        "description": "<p>Ataque del perfil: +6 (M+5).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    },
+    {
+      "_id": "d0db96ec6b6c5543",
+      "_key": "!actors.items!9ea9fb6722e78a97.d0db96ec6b6c5543",
+      "name": "Vórtice de energía",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "CM",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 146",
+        "description": "<p>Ataque del perfil: +8 (CM+1).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    },
+    {
+      "_id": "8e01bd697226338f",
+      "_key": "!actors.items!9ea9fb6722e78a97.8e01bd697226338f",
+      "name": "Protección natural",
+      "type": "armor",
+      "img": "systems/hitos/assets/icons/armor.svg",
+      "system": {
+        "rd": 8,
+        "equipped": true,
+        "fuente": "Cultos Innombrables, pág. 146"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 1700,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Lloigor",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "_id": "53cbbcd5500f703f",
+  "_key": "!actors!53cbbcd5500f703f",
+  "name": "Autómata",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Autómata",
+    "atributos": {
+      "for": {
+        "value": 5,
+        "concept": "Tenaz"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Andares rígidos"
+      },
+      "vol": {
+        "value": 0,
+        "concept": ""
+      },
+      "int": {
+        "value": 4,
+        "concept": "Quiere ser como tú"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 4,
+        "concept": "Te busca entre las sombras"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Incansable"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Hacerte tropezar"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Ya está aquí... a tu espalda"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 13,
+      "des": 11
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 178",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "especial": "<p><b>Capacidades especiales:</b> Metálico. Consulta su descripción en Hitos: Guía Genérica, pág. 178.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Autómata",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

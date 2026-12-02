@@ -1,0 +1,115 @@
+{
+  "_id": "2e9177a52992a83b",
+  "_key": "!actors!2e9177a52992a83b",
+  "name": "Mecánico",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Brazos fuertes"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Manitas"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Modales rudos"
+      },
+      "int": {
+        "value": 2,
+        "concept": "No pudo estudiar"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 3,
+        "concept": "Levantar pesos"
+      },
+      "combate": {
+        "value": 3,
+        "concept": "Golpear con llave inglesa"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Buscar la avería"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Negociar las condiciones"
+      },
+      "subterfugio": {
+        "value": 2,
+        "concept": "Inflar el precio"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Reparaciones"
+      },
+      "profesion": {
+        "value": 2,
+        "concept": "Furgoneta"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 243",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2600,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Mecánico",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

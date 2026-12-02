@@ -1,0 +1,27 @@
+{
+  "_id": "dc38cbe86d1e4e26",
+  "_key": "!items!dc38cbe86d1e4e26",
+  "name": "Rodela",
+  "type": "armor",
+  "img": "systems/hitos/assets/icons/armor.svg",
+  "system": {
+    "rd": 0,
+    "defensa": 1,
+    "fortaleza": "3",
+    "tipo": "",
+    "fuente": "Taura, pág. 66",
+    "description": "<p>Los escudos suman su bonificación a la Defensa.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

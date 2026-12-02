@@ -1,0 +1,161 @@
+{
+  "_id": "caf80702f5c9cdb0",
+  "_key": "!actors!caf80702f5c9cdb0",
+  "name": "28 400 811 «ross»",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Vocación por curar",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Algo obeso"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Minucioso"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Calmado"
+      },
+      "int": {
+        "value": 5,
+        "concept": "Sensato"
+      }
+    },
+    "habilidades": {
+      "subterfugio": {
+        "value": 4,
+        "concept": "Ocultar sus sentimientos"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Burocracia sanitaria"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Ejercicio aeróbico"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Lidiar con pacientes agresivos"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Analizar cadáver"
+      },
+      "interaccion": {
+        "value": 6,
+        "concept": "Calmar paciente"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Sanar"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 13,
+      "des": 11
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "Sin armas +8 (m+2)",
+    "terror": "",
+    "fuente": "2084, pág. 189",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "hito1": {
+      "value": "Tuvo un asunto sentimental y no muy legal con otra ciudadana, cuyo número no recuerda",
+      "spent": false
+    },
+    "hito2": {
+      "value": "Le marcó durante su periodo de prácticas salvar la vida a un preciudadano de menos de un año de edad",
+      "spent": false
+    },
+    "hito3": {
+      "value": "Su hermano, 28 670 161, era un médico bastante prestigioso",
+      "spent": false
+    },
+    "hito4": {
+      "value": "Tuvo pesadillas todas las noches hasta los quince años",
+      "spent": false
+    },
+    "complicacion": {
+      "value": "No es virgen y se siente culpable por ello",
+      "spent": false
+    }
+  },
+  "items": [
+    {
+      "_id": "5a940ae8327d083a",
+      "_key": "!actors.items!caf80702f5c9cdb0.5a940ae8327d083a",
+      "name": "Sin armas",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "m",
+        "aspectos": "",
+        "fuente": "2084, pág. 189",
+        "description": "<p>Ataque del perfil: +8 (m+2).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 1700,
+  "flags": {
+    "hitos": {
+      "game": "2084"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "28 400 811 «ross»",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

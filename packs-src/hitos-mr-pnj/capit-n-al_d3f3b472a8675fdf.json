@@ -1,0 +1,115 @@
+{
+  "_id": "d3f3b472a8675fdf",
+  "_key": "!actors!d3f3b472a8675fdf",
+  "name": "Capitán Al",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Esclavista respetable",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Recio"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Tranquilo"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Confiado"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Experimentado"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 5,
+        "concept": "Lucha de pozo"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Esconder los defectos"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Esclavista veterano"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "De joven trabajó de leñador"
+      },
+      "interaccion": {
+        "value": 6,
+        "concept": "No se le escapa una"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Personalidad magnética"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "El mercado de esclavos"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 13,
+      "des": 11
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 219",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 100,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Capitán Al",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

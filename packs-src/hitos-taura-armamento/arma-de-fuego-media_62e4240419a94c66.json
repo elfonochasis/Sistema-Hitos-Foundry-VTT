@@ -1,0 +1,27 @@
+{
+  "_id": "62e4240419a94c66",
+  "_key": "!items!62e4240419a94c66",
+  "name": "Arma de fuego media",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "CM",
+    "tipoDanio": "P",
+    "fortaleza": "4",
+    "fuente": "Taura, pág. 66",
+    "description": "<p>El nivel de daño puede variar según la calidad (m, C o M). Recargar un arma de fuego requiere un turno.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

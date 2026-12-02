@@ -1,0 +1,28 @@
+{
+  "_id": "6d07ad9b0692cf74",
+  "_key": "!items!6d07ad9b0692cf74",
+  "name": "Pierna mecánica",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Pierna",
+    "beneficio": "+2 a Reflejos / Daño cuerpo a cuerpo C / Nueva habilidad",
+    "complicacion": "Rigidez aleatoria / Imparable / Las juntas requieren cuidados",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "fuente": "Postapocalyptica: Mundo roto, pág. 132"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

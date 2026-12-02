@@ -1,0 +1,27 @@
+{
+  "_id": "214c4ca89b00d054",
+  "_key": "!items!214c4ca89b00d054",
+  "name": "Elfo",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "rasgoComun": "Visión",
+    "rasgos": "Visión, Longevidad",
+    "taras": "Arrogancia",
+    "caracteristica": "Puntuaciones según el nivel de poder (ver tabla)",
+    "fuente": "Hitos: Guía Genérica, pág. 58"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

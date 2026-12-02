@@ -1,0 +1,140 @@
+{
+  "_id": "6f23a41da7e83b48",
+  "_key": "!actors!6f23a41da7e83b48",
+  "name": "Anker del Este",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Anciano Magistrado cansado",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Buen porte"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Lento en reaccionar"
+      },
+      "vol": {
+        "value": 7,
+        "concept": "Respetable"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Tradicional"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 2,
+        "concept": "Puños"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Vista cansada"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Mentir cuando es necesario"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "Cerrar tratos beneficiosos para él"
+      },
+      "cultura": {
+        "value": 7,
+        "concept": "Leyes locales"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Achacoso"
+      },
+      "profesion": {
+        "value": 1,
+        "concept": "Pistola familiar"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Exponer convincentemente sus argumentos",
+        "categoria": "otra",
+        "valor": 5,
+        "spent": false
+      },
+      {
+        "nombre": "Dar discursos en momentos importantes",
+        "categoria": "interaccion",
+        "valor": 3,
+        "spent": false
+      },
+      {
+        "nombre": "Senda del Agua",
+        "categoria": "otra",
+        "valor": 1,
+        "spent": false
+      },
+      {
+        "nombre": "Contentar a Las Familias",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 228",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 600,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Anker del Este",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

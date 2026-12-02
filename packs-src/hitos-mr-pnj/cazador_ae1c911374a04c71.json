@@ -1,0 +1,115 @@
+{
+  "_id": "ae1c911374a04c71",
+  "_key": "!actors!ae1c911374a04c71",
+  "name": "Cazador",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 5,
+        "concept": "Brazos fuertes"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Siempre alerta"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Paciente"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Observador"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Armas de caza"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Buscar presas"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Esconderse"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Trato con animales"
+      },
+      "ffisica": {
+        "value": 6,
+        "concept": "Prácticamente vive en el exterior"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Vida salvaje de su región"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Aprovechar al máximo la caza"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 16,
+      "des": 14
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 329",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4800,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Cazador",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

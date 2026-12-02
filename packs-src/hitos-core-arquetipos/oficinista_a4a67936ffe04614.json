@@ -1,0 +1,115 @@
+{
+  "_id": "a4a67936ffe04614",
+  "_key": "!actors!a4a67936ffe04614",
+  "name": "Oficinista",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 2,
+        "concept": "Enjuto"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Pausado"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Gris"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Metódico"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 2,
+        "concept": "Papeleo"
+      },
+      "ffisica": {
+        "value": 2,
+        "concept": "Vida sedentaria"
+      },
+      "percepcion": {
+        "value": 1,
+        "concept": "Clavar bolígrafo"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Poner atención"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Contabilidad creativa"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Atención al público"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Ofimática"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 3
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 9,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 9,
+      "des": 7
+    },
+    "iniciativa": 3,
+    "danio": {
+      "cuerpo": 0,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 245",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3000,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Oficinista",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

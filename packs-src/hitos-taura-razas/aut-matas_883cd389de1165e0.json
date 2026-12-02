@@ -1,0 +1,27 @@
+{
+  "_id": "883cd389de1165e0",
+  "_key": "!items!883cd389de1165e0",
+  "name": "Autómatas",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "+1 a elección",
+    "rasgos": "Aspecto: Cuerpo artificial. Talento: Cuerpo moldeable",
+    "taras": "",
+    "ejemplos": "Época: Presente",
+    "fuente": "Taura, pág. 35"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

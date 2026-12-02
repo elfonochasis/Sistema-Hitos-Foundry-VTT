@@ -1,0 +1,25 @@
+{
+  "_id": "21ca182b3cd3c9dd",
+  "_key": "!items!21ca182b3cd3c9dd",
+  "name": "Cañón de carro de combate ligero",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "mCM+1d",
+    "aspectos": "Contra vehículos",
+    "fuente": "Trauma Unit, pág. 22"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

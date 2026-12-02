@@ -1,0 +1,134 @@
+{
+  "_id": "8c82581a0e9b8069",
+  "_key": "!actors!8c82581a0e9b8069",
+  "name": "Nikolai",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Vigilante preocupado",
+    "atributos": {
+      "for": {
+        "value": 5,
+        "concept": "Buenos pulmones"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Flexible"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Frustrado"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Buen oído"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 5,
+        "concept": "Pistola automática"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Detectar descontentos"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Mentir a los superiores"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Entrena para liberar tensiones"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Garrote"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Simular autoridad"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "Demasiado empático"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Jerarquía de poder",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      },
+      {
+        "nombre": "Montar guardia",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      },
+      {
+        "nombre": "Detener trabajadores",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 15,
+      "des": 13
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 265",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2100,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Nikolai",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_id": "6718212301315e6a",
+  "_key": "!items!6718212301315e6a",
+  "name": "Ataque sin armas",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "cuerpo",
+    "damage": "m",
+    "aspectos": "Puños; Patadas",
+    "fuente": "Trauma Unit, pág. 22"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

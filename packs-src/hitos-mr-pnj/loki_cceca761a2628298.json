@@ -1,0 +1,112 @@
+{
+  "_id": "cceca761a2628298",
+  "_key": "!actors!cceca761a2628298",
+  "name": "Loki",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 6,
+        "concept": "Semicorpóreo"
+      },
+      "ref": {
+        "value": 7,
+        "concept": "Siempre activo"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "Personalidad voluble"
+      },
+      "int": {
+        "value": 5,
+        "concept": "Simplón"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 6,
+        "concept": "Combate imaginativo"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Hermoso a la vista"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Apariencia ilusoria"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Absorto en sus cosas"
+      },
+      "interaccion": {
+        "value": 8,
+        "concept": "Ofertas tentadoras"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Deseos de la víctima"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 9
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 27,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 18,
+      "des": 16
+    },
+    "iniciativa": 9,
+    "danio": {
+      "cuerpo": 3,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 343",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "especial": "<p><b>Capacidades especiales:</b> Resistencia al daño, Por ejemplo. Consulta su descripción en Postapocalyptica: Mundo roto, pág. 343.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 6800,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Loki",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

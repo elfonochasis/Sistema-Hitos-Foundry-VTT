@@ -1,0 +1,27 @@
+{
+  "_id": "9f30bd44065f3890",
+  "_key": "!items!9f30bd44065f3890",
+  "name": "Comunicación electrónica",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "glifo",
+    "atributo": "vol",
+    "damage": "",
+    "coste": "1 punto de cobertura",
+    "fuente": "Unrealms, pág. 60",
+    "description": "<p>Permite preguntar a un dispositivo y recibir la respuesta mentalmente.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

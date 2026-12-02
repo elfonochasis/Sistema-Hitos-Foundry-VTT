@@ -1,0 +1,111 @@
+{
+  "_id": "8197fdf2e6126538",
+  "_key": "!actors!8197fdf2e6126538",
+  "name": "Periodista",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Liviana"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Siempre al tanto"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Inconformista"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Afán de saberlo todo"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 3,
+        "concept": "Correr con la cámara a cuestas"
+      },
+      "combate": {
+        "value": 2,
+        "concept": "Autodefensa"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Buscar la foto perfecta"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Mentir para acceder a sitios"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Preguntas incómodas"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Temas de actualidad"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 246",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3300,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Periodista",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

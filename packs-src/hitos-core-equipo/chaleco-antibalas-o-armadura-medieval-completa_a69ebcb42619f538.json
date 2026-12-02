@@ -1,0 +1,25 @@
+{
+  "_id": "a69ebcb42619f538",
+  "_key": "!items!a69ebcb42619f538",
+  "name": "Chaleco antibalas o armadura medieval completa",
+  "type": "armor",
+  "img": "systems/hitos/assets/icons/armor.svg",
+  "system": {
+    "rd": 8,
+    "equipped": false,
+    "aspectos": "Pesada; Incómoda",
+    "fuente": "Hitos: Guía Genérica, pág. 41"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "_id": "496942506237ad44",
+  "_key": "!actors!496942506237ad44",
+  "name": "GUL",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Necrófago grotesco",
+    "atributos": {
+      "for": {
+        "value": 5,
+        "concept": "Parece un muerto viviente"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "4   Para cuando te das cuenta ya está aquí"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Hedor de la tumba"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Si le dejas en paz, te dejará en paz"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 4,
+        "concept": "Correr por túneles"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Garrazo"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Ver en la oscuridad"
+      },
+      "subterfugio": {
+        "value": 6,
+        "concept": "Silencioso como la muerte"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Mantiene sus conocimientos"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "Conserva la capacidad de hablar"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "Acoger nuevos miembros"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Criatura de la cripta",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 14,
+      "des": 11
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 0
+    },
+    "ataques": "Garras +9 (C+2)",
+    "terror": "Estupor (media, m/M), miedo si se le co- noció cuando era humano (media, 1/m).",
+    "fuente": "Cultos Innombrables, pág. 138",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "especial": "<p><b>Capacidades especiales:</b> Acoger nuevos miembros, Criatura de la cripta. Consulta su descripción en Cultos Innombrables, pág. 138.</p>"
+  },
+  "items": [
+    {
+      "_id": "b726d07230348de9",
+      "_key": "!actors.items!496942506237ad44.b726d07230348de9",
+      "name": "Garras",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "C",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 138",
+        "description": "<p>Ataque del perfil: +9 (C+2).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.0.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 800,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "GUL",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

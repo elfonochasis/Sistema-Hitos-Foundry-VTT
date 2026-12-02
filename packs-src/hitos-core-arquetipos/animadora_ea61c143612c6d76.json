@@ -1,0 +1,122 @@
+{
+  "_id": "ea61c143612c6d76",
+  "_key": "!actors!ea61c143612c6d76",
+  "name": "Animadora",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 2,
+        "concept": "Despampanante"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Coordinada"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Asustadiza"
+      },
+      "int": {
+        "value": 2,
+        "concept": "A mí no me preguntes, solo soy una chica"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 1,
+        "concept": "Pelea de gatas"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Buscar caras conocidas entre el público"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Bailar con estilo"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Evitar al baboso de turno"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Derretir con una mirada"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Reina de la fiesta"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "Recitar la alineación de su equipo"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Matriculada en Filosofía",
+        "categoria": "otra",
+        "valor": 2,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 3
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 9,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 14,
+      "des": 12
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 0,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 233",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 500,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Animadora",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

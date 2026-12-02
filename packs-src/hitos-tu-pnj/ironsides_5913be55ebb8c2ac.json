@@ -1,0 +1,115 @@
+{
+  "_id": "5913be55ebb8c2ac",
+  "_key": "!actors!5913be55ebb8c2ac",
+  "name": "Ironsides",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Numerosos implantes"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "Luchador"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Fanático"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Ideas fijas"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 4,
+        "concept": "Buscar al diferente"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Intimidar"
+      },
+      "ffisica": {
+        "value": 6,
+        "concept": "Musculación"
+      },
+      "combate": {
+        "value": 6,
+        "concept": "Por la pureza de la raza"
+      },
+      "subterfugio": {
+        "value": 6,
+        "concept": "Técnicas de sabotaje"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Ideología filonazi"
+      },
+      "profesion": {
+        "value": 1,
+        "concept": "Personalizar ciberimplantes"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 17,
+      "des": 15
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 269",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4700,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Ironsides",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

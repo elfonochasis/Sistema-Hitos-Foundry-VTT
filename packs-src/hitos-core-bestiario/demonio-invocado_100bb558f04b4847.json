@@ -1,0 +1,140 @@
+{
+  "_id": "100bb558f04b4847",
+  "_key": "!actors!100bb558f04b4847",
+  "name": "Demonio invocado",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "Ente demoníaco del Más Allá",
+    "atributos": {
+      "for": {
+        "value": 7,
+        "concept": "Vigor demoníaco"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Parpadeo entre dimensiones"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Miedo a demonios mayores"
+      },
+      "int": {
+        "value": 5,
+        "concept": "Argucias semánticas"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 6,
+        "concept": "Garra emponzoñada"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Contratos con sangre"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Salto prodigioso"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Signos de miedo"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Sonrisa terrorífica"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Jerarquía del infierno"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "Profecías de las Gran Invasión"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Desollar",
+        "categoria": "otra",
+        "valor": 5,
+        "spent": false
+      },
+      {
+        "nombre": "El Más Allá",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      },
+      {
+        "nombre": "Esbirros del infierno",
+        "categoria": "otra",
+        "valor": 7,
+        "spent": false
+      },
+      {
+        "nombre": "El fuego del infierno",
+        "categoria": "otra",
+        "valor": 5,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 9
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 27,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 16,
+      "des": 14
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 3,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 178",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 100,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Demonio invocado",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

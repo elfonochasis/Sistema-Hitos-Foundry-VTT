@@ -1,0 +1,115 @@
+{
+  "_id": "62f840e5d8650d74",
+  "_key": "!actors!62f840e5d8650d74",
+  "name": "Miembro de la Banda Púrpura",
+  "type": "npc",
+  "img": "systems/hitos/assets/icons/npc.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Tipo duro"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Gatillo fácil"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Tiene bemoles"
+      },
+      "int": {
+        "value": 3,
+        "concept": "No se chupa el dedo"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 5,
+        "concept": "Abrirse camino a tiros"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Detectar a la pasma"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Cargar objetos pesados"
+      },
+      "subterfugio": {
+        "value": 7,
+        "concept": "Calles de Detroit"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Sobornos"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Mecánica"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Conducir/pilotar"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 15,
+      "des": 13
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 270",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4900,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  },
+  "prototypeToken": {
+    "name": "Miembro de la Banda Púrpura",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/icons/npc.svg"
+    }
+  }
+}

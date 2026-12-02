@@ -1,0 +1,25 @@
+{
+  "_id": "d9fdeeeaf9e37a84",
+  "_key": "!items!d9fdeeeaf9e37a84",
+  "name": "Forjar espiral de hierro estelar",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "superior",
+    "atributo": "int",
+    "tiradaRequerida": true,
+    "fuente": "Cultos Innombrables, pág. 198"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 4900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.0.0"
+  }
+}
