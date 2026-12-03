@@ -137,7 +137,7 @@ export function registerDrama() {
       if (!actor?.system?.drama) continue;
       const span = document.createElement("span");
       span.className = "hitos-player-drama";
-      span.title = game.i18n.format("Hitos.Drama.Jugador", { name: actor.name });
+      span.title = game.i18n.format("Hitos.DramaJugador", { name: actor.name });
       span.innerHTML = `<i class="fa-solid fa-masks-theater"></i> ${toInt(actor.system.drama.value)}`;
       li.append(span);
     }

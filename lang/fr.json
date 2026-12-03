@@ -337,7 +337,7 @@
   "Hitos.Dif.extrema": "Extrêmement difficile",
   "Hitos.Dif.casiImposible": "Presque impossible",
   "Hitos.Dinero": "Argent",
-  "Hitos.Drama.Jugador": "Drama de {name}",
+  "Hitos.DramaJugador": "Drama de {name}",
   "Hitos.Efecto.Titulo": "Effets",
   "Hitos.Efecto.Activar": "Activer ou désactiver",
   "Hitos.Efecto.AlUsar": "à l'utilisation",
