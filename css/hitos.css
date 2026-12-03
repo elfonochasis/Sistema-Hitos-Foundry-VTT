@@ -655,3 +655,11 @@ body.hitos-theme-traumaunit #pause figcaption { font-family: "Orbitron", sans-se
 body.hitos-theme-taura #pause figcaption { font-family: "Almendra", serif; }
 body.hitos-theme-unrealms #pause figcaption { font-family: "Cinzel", serif; }
 body.hitos-theme-mundoroto #pause figcaption { font-family: "Black Ops One", sans-serif; }
+.hitos-roll-dialog .form-fields { flex: 1.2; min-width: 0; }
+.hitos-roll-dialog .form-fields select { flex: 1; min-width: 0; }
+.hitos-card__buttons { flex-wrap: wrap; }
+.hitos-card__buttons button { white-space: nowrap; }
+.hitos-statblock__attrs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.hitos-statblock__attr { min-width: 0; grid-template-columns: minmax(0, 1fr) 3rem; }
+.hitos-statblock__attr input { min-width: 0; width: 100%; box-sizing: border-box; }
+.hitos-game-card__title { overflow-wrap: normal; word-break: normal; hyphens: none; line-height: 1.1; }
