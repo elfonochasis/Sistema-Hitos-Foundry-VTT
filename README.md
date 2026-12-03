@@ -168,6 +168,8 @@ La **bonificación al daño** del atacante se suma sola y los **críticos** mult
 - Si el actor no es tuyo (un jugador hiriendo a un PNJ), lo aplica automáticamente el **director conectado**.
 - La tarjeta de daño se susurra al director y a los propietarios de los actores afectados.
 - **Daño masivo:** si el daño iguala o supera el Aguante, la tarjeta ofrece la **prueba de Aguante a 12**; si falla, se pierde toda la Resistencia restante.
+- **Moribundo:** al empezar el turno de un personaje moribundo, el director y el jugador reciben el botón de la **prueba de Aguante a 15**. Si falla, muere; con un crítico se estabiliza y deja de tirar hasta que vuelva a recibir daño.
+- La **iniciativa** del combate incluye las penalizaciones por heridas.
 - **Estados:** Sano, Herido (−2), Incapacitado (−5) y Moribundo según los múltiplos de Aguante; igual con la Estabilidad mental (Alterado, Trastornado, Enloquecido) y la Entereza.
 - **Taura:** cada vez que el daño supera el Aguante (con la PA) es una herida en Salud; si no lo supera, un nivel de Fatiga. Las armaduras protegen la mitad contra los tipos de daño que no cubren.
 
@@ -229,7 +231,7 @@ El director tiene en la hoja de cada personaje el botón **Expediente** (balanza
 
 ### Trauma Unit
 
-Medidor de **Transhumanismo frente a Humanidad** en la hoja y aviso susurrado de **ciberneurosis** cuando el Transhumanismo la alcanza.
+Medidor de **Transhumanismo frente a Humanidad** en la hoja con la escala de **ciberneurosis** del manual: *alterado* (igual a la Humanidad, −2 social situacional), *ciberneurosis* (mayor, −2 a cualquier acción, que se aplica solo a las tiradas y a la iniciativa), *grave* (el doble, además −5 social) y *perdido en la máquina* (más del doble). Cada cambio de estado se susurra al director y al jugador.
 
 ### Unrealms
 

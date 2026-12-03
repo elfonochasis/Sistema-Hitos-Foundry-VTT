@@ -107,6 +107,33 @@
   padding: 0;
 }
 .application.hitos-dialog .window-content { padding: .75rem; }
+/* En los diálogos se desplaza el contenido y los botones quedan siempre a la vista
+   (vale tanto si el formulario es la propia ventana como si va dentro de ella). */
+.application.hitos-dialog .window-content,
+.application.hitos-dialog .window-content > form { display: flex; flex-direction: column; flex: 1 1 auto; min-height: 0; overflow: hidden; }
+.application.hitos-dialog .dialog-content { flex: 1 1 auto; min-height: 0; overflow-y: auto; overflow-x: hidden; }
+.application.hitos-dialog .form-footer { flex: 0 0 auto; }
+
+/* La cabecera y las pestañas quedan fijas; solo se desplaza el contenido de la pestaña (#62).
+   Sin esto, el contenido que no cabe se corta y, al enfocar un campo, el navegador desplaza
+   el contenedor oculto y corta también la parte de arriba. */
+.application.hitos.sheet .window-content {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-height: 0;
+}
+.application.hitos.sheet .window-content > .hitos-header,
+.application.hitos.sheet .window-content > .hitos-tabs { flex: 0 0 auto; }
+.application.hitos.sheet .window-content > .hitos-tab,
+.application.hitos.sheet .window-content > .hitos-item-body,
+.application.hitos.sheet .window-content > .hitos-statblock {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+}
 .application.hitos.sheet .window-header,
 .application.hitos-dialog .window-header {
   background: var(--h-head-bg);
@@ -281,13 +308,14 @@
   font-family: var(--h-font-head);
   text-transform: var(--h-title-transform);
   font-size: .95rem;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 .hitos .hitos-attribute__value { font-size: 1.25rem; font-family: var(--h-font-head); height: 2rem; font-weight: 700; color: var(--h-accent); }
 
 /* ---------- Habilidades ---------- */
 .hitos-skills { display: grid; grid-template-columns: 1fr 1fr; gap: .3rem .8rem; }
 .hitos-skill { display: grid; grid-template-columns: 22px 6.2rem 2.6rem 1fr; gap: .3rem; align-items: center; }
-.hitos-skills--extra .hitos-skill { grid-template-columns: 6.8rem 1.2rem 2.6rem 1fr 1rem; }
+.hitos-skills--extra .hitos-skill { grid-template-columns: 6.8rem 1.2rem 2.6rem 4.2rem 1fr 1rem; }
 .hitos-skill__icon { width: 22px; height: 22px; border: none; filter: var(--h-icon-filter, none); }
 .hitos-theme-cultos .hitos-skill__icon, .hitos-theme-traumaunit .hitos-skill__icon, .hitos-theme-unrealms .hitos-skill__icon { filter: invert(1) brightness(1.4); }
 .hitos-skill__label { font-size: .88rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -374,7 +402,7 @@
 }
 .hitos-item:last-child { border-bottom: none; }
 .hitos-item__img { width: 28px; height: 28px; border: 1px solid var(--h-panel-border); border-radius: calc(var(--h-radius) / 2); cursor: pointer; object-fit: cover; }
-.hitos-item__name { font-weight: 600; }
+.hitos-item__name { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .hitos-item__summary { font-size: .8rem; color: var(--h-ink-soft); white-space: nowrap; }
 .hitos-item__controls { display: inline-flex; gap: .45rem; font-size: .8rem; color: var(--h-ink-soft); align-items: center; }
 .hitos-item__controls a:hover, .hitos-item__controls a.active { color: var(--h-accent); }
@@ -534,6 +562,11 @@ body.hitos-chat-themed .hitos-card__buttons button:hover { border-color: var(--h
 .hitos .hitos-header__drama input, .hitos .hitos-drama__value { font-variant-numeric: lining-nums; }
 
 /* ---------- Ventanas estrechas ---------- */
+@container (max-width: 560px) {
+  .hitos-tabs .item { font-size: .72rem; letter-spacing: 0; padding: .45rem .15rem; }
+  .hitos-header:not(.hitos-header--item) { grid-template-columns: 80px 1fr auto; }
+  .hitos-header:not(.hitos-header--item) .hitos-header__portrait img { width: 80px; height: 80px; }
+}
 @container (max-width: 620px) {
   .hitos-attributes, .hitos-skills, .hitos-hitos-grid, .hitos-columns { grid-template-columns: 1fr; }
 }
@@ -669,8 +702,9 @@ body.hitos-theme-mundoroto #pause figcaption { font-family: "Black Ops One", san
 .hitos .hitos-item__uses.empty { color: #b3261e; font-weight: 700; }
 .hitos .hitos-field--uses .hitos-uses { display: inline-flex; align-items: center; gap: .2rem; }
 .hitos .hitos-field--uses .hitos-uses input, .hitos .hitos-field--short input { width: 4rem; }
-.hitos .hitos-skill__type { width: 2.2rem; min-width: 2.2rem; font-size: .75rem; height: 1.6rem; padding: 0; }
-.hitos .hitos-skill__mark { opacity: .75; margin: 0 .15rem; }
+.hitos .hitos-skill__typewrap { display: flex; align-items: center; gap: .2rem; min-width: 0; }
+.hitos .hitos-skill__type { flex: 1; min-width: 0; font-size: .75rem; height: 1.6rem; padding: 0 .1rem; }
+.hitos .hitos-skill__mark { flex: 0 0 auto; opacity: .8; }
 .hitos .hitos-crew { display: flex; align-items: center; justify-content: space-between; gap: .5rem; margin: .5rem 0; padding: .4rem .5rem; border: 1px dashed var(--h-border, rgba(0, 0, 0, .25)); border-radius: 4px; }
 .hitos .hitos-crew__pilot { display: flex; align-items: center; gap: .4rem; min-width: 0; }
 .hitos .hitos-crew__label { font-weight: 700; text-transform: uppercase; font-size: .75rem; letter-spacing: .04em; }

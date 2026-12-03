@@ -257,6 +257,18 @@ export class HitosCharacterData extends foundry.abstract.TypeDataModel {
     this.humanidad.transhumanismo = trans;
     this.humanidad.value = Math.floor((VOL + INT) / 2);
     this.humanidad.diferencia = this.humanidad.value - trans;
+    // Escala de ciberneurosis (Trauma Unit, «Ciberimplantes y ciberneurosis»); los efectos se acumulan.
+    const H = this.humanidad.value;
+    let estado = "cuerdo", mod = 0, social = 0;
+    if (trans > 0) {
+      if (trans === H) { estado = "alterado"; social = -2; }
+      else if (trans > H && trans < 2 * H) { estado = "inestable"; mod = -2; social = -2; }
+      else if (trans === 2 * H) { estado = "grave"; mod = -2; social = -5; }
+      else if (trans > 2 * H) { estado = "perdido"; mod = -2; social = -5; }
+    }
+    this.humanidad.estado = estado;
+    this.humanidad.mod = mod;
+    this.humanidad.modSocial = social;
   }
 
   _prepareTaura(game) {

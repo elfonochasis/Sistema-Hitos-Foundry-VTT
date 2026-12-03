@@ -109,7 +109,11 @@ export class HitosActor extends Actor {
       if (social) p += toInt(s.taura?.penalizacionSocial);
       return p;
     }
-    return s.woundPenalty ?? 0;
+    let p = s.woundPenalty ?? 0;
+    // Trauma Unit: la ciberneurosis penaliza cualquier acción y, aún más, las situaciones sociales.
+    // (La penalización social es situacional: la indica la hoja y la aplica el director.)
+    if (currentGameId() === "traumaunit" && s.humanidad) p += toInt(s.humanidad.mod);
+    return p;
   }
 
   /** Puntos dramáticos disponibles. */
@@ -155,7 +159,10 @@ export class HitosActor extends Actor {
     const max = toInt(s.resistencia.max);
     const massive = final > 0 && final >= aguante;
     const after = Math.min(max, before + final);
-    await this.update({ "system.resistencia.value": after });
+    const update = { "system.resistencia.value": after };
+    // Un moribundo estabilizado vuelve a tirar si sufre más daño.
+    if (final > 0 && this.getFlag("hitos", "estabilizado")) update["flags.hitos.estabilizado"] = false;
+    await this.update(update);
     return { actor: this.name, damage, rd, final, massive, aguante, after, max, status: this.system.resistencia.status };
   }
 
@@ -243,17 +250,18 @@ export class HitosActor extends Actor {
   _checkCyberpsychosis() {
     const h = this.system.humanidad;
     if (!h) return;
-    const flag = this.getFlag("hitos", "ciberneurosis");
-    const risk = h.diferencia <= 0;
-    if (risk && !flag) {
-      this.setFlag("hitos", "ciberneurosis", true);
-      ChatMessage.create({
-        speaker: ChatMessage.getSpeaker({ actor: this }),
-        whisper: game.users.filter(u => u.isGM || this.testUserPermission(u, "OWNER")).map(u => u.id),
-        content: `<div class="hitos-card hitos-theme-traumaunit is-fumble"><header class="hitos-card__head"><h3><i class="fa-solid fa-microchip"></i> ${game.i18n.localize("Hitos.Ciberneurosis")}</h3></header>
-          <p class="hitos-card__note">${game.i18n.format("Hitos.CiberneurosisAviso", { name: this.name, h: h.value, t: h.transhumanismo })}</p></div>`
-      });
-    } else if (!risk && flag) this.unsetFlag("hitos", "ciberneurosis");
+    const previous = this.getFlag("hitos", "ciberneurosis") || "cuerdo";
+    if (h.estado === previous) return;
+    this.setFlag("hitos", "ciberneurosis", h.estado);
+    const worse = ["cuerdo", "alterado", "inestable", "grave", "perdido"].indexOf(h.estado) > ["cuerdo", "alterado", "inestable", "grave", "perdido"].indexOf(previous);
+    ChatMessage.create({
+      speaker: ChatMessage.getSpeaker({ actor: this }),
+      whisper: game.users.filter(u => u.isGM || this.testUserPermission(u, "OWNER")).map(u => u.id),
+      content: `<div class="hitos-card hitos-theme-traumaunit ${worse ? "is-fumble" : ""}"><header class="hitos-card__head"><h3><i class="fa-solid fa-microchip"></i> ${game.i18n.localize("Hitos.Ciberneurosis.Titulo")}</h3>
+        <span class="hitos-card__sub">${this.name} · ${game.i18n.localize(`Hitos.Ciberneurosis.${h.estado}`)}</span></header>
+        <p class="hitos-card__note">${game.i18n.format("Hitos.Ciberneurosis.Indices", { h: h.value, t: h.transhumanismo })}</p>
+        <p class="hitos-card__note">${game.i18n.localize(`Hitos.Ciberneurosis.Efecto.${h.estado}`)}</p></div>`
+    });
   }
 }
 

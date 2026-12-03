@@ -687,7 +687,7 @@
   },
   "primaryTokenAttribute": "resistencia",
   "secondaryTokenAttribute": "estabilidadMental",
-  "initiative": "3d10dh1kh1 + @iniciativa",
+  "initiative": "3d10dh1kh1 + @iniciativa + @penalizador",
   "flags": {
     "hotReload": {
       "extensions": [

@@ -128,6 +128,11 @@ Hooks.once("ready", async () => {
 
 // Tarjetas de tirada en el chat
 Hooks.on("renderChatMessageHTML", (message, html) => Dice.onRenderChatMessage(message, html));
+// Moribundo: aviso de la prueba de Aguante al empezar su turno (lo envía un solo director).
+Hooks.on("updateCombat", (combat, changes) => {
+  if (!("turn" in changes || "round" in changes) || !game.users.activeGM?.isSelf) return;
+  Dice.promptDying(combat);
+});
 
 // Arrastrar objetos a la barra de macros
 Hooks.on("hotbarDrop", (bar, data, slot) => {

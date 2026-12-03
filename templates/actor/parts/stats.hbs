@@ -76,10 +76,12 @@
         </select>
         <a class="hitos-skill__roll rollable" data-action="rollExtra" data-index="{{index}}" title="{{localize 'Hitos.Roll.Tirar'}}"><i class="fa-solid fa-dice-d10"></i></a>
         <input class="hitos-skill__value" type="number" name="system.habilidadesExtra.{{index}}.valor" value="{{valor}}"/>
-        <select class="hitos-skill__type" name="system.habilidadesExtra.{{index}}.tipo" data-tooltip="Hitos.TipoHab.Titulo">
-          {{selectOptions ../skillTypes selected=tipo}}
-        </select>
-        {{#if typeIcon}}<i class="hitos-skill__mark {{typeIcon}}" data-tooltip="{{typeLabel}}"></i>{{/if}}
+        <span class="hitos-skill__typewrap">
+          {{#if typeIcon}}<i class="hitos-skill__mark {{typeIcon}}" data-tooltip="{{typeLabel}}"></i>{{/if}}
+          <select class="hitos-skill__type" name="system.habilidadesExtra.{{index}}.tipo" data-tooltip="Hitos.TipoHab.Titulo">
+            {{selectOptions ../skillTypes selected=tipo}}
+          </select>
+        </span>
         <input class="hitos-aspect" type="text" name="system.habilidadesExtra.{{index}}.nombre" value="{{nombre}}" placeholder="{{localize 'Hitos.NombreHabilidad'}}"/>
         <a class="hitos-skill__delete" data-action="extraDelete" data-index="{{index}}" title="{{localize 'Hitos.Borrar'}}"><i class="fa-solid fa-trash"></i></a>
       </div>
@@ -119,7 +121,7 @@
           </div>
           {{/with}}
           <label>{{localize "Hitos.Ajuste"}} <input type="number" name="system.humanidad.ajuste" value="{{ajuste}}"/></label>
-          {{#if warning}}<span class="hitos-warning"><i class="fa-solid fa-triangle-exclamation"></i> {{localize "Hitos.Ciberneurosis"}}</span>{{/if}}
+          {{#if warning}}<span class="hitos-warning" data-tooltip="{{efecto}}"><i class="fa-solid fa-triangle-exclamation"></i> {{estado}}</span>{{/if}}
         </div>
         {{/if}}
       {{/each}}
