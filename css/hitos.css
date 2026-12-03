@@ -148,7 +148,7 @@
   right: 120px; top: -18px;
   width: 170px; height: 170px;
   background: var(--h-emblem) center/contain no-repeat;
-  opacity: .35;
+  opacity: .16;
   pointer-events: none;
 }
 .hitos-header > * { position: relative; z-index: 1; }
@@ -506,7 +506,7 @@ body.hitos-chat-themed .hitos-card__buttons button:hover { border-color: var(--h
 }
 .hitos-game-card__banner::after {
   content: ""; position: absolute; right: -14px; top: -14px; width: 100px; height: 100px;
-  background: var(--h-emblem) center/contain no-repeat; opacity: .5;
+  background: var(--h-emblem) center/contain no-repeat; opacity: .3;
 }
 .hitos-game-card__title { position: relative; z-index: 1; font-family: var(--h-font-head); font-size: 1.05rem; overflow-wrap: anywhere; hyphens: auto; line-height: 1.15; text-transform: var(--h-title-transform); }
 .hitos-game-card__tagline { position: relative; z-index: 1; font-size: .75rem; opacity: .8; }
@@ -640,7 +640,7 @@ body.hitos-chat-themed .hitos-card__buttons button:hover { border-color: var(--h
 .hitos-importer textarea { width: 100%; font-family: monospace; font-size: .8rem; }
 
 /* Pausa temática */
-body[class*="hitos-theme-"] #pause img { opacity: .9; animation-duration: 12s; }
+body[class*="hitos-theme-"] #pause img { opacity: .85; animation-duration: 12s; filter: drop-shadow(0 0 12px rgba(0, 0, 0, .8)); }
 body.hitos-theme-core #pause img { content: url("../assets/themes/core.svg"); }
 body.hitos-theme-cultos #pause img { content: url("../assets/themes/cultos.svg"); }
 body.hitos-theme-lcdt #pause img { content: url("../assets/themes/lcdt.svg"); }

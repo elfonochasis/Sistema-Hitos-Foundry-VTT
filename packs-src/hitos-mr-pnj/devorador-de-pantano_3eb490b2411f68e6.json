@@ -3,7 +3,7 @@
   "_key": "!actors!3eb490b2411f68e6",
   "name": "Devorador de pantano",
   "type": "npc",
-  "img": "systems/hitos/assets/tokens/animal.svg",
+  "img": "systems/hitos/assets/tokens/bestia.svg",
   "system": {
     "concepto": "",
     "atributos": {
@@ -102,7 +102,7 @@
     "displayBars": 20,
     "disposition": -1,
     "texture": {
-      "src": "systems/hitos/assets/tokens/animal.svg"
+      "src": "systems/hitos/assets/tokens/bestia.svg"
     },
     "ring": {
       "enabled": true,
