@@ -1,6 +1,6 @@
 {
   "name": "hitos-foundry-vtt",
-  "version": "2.1.1",
+  "version": "2.1.2",
   "private": true,
   "description": "Herramientas de desarrollo del sistema Hitos para Foundry VTT",
   "type": "module",
