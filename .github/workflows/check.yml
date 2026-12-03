@@ -21,6 +21,8 @@ jobs:
         run: |
           for f in system.json lang/*.json packs-src/_packs.json; do jq empty "$f"; done
           find packs-src -name '*.json' -print0 | xargs -0 -n 200 jq empty
+      - name: Claves de idioma (como las carga Foundry)
+        run: node tools/check-lang.mjs .
       - name: Compilar compendios
         run: |
           npm install --no-audit --no-fund
