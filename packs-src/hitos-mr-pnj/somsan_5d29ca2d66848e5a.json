@@ -94,7 +94,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> La Voz en el Camino</li><li><b>Puntos fuertes:</b> Reacción rápida (Reflejos 6), Líder nato (Voluntad 6), Lucha nómada (Combate 6), Negociar (Interacción 6), Bueno trepando (Forma física 6)</li><li><b>Punto débil:</b> Músculos resistentes (Fortaleza 4)</li><li><b>Papel sugerido:</b> Rival, matón o guardaespaldas</li><li><b>En combate:</b> Iniciativa 7; Defensa 16; Aguante 7; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 243.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -111,7 +112,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Somsan",

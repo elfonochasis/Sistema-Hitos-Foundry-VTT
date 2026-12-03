@@ -1,7 +1,7 @@
 {
   "_id": "b506ae10d0407936",
   "_key": "!actors!b506ae10d0407936",
-  "name": "21 102 840 «senor»",
+  "name": "21 102 840 «Señor»",
   "type": "npc",
   "img": "systems/hitos/assets/tokens/humano.svg",
   "system": {
@@ -101,7 +101,8 @@
     "complicacion": {
       "value": "Cree que todos en su entorno ansían robarle el puesto",
       "spent": false
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Delegado de Ciudad 22</li><li><b>Puntos fuertes:</b> Ha dejado a mucha gente por el camino (Voluntad 7), Astuto (Intelecto 7), Conocedor del sistema (Cultura 8), Parecer entrañable e inofensivo (Subterfugio 7), Figura de autoridad (Interacción 7)</li><li><b>Punto débil:</b> Principio de Parkinson (Reflejos 1)</li><li><b>Papel sugerido:</b> Fuente de información o consejero</li><li><b>En combate:</b> Iniciativa 4; Defensa 8; Aguante 4; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en 2084, pág. 180.</i></p>"
   },
   "items": [
     {
@@ -126,7 +127,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
@@ -151,7 +152,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -169,10 +170,10 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
-    "name": "21 102 840 «senor»",
+    "name": "21 102 840 «Señor»",
     "actorLink": false,
     "bar1": {
       "attribute": "resistencia"

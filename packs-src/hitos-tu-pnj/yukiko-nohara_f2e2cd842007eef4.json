@@ -81,7 +81,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Respiro la red (Intelecto 8), Senshi Ketto (Reflejos 6), Sexto sentido (Percepción 7), Programadora informática (Profesión 7), Trampas informáticas (Subterfugio 6)</li><li><b>Punto débil:</b> Delgada (Fortaleza 2)</li><li><b>Papel sugerido:</b> Vigía, testigo o rastreador</li><li><b>En combate:</b> Iniciativa 10; Defensa 16; Aguante 5; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Trauma Unit, pág. 126.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -98,7 +99,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Yukiko Nohara",

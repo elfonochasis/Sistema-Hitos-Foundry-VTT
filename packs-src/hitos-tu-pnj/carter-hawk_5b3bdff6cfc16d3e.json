@@ -81,7 +81,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> As de los cielos (Reflejos 8), Vista de halcón (Intelecto 6), Máquinas voladoras (Cultura 9), Piloto instintivo (Profesión 9), Combate aéreo (Combate 8)</li><li><b>Punto débil:</b> Constitución robusta (Fortaleza 3)</li><li><b>Papel sugerido:</b> Fuente de información o consejero</li><li><b>En combate:</b> Iniciativa 11; Defensa 21; Aguante 5; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Trauma Unit, pág. 133.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -98,7 +99,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Carter Hawk",

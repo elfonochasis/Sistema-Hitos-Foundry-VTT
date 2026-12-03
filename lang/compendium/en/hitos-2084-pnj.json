@@ -1,8 +1,32 @@
 {
  "a45d6e9bf82ea9ed": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Clandestine priest</li><li><b>Strengths:</b> Selfless (Willpower 6), The Lord has a plan for everything (Intellect 4), Congregation leader (Subterfuge 6), Rhetoric (Interaction 5), Holy scriptures (Culture 5)</li><li><b>Weakness:</b> Hours at the counter (Reflexes 3)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 5; Defence 12; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in 2084, p. 142.</i></p>",
    "system.concepto": "Clandestine priest",
-   "system.fuente": "2084, p. 142"
+   "system.fuente": "2084, p. 142",
+   "system.atributos.for.concept": "Faith gives him strength",
+   "system.atributos.ref.concept": "Hours at the counter",
+   "system.atributos.vol.concept": "Selfless",
+   "system.atributos.int.concept": "The Lord has a plan for everything",
+   "system.habilidades.percepcion.concept": "Look out of the corner of his eye",
+   "system.habilidades.interaccion.concept": "Rhetoric",
+   "system.habilidades.cultura.concept": "Holy scriptures",
+   "system.habilidades.combate.concept": "Turn the other cheek",
+   "system.habilidades.subterfugio.concept": "Congregation leader",
+   "system.habilidades.profesion.concept": "Bureaucracy",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Food administration clerk",
+     "categoria": "otra",
+     "valor": 6,
+     "spent": false
+    }
+   ],
+   "system.hito1.value": "His faith is deep and true",
+   "system.hito2.value": "Memorised the Bible so he wouldn't have to carry a physical copy",
+   "system.hito3.value": "Swore before God that nobody will die again through his actions or omissions",
+   "system.hito4.value": "Has organised a group of faithful to whom he says mass illegally",
+   "system.ataques": "Unarmed +4 (m+1)"
   },
   "items": {
    "f466abd95715e676": {
@@ -13,8 +37,25 @@
  },
  "b506ae10d0407936": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> City 22 delegate</li><li><b>Strengths:</b> Has left many people by the wayside (Willpower 7), Cunning (Intellect 7), Knows the system (Culture 8), Seem endearing and harmless (Subterfuge 7), Authority figure (Interaction 7)</li><li><b>Weakness:</b> Early Parkinson's (Reflexes 1)</li><li><b>Suggested role:</b> Source of information or adviser</li><li><b>In combat:</b> Initiative 4; Defence 8; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in 2084, p. 180.</i></p>",
    "system.concepto": "City 22 delegate",
-   "system.fuente": "2084, p. 180"
+   "system.fuente": "2084, p. 180",
+   "system.atributos.for.concept": "The ravages of age",
+   "system.atributos.ref.concept": "Early Parkinson's",
+   "system.atributos.vol.concept": "Has left many people by the wayside",
+   "system.atributos.int.concept": "Cunning",
+   "system.habilidades.combate.concept": "Shoot in the back",
+   "system.habilidades.percepcion.concept": "Keeps his eyesight",
+   "system.habilidades.ffisica.concept": "Long past his physical tests",
+   "system.habilidades.subterfugio.concept": "Seem endearing and harmless",
+   "system.habilidades.interaccion.concept": "Authority figure",
+   "system.habilidades.cultura.concept": "Knows the system",
+   "system.habilidades.profesion.concept": "Power games",
+   "system.hito1.value": "Still hopes to be cloned",
+   "system.hito2.value": "Frustrated at never having become secretary-general",
+   "system.hito3.value": "Enjoys watching executions and torture sessions",
+   "system.hito4.value": "Lost his whole family in the war",
+   "system.ataques": "Unarmed +3 (m), Pistol +3 (mM)"
   },
   "items": {
    "859865c9c4ffb692": {
@@ -29,8 +70,25 @@
  },
  "96a2bd1401cbc62a": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Star broadcaster</li><li><b>Strengths:</b> Almost hypnotic voice (Willpower 7), Witty (Intellect 5), The voice of City 22 (Culture 8), Radio communications technician (Interaction 6), The king of double meanings (Subterfuge 6)</li><li><b>Weakness:</b> Sixteen hours a day in a chair (Reflexes 2)</li><li><b>Suggested role:</b> Source of information or adviser</li><li><b>In combat:</b> Initiative 4; Defence 8; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in 2084, p. 183.</i></p>",
    "system.concepto": "Star broadcaster",
-   "system.fuente": "2084, p. 183"
+   "system.fuente": "2084, p. 183",
+   "system.atributos.for.concept": "Wiry",
+   "system.atributos.ref.concept": "Sixteen hours a day in a chair",
+   "system.atributos.vol.concept": "Almost hypnotic voice",
+   "system.atributos.int.concept": "Witty",
+   "system.habilidades.ffisica.concept": "Doesn't need to do physical work",
+   "system.habilidades.combate.concept": "More of a talker than a fighter",
+   "system.habilidades.percepcion.concept": "Has a thousand ears",
+   "system.habilidades.interaccion.concept": "Radio communications technician",
+   "system.habilidades.subterfugio.concept": "The king of double meanings",
+   "system.habilidades.cultura.concept": "The voice of City 22",
+   "system.habilidades.profesion.concept": "Rules",
+   "system.hito1.value": "Although the UN tacitly allows it, his activity isn't entirely legal",
+   "system.hito2.value": "Sometimes tips off people in the UN's sights",
+   "system.hito3.value": "Practically the whole city can be seen from his office",
+   "system.hito4.value": "Has brought down people who thought themselves untouchable",
+   "system.ataques": "Unarmed +3 (m)"
   },
   "items": {
    "2d13698c1548f557": {
@@ -41,8 +99,25 @@
  },
  "b8ead780ea38497a": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Undercover anticitizen</li><li><b>Strengths:</b> Bold (Willpower 5), Gaps in knowledge (Intellect 5), Perfect cover (Subterfuge 7), Observant (Perception 6), What he has learned from the system (Culture 6)</li><li><b>Weakness:</b> All five senses alert (Reflexes 3)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 5; Defence 12; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in 2084, p. 143.</i></p>",
    "system.concepto": "Undercover anticitizen",
-   "system.fuente": "2084, p. 143"
+   "system.fuente": "2084, p. 143",
+   "system.atributos.for.concept": "Born by natural birth",
+   "system.atributos.ref.concept": "All five senses alert",
+   "system.atributos.vol.concept": "Bold",
+   "system.atributos.int.concept": "Gaps in knowledge",
+   "system.habilidades.combate.concept": "Was taught to fight",
+   "system.habilidades.percepcion.concept": "Observant",
+   "system.habilidades.subterfugio.concept": "Perfect cover",
+   "system.habilidades.interaccion.concept": "Natural charisma",
+   "system.habilidades.ffisica.concept": "Childhood in the wild",
+   "system.habilidades.cultura.concept": "What he has learned from the system",
+   "system.habilidades.profesion.concept": "Efficient with paperwork",
+   "system.hito1.value": "Never passed a citizenship exam",
+   "system.hito2.value": "Grew up outside, taken in by an anticitizen cell",
+   "system.hito3.value": "Doesn't know what happened to his companions",
+   "system.hito4.value": "Hates the numerus clausus with all his might",
+   "system.ataques": "Unarmed +7 (m+1)"
   },
   "items": {
    "e648341b33b46ed7": {
@@ -53,8 +128,33 @@
  },
  "12bfaeda84b1b074": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Clandestine barkeeper</li><li><b>Strengths:</b> Fake smile (Willpower 5), Permanently alert (Intellect 5), Knows the system (Culture 6), Keeps his eyesight (Perception 5), Seem endearing and harmless (Subterfuge 5)</li><li><b>Weakness:</b> Slight limp (Reflexes 3)</li><li><b>Suggested role:</b> Source of information or adviser</li><li><b>In combat:</b> Initiative 5; Defence 11; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in 2084, p. 182.</i></p>",
    "system.concepto": "Clandestine barkeeper",
-   "system.fuente": "2084, p. 182"
+   "system.fuente": "2084, p. 182",
+   "system.atributos.for.concept": "Never goes hungry",
+   "system.atributos.ref.concept": "Slight limp",
+   "system.atributos.vol.concept": "Fake smile",
+   "system.atributos.int.concept": "Permanently alert",
+   "system.habilidades.combate.concept": "Shoot in the back",
+   "system.habilidades.percepcion.concept": "Keeps his eyesight",
+   "system.habilidades.ffisica.concept": "Long past his physical tests",
+   "system.habilidades.subterfugio.concept": "Seem endearing and harmless",
+   "system.habilidades.interaccion.concept": "Authority figure",
+   "system.habilidades.cultura.concept": "Knows the system",
+   "system.habilidades.profesion.concept": "Power games",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Get contraband",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    }
+   ],
+   "system.hito1.value": "Has some Blue Helmets on his payroll",
+   "system.hito2.value": "A knee injury prevents him from running",
+   "system.hito3.value": "Officially works as a logistics clerk",
+   "system.hito4.value": "Many conversations can be overheard in his place",
+   "system.ataques": "Unarmed +6 (m+1), Pistol +6 (mM)"
   },
   "items": {
    "16608ff9b7a0979a": {
@@ -69,8 +169,25 @@
  },
  "cbb17c193fe61494": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Pack mule</li><li><b>Strengths:</b> Mountain of muscle (Strength 7), Fingers like bananas (Reflexes 4), Clear rubble the hard way (Fitness 8), Intimidate (Interaction 7), Strangle (Combat 7)</li><li><b>Weakness:</b> Slow (Intellect 2)</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 5; Defence 17; Endurance 8; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in 2084, p. 189.</i></p>",
    "system.concepto": "Pack mule",
-   "system.fuente": "2084, p. 189"
+   "system.fuente": "2084, p. 189",
+   "system.atributos.for.concept": "Mountain of muscle",
+   "system.atributos.ref.concept": "Fingers like bananas",
+   "system.atributos.vol.concept": "Who said tired?",
+   "system.atributos.int.concept": "Slow",
+   "system.habilidades.interaccion.concept": "Intimidate",
+   "system.habilidades.ffisica.concept": "Clear rubble the hard way",
+   "system.habilidades.combate.concept": "Strangle",
+   "system.habilidades.percepcion.concept": "Find something out",
+   "system.habilidades.subterfugio.concept": "Terrible liar",
+   "system.habilidades.cultura.concept": "Barely passed the theory exam",
+   "system.habilidades.profesion.concept": "Cleaning operative",
+   "system.hito1.value": "Got spectacular marks in the physical tests",
+   "system.hito2.value": "The knowledge tests kept him from becoming a Blue Helmet",
+   "system.hito3.value": "Fell from a fifth floor and only sprained a shoulder",
+   "system.hito4.value": "Avoids getting angry since he once flew into a rage and punched down a door",
+   "system.ataques": "Unarmed +11 (m+3)"
   },
   "items": {
    "7845b5b79329d683": {
@@ -81,8 +198,33 @@
  },
  "fd75b38ff443a720": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Proud of her heritage</li><li><b>Strengths:</b> Tall and strong (Strength 5), Always forward (Willpower 5), Punishes her body (Subterfuge 6), Pure instinct (Culture 6), Repair firearms (Combat 5)</li><li><b>Weakness:</b> Only trusts herself (Intellect 3)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 4; Defence 14; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in 2084, p. 190.</i></p>",
    "system.concepto": "Proud of her heritage",
-   "system.fuente": "2084, p. 190"
+   "system.fuente": "2084, p. 190",
+   "system.atributos.for.concept": "Tall and strong",
+   "system.atributos.ref.concept": "Never fully asleep",
+   "system.atributos.vol.concept": "Always forward",
+   "system.atributos.int.concept": "Only trusts herself",
+   "system.habilidades.percepcion.concept": "Can silence you with a look",
+   "system.habilidades.combate.concept": "Repair firearms",
+   "system.habilidades.ffisica.concept": "Cleaning operative by force",
+   "system.habilidades.subterfugio.concept": "Punishes her body",
+   "system.habilidades.interaccion.concept": "Her father taught her capoeira",
+   "system.habilidades.cultura.concept": "Pure instinct",
+   "system.habilidades.profesion.concept": "Slip away in the night",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Knows the infractions by heart",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    }
+   ],
+   "system.hito1.value": "Studied hard hoping to become a Blue Helmet, like her father",
+   "system.hito2.value": "In the physical tests of her citizenship exam she had to betray her boyfriend to pass",
+   "system.hito3.value": "Has known opulence and extreme poverty",
+   "system.hito4.value": "Turned down an instructor who offered to raise her citizenship exam mark in exchange for sexual favours",
+   "system.ataques": "Unarmed +7 (m+2)"
   },
   "items": {
    "8968ec1ac5fbf211": {
@@ -93,8 +235,25 @@
  },
  "caf80702f5c9cdb0": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Calling to heal</li><li><b>Strengths:</b> Sensible (Intellect 5), Somewhat obese (Strength 4), Calm a patient (Interaction 6), Heal (Profession 6), Healthcare bureaucracy (Culture 5)</li><li><b>Weakness:</b> Meticulous (Reflexes 3)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 5; Defence 13; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in 2084, p. 189.</i></p>",
    "system.concepto": "Calling to heal",
-   "system.fuente": "2084, p. 189"
+   "system.fuente": "2084, p. 189",
+   "system.atributos.for.concept": "Somewhat obese",
+   "system.atributos.ref.concept": "Meticulous",
+   "system.atributos.vol.concept": "Calm",
+   "system.atributos.int.concept": "Sensible",
+   "system.habilidades.subterfugio.concept": "Hide his feelings",
+   "system.habilidades.cultura.concept": "Healthcare bureaucracy",
+   "system.habilidades.ffisica.concept": "Aerobic exercise",
+   "system.habilidades.combate.concept": "Deal with aggressive patients",
+   "system.habilidades.percepcion.concept": "Analyse a corpse",
+   "system.habilidades.interaccion.concept": "Calm a patient",
+   "system.habilidades.profesion.concept": "Heal",
+   "system.hito1.value": "Had a romantic and not very legal affair with another citizen whose number he doesn't remember",
+   "system.hito2.value": "Saving the life of a pre-citizen under one year old during his internship left a mark on him",
+   "system.hito3.value": "His brother, 28 670 161, was a fairly prestigious doctor",
+   "system.hito4.value": "Had nightmares every night until the age of fifteen",
+   "system.ataques": "Unarmed +8 (m+2)"
   },
   "items": {
    "5a940ae8327d083a": {
@@ -105,8 +264,29 @@
  },
  "950d2d3556d3cb46": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Enthusiastic operative</li><li><b>Strengths:</b> Impulsive (Willpower 5), Tireless (Strength 4), Spread enthusiasm and be liked (Interaction 6), Keen hearing (Perception 5), Kill vermin (Combat 4)</li><li><b>Weakness:</b> Naive (Intellect 3)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 5; Defence 13; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in 2084, p. 188.</i></p>",
    "system.concepto": "Enthusiastic operative",
-   "system.fuente": "2084, p. 188"
+   "system.fuente": "2084, p. 188",
+   "system.atributos.for.concept": "Tireless",
+   "system.atributos.ref.concept": "Quick and swift",
+   "system.atributos.vol.concept": "Impulsive",
+   "system.atributos.int.concept": "Naive",
+   "system.habilidades.combate.concept": "Kill vermin",
+   "system.habilidades.percepcion.concept": "Keen hearing",
+   "system.habilidades.cultura.concept": "Study the bureaucracy",
+   "system.habilidades.ffisica.concept": "Fit body",
+   "system.habilidades.subterfugio.concept": "Doesn't always tell the truth",
+   "system.habilidades.interaccion.concept": "Spread enthusiasm and be liked",
+   "system.habilidades.profesion.concept": "Vehicle handling",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Cleaning operative",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    }
+   ],
+   "system.ataques": "Unarmed +8 (m+2)"
   },
   "items": {
    "770b64c741412504": {
@@ -117,8 +297,33 @@
  },
  "b35938768b9e47d2": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Free spirit</li><li><b>Strengths:</b> Untameable (Willpower 6), Parallel thinking (Intellect 4), Smooth talk (Interaction 6), Stay alert (Perception 5), Run for it (Fitness 5)</li><li><b>Weakness:</b> Restless (Reflexes 3)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 5; Defence 13; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in 2084, p. 190.</i></p>",
    "system.concepto": "Free spirit",
-   "system.fuente": "2084, p. 190"
+   "system.fuente": "2084, p. 190",
+   "system.atributos.for.concept": "Sturdy",
+   "system.atributos.ref.concept": "Restless",
+   "system.atributos.vol.concept": "Untameable",
+   "system.atributos.int.concept": "Parallel thinking",
+   "system.habilidades.percepcion.concept": "Stay alert",
+   "system.habilidades.interaccion.concept": "Smooth talk",
+   "system.habilidades.ffisica.concept": "Run for it",
+   "system.habilidades.combate.concept": "Resist authority",
+   "system.habilidades.subterfugio.concept": "Unauthorised intrusion",
+   "system.habilidades.cultura.concept": "Has read forbidden books",
+   "system.habilidades.profesion.concept": "Cleaning operative",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Distil alcohol",
+     "categoria": "otra",
+     "valor": 2,
+     "spent": false
+    }
+   ],
+   "system.hito1.value": "Thinks she glimpsed, though she isn't sure, some Blue Helmets loading corpses into a van",
+   "system.hito2.value": "Found an abandoned book from which she learned to distil liquor",
+   "system.hito3.value": "Broke a curfew and spent a night in the open at the edge of the city",
+   "system.hito4.value": "Her mother believes in God, but that's not something you can tell anyone",
+   "system.ataques": "Unarmed +7 (m+1)"
   },
   "items": {
    "ff14f3b8e84e9153": {
@@ -129,8 +334,33 @@
  },
  "2de03d5deb93075b": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Efficient archivist</li><li><b>Strengths:</b> Organised (Intellect 6), Types very fast (Reflexes 4), Observe closely (Perception 7), Argue logically (Interaction 6), Numbers and rules (Culture 6)</li><li><b>Weakness:</b> Slight (Strength 2)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 5; Defence 13; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in 2084, p. 188.</i></p>",
    "system.concepto": "Efficient archivist",
-   "system.fuente": "2084, p. 188"
+   "system.fuente": "2084, p. 188",
+   "system.atributos.for.concept": "Slight",
+   "system.atributos.ref.concept": "Types very fast",
+   "system.atributos.vol.concept": "Cute",
+   "system.atributos.int.concept": "Organised",
+   "system.habilidades.ffisica.concept": "Scurry",
+   "system.habilidades.combate.concept": "Barely defends herself",
+   "system.habilidades.percepcion.concept": "Observe closely",
+   "system.habilidades.subterfugio.concept": "Go unnoticed",
+   "system.habilidades.interaccion.concept": "Argue logically",
+   "system.habilidades.cultura.concept": "Numbers and rules",
+   "system.habilidades.profesion.concept": "Minor repairs",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Managing folders and files",
+     "categoria": "combate",
+     "valor": 5,
+     "spent": false
+    }
+   ],
+   "system.hito1.value": "Rarely manages to sleep more than five hours a night",
+   "system.hito2.value": "Managed to get a higher mark than she deserved in the visual acuity tests",
+   "system.hito3.value": "Is convinced she should have got a much higher mark in her citizenship exam",
+   "system.hito4.value": "As a girl she spent her free time solving maths puzzles",
+   "system.ataques": "Unarmed +5 (m+1)"
   },
   "items": {
    "cd4eb2364b73a6f8": {
@@ -141,7 +371,20 @@
  },
  "337fb7c298047f15": {
   "fields": {
-   "system.fuente": "2084, p. 187"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Thinks of everything (Intellect 6), Hard to intimidate (Willpower 4), Bureaucracy (Culture 7), Video surveillance (Perception 6), Fix junk (Profession 6)</li><li><b>Weakness:</b> Frail (Strength 2)</li><li><b>Suggested role:</b> Source of information or adviser</li><li><b>In combat:</b> Initiative 6; Defence 12; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in 2084, p. 187.</i></p>",
+   "system.fuente": "2084, p. 187",
+   "system.atributos.for.concept": "Frail",
+   "system.atributos.ref.concept": "Light-footed",
+   "system.atributos.vol.concept": "Hard to intimidate",
+   "system.atributos.int.concept": "Thinks of everything",
+   "system.habilidades.combate.concept": "Can defend himself",
+   "system.habilidades.percepcion.concept": "Video surveillance",
+   "system.habilidades.cultura.concept": "Bureaucracy",
+   "system.habilidades.ffisica.concept": "Get away from the scene",
+   "system.habilidades.subterfugio.concept": "Double game",
+   "system.habilidades.interaccion.concept": "Find out intentions",
+   "system.habilidades.profesion.concept": "Fix junk",
+   "system.ataques": "Unarmed +6 (m+1)"
   },
   "items": {
    "ae11c9266f325836": {
@@ -153,7 +396,20 @@
  "c3c59d82d6f36bf5": {
   "name": "Blue Helmet, Soldier",
   "fields": {
-   "system.fuente": "2084, p. 187"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Well-muscled (Strength 4), Well trained (Reflexes 4), Physical training (Fitness 5), Knowledge of regulations (Culture 5), Subdue anticitizens (Combat 4)</li><li><b>Weakness:</b> Always attentive (Intellect 3)</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 5; Defence 14; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in 2084, p. 187.</i></p>",
+   "system.fuente": "2084, p. 187",
+   "system.atributos.for.concept": "Well-muscled",
+   "system.atributos.ref.concept": "Well trained",
+   "system.atributos.vol.concept": "Trooper mentality",
+   "system.atributos.int.concept": "Always attentive",
+   "system.habilidades.ffisica.concept": "Physical training",
+   "system.habilidades.combate.concept": "Subdue anticitizens",
+   "system.habilidades.percepcion.concept": "Look for infractions",
+   "system.habilidades.interaccion.concept": "Intimidate",
+   "system.habilidades.cultura.concept": "Knowledge of regulations",
+   "system.habilidades.subterfugio.concept": "Watch discreetly",
+   "system.habilidades.profesion.concept": "Police vehicle",
+   "system.ataques": "Baton +8 (C+2 plus Endurance roll 12 to avoid being stunned), Pistol +8 (mM+1)"
   },
   "items": {
    "a928cd514d1bcfbe": {
@@ -169,7 +425,18 @@
  "be0ba584a7f62950": {
   "name": "Giant Cockroach",
   "fields": {
-   "system.fuente": "2084, p. 146"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Clumsy flight (Reflexes 3), Hard shell (Strength 1), Hidden in the shadows (Subterfuge 7), Infectious bite (Combat 6), Repugnant bug (Interaction 6)</li><li><b>Weakness:</b> Hive mind (Intellect 0)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 3; Defence 14; Endurance 1; DR 3</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in 2084, p. 146.</i></p>",
+   "system.fuente": "2084, p. 146",
+   "system.atributos.for.concept": "Hard shell",
+   "system.atributos.ref.concept": "Clumsy flight",
+   "system.atributos.vol.concept": "Survivor",
+   "system.atributos.int.concept": "Hive mind",
+   "system.habilidades.ffisica.concept": "Scurry through rubbish",
+   "system.habilidades.combate.concept": "Infectious bite",
+   "system.habilidades.percepcion.concept": "Smell food",
+   "system.habilidades.subterfugio.concept": "Hidden in the shadows",
+   "system.habilidades.interaccion.concept": "Repugnant bug",
+   "system.ataques": "Bite +9 (m+1)"
   },
   "items": {
    "a3f3863df2f1c6b7": {
@@ -184,7 +451,18 @@
  "40195c90d830fa45": {
   "name": "Wild Feline",
   "fields": {
-   "system.fuente": "2084, p. 148"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Elegant movements (Reflexes 5), Claws like blades (Strength 2), Jump (Fitness 6), Bites and swipes (Combat 6), A shadow in the night (Subterfuge 6)</li><li><b>Weakness:</b> Deadly in groups (Intellect 1)</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 5; Defence 16; Endurance 3; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in 2084, p. 148.</i></p>",
+   "system.fuente": "2084, p. 148",
+   "system.atributos.for.concept": "Claws like blades",
+   "system.atributos.ref.concept": "Elegant movements",
+   "system.atributos.vol.concept": "Patient",
+   "system.atributos.int.concept": "Deadly in groups",
+   "system.habilidades.ffisica.concept": "Jump",
+   "system.habilidades.combate.concept": "Bites and swipes",
+   "system.habilidades.percepcion.concept": "See in the dark",
+   "system.habilidades.subterfugio.concept": "A shadow in the night",
+   "system.habilidades.interaccion.concept": "Fierce roar",
+   "system.ataques": "Claw +11 (C+2)"
   },
   "items": {
    "36be3a993a7b3f50": {
@@ -196,7 +474,16 @@
  "109dac0ca28333d1": {
   "name": "Smart Motorbike",
   "fields": {
-   "system.fuente": "2084, p. 124"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Small but sturdy (Strength 4), Limited mobility (Reflexes 1), Record its surroundings (Combat 12), Capture light and sound (Perception 10), Send signals precisely (Interaction 8)</li><li><b>Weakness:</b> Willpower 0</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 1; Defence 18; Endurance 4; DR 5</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in 2084, p. 124.</i></p>",
+   "system.fuente": "2084, p. 124",
+   "system.atributos.for.concept": "Small but sturdy",
+   "system.atributos.ref.concept": "Limited mobility",
+   "system.atributos.int.concept": "It's a machine",
+   "system.habilidades.subterfugio.concept": "Go unnoticed",
+   "system.habilidades.ffisica.concept": "Go from place to place",
+   "system.habilidades.combate.concept": "Record its surroundings",
+   "system.habilidades.percepcion.concept": "Capture light and sound",
+   "system.habilidades.interaccion.concept": "Send signals precisely"
   },
   "items": {
    "2ddfe7f9d9b11c51": {
@@ -207,7 +494,18 @@
  "de89eecf19faf58f": {
   "name": "Pigeon",
   "fields": {
-   "system.fuente": "2084, p. 147"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Take off quickly (Reflexes 3), Bigger than their ancestors (Strength 1), Fly (Fitness 4), Search the rubbish (Perception 4), Unpleasant cooing (Interaction 3)</li><li><b>Weakness:</b> Stupid (Intellect 0)</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 3; Defence 12; Endurance 1; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in 2084, p. 147.</i></p>",
+   "system.fuente": "2084, p. 147",
+   "system.atributos.for.concept": "Bigger than their ancestors",
+   "system.atributos.ref.concept": "Take off quickly",
+   "system.atributos.vol.concept": "Skittish",
+   "system.atributos.int.concept": "Stupid",
+   "system.habilidades.ffisica.concept": "Fly",
+   "system.habilidades.combate.concept": "Peck",
+   "system.habilidades.percepcion.concept": "Search the rubbish",
+   "system.habilidades.interaccion.concept": "Unpleasant cooing",
+   "system.habilidades.subterfugio.concept": "Cover everything in toxic droppings",
+   "system.ataques": "Peck +4 (m)"
   },
   "items": {
    "68ae5b9976d02afa": {
@@ -219,7 +517,18 @@
  "ddbe13737274997e": {
   "name": "Feral Dog",
   "fields": {
-   "system.fuente": "2084, p. 148"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Runs fast (Reflexes 4), Iron jaws (Strength 3), Bite and not let go (Combat 5), Growl (Interaction 5), Precise sense of smell (Perception 4)</li><li><b>Weakness:</b> Driven by instinct (Intellect 1)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 4; Defence 14; Endurance 4; DR 1</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in 2084, p. 148.</i></p>",
+   "system.fuente": "2084, p. 148",
+   "system.atributos.for.concept": "Iron jaws",
+   "system.atributos.ref.concept": "Runs fast",
+   "system.atributos.vol.concept": "Rabid",
+   "system.atributos.int.concept": "Driven by instinct",
+   "system.habilidades.ffisica.concept": "Chase its prey",
+   "system.habilidades.combate.concept": "Bite and not let go",
+   "system.habilidades.percepcion.concept": "Precise sense of smell",
+   "system.habilidades.subterfugio.concept": "Stalk",
+   "system.habilidades.interaccion.concept": "Growl",
+   "system.ataques": "Bite +9 (C+2)"
   },
   "items": {
    "2fa4756864e74ab5": {
@@ -231,21 +540,32 @@
    }
   }
  },
- "fde1eb2af030f5f5": {
-  "name": "FISH",
+ "15890f3e718ebf61": {
+  "name": "Fish",
   "fields": {
-   "system.fuente": "2084, p. 149"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Only in water (Reflexes 5), Easily startled (Willpower 2), Swim (Fitness 8), Fish senses (Perception 6), Shoal attack (Interaction 5)</li><li><b>Weakness:</b> No memory (Intellect 0)</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 5; Defence 18; Endurance 2; DR 1</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in 2084, p. 149.</i></p>",
+   "system.fuente": "2084, p. 149",
+   "system.atributos.for.concept": "Rubbery body",
+   "system.atributos.ref.concept": "Only in water",
+   "system.atributos.vol.concept": "Easily startled",
+   "system.atributos.int.concept": "No memory",
+   "system.habilidades.ffisica.concept": "Swim",
+   "system.habilidades.combate.concept": "Bite",
+   "system.habilidades.percepcion.concept": "Fish senses",
+   "system.habilidades.subterfugio.concept": "Leap in the water",
+   "system.habilidades.interaccion.concept": "Shoal attack",
+   "system.ataques": "Bite +6 (C), Group attack +10 (C)"
   },
   "items": {
-   "4b69d1d06200d524": {
+   "bf9969d28869eb7f": {
     "name": "Bite",
     "system.description": "<p>Stat block attack: +6 (C).</p>"
    },
-   "2f24f99e98b1a503": {
+   "a258a8a48fa8dde0": {
     "name": "Pack attack",
     "system.description": "<p>Stat block attack: +10 (C).</p>"
    },
-   "8d24f50fd8630d8b": {
+   "a8251b76470023a0": {
     "name": "Natural protection"
    }
   }
@@ -253,7 +573,19 @@
  "c1598f42f0241c1d": {
   "name": "Bird of prey",
   "fields": {
-   "system.fuente": "2084, p. 149"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Powerful wings (Reflexes 6), If it grabs you it won't let go (Strength 2), See into the distance (Perception 9), Defend its young (Combat 8), Flap (Fitness 7)</li><li><b>Weakness:</b> Raptor cunning (Intellect 1)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 6; Defence 19; Endurance 3; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in 2084, p. 149.</i></p>",
+   "system.fuente": "2084, p. 149",
+   "system.atributos.for.concept": "If it grabs you it won't let go",
+   "system.atributos.ref.concept": "Powerful wings",
+   "system.atributos.vol.concept": "Attacks anything edible",
+   "system.atributos.int.concept": "Raptor cunning",
+   "system.habilidades.combate.concept": "Defend its young",
+   "system.habilidades.percepcion.concept": "See into the distance",
+   "system.habilidades.subterfugio.concept": "Fly silently",
+   "system.habilidades.ffisica.concept": "Flap",
+   "system.habilidades.interaccion.concept": "Pecks and talons",
+   "system.habilidades.cultura.concept": "Look for carrion",
+   "system.ataques": "Peck +10 (C+2)"
   },
   "items": {
    "509059ca3850ab21": {
@@ -265,7 +597,17 @@
  "e1de388ea054994c": {
   "name": "Rat",
   "fields": {
-   "system.fuente": "2084, p. 147"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Slippery (Reflexes 3), Disease carrier (Strength 1), Swarm attack (Combat 5), Scurry through the rubbish (Fitness 4), See in the dark (Perception 4)</li><li><b>Weakness:</b> Aggressive (Intellect 0)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 3; Defence 13; Endurance 1; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in 2084, p. 147.</i></p>",
+   "system.fuente": "2084, p. 147",
+   "system.atributos.for.concept": "Disease carrier",
+   "system.atributos.ref.concept": "Slippery",
+   "system.atributos.vol.concept": "Survival instinct",
+   "system.atributos.int.concept": "Aggressive",
+   "system.habilidades.ffisica.concept": "Scurry through the rubbish",
+   "system.habilidades.combate.concept": "Swarm attack",
+   "system.habilidades.percepcion.concept": "See in the dark",
+   "system.habilidades.subterfugio.concept": "Sneak in anywhere",
+   "system.ataques": "Bite +8 (m+1)"
   },
   "items": {
    "a01f713b3e4e1645": {

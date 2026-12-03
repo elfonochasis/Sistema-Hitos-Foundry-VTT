@@ -94,7 +94,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Tecnochamana extranjera maestra de gremio</li><li><b>Puntos fuertes:</b> Gran determinación (Voluntad 5), Movimientos precisos (Reflejos 4), Detectar el don en los demás (Percepción 7), Despistada (Subterfugio 4), Improvisar golpes (Combate 3)</li><li><b>Punto débil:</b> Piernas fuertes (Fortaleza 3)</li><li><b>Papel sugerido:</b> Vigía, testigo o rastreador</li><li><b>En combate:</b> Iniciativa 6; Defensa 12; Aguante 5; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 256.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -111,7 +112,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Aidak Tuercas",

@@ -1,0 +1,177 @@
+{
+  "_id": "3f79d080cab0ca1e",
+  "_key": "!tables!3f79d080cab0ca1e",
+  "name": "Unrealms · Rarezas arcanotecnológicas",
+  "img": "icons/magic/symbols/rune-sigil-black-pink.webp",
+  "description": "<p>Cosas extrañas en las calles de la ciudad.</p>",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "3efc71d25cf1d69c",
+      "_key": "!tables.results!3f79d080cab0ca1e.3efc71d25cf1d69c",
+      "type": "text",
+      "name": "Un semáforo que solo cambia cuando se le pide por favor.",
+      "description": "Un semáforo que solo cambia cuando se le pide por favor.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f4330d390118f941",
+      "_key": "!tables.results!3f79d080cab0ca1e.f4330d390118f941",
+      "type": "text",
+      "name": "Un móvil que recibe mensajes de otra realidad.",
+      "description": "Un móvil que recibe mensajes de otra realidad.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7d023706cb916501",
+      "_key": "!tables.results!3f79d080cab0ca1e.7d023706cb916501",
+      "type": "text",
+      "name": "Grafitis que se reordenan durante la noche.",
+      "description": "Grafitis que se reordenan durante la noche.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "dbd32a9777cef952",
+      "_key": "!tables.results!3f79d080cab0ca1e.dbd32a9777cef952",
+      "type": "text",
+      "name": "Una cafetería frecuentada solo por seres irreales.",
+      "description": "Una cafetería frecuentada solo por seres irreales.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ad199fb8d48a5ed2",
+      "_key": "!tables.results!3f79d080cab0ca1e.ad199fb8d48a5ed2",
+      "type": "text",
+      "name": "Cámaras de seguridad que graban lo que no está.",
+      "description": "Cámaras de seguridad que graban lo que no está.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c575b64df91dabb9",
+      "_key": "!tables.results!3f79d080cab0ca1e.c575b64df91dabb9",
+      "type": "text",
+      "name": "Un glifo a medio borrar en una parada de metro.",
+      "description": "Un glifo a medio borrar en una parada de metro.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a3c64d80705e86bb",
+      "_key": "!tables.results!3f79d080cab0ca1e.a3c64d80705e86bb",
+      "type": "text",
+      "name": "Una app que localiza fisuras… y avisa a la AIT.",
+      "description": "Una app que localiza fisuras… y avisa a la AIT.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a8a2c23008bfbb79",
+      "_key": "!tables.results!3f79d080cab0ca1e.a8a2c23008bfbb79",
+      "type": "text",
+      "name": "Un edificio con una planta más por dentro que por fuera.",
+      "description": "Un edificio con una planta más por dentro que por fuera.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3ab235ce081432f4",
+      "_key": "!tables.results!3f79d080cab0ca1e.3ab235ce081432f4",
+      "type": "text",
+      "name": "Farolas que se apagan al paso de un irreal.",
+      "description": "Farolas que se apagan al paso de un irreal.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e140255b95147d2f",
+      "_key": "!tables.results!3f79d080cab0ca1e.e140255b95147d2f",
+      "type": "text",
+      "name": "Un taxista que conoce atajos imposibles.",
+      "description": "Un taxista que conoce atajos imposibles.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 1000,
+  "flags": {
+    "hitos": {
+      "game": "unrealms"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.2.0"
+  }
+}

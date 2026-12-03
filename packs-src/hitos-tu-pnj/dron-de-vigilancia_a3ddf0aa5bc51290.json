@@ -65,7 +65,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Rápido (Reflejos 12), Ligero (Fortaleza 5), Vuelo (Forma física 10), Localizar intrusos (Percepción 8), Ametralladora circular (Combate 5)</li><li><b>Punto débil:</b> Voluntad 0</li><li><b>Papel sugerido:</b> Perseguidor, explorador o trabajador</li><li><b>En combate:</b> Iniciativa 12; Defensa 22; Aguante 5; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Trauma Unit, pág. 116.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -82,7 +83,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Dron de vigilancia",

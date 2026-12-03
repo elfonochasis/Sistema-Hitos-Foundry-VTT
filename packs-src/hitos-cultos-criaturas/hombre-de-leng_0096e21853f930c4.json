@@ -69,7 +69,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Soldado de las bestias lunares</li><li><b>Puntos fuertes:</b> Fornido (Fortaleza 4), 4   Entrenado en combate (Reflejos 4), Lanza (Combate 4), Intimidar (Interacción 3), Montar guardia (Forma física 3)</li><li><b>Punto débil:</b> No piensa, obedece (Intelecto 2)</li><li><b>Papel sugerido:</b> Rival, matón o guardaespaldas; Amenaza que provoca terror</li><li><b>En combate:</b> Iniciativa 5; Defensa 13; Aguante 5; RD 3</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Cultos Innombrables, pág. 140.</i></p>"
   },
   "items": [
     {
@@ -94,7 +95,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
@@ -117,7 +118,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -135,7 +136,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Hombre de Leng",

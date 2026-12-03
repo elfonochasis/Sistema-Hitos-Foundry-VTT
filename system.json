@@ -2,7 +2,7 @@
   "id": "hitos",
   "title": "Hitos",
   "description": "Sistema Hitos de Nosolorol para Foundry VTT. Incluye un selector para jugar a Hitos: Guía Genérica, Cultos Innombrables, 2084, Postapocalíptica: Mundo roto, Trauma Unit, Unrealms, Taura y Las Corrientes del Tiempo, con hojas y compendios adaptados a cada juego.",
-  "version": "2.1.2",
+  "version": "2.2.0",
   "compatibility": {
     "minimum": "13",
     "verified": "14"
@@ -554,6 +554,22 @@
       }
     },
     {
+      "name": "hitos-tablas",
+      "label": "Hitos · Tablas aleatorias",
+      "path": "packs/hitos-tablas",
+      "type": "RollTable",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "comun"
+        }
+      }
+    },
+    {
       "name": "hitos-taura-tretas",
       "label": "Taura · Tretas de esgrima",
       "path": "packs/hitos-taura-tretas",
@@ -582,7 +598,8 @@
           "color": "#444444",
           "packs": [
             "hitos-guia",
-            "hitos-macros"
+            "hitos-macros",
+            "hitos-tablas"
           ]
         },
         {
@@ -687,7 +704,7 @@
   },
   "url": "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT",
   "manifest": "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest/download/system.json",
-  "download": "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/download/v2.1.2/hitos.zip",
+  "download": "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/download/v2.2.0/hitos.zip",
   "readme": "README.md",
   "socket": true,
   "relationships": {

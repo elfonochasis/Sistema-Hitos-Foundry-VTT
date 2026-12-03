@@ -68,7 +68,19 @@ export function registerSettings() {
     scope: "world",
     config: true,
     type: Boolean,
-    default: true
+    default: true,
+    onChange: async value => {
+      if (!value || !game.user.isGM) return;
+      const ok = await foundry.applications.api.DialogV2.confirm({
+        window: { title: game.i18n.localize("Hitos.Settings.TokenRings.Name") },
+        content: `<p>${game.i18n.localize("Hitos.Anillos.Preguntar")}</p>`,
+        rejectClose: false
+      });
+      if (!ok) return;
+      const { applyRingsToWorld } = await import("./documents/documents.mjs");
+      const n = await applyRingsToWorld();
+      ui.notifications.info(game.i18n.format("Hitos.Anillos.Hecho", { n }));
+    }
   });
 
   game.settings.register("hitos", "groupMinions", {

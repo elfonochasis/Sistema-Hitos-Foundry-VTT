@@ -81,7 +81,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Montaña de músculos (Fortaleza 7), Visto y no visto (Reflejos 5), Entrenamiento militar (Forma física 7), Transportista (Profesión 7), Sigiloso (Subterfugio 6)</li><li><b>Punto débil:</b> Los problemas tienen fácil solución (Intelecto 3)</li><li><b>Papel sugerido:</b> Perseguidor, explorador o trabajador</li><li><b>En combate:</b> Iniciativa 6; Defensa 17; Aguante 8; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Trauma Unit, pág. 153.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -98,7 +99,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Julius Grant",

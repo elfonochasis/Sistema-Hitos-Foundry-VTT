@@ -1,7 +1,7 @@
 {
   "_id": "a8c5d226b1ea1510",
   "_key": "!actors!a8c5d226b1ea1510",
-  "name": "Iniciado en los sacrificios al Ídolo Rojo",
+  "name": "Iniciado en los sacrificios al Ídolo Rojo (2)",
   "type": "npc",
   "img": "systems/hitos/assets/tokens/humano.svg",
   "system": {
@@ -63,7 +63,8 @@
         "value": 3,
         "description": "Dientes convertidos en colmillos y uñas, en garras"
       }
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Iniciado en los sacrificios al Ídolo Rojo</li><li><b>Puntos fuertes:</b> La ira alimenta su fuerza (Fortaleza 4), 3   Quien golpea primero golpea dos veces (Reflejos 3)</li><li><b>Punto débil:</b> La violencia es la respuesta correcta (Intelecto 2)</li><li><b>En combate:</b> Iniciativa 4; Defensa 13; Aguante 5; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Cultos Innombrables, pág. 265.</i></p>"
   },
   "items": [
     {
@@ -88,7 +89,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
@@ -113,7 +114,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
@@ -138,7 +139,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -156,10 +157,10 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
-    "name": "Iniciado en los sacrificios al Ídolo Rojo",
+    "name": "Iniciado en los sacrificios al Ídolo Rojo (2)",
     "actorLink": false,
     "bar1": {
       "attribute": "resistencia"

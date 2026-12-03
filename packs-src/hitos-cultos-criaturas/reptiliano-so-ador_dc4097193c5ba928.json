@@ -81,7 +81,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Reptiliano soñador</li><li><b>Puntos fuertes:</b> Adaptable (Fortaleza 5), Sutil (Reflejos 4), Vida en la jungla (Forma física 8), Visión en la oscuridad (Percepción 7), Arrastrarse en silencio (Subterfugio 7)</li><li><b>Punto débil:</b> Primitivo (Intelecto 3)</li><li><b>Papel sugerido:</b> Perseguidor, explorador o trabajador; Amenaza que provoca terror</li><li><b>En combate:</b> Iniciativa 5; Defensa 17; Aguante 6; RD 1</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Cultos Innombrables, pág. 143.</i></p>"
   },
   "items": [
     {
@@ -106,7 +107,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
@@ -129,7 +130,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -147,7 +148,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Reptiliano soñador",

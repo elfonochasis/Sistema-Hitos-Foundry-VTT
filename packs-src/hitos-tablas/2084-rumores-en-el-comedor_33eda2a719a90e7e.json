@@ -1,0 +1,177 @@
+{
+  "_id": "33eda2a719a90e7e",
+  "_key": "!tables!33eda2a719a90e7e",
+  "name": "2084 · Rumores en el comedor",
+  "img": "icons/environment/settlement/watchtower-cliff.webp",
+  "description": "<p>Lo que se susurra entre bandejas de racionamiento.</p>",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "4f394554a455f189",
+      "_key": "!tables.results!33eda2a719a90e7e.4f394554a455f189",
+      "type": "text",
+      "name": "Dicen que en el sector 4 hay una puerta que no aparece en los planos.",
+      "description": "Dicen que en el sector 4 hay una puerta que no aparece en los planos.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b731404fa379862c",
+      "_key": "!tables.results!33eda2a719a90e7e.b731404fa379862c",
+      "type": "text",
+      "name": "Han dado de baja a un casco azul por ayudar a un anticiudadano.",
+      "description": "Han dado de baja a un casco azul por ayudar a un anticiudadano.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5516c79f56588cc9",
+      "_key": "!tables.results!33eda2a719a90e7e.5516c79f56588cc9",
+      "type": "text",
+      "name": "El próximo examen de ciudadanía tendrá preguntas nuevas.",
+      "description": "El próximo examen de ciudadanía tendrá preguntas nuevas.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "79b1365b0113d11d",
+      "_key": "!tables.results!33eda2a719a90e7e.79b1365b0113d11d",
+      "type": "text",
+      "name": "Alguien vende libros antiguos a cambio de cupones.",
+      "description": "Alguien vende libros antiguos a cambio de cupones.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "320f97adc75f6850",
+      "_key": "!tables.results!33eda2a719a90e7e.320f97adc75f6850",
+      "type": "text",
+      "name": "La terraformación va más lenta de lo que dicen.",
+      "description": "La terraformación va más lenta de lo que dicen.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c0763d6256e903ce",
+      "_key": "!tables.results!33eda2a719a90e7e.c0763d6256e903ce",
+      "type": "text",
+      "name": "Por las noches se oyen camiones cerca del depósito.",
+      "description": "Por las noches se oyen camiones cerca del depósito.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "740a3ca2ff2e5ed2",
+      "_key": "!tables.results!33eda2a719a90e7e.740a3ca2ff2e5ed2",
+      "type": "text",
+      "name": "Un delegado ha ganado puntos de forma sospechosa.",
+      "description": "Un delegado ha ganado puntos de forma sospechosa.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1ba9540feb4fb199",
+      "_key": "!tables.results!33eda2a719a90e7e.1ba9540feb4fb199",
+      "type": "text",
+      "name": "Fuera de la ciudad hay gente que vive sin licencia.",
+      "description": "Fuera de la ciudad hay gente que vive sin licencia.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "18077827c5aa41db",
+      "_key": "!tables.results!33eda2a719a90e7e.18077827c5aa41db",
+      "type": "text",
+      "name": "Van a clonar a un ciudadano ejemplar del barrio.",
+      "description": "Van a clonar a un ciudadano ejemplar del barrio.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d53eab1b629a22d3",
+      "_key": "!tables.results!33eda2a719a90e7e.d53eab1b629a22d3",
+      "type": "text",
+      "name": "Han cambiado las cámaras de la plaza por otras que oyen.",
+      "description": "Han cambiado las cámaras de la plaza por otras que oyen.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 500,
+  "flags": {
+    "hitos": {
+      "game": "2084"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.2.0"
+  }
+}

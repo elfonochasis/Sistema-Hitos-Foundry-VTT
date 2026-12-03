@@ -1,0 +1,177 @@
+{
+  "_id": "cf9be49641e4265c",
+  "_key": "!tables!cf9be49641e4265c",
+  "name": "Guía Genérica · Complicaciones de escena",
+  "img": "icons/sundries/gaming/dice-runed-brown.webp",
+  "description": "<p>Cuando la escena se estanca o un jugador saca una pifia.</p>",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "f40d8cc43716dd63",
+      "_key": "!tables.results!cf9be49641e4265c.f40d8cc43716dd63",
+      "type": "text",
+      "name": "Aparece un testigo inesperado que lo ha visto todo.",
+      "description": "Aparece un testigo inesperado que lo ha visto todo.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "67c5fd443d855395",
+      "_key": "!tables.results!cf9be49641e4265c.67c5fd443d855395",
+      "type": "text",
+      "name": "El tiempo empeora de golpe: lluvia, niebla o viento.",
+      "description": "El tiempo empeora de golpe: lluvia, niebla o viento.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cec22e742e477b74",
+      "_key": "!tables.results!cf9be49641e4265c.cec22e742e477b74",
+      "type": "text",
+      "name": "Una herramienta o arma importante falla en el peor momento.",
+      "description": "Una herramienta o arma importante falla en el peor momento.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2c25ccaa546fda61",
+      "_key": "!tables.results!cf9be49641e4265c.2c25ccaa546fda61",
+      "type": "text",
+      "name": "Alguien cercano a un personaje pide ayuda urgente.",
+      "description": "Alguien cercano a un personaje pide ayuda urgente.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f8b105b0d2b4bfef",
+      "_key": "!tables.results!cf9be49641e4265c.f8b105b0d2b4bfef",
+      "type": "text",
+      "name": "Las autoridades empiezan a hacer preguntas.",
+      "description": "Las autoridades empiezan a hacer preguntas.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "43a00707eb51aa6b",
+      "_key": "!tables.results!cf9be49641e4265c.43a00707eb51aa6b",
+      "type": "text",
+      "name": "Un rival aprovecha la distracción para adelantarse.",
+      "description": "Un rival aprovecha la distracción para adelantarse.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e67b249dc9286935",
+      "_key": "!tables.results!cf9be49641e4265c.e67b249dc9286935",
+      "type": "text",
+      "name": "Se descubre que la información de partida era falsa.",
+      "description": "Se descubre que la información de partida era falsa.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7f3c545c0c8302d5",
+      "_key": "!tables.results!cf9be49641e4265c.7f3c545c0c8302d5",
+      "type": "text",
+      "name": "Se corta la luz, la radio o la vía de escape.",
+      "description": "Se corta la luz, la radio o la vía de escape.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3f0ab3f64223e4cc",
+      "_key": "!tables.results!cf9be49641e4265c.3f0ab3f64223e4cc",
+      "type": "text",
+      "name": "Un aliado cambia de bando o duda en el último momento.",
+      "description": "Un aliado cambia de bando o duda en el último momento.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4a41dd61bf57c4b8",
+      "_key": "!tables.results!cf9be49641e4265c.4a41dd61bf57c4b8",
+      "type": "text",
+      "name": "Algo que parecía secundario resulta ser la clave.",
+      "description": "Algo que parecía secundario resulta ser la clave.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.2.0"
+  }
+}

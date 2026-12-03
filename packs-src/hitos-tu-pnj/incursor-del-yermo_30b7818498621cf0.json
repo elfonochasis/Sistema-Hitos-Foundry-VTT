@@ -81,7 +81,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Puro músculo (Fortaleza 8), Instintos asesinos (Reflejos 5), Abrirse camino (Forma física 8), Desmembrar (Combate 8), Ley del Yerno (Cultura 5)</li><li><b>Punto débil:</b> Descerebrado (Intelecto 1)</li><li><b>Papel sugerido:</b> Perseguidor, explorador o trabajador</li><li><b>En combate:</b> Iniciativa 5; Defensa 18; Aguante 9; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Trauma Unit, pág. 272.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -98,7 +99,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Incursor del Yermo",

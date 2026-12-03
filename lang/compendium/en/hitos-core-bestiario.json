@@ -2,105 +2,315 @@
  "53cbbcd5500f703f": {
   "name": "Automaton",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Automaton</li><li><b>Strengths:</b> Tenacious (Strength 5), Wants to be like you (Intellect 4), Trip you up (Combat 5), It's here... behind you (Subterfuge 5), Seeks you in the shadows (Perception 4)</li><li><b>Weakness:</b> Willpower 0</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 5; Defence 13; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 178.</i></p>",
    "system.especial": "<h3>Special abilities</h3><ul><li><b>Metallic:</b> Made of tin, it weighs and endures more than its size suggests: DR 3.</li></ul><p><i>Source: Hitos: Guía Genérica, p. 178.</i></p>",
    "system.concepto": "Automaton",
-   "system.fuente": "Hitos: Guía Genérica, p. 178"
+   "system.fuente": "Hitos: Guía Genérica, p. 178",
+   "system.atributos.for.concept": "Tenacious",
+   "system.atributos.ref.concept": "Stiff gait",
+   "system.atributos.int.concept": "Wants to be like you",
+   "system.habilidades.percepcion.concept": "Seeks you in the shadows",
+   "system.habilidades.ffisica.concept": "Tireless",
+   "system.habilidades.combate.concept": "Trip you up",
+   "system.habilidades.subterfugio.concept": "It's here... behind you"
   }
  },
  "9004c1b8008cde26": {
   "name": "Warlock",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Ambitious sorcerer</li><li><b>Strengths:</b> Colossal ambition (Willpower 5), The fuel of the Protectorate (Strength 4), Tip-off (Subterfuge 5), Imperious command (Interaction 4), Intrigues of the Free Worlds (Profession 4)</li><li><b>Weakness:</b> Aim for the top (Reflexes 3)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 5; Defence 11; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 216.</i></p>",
    "system.concepto": "Ambitious sorcerer",
-   "system.fuente": "Hitos: Guía Genérica, p. 216"
+   "system.fuente": "Hitos: Guía Genérica, p. 216",
+   "system.atributos.for.concept": "The fuel of the Protectorate",
+   "system.atributos.ref.concept": "Aim for the top",
+   "system.atributos.vol.concept": "Colossal ambition",
+   "system.atributos.int.concept": "Demonic magic",
+   "system.habilidades.combate.concept": "The ritual knife",
+   "system.habilidades.cultura.concept": "Bureaucracy and rules of the Protectorate",
+   "system.habilidades.ffisica.concept": "Hunched back",
+   "system.habilidades.percepcion.concept": "Every detail is in place",
+   "system.habilidades.subterfugio.concept": "Tip-off",
+   "system.habilidades.interaccion.concept": "Imperious command",
+   "system.habilidades.profesion.concept": "Intrigues of the Free Worlds",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Demonic dimensions",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    },
+    {
+     "nombre": "Transformations of Rexnnar",
+     "categoria": "otra",
+     "valor": 5,
+     "spent": false
+    },
+    {
+     "nombre": "Stellar travel through souls",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    }
+   ]
   }
  },
  "100bb558f04b4847": {
   "name": "Summoned demon",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Demonic entity from the Beyond</li><li><b>Strengths:</b> Demonic vigour (Strength 7), Blink between dimensions (Reflexes 5), Poisoned claw (Combat 6), Blood contracts (Interaction 5), Prodigious leap (Fitness 4)</li><li><b>Weakness:</b> Semantic tricks (Intellect 5)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 7; Defence 16; Endurance 9; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 178.</i></p>",
    "system.concepto": "Demonic entity from the Beyond",
-   "system.fuente": "Hitos: Guía Genérica, p. 178"
+   "system.fuente": "Hitos: Guía Genérica, p. 178",
+   "system.atributos.for.concept": "Demonic vigour",
+   "system.atributos.ref.concept": "Blink between dimensions",
+   "system.atributos.vol.concept": "Fear of greater demons",
+   "system.atributos.int.concept": "Semantic tricks",
+   "system.habilidades.combate.concept": "Poisoned claw",
+   "system.habilidades.interaccion.concept": "Blood contracts",
+   "system.habilidades.ffisica.concept": "Prodigious leap",
+   "system.habilidades.percepcion.concept": "Signs of fear",
+   "system.habilidades.subterfugio.concept": "Terrifying smile",
+   "system.habilidades.cultura.concept": "Hierarchy of hell",
+   "system.habilidades.profesion.concept": "Prophecies of the Great Invasion",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Flay",
+     "categoria": "otra",
+     "valor": 5,
+     "spent": false
+    },
+    {
+     "nombre": "The Beyond",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    },
+    {
+     "nombre": "Minions of hell",
+     "categoria": "otra",
+     "valor": 7,
+     "spent": false
+    },
+    {
+     "nombre": "Hellfire",
+     "categoria": "otra",
+     "valor": 5,
+     "spent": false
+    }
+   ]
   }
  },
  "24ddd371db0e97b0": {
   "name": "Red dragon",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Mythological beast</li><li><b>Strengths:</b> Majestic (Strength 20), Centuries behind it (Intellect 8), Never trust a dragon (Interaction 9), All muscle and scales (Fitness 8), Guard its treasure (Perception 7)</li><li><b>Weakness:</b> Greedy (Willpower 5)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 10; Defence 19; Endurance 22; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 179.</i></p>",
    "system.concepto": "Mythological beast",
-   "system.fuente": "Hitos: Guía Genérica, p. 179"
+   "system.fuente": "Hitos: Guía Genérica, p. 179",
+   "system.atributos.for.concept": "Majestic",
+   "system.atributos.ref.concept": "Natural predator",
+   "system.atributos.vol.concept": "Greedy",
+   "system.atributos.int.concept": "Centuries behind it",
+   "system.habilidades.combate.concept": "Claws and tail",
+   "system.habilidades.percepcion.concept": "Guard its treasure",
+   "system.habilidades.ffisica.concept": "All muscle and scales",
+   "system.habilidades.subterfugio.concept": "Fire breath",
+   "system.habilidades.interaccion.concept": "Never trust a dragon",
+   "system.habilidades.cultura.concept": "Spare a life",
+   "system.habilidades.profesion.concept": "Riddles in the dark"
   }
  },
  "723f5c1d68a81208": {
   "name": "The Bronze Duke (Alexey Sauce)",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Superpowered noble</li><li><b>Strengths:</b> Steel tendons (Strength 7), Abrupt reactions (Reflexes 5), Intimidating presence (Interaction 20), Sword duel (Combat 4), Distrustful (Perception 4)</li><li><b>Weakness:</b> Negligent (Intellect 3)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 6; Defence 14; Endurance 9; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 227.</i></p>",
    "system.concepto": "Superpowered noble",
-   "system.fuente": "Hitos: Guía Genérica, p. 227"
+   "system.fuente": "Hitos: Guía Genérica, p. 227",
+   "system.atributos.for.concept": "Steel tendons",
+   "system.atributos.ref.concept": "Abrupt reactions",
+   "system.atributos.vol.concept": "Great resentment",
+   "system.atributos.int.concept": "Negligent",
+   "system.habilidades.combate.concept": "Sword duel",
+   "system.habilidades.interaccion.concept": "Intimidating presence",
+   "system.habilidades.cultura.concept": "Tax laws of the Seven Valleys",
+   "system.habilidades.ffisica.concept": "Ballroom dancing",
+   "system.habilidades.percepcion.concept": "Distrustful",
+   "system.habilidades.subterfugio.concept": "Arrogant",
+   "system.habilidades.profesion.concept": "Heraldry of the noble houses",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Parade on horseback",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    }
+   ]
   }
  },
  "ce6b01d555dc488c": {
   "name": "The Ogre of Blue Hill",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Rebel ringleader</li><li><b>Strengths:</b> Sinewy (18 Músculos como rocas) (Strength 4), Vigilant (Reflexes 3), Bear hug (Combat 8), Merchandise (Subterfuge 7), Good eye for appraisal (Perception 6)</li><li><b>Weakness:</b> Undisciplined (Willpower 2)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 4; Defence 16; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 228.</i></p>",
    "system.concepto": "Rebel ringleader",
-   "system.fuente": "Hitos: Guía Genérica, p. 228"
+   "system.fuente": "Hitos: Guía Genérica, p. 228",
+   "system.atributos.for.concept": "Sinewy (18 Muscles like rocks)",
+   "system.atributos.ref.concept": "Vigilant",
+   "system.atributos.vol.concept": "Undisciplined",
+   "system.atributos.int.concept": "Pragmatic",
+   "system.habilidades.percepcion.concept": "Good eye for appraisal",
+   "system.habilidades.interaccion.concept": "Contraband trade",
+   "system.habilidades.ffisica.concept": "Flee from the guard",
+   "system.habilidades.combate.concept": "Bear hug",
+   "system.habilidades.subterfugio.concept": "Merchandise",
+   "system.habilidades.cultura.concept": "Diplomatic",
+   "system.habilidades.profesion.concept": "Who's who in Blue Hill",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Map forests",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    }
+   ]
   }
  },
  "ee68f38844623a19": {
   "name": "Skeleton",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Reanimated bones</li><li><b>Strengths:</b> Supernatural strength (Strength 3), Rigid (Reflexes 3), Eyeless sight (Perception 3), Inspire fear (Interaction 3), Until the end of days (Fitness 3)</li><li><b>Weakness:</b> Intellect 0</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 3; Defence 11; Endurance 3; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 180.</i></p>",
    "system.concepto": "Reanimated bones",
-   "system.fuente": "Hitos: Guía Genérica, p. 180"
+   "system.fuente": "Hitos: Guía Genérica, p. 180",
+   "system.atributos.for.concept": "Supernatural strength",
+   "system.atributos.ref.concept": "Rigid",
+   "system.habilidades.percepcion.concept": "Eyeless sight",
+   "system.habilidades.interaccion.concept": "Inspire fear",
+   "system.habilidades.ffisica.concept": "Until the end of days",
+   "system.habilidades.combate.concept": "Tireless slashes"
   }
  },
  "ce54dd20622669e7": {
   "name": "Demon-man",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Human mutated by demonic powers</li><li><b>Strengths:</b> Strength of the possessed (Strength 4), Twisted limbs (Reflexes 4), Trained by the whip (Combat 5), Berserker fury (Fitness 5), Seek innocent souls (Perception 3)</li><li><b>Weakness:</b> Blurred vision of reality (Intellect 2)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 5; Defence 14; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 180.</i></p>",
    "system.concepto": "Human mutated by demonic powers",
-   "system.fuente": "Hitos: Guía Genérica, p. 180"
+   "system.fuente": "Hitos: Guía Genérica, p. 180",
+   "system.atributos.for.concept": "Strength of the possessed",
+   "system.atributos.ref.concept": "Twisted limbs",
+   "system.atributos.vol.concept": "Eternal torment",
+   "system.atributos.int.concept": "Blurred vision of reality",
+   "system.habilidades.combate.concept": "Trained by the whip",
+   "system.habilidades.percepcion.concept": "Seek innocent souls",
+   "system.habilidades.interaccion.concept": "Bark orders",
+   "system.habilidades.cultura.concept": "Bureaucracy and rules of the Protectorate",
+   "system.habilidades.ffisica.concept": "Berserker fury",
+   "system.habilidades.subterfugio.concept": "Beg for mercy",
+   "system.habilidades.profesion.concept": "Protectorate legislation"
   }
  },
  "61d12f7438edca10": {
   "name": "Giant insect",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Mutant insect</li><li><b>Strengths:</b> Fast in the water (Reflexes 4), Big as a rat (Strength 2), Sense prey even in the dark (Perception 4), Coordinate their efforts (Fitness 4), Bite (Combat 2)</li><li><b>Weakness:</b> Intellect 0</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 4; Defence 13; Endurance 2; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 181.</i></p>",
    "system.concepto": "Mutant insect",
-   "system.fuente": "Hitos: Guía Genérica, p. 181"
+   "system.fuente": "Hitos: Guía Genérica, p. 181",
+   "system.atributos.for.concept": "Big as a rat",
+   "system.atributos.ref.concept": "Fast in the water",
+   "system.atributos.vol.concept": "Work as a team",
+   "system.habilidades.combate.concept": "Bite",
+   "system.habilidades.percepcion.concept": "Sense prey even in the dark",
+   "system.habilidades.subterfugio.concept": "Surprise",
+   "system.habilidades.ffisica.concept": "Coordinate their efforts"
   }
  },
  "90abff9517702dcd": {
   "name": "Lion",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> King of the jungle</li><li><b>Strengths:</b> Natural predator (Strength 8), Move in open ground (Reflexes 6), Watch without being seen (Perception 6), With claws and teeth (Fitness 6), Pounce (Combat 4)</li><li><b>Weakness:</b> Intellect 0</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 6; Defence 17; Endurance 8; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 181.</i></p>",
    "system.concepto": "King of the jungle",
-   "system.fuente": "Hitos: Guía Genérica, p. 181"
-  }
- },
- "2bee40e752241d6d": {
-  "name": "the jungle orcs",
-  "fields": {
-   "system.concepto": "Goblinoid savage",
-   "system.fuente": "Hitos: Guía Genérica, p. 228"
+   "system.fuente": "Hitos: Guía Genérica, p. 181",
+   "system.atributos.for.concept": "Natural predator",
+   "system.atributos.ref.concept": "Move in open ground",
+   "system.atributos.vol.concept": "The survival of the pack",
+   "system.habilidades.combate.concept": "Pounce",
+   "system.habilidades.percepcion.concept": "Watch without being seen",
+   "system.habilidades.ffisica.concept": "With claws and teeth",
+   "system.habilidades.subterfugio.concept": "Find food"
   }
  },
  "990654b2bb84e6e9": {
   "name": "Manticore",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Mythological beast</li><li><b>Strengths:</b> Powerful (Strength 5), Feral (Reflexes 4), Sniff out human trails (Perception 5), Venomous peck (Combat 4), Threatening (Interaction 4)</li><li><b>Weakness:</b> Hungry (Willpower 3)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 6; Defence 13; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 182.</i></p>",
    "system.concepto": "Mythological beast",
-   "system.fuente": "Hitos: Guía Genérica, p. 182"
+   "system.fuente": "Hitos: Guía Genérica, p. 182",
+   "system.atributos.for.concept": "Powerful",
+   "system.atributos.vol.concept": "Hungry",
+   "system.atributos.int.concept": "Feline instincts",
+   "system.habilidades.combate.concept": "Venomous peck",
+   "system.habilidades.percepcion.concept": "Sniff out human trails",
+   "system.habilidades.interaccion.concept": "Threatening",
+   "system.habilidades.ffisica.concept": "Lazy",
+   "system.habilidades.subterfugio.concept": "Ambush among the trees"
   }
  },
  "ddcc23dc15caef41": {
   "name": "Member of the Baki family",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Boundless ambition (Willpower 5), Consumed (Strength 4), Attack its fuel! (Combat 6), Tai chi (Fitness 5), Always in the background (Subterfuge 5)</li><li><b>Weakness:</b> Knowledge of both dimensions (Intellect 3)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 5; Defence 15; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 224.</i></p>",
    "system.especial": "<h3>Special abilities</h3><ul><li><b>Magic points:</b> Has 10 magic points to power their spells of the Weave.</li><li><b>Ustible:</b> Their ustible (the focus of their magic) is the tattoos and scarifications that cover their skin.</li></ul><p><i>Source: Hitos: Guía Genérica, p. 224.</i></p>",
-   "system.fuente": "Hitos: Guía Genérica, p. 224"
+   "system.fuente": "Hitos: Guía Genérica, p. 224",
+   "system.atributos.for.concept": "Consumed",
+   "system.atributos.ref.concept": "Twisted limbs",
+   "system.atributos.vol.concept": "Boundless ambition",
+   "system.atributos.int.concept": "Knowledge of both dimensions",
+   "system.habilidades.combate.concept": "Attack its fuel!",
+   "system.habilidades.ffisica.concept": "Tai chi",
+   "system.habilidades.percepcion.concept": "Changes in the Weave",
+   "system.habilidades.subterfugio.concept": "Always in the background",
+   "system.habilidades.interaccion.concept": "Not one word too many",
+   "system.habilidades.cultura.concept": "Streets of Tokyo",
+   "system.habilidades.profesion.concept": "Wait tables",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Protections of the Weave",
+     "categoria": "otra",
+     "valor": 6,
+     "spent": false
+    }
+   ]
   }
  },
  "1a87785c9ca9438d": {
   "name": "Paranoid noble",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 220"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Suspicious (Willpower 4), Wiry (Strength 3), Keen hearing (Perception 5), Chokehold from behind (Combat 5), Seems glad to have company (Subterfuge 5)</li><li><b>Weakness:</b> Very thin (Reflexes 2)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 3; Defence 12; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 220.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 220",
+   "system.atributos.for.concept": "Wiry",
+   "system.atributos.ref.concept": "Very thin",
+   "system.atributos.vol.concept": "Suspicious",
+   "system.atributos.int.concept": "Brooding",
+   "system.habilidades.percepcion.concept": "Keen hearing",
+   "system.habilidades.ffisica.concept": "Malnourished",
+   "system.habilidades.combate.concept": "Chokehold from behind",
+   "system.habilidades.subterfugio.concept": "Seems glad to have company",
+   "system.habilidades.interaccion.concept": "Polite",
+   "system.habilidades.cultura.concept": "The Island",
+   "system.habilidades.profesion.concept": "The Revolution"
   }
  },
  "e76d8eb42744f790": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Eastern demon</li><li><b>Strengths:</b> Brutal (Strength 13), Unnaturally fast (Reflexes 5), Mountain of muscle (Fitness 8), Crush (Combat 6), Great sagas (Profession 5)</li><li><b>Weakness:</b> Absent-minded (Intellect 3)</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 6; Defence 18; Endurance 15; DR 4</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 185.</i></p>",
    "system.concepto": "Eastern demon",
-   "system.fuente": "Hitos: Guía Genérica, p. 185"
+   "system.fuente": "Hitos: Guía Genérica, p. 185",
+   "system.atributos.ref.concept": "Unnaturally fast",
+   "system.atributos.vol.concept": "Stubborn",
+   "system.atributos.int.concept": "Absent-minded",
+   "system.habilidades.combate.concept": "Crush",
+   "system.habilidades.percepcion.concept": "Guard the territory",
+   "system.habilidades.ffisica.concept": "Mountain of muscle",
+   "system.habilidades.subterfugio.concept": "If I can lift it, I can throw it",
+   "system.habilidades.interaccion.concept": "Always head-on",
+   "system.habilidades.cultura.concept": "Campfire tale",
+   "system.habilidades.profesion.concept": "Great sagas"
   },
   "items": {
    "5cc3c9e2bd0aa9ba": {
@@ -108,25 +318,101 @@
    }
   }
  },
+ "2bee40e752241d6d": {
+  "name": "Jungle orcs",
+  "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Goblinoid savage</li><li><b>Strengths:</b> Sinewy arms (Strength 4), Animal speed (Reflexes 4)</li><li><b>Weakness:</b> Primal (Intellect 2)</li><li><b>In combat:</b> Initiative 5; Defence 13; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 228.</i></p>",
+   "system.concepto": "Goblinoid savage",
+   "system.fuente": "Hitos: Guía Genérica, p. 228",
+   "system.atributos.for.concept": "Sinewy arms",
+   "system.atributos.ref.concept": "Animal speed",
+   "system.atributos.int.concept": "Primal"
+  }
+ },
  "7527e63ee93b1f26": {
   "name": "Big dog",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Domestic animal</li><li><b>Strengths:</b> Strong jaw (Strength 7), Alert (Reflexes 6), Track by scent (Perception 6), Fetch (Fitness 5), Knock down and bite (Combat 4)</li><li><b>Weakness:</b> Intellect 0</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 6; Defence 16; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 182.</i></p>",
    "system.concepto": "Domestic animal",
-   "system.fuente": "Hitos: Guía Genérica, p. 182"
+   "system.fuente": "Hitos: Guía Genérica, p. 182",
+   "system.atributos.for.concept": "Strong jaw",
+   "system.atributos.ref.concept": "Alert",
+   "system.atributos.vol.concept": "Loyal",
+   "system.habilidades.combate.concept": "Knock down and bite",
+   "system.habilidades.percepcion.concept": "Track by scent",
+   "system.habilidades.ffisica.concept": "Fetch"
   }
  },
  "1965aaf7374fbd04": {
   "name": "Psychic mutate",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Mutated colonist</li><li><b>Strengths:</b> Wiry (Strength 4), Fast (Reflexes 4), Haul containers (Fitness 4), Bar brawl (Combat 3), Eagle-eyed (Perception 3)</li><li><b>Weakness:</b> Run-of-the-mill (Intellect 3)</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 5; Defence 13; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 213.</i></p>",
    "system.especial": "<h3>Special abilities</h3><ul><li><b>Transformation:</b> Mutation skill with a value of 8 that lets them alter their body at will.</li></ul><p><i>Source: Hitos: Guía Genérica, p. 213.</i></p>",
    "system.concepto": "Mutated colonist",
-   "system.fuente": "Hitos: Guía Genérica, p. 213"
+   "system.fuente": "Hitos: Guía Genérica, p. 213",
+   "system.atributos.for.concept": "Wiry",
+   "system.atributos.ref.concept": "Fast",
+   "system.atributos.vol.concept": "Stubborn",
+   "system.atributos.int.concept": "Run-of-the-mill",
+   "system.habilidades.combate.concept": "Bar brawl",
+   "system.habilidades.percepcion.concept": "Eagle-eyed",
+   "system.habilidades.ffisica.concept": "Haul containers",
+   "system.habilidades.subterfugio.concept": "I don't want to start my shift today",
+   "system.habilidades.interaccion.concept": "Basic",
+   "system.habilidades.cultura.concept": "Televised news",
+   "system.habilidades.profesion.concept": "Air system repair",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Mining",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    },
+    {
+     "nombre": "Uncontrolled rage",
+     "categoria": "otra",
+     "valor": 5,
+     "spent": false
+    }
+   ]
   }
  },
  "d5e318a276c83cbb": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Psychic commando</li><li><b>Strengths:</b> Broad shoulders (Strength 5), Disciplined (Willpower 5), Crossfire (Subterfuge 6), Weightlifting (Fitness 5), Motion detector (Perception 4)</li><li><b>Weakness:</b> Cunning (Intellect 3)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 5; Defence 15; Endurance 7; DR 8</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 213.</i></p>",
    "system.concepto": "Psychic commando",
-   "system.fuente": "Hitos: Guía Genérica, p. 213"
+   "system.fuente": "Hitos: Guía Genérica, p. 213",
+   "system.atributos.for.concept": "Broad shoulders",
+   "system.atributos.ref.concept": "Very agile for his size",
+   "system.atributos.vol.concept": "Disciplined",
+   "system.atributos.int.concept": "Cunning",
+   "system.habilidades.percepcion.concept": "Motion detector",
+   "system.habilidades.combate.concept": "Obedient",
+   "system.habilidades.ffisica.concept": "Weightlifting",
+   "system.habilidades.subterfugio.concept": "Crossfire",
+   "system.habilidades.interaccion.concept": "Gruff",
+   "system.habilidades.cultura.concept": "Trajectories in the Solar System",
+   "system.habilidades.profesion.concept": "Model IV armour maintenance",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Armoured transports",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    },
+    {
+     "nombre": "Bodily self-regulation",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    },
+    {
+     "nombre": "Wall of will",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    }
+   ]
   },
   "items": {
    "bfd01b4777d0c642": {
@@ -137,22 +423,60 @@
  "d6b4cb6619160ae2": {
   "name": "Replicant",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Mark 6 artificial human</li><li><b>Strengths:</b> Intelligent design (Strength 5), Mechanical reactions (Reflexes 5), Carry heavy tools (Fitness 5), Zero-gravity mining (Profession 4), Strangle with bare hands (Combat 3)</li><li><b>Weakness:</b> Reflective (Intellect 3)</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 6; Defence 15; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 183.</i></p>",
    "system.concepto": "Mark 6 artificial human",
-   "system.fuente": "Hitos: Guía Genérica, p. 183"
+   "system.fuente": "Hitos: Guía Genérica, p. 183",
+   "system.atributos.for.concept": "Intelligent design",
+   "system.atributos.ref.concept": "Mechanical reactions",
+   "system.atributos.int.concept": "Reflective",
+   "system.habilidades.ffisica.concept": "Carry heavy tools",
+   "system.habilidades.combate.concept": "Strangle with bare hands",
+   "system.habilidades.percepcion.concept": "Always awake",
+   "system.habilidades.subterfugio.concept": "Struggles to pass the Turing test",
+   "system.habilidades.interaccion.concept": "Rigid social skills",
+   "system.habilidades.cultura.concept": "Space routes",
+   "system.habilidades.profesion.concept": "Zero-gravity mining"
   }
  },
  "5087371017d08d8c": {
   "name": "Protocol robot",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Robotic butler</li><li><b>Strengths:</b> Parallel processors (Intellect 7), Lightweight materials (Strength 2), Welcome protocols (Combat 6), Facial recognition (Culture 5), Trivial gossip (Perception 5)</li><li><b>Weakness:</b> Willpower 0</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 5; Defence 9; Endurance 2; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 183.</i></p>",
    "system.concepto": "Robotic butler",
-   "system.fuente": "Hitos: Guía Genérica, p. 183"
+   "system.fuente": "Hitos: Guía Genérica, p. 183",
+   "system.atributos.for.concept": "Lightweight materials",
+   "system.atributos.ref.concept": "Not very precise",
+   "system.atributos.int.concept": "Parallel processors",
+   "system.habilidades.cultura.concept": "Facial recognition",
+   "system.habilidades.ffisica.concept": "Bow",
+   "system.habilidades.combate.concept": "Welcome protocols",
+   "system.habilidades.percepcion.concept": "Trivial gossip",
+   "system.habilidades.subterfugio.concept": "Galactic dialects",
+   "system.habilidades.interaccion.concept": "Latest news",
+   "system.habilidades.profesion.concept": "Supply logistics",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Butler",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    }
+   ]
   }
  },
  "73e7b817b2672513": {
   "name": "Guardian robot",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Combat android</li><li><b>Strengths:</b> Wall of metal (Strength 6), Hydraulic servomotors (Reflexes 3), Deterrent shot (Combat 5), Motion sensors (Perception 5), Hold back crowds (Fitness 4)</li><li><b>Weakness:</b> Willpower 0</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 3; Defence 13; Endurance 6; DR 5</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 184.</i></p>",
    "system.concepto": "Combat android",
-   "system.fuente": "Hitos: Guía Genérica, p. 184"
+   "system.fuente": "Hitos: Guía Genérica, p. 184",
+   "system.atributos.for.concept": "Wall of metal",
+   "system.atributos.ref.concept": "Hydraulic servomotors",
+   "system.atributos.int.concept": "Not computable",
+   "system.habilidades.combate.concept": "Deterrent shot",
+   "system.habilidades.ffisica.concept": "Hold back crowds",
+   "system.habilidades.percepcion.concept": "Motion sensors",
+   "system.habilidades.subterfugio.concept": "Identify company executives"
   },
   "items": {
    "2ccb5bf59b899456": {
@@ -163,28 +487,59 @@
  "b26040d75a1684c5": {
   "name": "Great ape",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Large wild animal</li><li><b>Strengths:</b> Strong arms (Strength 11), Agile (Reflexes 6), Climb (Fitness 8), Threaten (Interaction 6), Hit and bite (Combat 3)</li><li><b>Weakness:</b> Intellect 0</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 6; Defence 19; Endurance 11; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 184.</i></p>",
    "system.concepto": "Large wild animal",
-   "system.fuente": "Hitos: Guía Genérica, p. 184"
+   "system.fuente": "Hitos: Guía Genérica, p. 184",
+   "system.atributos.for.concept": "Strong arms",
+   "system.atributos.ref.concept": "Agile",
+   "system.atributos.vol.concept": "Threatening",
+   "system.habilidades.ffisica.concept": "Climb",
+   "system.habilidades.combate.concept": "Hit and bite",
+   "system.habilidades.interaccion.concept": "Threaten",
+   "system.habilidades.percepcion.concept": "Jungle noises"
   }
  },
  "5ff289b6ca6ff4f5": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Legendary beast</li><li><b>Strengths:</b> Mountain living (Strength 10), Calm (Willpower 3), Knows the mountain like the back of its hand (Interaction 6), Live in the cold (Fitness 5), Defend itself (Combat 4)</li><li><b>Weakness:</b> Intuitive (Intellect 2)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 3; Defence 12; Endurance 11; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 185.</i></p>",
    "system.concepto": "Legendary beast",
-   "system.fuente": "Hitos: Guía Genérica, p. 185"
+   "system.fuente": "Hitos: Guía Genérica, p. 185",
+   "system.atributos.for.concept": "Mountain living",
+   "system.atributos.ref.concept": "Big and slow",
+   "system.atributos.vol.concept": "Calm",
+   "system.atributos.int.concept": "Intuitive",
+   "system.habilidades.combate.concept": "Defend itself",
+   "system.habilidades.subterfugio.concept": "Hide in the snow",
+   "system.habilidades.ffisica.concept": "Live in the cold",
+   "system.habilidades.percepcion.concept": "Not abominable, but adorable",
+   "system.habilidades.interaccion.concept": "Knows the mountain like the back of its hand"
   }
  },
  "cfe6c0703d317137": {
   "name": "Classic zombie",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Rotting undead</li><li><b>Strengths:</b> Living dead (Strength 4), Slow (Reflexes 1), Scratch and bite (Combat 5), Inspire terror (Interaction 5), Look for brains (Perception 4)</li><li><b>Weakness:</b> Intellect 0</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 1; Defence 11; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 186.</i></p>",
    "system.concepto": "Rotting undead",
-   "system.fuente": "Hitos: Guía Genérica, p. 186"
+   "system.fuente": "Hitos: Guía Genérica, p. 186",
+   "system.atributos.for.concept": "Living dead",
+   "system.atributos.ref.concept": "Slow",
+   "system.habilidades.combate.concept": "Scratch and bite",
+   "system.habilidades.percepcion.concept": "Look for brains",
+   "system.habilidades.interaccion.concept": "Inspire terror",
+   "system.habilidades.ffisica.concept": "Chase the victim"
   }
  },
  "5fa8b000b9f77f2a": {
   "name": "Infected zombie",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Citizen infected with the T virus</li><li><b>Strengths:</b> Run for your life! (Reflexes 5), Adrenaline rush (Strength 4), It will find you (Perception 6), Outrun you (Fitness 5), Kill you before you notice (Combat 5)</li><li><b>Weakness:</b> Intellect 0</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 5; Defence 15; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 186.</i></p>",
    "system.concepto": "Citizen infected with the T virus",
-   "system.fuente": "Hitos: Guía Genérica, p. 186"
+   "system.fuente": "Hitos: Guía Genérica, p. 186",
+   "system.atributos.for.concept": "Adrenaline rush",
+   "system.atributos.ref.concept": "Run for your life!",
+   "system.habilidades.ffisica.concept": "Outrun you",
+   "system.habilidades.combate.concept": "Kill you before you notice",
+   "system.habilidades.percepcion.concept": "It will find you"
   }
  }
 }

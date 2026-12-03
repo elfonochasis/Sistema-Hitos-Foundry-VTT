@@ -1,4 +1,5 @@
 import { GAMES, currentGameId } from "../config/games.mjs";
+import { ringData, applyRingsToWorld } from "../documents/documents.mjs";
 
 const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api;
 
@@ -51,10 +52,12 @@ export class GameSelector extends HandlebarsApplicationMixin(ApplicationV2) {
     const g = GAMES[id];
     if (!g) return;
     const changed = id !== currentGameId();
+    const previousRing = ringData().colors;
     await game.settings.set("hitos", "gameModule", id);
     await game.settings.set("hitos", "mentalHealthEnabled", !!g.mentalHealth);
     await game.settings.set("hitos", "gameChosen", true);
     this.close();
+    if (changed && game.settings.get("hitos", "tokenRings")) await applyRingsToWorld({ previous: previousRing, enable: false });
     if (changed) {
       const SC = foundry.applications.settings?.SettingsConfig;
       if (SC?.reloadConfirm) await SC.reloadConfirm({ world: true });

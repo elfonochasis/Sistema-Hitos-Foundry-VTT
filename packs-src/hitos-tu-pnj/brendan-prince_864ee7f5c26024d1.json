@@ -81,7 +81,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Cuerpo perfecto (Fortaleza 6), Dedos ágiles (Reflejos 6), Cibertécnico (Profesión 8), Nunca se cansa (Combate 7), Noquear (Percepción 7)</li><li><b>Papel sugerido:</b> Experto que presta un servicio</li><li><b>En combate:</b> Iniciativa 9; Defensa 18; Aguante 9; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Trauma Unit, pág. 177.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -98,7 +99,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Brendan Prince",

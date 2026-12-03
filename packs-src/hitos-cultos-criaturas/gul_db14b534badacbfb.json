@@ -1,7 +1,7 @@
 {
-  "_id": "496942506237ad44",
-  "_key": "!actors!496942506237ad44",
-  "name": "GUL",
+  "_id": "db14b534badacbfb",
+  "_key": "!actors!db14b534badacbfb",
+  "name": "Gul",
   "type": "npc",
   "img": "systems/hitos/assets/tokens/horror.svg",
   "system": {
@@ -83,18 +83,19 @@
       "distancia": 0
     },
     "ataques": "Garras +9 (C+2)",
-    "terror": "Estupor (media, m/M), miedo si se le co- noció cuando era humano (media, 1/m).",
+    "terror": "Estupor (media, m/M), miedo si se le conoció cuando era humano (media, 1/m).",
     "fuente": "Cultos Innombrables, pág. 138",
     "drama": {
       "value": 0,
       "max": 0
     },
-    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Acoger nuevos miembros:</b> Quien conviva demasiado con los gules hace cada semana una prueba de Estabilidad Mental enfrentada a esta habilidad (que gana +1 por semana extra); cada fallo suma un punto de Degeneración en el camino a convertirse en gul.</li><li><b>Criatura de la cripta:</b> Comiendo cadáveres recupera 1 punto de Resistencia por turno, hasta la Fortaleza del difunto si es reciente o la mitad si lleva tiempo muerto.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 138.</i></p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Acoger nuevos miembros:</b> Quien conviva demasiado con los gules hace cada semana una prueba de Estabilidad Mental enfrentada a esta habilidad (que gana +1 por semana extra); cada fallo suma un punto de Degeneración en el camino a convertirse en gul.</li><li><b>Criatura de la cripta:</b> Comiendo cadáveres recupera 1 punto de Resistencia por turno, hasta la Fortaleza del difunto si es reciente o la mitad si lleva tiempo muerto.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 138.</i></p>",
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Necrófago grotesco</li><li><b>Puntos fuertes:</b> Parece un muerto viviente (Fortaleza 5), 4   Para cuando te das cuenta ya está aquí (Reflejos 4), Silencioso como la muerte (Subterfugio 6), Garrazo (Combate 5), Ver en la oscuridad (Percepción 5)</li><li><b>Punto débil:</b> Si le dejas en paz, te dejará en paz (Intelecto 3)</li><li><b>Papel sugerido:</b> Espía, ladrón o infiltrado; Amenaza que provoca terror</li><li><b>En combate:</b> Iniciativa 5; Defensa 14; Aguante 6; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Cultos Innombrables, pág. 138.</i></p>"
   },
   "items": [
     {
-      "_id": "b726d07230348de9",
-      "_key": "!actors.items!496942506237ad44.b726d07230348de9",
+      "_id": "1e72d1e3b966b602",
+      "_key": "!actors.items!db14b534badacbfb.1e72d1e3b966b602",
       "name": "Garras",
       "type": "weapon",
       "img": "systems/hitos/assets/icons/weapon.svg",
@@ -114,7 +115,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -132,10 +133,10 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
-    "name": "GUL",
+    "name": "Gul",
     "actorLink": false,
     "bar1": {
       "attribute": "resistencia"

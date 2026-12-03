@@ -69,7 +69,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Autoduelista legendario retirado</li><li><b>Puntos fuertes:</b> Viejo cabezota (Voluntad 6), Una larga experiencia (Intelecto 6), Pasa horas limpiando los bugas de su colección (Forma física 4), Ahuyentar visitas no deseadas escopeta en mano (Percepción 4), Frecuentes paseos (Combate 2)</li><li><b>Punto débil:</b> Conserva algo de su energía (Reflejos 2)</li><li><b>Papel sugerido:</b> Perseguidor, explorador o trabajador</li><li><b>En combate:</b> Iniciativa 5; Defensa 7; Aguante 5; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 320.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -86,7 +87,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Piedra de fuego",

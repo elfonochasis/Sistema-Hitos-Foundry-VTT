@@ -77,7 +77,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Depredador fotosensible</li><li><b>Puntos fuertes:</b> ¡Es enorme! (Fortaleza 11), Perseguidor implacable (Voluntad 8), Localizar a su presa (Cultura 7), Dientes muy afilados (Combate 6), Vuelo (Forma física 5)</li><li><b>Punto débil:</b> Si te busca te encuentra (Intelecto 5)</li><li><b>Papel sugerido:</b> Fuente de información o consejero; Amenaza que provoca terror</li><li><b>En combate:</b> Iniciativa 7; Defensa 16; Aguante 15; RD 8</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Cultos Innombrables, pág. 144.</i></p>"
   },
   "items": [
     {
@@ -102,7 +103,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
@@ -125,7 +126,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -143,7 +144,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Horrendo Cazador",

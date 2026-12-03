@@ -69,7 +69,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Depredador natural (Fortaleza 8), Elástico y veloz (Reflejos 6), Observar sin ser visto (Percepción 6), Garras y dientes (Forma física 6), Abalanzarse (Combate 4)</li><li><b>Punto débil:</b> Intelecto 0</li><li><b>Papel sugerido:</b> Vigía, testigo o rastreador</li><li><b>En combate:</b> Iniciativa 6; Defensa 17; Aguante 8; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 342.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -86,7 +87,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "León",

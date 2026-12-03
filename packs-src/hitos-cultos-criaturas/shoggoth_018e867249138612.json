@@ -81,7 +81,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Monstruosidad que ha roto sus cadenas</li><li><b>Puntos fuertes:</b> Gigantesco (Fortaleza 29), Indomable (Voluntad 3), Levantar peso (Forma física 8), Buscar comida (Percepción 7), Persecución implacable (Interacción 6)</li><li><b>Punto débil:</b> 1   Lento (Reflejos 1)</li><li><b>Papel sugerido:</b> Perseguidor, explorador o trabajador; Amenaza que provoca terror</li><li><b>En combate:</b> Iniciativa 2; Defensa 14; Aguante 30; RD 8</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Cultos Innombrables, pág. 155.</i></p>"
   },
   "items": [
     {
@@ -106,7 +107,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
@@ -129,7 +130,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -147,7 +148,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Shoggoth",

@@ -88,7 +88,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Pilar maestro</li><li><b>Puntos fuertes:</b> Visión de futuro (Intelecto 6), Cauteloso (Voluntad 5), Comerciante (Interacción 7), Discutir hasta salirse con la suya (Subterfugio 6), La verdadera cara de la gente (Profesión 5)</li><li><b>Punto débil:</b> Apenas se mueve (Reflejos 1)</li><li><b>Papel sugerido:</b> Negociador, informante o líder</li><li><b>En combate:</b> Iniciativa 4; Defensa 8; Aguante 4; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 314.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -105,7 +106,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Gran Padre",

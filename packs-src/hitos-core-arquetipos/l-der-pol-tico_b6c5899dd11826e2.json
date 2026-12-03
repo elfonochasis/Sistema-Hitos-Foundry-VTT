@@ -81,7 +81,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Magnético (Voluntad 6), Sibilino (Intelecto 5), Gobernador (Profesión 7), Te dice lo que quieres oír (Interacción 6), Sabe lo que quieres oír (Percepción 5)</li><li><b>Punto débil:</b> La buena vida (Reflejos 2)</li><li><b>Papel sugerido:</b> Experto que presta un servicio</li><li><b>En combate:</b> Iniciativa 4; Defensa 10; Aguante 6; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Hitos: Guía Genérica, pág. 243.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -98,7 +99,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Líder político",

@@ -81,7 +81,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Seguridad intimidante (Voluntad 7), Movimientos gráciles (Reflejos 6), Directora del zoo (Profesión 7), Cuerpo escultural (Cultura 6), Zoología (Subterfugio 6)</li><li><b>Punto débil:</b> Infatigable (Fortaleza 5)</li><li><b>Papel sugerido:</b> Experto que presta un servicio</li><li><b>En combate:</b> Iniciativa 9; Defensa 17; Aguante 8; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Trauma Unit, pág. 148.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -98,7 +99,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Vernabette Miller",

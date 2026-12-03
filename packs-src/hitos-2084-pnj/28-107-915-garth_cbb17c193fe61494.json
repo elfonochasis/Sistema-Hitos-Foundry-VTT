@@ -1,7 +1,7 @@
 {
   "_id": "cbb17c193fe61494",
   "_key": "!actors!cbb17c193fe61494",
-  "name": "28 107 915 «garth»",
+  "name": "28 107 915 «Garth»",
   "type": "npc",
   "img": "systems/hitos/assets/tokens/humano.svg",
   "system": {
@@ -101,7 +101,8 @@
     "complicacion": {
       "value": "Físicamente es difícil confundirlo con otra persona",
       "spent": false
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Mula de carga</li><li><b>Puntos fuertes:</b> Mole de músculos (Fortaleza 7), Dedos como plátanos (Reflejos 4), Desescombrar a lo bruto (Forma física 8), Intimidar (Interacción 7), Estrangular (Combate 7)</li><li><b>Punto débil:</b> Lento (Intelecto 2)</li><li><b>Papel sugerido:</b> Perseguidor, explorador o trabajador</li><li><b>En combate:</b> Iniciativa 5; Defensa 17; Aguante 8; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en 2084, pág. 189.</i></p>"
   },
   "items": [
     {
@@ -126,7 +127,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -144,10 +145,10 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
-    "name": "28 107 915 «garth»",
+    "name": "28 107 915 «Garth»",
     "actorLink": false,
     "bar1": {
       "attribute": "resistencia"

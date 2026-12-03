@@ -81,7 +81,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Bestia mitológica</li><li><b>Puntos fuertes:</b> Majestuoso (Fortaleza 20), Siglos a sus espaldas (Intelecto 8), Nunca confíes en un dragón (Interacción 9), Todo músculos y escamas (Forma física 8), Vigilar su tesoro (Percepción 7)</li><li><b>Punto débil:</b> Avaricioso (Voluntad 5)</li><li><b>Papel sugerido:</b> Negociador, informante o líder</li><li><b>En combate:</b> Iniciativa 10; Defensa 19; Aguante 22; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Hitos: Guía Genérica, pág. 179.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -98,7 +99,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Dragón rojo",

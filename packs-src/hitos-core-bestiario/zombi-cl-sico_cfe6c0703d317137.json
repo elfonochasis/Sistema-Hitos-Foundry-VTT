@@ -69,7 +69,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> No-muerto putrefacto</li><li><b>Puntos fuertes:</b> Muerto viviente (Fortaleza 4), Lento (Reflejos 1), Arañar y morder (Combate 5), Inspirar terror (Interacción 5), Buscar cerebros (Percepción 4)</li><li><b>Punto débil:</b> Intelecto 0</li><li><b>Papel sugerido:</b> Rival, matón o guardaespaldas</li><li><b>En combate:</b> Iniciativa 1; Defensa 11; Aguante 4; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Hitos: Guía Genérica, pág. 186.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -86,7 +87,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Zombi clásico",

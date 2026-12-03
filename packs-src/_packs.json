@@ -14,6 +14,13 @@
     "count": 8
   },
   {
+    "name": "hitos-tablas",
+    "label": "Hitos · Tablas aleatorias",
+    "type": "RollTable",
+    "game": "comun",
+    "count": 15
+  },
+  {
     "name": "hitos-core-equipo",
     "label": "Hitos · Equipo",
     "type": "Item",
@@ -116,7 +123,7 @@
     "label": "Mundo roto · Dones de los Despertados",
     "type": "Item",
     "game": "mundoroto",
-    "count": 18
+    "count": 19
   },
   {
     "name": "hitos-mr-pnj",

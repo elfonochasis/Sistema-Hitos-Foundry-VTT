@@ -2,9 +2,23 @@
  "b831940a1afdca5a": {
   "name": "Elder Thing",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Member of an extinct civilisation</li><li><b>Strengths:</b> Sturdy (Strength 13), 6   How can it move so fast? (Reflexes 6), Energy weapon (Combat 6), They possess the Truth (Profession 6), Communicate by whistling (Interaction 5)</li><li><b>Weakness:</b> Urge to create (Willpower 3)</li><li><b>Suggested role:</b> Rival, thug or bodyguard; Threat that causes terror</li><li><b>In combat:</b> Initiative 8; Defence 17; Endurance 14; DR 5</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 128.</i></p>",
    "system.especial": "<h3>Special abilities</h3><ul><li><b>They possess the Truth:</b> They hoard knowledge forbidden to humanity, including the secrets of their most obscene creation, the shoggoths: with this ability they can communicate with them, command them and even dominate them, though not without effort.</li></ul><p><i>Source: Cultos Innombrables, p. 128.</i></p>",
    "system.concepto": "Member of an extinct civilisation",
-   "system.fuente": "Cultos Innombrables, p. 128"
+   "system.fuente": "Cultos Innombrables, p. 128",
+   "system.atributos.for.concept": "Sturdy",
+   "system.atributos.ref.concept": "6   How can it move so fast?",
+   "system.atributos.vol.concept": "Urge to create",
+   "system.atributos.int.concept": "Incomprehensible",
+   "system.habilidades.ffisica.concept": "Fly slowly",
+   "system.habilidades.combate.concept": "Energy weapon",
+   "system.habilidades.interaccion.concept": "Communicate by whistling",
+   "system.habilidades.percepcion.concept": "See in the dark",
+   "system.habilidades.subterfugio.concept": "Hides with difficulty",
+   "system.habilidades.cultura.concept": "Tentacle butt",
+   "system.habilidades.profesion.concept": "They possess the Truth",
+   "system.ataques": "Tentacle +11 (C+4), Energy weapon +12 (mM+1)",
+   "system.terror": "Fear (medium, m/M)."
   },
   "items": {
    "57f7ccf6ca9776b5": {
@@ -23,8 +37,14 @@
  "36c15778d383c52e": {
   "name": "Spider of Leng",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Giant arachnid</li><li><b>Strengths:</b> Can tear apart (Strength 11), a human (Reflexes 5)</li><li><b>Weakness:</b> Cunning (Intellect 3)</li><li><b>Suggested role:</b> Threat that causes terror</li><li><b>In combat:</b> Initiative 6; Defence 18; Endurance 13; DR 5</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 129.</i></p>",
    "system.concepto": "Giant arachnid",
-   "system.fuente": "Cultos Innombrables, p. 129"
+   "system.fuente": "Cultos Innombrables, p. 129",
+   "system.atributos.for.concept": "Can tear apart",
+   "system.atributos.ref.concept": "a human",
+   "system.atributos.int.concept": "Cunning",
+   "system.ataques": "Venomous peck +11 (M+4",
+   "system.terror": "Shock (medium, 1/m)."
   },
   "items": {
    "5434f5edc51a7113": {
@@ -35,9 +55,31 @@
  "593b192701d20a71": {
   "name": "Moon-beast",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Interplanetary slaver</li><li><b>Strengths:</b> Mutable and slippery (Strength 5), More evolved (Intellect 4), Lunar wisdom (Culture 6), Hide (Subterfuge 5), Adapted to lunar gravity (Fitness 5)</li><li><b>Weakness:</b> Sadistic (Willpower 3)</li><li><b>Suggested role:</b> Source of information or adviser; Threat that causes terror</li><li><b>In combat:</b> Initiative 5; Defence 13; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 130.</i></p>",
    "system.especial": "<h3>Special abilities</h3><ul><li><b>Lunar body:</b> With an easy test it changes size: it shifts as many points as the low die between Strength and Reflexes (either way).</li></ul><p><i>Source: Cultos Innombrables, p. 130.</i></p>",
    "system.concepto": "Interplanetary slaver",
-   "system.fuente": "Cultos Innombrables, p. 130"
+   "system.fuente": "Cultos Innombrables, p. 130",
+   "system.atributos.for.concept": "Mutable and slippery",
+   "system.atributos.ref.concept": "3   Short steps",
+   "system.atributos.vol.concept": "Sadistic",
+   "system.atributos.int.concept": "More evolved",
+   "system.habilidades.combate.concept": "Spear",
+   "system.habilidades.interaccion.concept": "Give orders",
+   "system.habilidades.percepcion.concept": "Sniff around",
+   "system.habilidades.subterfugio.concept": "Hide",
+   "system.habilidades.cultura.concept": "Lunar wisdom",
+   "system.habilidades.ffisica.concept": "Adapted to lunar gravity",
+   "system.habilidades.profesion.concept": "Torture",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Lunar body",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    }
+   ],
+   "system.ataques": "Spear +7 (M+2)",
+   "system.terror": "Fear (medium, m/M)."
   },
   "items": {
    "5eb71c36ea0b4905": {
@@ -48,8 +90,22 @@
  },
  "2dd44c3ef1b97184": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Messenger of Hastur</li><li><b>Strengths:</b> Can carry a human (Strength 6), 4   Clumsy leaps (Reflexes 4), Flight (Fitness 7), Deadly peck (Combat 5), Deafening screech (Interaction 4)</li><li><b>Weakness:</b> Makes no decisions (Intellect 3)</li><li><b>Suggested role:</b> Pursuer, explorer or worker; Threat that causes terror</li><li><b>In combat:</b> Initiative 5; Defence 16; Endurance 7; DR 2</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 131.</i></p>",
    "system.concepto": "Messenger of Hastur",
-   "system.fuente": "Cultos Innombrables, p. 131"
+   "system.fuente": "Cultos Innombrables, p. 131",
+   "system.atributos.for.concept": "Can carry a human",
+   "system.atributos.ref.concept": "4   Clumsy leaps",
+   "system.atributos.vol.concept": "Only obeys its master",
+   "system.atributos.int.concept": "Makes no decisions",
+   "system.habilidades.ffisica.concept": "Flight",
+   "system.habilidades.combate.concept": "Deadly peck",
+   "system.habilidades.interaccion.concept": "Deafening screech",
+   "system.habilidades.subterfugio.concept": "Still as a statue",
+   "system.habilidades.percepcion.concept": "Move in enclosed places",
+   "system.habilidades.cultura.concept": "Aerial patrol",
+   "system.habilidades.profesion.concept": "Knows its masters",
+   "system.ataques": "Beak +9 (C+2)",
+   "system.terror": "Fear (medium, m/M)."
   },
   "items": {
    "112fab4b0a19dce7": {
@@ -64,9 +120,23 @@
  "b43bcc8d13b6fca7": {
   "name": "Alien hungry for knowledge",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Alien hungry for knowledge</li><li><b>Strengths:</b> Evolved mind (Intellect 6), 4   Hypnotic movement (Reflexes 4), Advanced technology (Culture 7), Sense its surroundings (Perception 5), Space flight (Fitness 5)</li><li><b>Weakness:</b> The strength of a human (Strength 3)</li><li><b>Suggested role:</b> Source of information or adviser; Threat that causes terror</li><li><b>In combat:</b> Initiative 7; Defence 12; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 147.</i></p>",
    "system.especial": "<h3>Special abilities</h3><ul><li><b>Advanced technology:</b> Their science is indistinguishable from magic: with materials, a laboratory and time they can reproduce the effect of any arcane skill the GM sees fit.</li><li><b>Space flight:</b> They travel through space at near-light speeds once outside the atmosphere.</li></ul><p><i>Source: Cultos Innombrables, p. 147.</i></p>",
    "system.concepto": "Alien hungry for knowledge",
-   "system.fuente": "Cultos Innombrables, p. 147"
+   "system.fuente": "Cultos Innombrables, p. 147",
+   "system.atributos.for.concept": "The strength of a human",
+   "system.atributos.ref.concept": "4   Hypnotic movement",
+   "system.atributos.vol.concept": "Self-preservation instinct",
+   "system.atributos.int.concept": "Evolved mind",
+   "system.habilidades.combate.concept": "Alien weapon",
+   "system.habilidades.interaccion.concept": "Negotiate",
+   "system.habilidades.percepcion.concept": "Sense its surroundings",
+   "system.habilidades.ffisica.concept": "Space flight",
+   "system.habilidades.subterfugio.concept": "Imitate a human",
+   "system.habilidades.cultura.concept": "Advanced technology",
+   "system.habilidades.profesion.concept": "Yuggoth and its secrets",
+   "system.ataques": "Pincer +7 (C+1), Alien weapon +7 (CM)",
+   "system.terror": "Fear (medium, m/M)."
   },
   "items": {
    "9f3ae03cf4106830": {
@@ -82,8 +152,22 @@
  "5171a8f3e2582fb3": {
   "name": "Cat from Saturn",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Enigmatic feline</li><li><b>Strengths:</b> The size of a panther (Strength 5), 4   A bit slower than a cat (Reflexes 5), Every sense (Perception 8), Moves silently (Subterfuge 7), Hates cats (Profession 7)</li><li><b>Weakness:</b> Almost human intelligence (Intellect 2)</li><li><b>Suggested role:</b> Lookout, witness or tracker; Threat that causes terror</li><li><b>In combat:</b> Initiative 6; Defence 15; Endurance 6; DR 1</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 133.</i></p>",
    "system.concepto": "Enigmatic feline",
-   "system.fuente": "Cultos Innombrables, p. 133"
+   "system.fuente": "Cultos Innombrables, p. 133",
+   "system.atributos.for.concept": "The size of a panther",
+   "system.atributos.ref.concept": "4   A bit slower than a cat",
+   "system.atributos.vol.concept": "5   Enigmatic",
+   "system.atributos.int.concept": "Almost human intelligence",
+   "system.habilidades.combate.concept": "Claw swipe",
+   "system.habilidades.percepcion.concept": "Every sense",
+   "system.habilidades.subterfugio.concept": "Moves silently",
+   "system.habilidades.cultura.concept": "Lore from beyond the stars",
+   "system.habilidades.ffisica.concept": "Feline movements",
+   "system.habilidades.interaccion.concept": "Seems to meow",
+   "system.habilidades.profesion.concept": "Hates cats",
+   "system.ataques": "Claw +9 (M+2)",
+   "system.terror": "Shock (medium, 1/m)."
   },
   "items": {
    "2b827a3da6a99db7": {
@@ -97,9 +181,22 @@
  },
  "6ef116e6f61a410b": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Tundra dweller</li><li><b>Strengths:</b> Deadly charge (Strength 11), Impressive (Willpower 8), Cause a blizzard (Interaction 10), Camouflage in the snow (Subterfuge 8), Run on six legs (Fitness 7)</li><li><b>Weakness:</b> Very resourceful (Intellect 2)</li><li><b>Suggested role:</b> Negotiator, informant or leader; Threat that causes terror</li><li><b>In combat:</b> Initiative 5; Defence 16; Endurance 15; DR 3</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 134.</i></p>",
    "system.especial": "<h3>Special abilities</h3><ul><li><b>Summon blizzard:</b> Lowers the temperature of an area and raises gusts of icy wind that work as an offensive spell. It is immune to cold.</li></ul><p><i>Source: Cultos Innombrables, p. 134.</i></p>",
    "system.concepto": "Tundra dweller",
-   "system.fuente": "Cultos Innombrables, p. 134"
+   "system.fuente": "Cultos Innombrables, p. 134",
+   "system.atributos.for.concept": "Deadly charge",
+   "system.atributos.ref.concept": "Very fast",
+   "system.atributos.vol.concept": "Impressive",
+   "system.atributos.int.concept": "Very resourceful",
+   "system.habilidades.ffisica.concept": "Run on six legs",
+   "system.habilidades.combate.concept": "Gore and tear",
+   "system.habilidades.percepcion.concept": "Sense of smell",
+   "system.habilidades.subterfugio.concept": "Camouflage in the snow",
+   "system.habilidades.cultura.concept": "The lore of Rhan-Tegoth",
+   "system.habilidades.interaccion.concept": "Cause a blizzard",
+   "system.ataques": "Gore +10 (M+4)",
+   "system.terror": "Shock (medium, 1/m)."
   },
   "items": {
    "38d69724feda41fb": {
@@ -114,9 +211,23 @@
  "79907c36afc3bbf0": {
   "name": "Great Race of Yith",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Traveller of space-time</li><li><b>Strengths:</b> They call them the GREAT Race for a reason* (Strength 15), Beyond human conception (Intellect 7), Library of knowledge (Culture 10), All-seeing eyes (Perception 7), Enter the mind (Interaction 7)</li><li><b>Weakness:</b> 2  Moves clumsily* (Reflexes 2)</li><li><b>Suggested role:</b> Source of information or adviser; Threat that causes terror</li><li><b>In combat:</b> Initiative 5; Defence 13; Endurance 17; DR 4</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 136.</i></p>",
    "system.especial": "<h3>Special abilities</h3><ul><li><b>Enter the mind:</b> Swaps bodies with another being (like the power «Change of vessel») and reads minds it considers inferior.</li><li><b>Time travel:</b> Projects its consciousness to any era to swap bodies with a suitable being; if it finds none, it can only observe.</li></ul><p><i>Source: Cultos Innombrables, p. 136.</i></p>",
    "system.concepto": "Traveller of space-time",
-   "system.fuente": "Cultos Innombrables, p. 136"
+   "system.fuente": "Cultos Innombrables, p. 136",
+   "system.atributos.for.concept": "They call them the GREAT Race for a reason*",
+   "system.atributos.ref.concept": "2  Moves clumsily*",
+   "system.atributos.vol.concept": "Condescending towards lesser races",
+   "system.atributos.int.concept": "Beyond human conception",
+   "system.habilidades.ffisica.concept": "Moves only as much as needed",
+   "system.habilidades.combate.concept": "Ray weapon",
+   "system.habilidades.percepcion.concept": "All-seeing eyes",
+   "system.habilidades.cultura.concept": "Library of knowledge",
+   "system.habilidades.subterfugio.concept": "Pass as human",
+   "system.habilidades.interaccion.concept": "Enter the mind",
+   "system.habilidades.profesion.concept": "Travel in time",
+   "system.ataques": "Pincers +8 (C+5), Lightning-gun +8 (mCM+1)",
+   "system.terror": "Fear (medium, m/M)."
   },
   "items": {
    "6f2ff18148e0e904": {
@@ -132,15 +243,37 @@
    }
   }
  },
- "496942506237ad44": {
-  "name": "GHOUL",
+ "db14b534badacbfb": {
+  "name": "Ghoul",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Grotesque corpse-eater</li><li><b>Strengths:</b> Looks like a living corpse (Strength 5), 4   By the time you notice, it's already here (Reflexes 4), Silent as death (Subterfuge 6), Claw swipe (Combat 5), See in the dark (Perception 5)</li><li><b>Weakness:</b> Leave it alone and it'll leave you alone (Intellect 3)</li><li><b>Suggested role:</b> Spy, thief or infiltrator; Threat that causes terror</li><li><b>In combat:</b> Initiative 5; Defence 14; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 138.</i></p>",
    "system.especial": "<h3>Special abilities</h3><ul><li><b>Welcome new members:</b> Anyone who lives too long among ghouls makes a weekly Mental Stability test opposed by this ability (which gains +1 per extra week); each failure adds a point of Degeneration on the path to becoming a ghoul.</li><li><b>Creature of the crypt:</b> By eating corpses it recovers 1 Resistance point per turn, up to the deceased's Strength if the body is fresh, or half if it has been dead a while.</li></ul><p><i>Source: Cultos Innombrables, p. 138.</i></p>",
    "system.concepto": "Grotesque corpse-eater",
-   "system.fuente": "Cultos Innombrables, p. 138"
+   "system.fuente": "Cultos Innombrables, p. 138",
+   "system.atributos.for.concept": "Looks like a living corpse",
+   "system.atributos.ref.concept": "4   By the time you notice, it's already here",
+   "system.atributos.vol.concept": "Stench of the grave",
+   "system.atributos.int.concept": "Leave it alone and it'll leave you alone",
+   "system.habilidades.ffisica.concept": "Run through tunnels",
+   "system.habilidades.combate.concept": "Claw swipe",
+   "system.habilidades.percepcion.concept": "See in the dark",
+   "system.habilidades.subterfugio.concept": "Silent as death",
+   "system.habilidades.cultura.concept": "Keeps its knowledge",
+   "system.habilidades.interaccion.concept": "Can still speak",
+   "system.habilidades.profesion.concept": "Welcome new members",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Crypt creature",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    }
+   ],
+   "system.ataques": "Claws +9 (C+2)",
+   "system.terror": "Shock (medium, m/M), fear if it was known when it was human (medium, 1/m)."
   },
   "items": {
-   "b726d07230348de9": {
+   "1e72d1e3b966b602": {
     "name": "Claws",
     "system.description": "<p>Stat block attack: +9 (C+2).</p>"
    }
@@ -149,9 +282,20 @@
  "7c944f38d5a1177b": {
   "name": "Hemophore",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Hungry leech</li><li><b>Strengths:</b> 6   Astonishingly fast (Reflexes 6), Never gives up (Willpower 6), Go unnoticed (Subterfuge 12), Detect prey (Perception 8), Suck blood (Combat 5)</li><li><b>Weakness:</b> Small size (Strength 1)</li><li><b>Suggested role:</b> Spy, thief or infiltrator; Threat that causes terror</li><li><b>In combat:</b> Initiative 7; Defence 16; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 139.</i></p>",
    "system.especial": "<h3>Special abilities</h3><ul><li><b>Drink blood:</b> Recovers 1 Resistance point for each point of damage dealt with its bite, up to 3 per turn.</li></ul><p><i>Source: Cultos Innombrables, p. 139.</i></p>",
    "system.concepto": "Hungry leech",
-   "system.fuente": "Cultos Innombrables, p. 139"
+   "system.fuente": "Cultos Innombrables, p. 139",
+   "system.atributos.for.concept": "Small size",
+   "system.atributos.ref.concept": "6   Astonishingly fast",
+   "system.atributos.vol.concept": "Never gives up",
+   "system.atributos.int.concept": "Acts on instinct",
+   "system.habilidades.ffisica.concept": "Scurry",
+   "system.habilidades.percepcion.concept": "Detect prey",
+   "system.habilidades.combate.concept": "Suck blood",
+   "system.habilidades.subterfugio.concept": "Go unnoticed",
+   "system.ataques": "Bite +11 (m+1)",
+   "system.terror": "Shock (medium, 1/m)."
   },
   "items": {
    "03e3cdc375e5c663": {
@@ -163,8 +307,19 @@
  "0096e21853f930c4": {
   "name": "Man of Leng",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Soldier of the moon-beasts</li><li><b>Strengths:</b> Burly (Strength 4), 4   Trained in combat (Reflexes 4), Spear (Combat 4), Intimidate (Interaction 3), Stand guard (Fitness 3)</li><li><b>Weakness:</b> Doesn't think, obeys (Intellect 2)</li><li><b>Suggested role:</b> Rival, thug or bodyguard; Threat that causes terror</li><li><b>In combat:</b> Initiative 5; Defence 13; Endurance 5; DR 3</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 140.</i></p>",
    "system.concepto": "Soldier of the moon-beasts",
-   "system.fuente": "Cultos Innombrables, p. 140"
+   "system.fuente": "Cultos Innombrables, p. 140",
+   "system.atributos.for.concept": "Burly",
+   "system.atributos.ref.concept": "4   Trained in combat",
+   "system.atributos.vol.concept": "Degenerate",
+   "system.atributos.int.concept": "Doesn't think, obeys",
+   "system.habilidades.combate.concept": "Spear",
+   "system.habilidades.interaccion.concept": "Intimidate",
+   "system.habilidades.subterfugio.concept": "Move silently",
+   "system.habilidades.ffisica.concept": "Stand guard",
+   "system.ataques": "Spear +8 (M+2)",
+   "system.terror": "Unease (easy, 0/1)."
   },
   "items": {
    "08defe962ccd9609": {
@@ -179,8 +334,20 @@
  "8dd1e0f007995926": {
   "name": "Serpent Man",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Servant of the moon-beasts</li><li><b>Strengths:</b> Immune to fatigue (Strength 3), 3   Mechanical movements (Reflexes 3), Serve its masters (Subterfuge 4), Keep watch (Perception 3), Knowledge of Leng (Culture 3)</li><li><b>Weakness:</b> Lives to serve (Willpower 1)</li><li><b>Suggested role:</b> Spy, thief or infiltrator; Threat that causes terror</li><li><b>In combat:</b> Initiative 4; Defence 11; Endurance 3; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 141.</i></p>",
    "system.concepto": "Servant of the moon-beasts",
-   "system.fuente": "Cultos Innombrables, p. 141"
+   "system.fuente": "Cultos Innombrables, p. 141",
+   "system.atributos.for.concept": "Immune to fatigue",
+   "system.atributos.ref.concept": "3   Mechanical movements",
+   "system.atributos.vol.concept": "Lives to serve",
+   "system.habilidades.combate.concept": "Defend itself",
+   "system.habilidades.percepcion.concept": "Keep watch",
+   "system.habilidades.cultura.concept": "Knowledge of Leng",
+   "system.habilidades.ffisica.concept": "Gruelling work",
+   "system.habilidades.subterfugio.concept": "Serve its masters",
+   "system.habilidades.interaccion.concept": "Appease its master",
+   "system.ataques": "Unarmed +5 (m+1)",
+   "system.terror": "Unease (easy, 0/1)."
   },
   "items": {
    "4644a6b01e127dcd": {
@@ -192,8 +359,21 @@
  "e7ed45ce211530f0": {
   "name": "Hunting Horror",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Light-sensitive predator</li><li><b>Strengths:</b> It's huge! (Strength 11), Relentless pursuer (Willpower 8), Locate its prey (Culture 7), Very sharp teeth (Combat 6), Flight (Fitness 5)</li><li><b>Weakness:</b> If it seeks you, it finds you (Intellect 5)</li><li><b>Suggested role:</b> Source of information or adviser; Threat that causes terror</li><li><b>In combat:</b> Initiative 7; Defence 16; Endurance 15; DR 8</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 144.</i></p>",
    "system.concepto": "Light-sensitive predator",
-   "system.fuente": "Cultos Innombrables, p. 144"
+   "system.fuente": "Cultos Innombrables, p. 144",
+   "system.atributos.for.concept": "It's huge!",
+   "system.atributos.ref.concept": "5   Too fast for its size",
+   "system.atributos.vol.concept": "Relentless pursuer",
+   "system.atributos.int.concept": "If it seeks you, it finds you",
+   "system.habilidades.ffisica.concept": "Flight",
+   "system.habilidades.combate.concept": "Very sharp teeth",
+   "system.habilidades.interaccion.concept": "Shrill screech",
+   "system.habilidades.subterfugio.concept": "Silent in the dark",
+   "system.habilidades.percepcion.concept": "Understand human speech",
+   "system.habilidades.cultura.concept": "Locate its prey",
+   "system.ataques": "Bite +11 (mM+4)",
+   "system.terror": "Panic (hard, C/CM)."
   },
   "items": {
    "357dd443f946eb19": {
@@ -207,8 +387,19 @@
  },
  "9ea9fb6722e78a97": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Invisible stalker</li><li><b>Strengths:</b> Four-dimensional (Strength 17), Unable to forget (Intellect 7), Reptile form (Fitness 7), Mind contact (Subterfuge 6), Alien perception (Perception 4)</li><li><b>Weakness:</b> 3   Moves strangely (Reflexes 3)</li><li><b>Suggested role:</b> Pursuer, explorer or worker; Threat that causes terror</li><li><b>In combat:</b> Initiative 6; Defence 15; Endurance 19; DR 8</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 146.</i></p>",
    "system.concepto": "Invisible stalker",
-   "system.fuente": "Cultos Innombrables, p. 146"
+   "system.fuente": "Cultos Innombrables, p. 146",
+   "system.atributos.for.concept": "Four-dimensional",
+   "system.atributos.ref.concept": "3   Moves strangely",
+   "system.atributos.vol.concept": "Addicted to absorbing minds",
+   "system.atributos.int.concept": "Unable to forget",
+   "system.habilidades.ffisica.concept": "Reptile form",
+   "system.habilidades.combate.concept": "Claws and bites",
+   "system.habilidades.percepcion.concept": "Alien perception",
+   "system.habilidades.subterfugio.concept": "Mind contact",
+   "system.ataques": "Claws +6 (M+5), Energy vortex +8 (CM+1)",
+   "system.terror": "Fear (medium, m/M)."
   },
   "items": {
    "5e1b560c9af86428": {
@@ -227,9 +418,22 @@
  "bb691e8e303f74bb": {
   "name": "Nightgaunt",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Winged horror</li><li><b>Strengths:</b> Skinny (Strength 5), 5   Silent (Reflexes 5), Be one with the darkness (Fitness 9), Grab and not let go (Combat 8), Silent flight (Subterfuge 7)</li><li><b>Weakness:</b> Doesn't think (Intellect 1)</li><li><b>Suggested role:</b> Pursuer, explorer or worker; Threat that causes terror</li><li><b>In combat:</b> Initiative 5; Defence 18; Endurance 6; DR 1</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 127.</i></p>",
    "system.especial": "<h3>Special abilities</h3><ul><li><b>One with the darkness:</b> Away from direct light it becomes almost imperceptible to all senses: it makes no sound and gives off no smell, and appears or disappears at will (witnesses lose Stability as with a minor use of an arcane skill).</li></ul><p><i>Source: Cultos Innombrables, p. 127.</i></p>",
    "system.concepto": "Winged horror",
-   "system.fuente": "Cultos Innombrables, p. 127"
+   "system.fuente": "Cultos Innombrables, p. 127",
+   "system.atributos.for.concept": "Skinny",
+   "system.atributos.ref.concept": "5   Silent",
+   "system.atributos.vol.concept": "Mute",
+   "system.atributos.int.concept": "Doesn't think",
+   "system.habilidades.subterfugio.concept": "Silent flight",
+   "system.habilidades.combate.concept": "Grab and not let go",
+   "system.habilidades.interaccion.concept": "Rudimentary communication",
+   "system.habilidades.percepcion.concept": "Hunter's senses",
+   "system.habilidades.cultura.concept": "Dream lore",
+   "system.habilidades.ffisica.concept": "Be one with the darkness",
+   "system.ataques": "Sharp tail +13 (M+3)",
+   "system.terror": "Panic (hard, C/CM)."
   },
   "items": {
    "2e6ca28c07625374": {
@@ -244,8 +448,20 @@
  "aa1a3e1e6dc582fd": {
   "name": "Giant Albino Penguin",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Penguin mutated by the Mythos</li><li><b>Strengths:</b> Big lug (Strength 4), 2   Ridiculous gait (Reflexes 2), Swim (Fitness 7), Sense the shoggoth (Perception 7), Camouflage in the snow (Subterfuge 6)</li><li><b>Weakness:</b> Stupid (Intellect 1)</li><li><b>Suggested role:</b> Pursuer, explorer or worker; Threat that causes terror</li><li><b>In combat:</b> Initiative 2; Defence 14; Endurance 4; DR 2</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 148.</i></p>",
    "system.concepto": "Penguin mutated by the Mythos",
-   "system.fuente": "Cultos Innombrables, p. 148"
+   "system.fuente": "Cultos Innombrables, p. 148",
+   "system.atributos.for.concept": "Big lug",
+   "system.atributos.ref.concept": "2   Ridiculous gait",
+   "system.atributos.vol.concept": "Skittish",
+   "system.atributos.int.concept": "Stupid",
+   "system.habilidades.ffisica.concept": "Swim",
+   "system.habilidades.combate.concept": "Peck",
+   "system.habilidades.interaccion.concept": "Friendly appearance",
+   "system.habilidades.percepcion.concept": "Sense the shoggoth",
+   "system.habilidades.subterfugio.concept": "Camouflage in the snow",
+   "system.ataques": "Peck +5 (C+1)",
+   "system.terror": "Causes no stability loss, although it can be frankly baffling to a biologist."
   },
   "items": {
    "2c77553618926510": {
@@ -260,8 +476,15 @@
  "b6acc0fad7503f0c": {
   "name": "Deep One",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Human-fish hybrid</li><li><b>Strengths:</b> Amphibian (Strength 5), Fanatic (Intellect 4)</li><li><b>Weakness:</b> Unsettling presence (Willpower 3)</li><li><b>Suggested role:</b> Threat that causes terror</li><li><b>In combat:</b> Initiative 5; Defence 13; Endurance 6; DR 1</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 150.</i></p>",
    "system.concepto": "Human-fish hybrid",
-   "system.fuente": "Cultos Innombrables, p. 150"
+   "system.fuente": "Cultos Innombrables, p. 150",
+   "system.atributos.for.concept": "Amphibian",
+   "system.atributos.ref.concept": "3   Used to an aquatic environment",
+   "system.atributos.vol.concept": "Unsettling presence",
+   "system.atributos.int.concept": "Fanatic",
+   "system.ataques": "Claws +7 (C+2), Trident +7 (M+2)",
+   "system.terror": "Shock (medium, 1/m)."
   },
   "items": {
    "cb423479d330815d": {
@@ -280,8 +503,15 @@
  "455045f044041cf4": {
   "name": "Crawler",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Crawler</li><li><b>Strengths:</b> 6  Never gives up (Willpower 6), Thirst for knowledge (Intellect 4)</li><li><b>Weakness:</b> 2  Slow but unstoppable (Reflexes 2)</li><li><b>Suggested role:</b> Threat that causes terror</li><li><b>In combat:</b> Initiative 4; Defence 10; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 151.</i></p>",
    "system.concepto": "Crawler",
-   "system.fuente": "Cultos Innombrables, p. 151"
+   "system.fuente": "Cultos Innombrables, p. 151",
+   "system.atributos.for.concept": "Living swarm",
+   "system.atributos.ref.concept": "2  Slow but unstoppable",
+   "system.atributos.vol.concept": "6  Never gives up",
+   "system.atributos.int.concept": "Thirst for knowledge",
+   "system.ataques": "Unarmed +5 (m+1)",
+   "system.terror": "Fear (medium, m/M)."
   },
   "items": {
    "8dcca9139f0b28d3": {
@@ -293,9 +523,31 @@
  "93c6cc7bff982cbd": {
   "name": "Degenerate reptilian",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Degenerate reptilian</li><li><b>Strengths:</b> 4   Fast and silent (Reflexes 4), Cunning (Intellect 4), Darkvision (Perception 6), Slither silently (Interaction 6), Deceive (Subterfuge 5)</li><li><b>Weakness:</b> Devoid of empathy (Willpower 3)</li><li><b>Suggested role:</b> Lookout, witness or tracker; Threat that causes terror</li><li><b>In combat:</b> Initiative 6; Defence 12; Endurance 4; DR 2</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 142.</i></p>",
    "system.especial": "<h3>Special abilities</h3><ul><li><b>Obfuscation of Yig:</b> Its human form is a mask it can remove or swap for another; it imitates human voices, gestures and customs perfectly.</li></ul><p><i>Source: Cultos Innombrables, p. 142.</i></p>",
    "system.concepto": "Degenerate reptilian",
-   "system.fuente": "Cultos Innombrables, p. 142"
+   "system.fuente": "Cultos Innombrables, p. 142",
+   "system.atributos.for.concept": "Rubbery",
+   "system.atributos.ref.concept": "4   Fast and silent",
+   "system.atributos.vol.concept": "Devoid of empathy",
+   "system.atributos.int.concept": "Cunning",
+   "system.habilidades.ffisica.concept": "Reptilian agility",
+   "system.habilidades.subterfugio.concept": "Deceive",
+   "system.habilidades.percepcion.concept": "Darkvision",
+   "system.habilidades.cultura.concept": "Mythos lore",
+   "system.habilidades.combate.concept": "Spit venom",
+   "system.habilidades.interaccion.concept": "Slither silently",
+   "system.habilidades.profesion.concept": "Technology",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Obfuscation of Yig",
+     "categoria": "otra",
+     "valor": 6,
+     "spent": false
+    }
+   ],
+   "system.ataques": "Pistol +7 (mM), Spit venom +7 (0 and venom: difficulty 15, m/mM)",
+   "system.terror": "Shock (medium, 1/m)."
   },
   "items": {
    "4c3cfee98bb8ba9c": {
@@ -311,28 +563,25 @@
    }
   }
  },
- "dc4097193c5ba928": {
-  "name": "Dreaming reptilian",
-  "fields": {
-   "system.concepto": "Dreaming reptilian",
-   "system.fuente": "Cultos Innombrables, p. 143"
-  },
-  "items": {
-   "2017ca90f85418fa": {
-    "name": "Spit venom",
-    "system.description": "<p>Stat block attack: +9 (0 and venom: difficulty 15, m/mM).</p>"
-   },
-   "b0afce44ea197e5b": {
-    "name": "Natural protection"
-   }
-  }
- },
  "ed2ce9e156cc212a": {
-  "name": "Dreaming reptilian",
+  "name": "Dreaming reptilian (2)",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Dreaming reptilian</li><li><b>Strengths:</b> Life is a dream (Willpower 5), Parallel consciousness (Intellect 5), Dream (Interaction 8), Unnatural movement (Fitness 5), Send nightmares (Culture 5)</li><li><b>Weakness:</b> 4   Hypnotic (Reflexes 4)</li><li><b>Suggested role:</b> Negotiator, informant or leader; Threat that causes terror</li><li><b>In combat:</b> Initiative 6; Defence 14; Endurance 6; DR 2</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 143.</i></p>",
    "system.especial": "<h3>Special abilities</h3><ul><li><b>Dream:</b> Moves easily through the dream world: reads other people's dreams, sends unsettling messages and travels great distances through the places where dreams touch the physical world.</li><li><b>Send nightmares:</b> Arcane attack against a sleeping victim (damages their Mental Stability) or one present in the Dreamlands (damages their Resistance).</li></ul><p><i>Source: Cultos Innombrables, p. 143.</i></p>",
    "system.concepto": "Dreaming reptilian",
-   "system.fuente": "Cultos Innombrables, p. 143"
+   "system.fuente": "Cultos Innombrables, p. 143",
+   "system.atributos.for.concept": "The primitive form",
+   "system.atributos.ref.concept": "4   Hypnotic",
+   "system.atributos.vol.concept": "Life is a dream",
+   "system.atributos.int.concept": "Parallel consciousness",
+   "system.habilidades.combate.concept": "Venomous bite",
+   "system.habilidades.ffisica.concept": "Unnatural movement",
+   "system.habilidades.percepcion.concept": "Discern reality",
+   "system.habilidades.subterfugio.concept": "You don't know if it's real",
+   "system.habilidades.interaccion.concept": "Dream",
+   "system.habilidades.cultura.concept": "Send nightmares",
+   "system.ataques": "Spit venom +8 (0 and venom: difficulty 15, m/mM)",
+   "system.terror": "Shock (medium, 1/m)."
   },
   "items": {
    "2017ca90f85418fa": {
@@ -344,11 +593,54 @@
    }
   }
  },
+ "dc4097193c5ba928": {
+  "name": "Dreaming reptilian",
+  "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Dreaming reptilian</li><li><b>Strengths:</b> Adaptable (Strength 5), Subtle (Reflexes 4), Jungle life (Fitness 8), Darkvision (Perception 7), Crawl silently (Subterfuge 7)</li><li><b>Weakness:</b> Primitive (Intellect 3)</li><li><b>Suggested role:</b> Pursuer, explorer or worker; Threat that causes terror</li><li><b>In combat:</b> Initiative 5; Defence 17; Endurance 6; DR 1</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 143.</i></p>",
+   "system.concepto": "Dreaming reptilian",
+   "system.fuente": "Cultos Innombrables, p. 143",
+   "system.atributos.ref.concept": "Subtle",
+   "system.atributos.vol.concept": "Driven by spite",
+   "system.atributos.int.concept": "Primitive",
+   "system.habilidades.interaccion.concept": "Inspire terror",
+   "system.habilidades.percepcion.concept": "Darkvision",
+   "system.habilidades.subterfugio.concept": "Crawl silently",
+   "system.habilidades.cultura.concept": "Serpent lore",
+   "system.habilidades.ffisica.concept": "Jungle life",
+   "system.habilidades.combate.concept": "Great warrior",
+   "system.habilidades.profesion.concept": "Hatch a plan",
+   "system.ataques": "Spit venom +9 (0 and venom: difficulty 15, m/mM)",
+   "system.terror": "Shock (medium, 1/m)."
+  },
+  "items": {
+   "2017ca90f85418fa": {
+    "name": "Spit venom",
+    "system.description": "<p>Stat block attack: +9 (0 and venom: difficulty 15, m/mM).</p>"
+   },
+   "b0afce44ea197e5b": {
+    "name": "Natural protection"
+   }
+  }
+ },
  "cb3ac423cd491db3": {
   "name": "Dark Young",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Guardian of the Mother</li><li><b>Strengths:</b> Walking tree (Strength 16), Immovable (Willpower 4), Crushing tentacles (Combat 6), Terrify acolytes (Interaction 6), The wisdom of the Mother (Culture 6)</li><li><b>Weakness:</b> 3   Walks slowly (Reflexes 3)</li><li><b>Suggested role:</b> Rival, thug or bodyguard; Threat that causes terror</li><li><b>In combat:</b> Initiative 5; Defence 14; Endurance 18; DR 10</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 152.</i></p>",
    "system.concepto": "Guardian of the Mother",
-   "system.fuente": "Cultos Innombrables, p. 152"
+   "system.fuente": "Cultos Innombrables, p. 152",
+   "system.atributos.for.concept": "Walking tree",
+   "system.atributos.ref.concept": "3   Walks slowly",
+   "system.atributos.vol.concept": "Immovable",
+   "system.atributos.int.concept": "They serve the Mother",
+   "system.habilidades.combate.concept": "Crushing tentacles",
+   "system.habilidades.interaccion.concept": "Terrify acolytes",
+   "system.habilidades.percepcion.concept": "Detect the unwary",
+   "system.habilidades.subterfugio.concept": "Camouflage in the forest",
+   "system.habilidades.cultura.concept": "The wisdom of the Mother",
+   "system.habilidades.ffisica.concept": "Moving hulk",
+   "system.habilidades.profesion.concept": "Caress of Shub-Niggurath",
+   "system.ataques": "Crush +9 (CM+5)",
+   "system.terror": "Fear (medium, m/M)."
   },
   "items": {
    "5ca37418b580cda3": {
@@ -363,9 +655,22 @@
  "793bdc24a9c3209d": {
   "name": "Priest of the moon-beasts",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Priest of the moon-beasts</li><li><b>Strengths:</b> Disciplined (Willpower 4), Cunning (Intellect 4), Trade (Interaction 5), Knowledge of Leng (Culture 5), Call a moon-beast (Fitness 5)</li><li><b>Weakness:</b> Weak (Strength 2)</li><li><b>Suggested role:</b> Negotiator, informant or leader; Threat that causes terror</li><li><b>In combat:</b> Initiative 5; Defence 10; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 141.</i></p>",
    "system.especial": "<h3>Special abilities</h3><ul><li><b>Call moon-beast:</b> Summons the moon-beasts, communicates with them and keeps them at bay so they do not attack, though it cannot command them.</li><li><b>Curse of Leng:</b> Magic that deforms the victim's body with sores and lacerations (moon-beasts are immune); it also allows forging daggers of Leng and performing dangerous summonings, including that of the spiders of Leng.</li></ul><p><i>Source: Cultos Innombrables, p. 141.</i></p>",
    "system.concepto": "Priest of the moon-beasts",
-   "system.fuente": "Cultos Innombrables, p. 141"
+   "system.fuente": "Cultos Innombrables, p. 141",
+   "system.atributos.for.concept": "Weak",
+   "system.atributos.ref.concept": "3   Precise",
+   "system.atributos.vol.concept": "Disciplined",
+   "system.atributos.int.concept": "Cunning",
+   "system.habilidades.combate.concept": "Dodge a blow",
+   "system.habilidades.interaccion.concept": "Trade",
+   "system.habilidades.percepcion.concept": "Scrutinise",
+   "system.habilidades.cultura.concept": "Knowledge of Leng",
+   "system.habilidades.ffisica.concept": "Call a moon-beast",
+   "system.habilidades.subterfugio.concept": "Curse of Leng",
+   "system.ataques": "Unarmed +5 (m+1)",
+   "system.terror": "Unease (easy, 0/1)."
   },
   "items": {
    "2396c1a2ea35572e": {
@@ -376,9 +681,21 @@
  },
  "3394387f42c3fd79": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Raptor in the service of Nyarlathotep</li><li><b>Strengths:</b> Big as an elephant (Strength 13), 3   Perfect mount (Reflexes 3), Fly long distances (Fitness 8), Navigate by the stars (Interaction 7), Primal senses (Perception 5)</li><li><b>Weakness:</b> Servile (Intellect 1)</li><li><b>Suggested role:</b> Pursuer, explorer or worker; Threat that causes terror</li><li><b>In combat:</b> Initiative 3; Defence 16; Endurance 14; DR 8</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 153.</i></p>",
    "system.especial": "<h3>Special abilities</h3><ul><li><b>Navigate by the stars:</b> Always knows how to carry its master to the desired destination without directions, and survives in the void.</li></ul><p><i>Source: Cultos Innombrables, p. 153.</i></p>",
    "system.concepto": "Raptor in the service of Nyarlathotep",
-   "system.fuente": "Cultos Innombrables, p. 153"
+   "system.fuente": "Cultos Innombrables, p. 153",
+   "system.atributos.for.concept": "Big as an elephant",
+   "system.atributos.ref.concept": "3   Perfect mount",
+   "system.atributos.vol.concept": "Fears the night-gaunts",
+   "system.atributos.int.concept": "Servile",
+   "system.habilidades.ffisica.concept": "Fly long distances",
+   "system.habilidades.combate.concept": "Bite",
+   "system.habilidades.percepcion.concept": "Primal senses",
+   "system.habilidades.subterfugio.concept": "Go unnoticed",
+   "system.habilidades.interaccion.concept": "Navigate by the stars",
+   "system.ataques": "Bite +7 (M+4)",
+   "system.terror": "Shock (medium, 1/m)."
   },
   "items": {
    "bd093da196dd727f": {
@@ -392,8 +709,22 @@
  },
  "018e867249138612": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Monstrosity that has broken its chains</li><li><b>Strengths:</b> Gigantic (Strength 29), Indomitable (Willpower 3), Lift weight (Fitness 8), Find food (Perception 7), Relentless pursuit (Interaction 6)</li><li><b>Weakness:</b> 1   Slow (Reflexes 1)</li><li><b>Suggested role:</b> Pursuer, explorer or worker; Threat that causes terror</li><li><b>In combat:</b> Initiative 2; Defence 14; Endurance 30; DR 8</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 155.</i></p>",
    "system.concepto": "Monstrosity that has broken its chains",
-   "system.fuente": "Cultos Innombrables, p. 155"
+   "system.fuente": "Cultos Innombrables, p. 155",
+   "system.atributos.for.concept": "Gigantic",
+   "system.atributos.ref.concept": "1   Slow",
+   "system.atributos.vol.concept": "Indomitable",
+   "system.atributos.int.concept": "Primal intelligence",
+   "system.habilidades.ffisica.concept": "Lift weight",
+   "system.habilidades.combate.concept": "Crush",
+   "system.habilidades.percepcion.concept": "Find food",
+   "system.habilidades.subterfugio.concept": "Go unnoticed",
+   "system.habilidades.interaccion.concept": "Relentless pursuit",
+   "system.habilidades.cultura.concept": "Imitate a voice",
+   "system.habilidades.profesion.concept": "Alter its size and shape",
+   "system.ataques": "Crush +5 (mCM+8)",
+   "system.terror": "Panic (hard, C/CM)."
   },
   "items": {
    "589ff25ed91cdc53": {
@@ -407,9 +738,23 @@
  },
  "e821d3332b7870cc": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Rodent of the Enchanted Wood</li><li><b>Strengths:</b> 6   Constantly moving (Reflexes 6), Cautious (Intellect 4), Move very fast (Fitness 8), Stay hidden (Subterfuge 7), Knowledge of dreams (Culture 6)</li><li><b>Weakness:</b> Tiny (Strength 1)</li><li><b>Suggested role:</b> Pursuer, explorer or worker; Threat that causes terror</li><li><b>In combat:</b> Initiative 8; Defence 19; Endurance 2; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 155.</i></p>",
    "system.especial": "<h3>Special abilities</h3><ul><li><b>Dream lore:</b> They know the Dreamlands and their inhabitants: they find useful items for their friends or traps for those they dislike.</li></ul><p><i>Source: Cultos Innombrables, p. 155.</i></p>",
    "system.concepto": "Rodent of the Enchanted Wood",
-   "system.fuente": "Cultos Innombrables, p. 155"
+   "system.fuente": "Cultos Innombrables, p. 155",
+   "system.atributos.for.concept": "Tiny",
+   "system.atributos.ref.concept": "6   Constantly moving",
+   "system.atributos.vol.concept": "Friendly appearance",
+   "system.atributos.int.concept": "Cautious",
+   "system.habilidades.ffisica.concept": "Move very fast",
+   "system.habilidades.combate.concept": "Bite",
+   "system.habilidades.percepcion.concept": "Aware of its surroundings",
+   "system.habilidades.subterfugio.concept": "Stay hidden",
+   "system.habilidades.interaccion.concept": "Harmless look",
+   "system.habilidades.cultura.concept": "Knowledge of dreams",
+   "system.habilidades.profesion.concept": "Screeching sounds",
+   "system.ataques": "Bite +10 (m+1)",
+   "system.terror": "Shock (medium, 1/m)."
   },
   "items": {
    "fc8679caa5904852": {

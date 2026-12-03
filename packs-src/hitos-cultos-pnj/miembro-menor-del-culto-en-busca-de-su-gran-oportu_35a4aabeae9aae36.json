@@ -1,11 +1,11 @@
 {
   "_id": "35a4aabeae9aae36",
   "_key": "!actors!35a4aabeae9aae36",
-  "name": "Miembro menor del culto en busca de su gran",
+  "name": "Miembro menor del culto en busca de su gran oportunidad",
   "type": "npc",
   "img": "systems/hitos/assets/tokens/humano.svg",
   "system": {
-    "concepto": "Miembro menor del culto en busca de su gran",
+    "concepto": "Miembro menor del culto en busca de su gran oportunidad",
     "atributos": {
       "for": {
         "value": 3,
@@ -99,7 +99,8 @@
         "value": 0,
         "description": ""
       }
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Miembro menor del culto en busca de su gran oportunidad</li><li><b>Puntos fuertes:</b> Encuentra relaciones poco evidente (Intelecto 8), 6   Sabe ganarse a la gente (Voluntad 6), No se le escapa ningún detalle (Subterfugio 6), Transmite confianza (Percepción 5), No le gusta llamar la atención (Interacción 5)</li><li><b>Punto débil:</b> 3   Siempre alerta (Reflejos 3)</li><li><b>Papel sugerido:</b> Espía, ladrón o infiltrado</li><li><b>En combate:</b> Iniciativa 7; Defensa 11; Aguante 6; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Cultos Innombrables, pág. 255.</i></p>"
   },
   "items": [
     {
@@ -124,7 +125,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -142,10 +143,10 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
-    "name": "Miembro menor del culto en busca de su gran",
+    "name": "Miembro menor del culto en busca de su gran oportunidad",
     "actorLink": false,
     "bar1": {
       "attribute": "resistencia"

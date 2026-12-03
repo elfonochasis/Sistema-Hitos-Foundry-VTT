@@ -81,7 +81,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Soy una hoja al viento… (Reflejos 10), Complexión fuerte (Fortaleza 4), Piloto de valquiria (Profesión 9), Enlace neuronal con la valquiria (Percepción 7), Ha estado en algún que otro tiroteo (Combate 5)</li><li><b>Punto débil:</b> Siempre hay una manera (Intelecto 4)</li><li><b>Papel sugerido:</b> Experto que presta un servicio</li><li><b>En combate:</b> Iniciativa 12; Defensa 20; Aguante 6; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Trauma Unit, pág. 174.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -98,7 +99,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Clara Wald",

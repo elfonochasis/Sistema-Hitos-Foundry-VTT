@@ -81,7 +81,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Oportunista aprovechado</li><li><b>Puntos fuertes:</b> Avispado (Intelecto 6), Ambicioso (Voluntad 4), Un nuevo tipo de comerciante (Interacción 7), Su sistema de apuestas (Profesión 7), Siempre sabe lo que quieres (Cultura 6)</li><li><b>Punto débil:</b> Juego de manos (Reflejos 3)</li><li><b>Papel sugerido:</b> Negociador, informante o líder</li><li><b>En combate:</b> Iniciativa 6; Defensa 12; Aguante 5; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 319.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -98,7 +99,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Lain «tío listo»",

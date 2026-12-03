@@ -112,7 +112,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Sacerdote entregado al pueblo</li><li><b>Puntos fuertes:</b> Firme vocación (Voluntad 6), Pensar a largo plazo (Intelecto 4), Fijarse en los necesitados (Percepción 4), Empatizar (Cultura 4), Trabajo físico (Forma física 3)</li><li><b>Punto débil:</b> Enérgico (Reflejos 3)</li><li><b>Papel sugerido:</b> Vigía, testigo o rastreador</li><li><b>En combate:</b> Iniciativa 5; Defensa 11; Aguante 6; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 227.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -129,7 +130,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Berenise del Lago",

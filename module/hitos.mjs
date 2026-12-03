@@ -19,6 +19,7 @@ import * as Drama from "./drama.mjs";
 import { registerSocket, onSocket, isResponsibleGM } from "./socket.mjs";
 import { registerEnrichers } from "./enrichers.mjs";
 import { registerIntegrations } from "./integrations.mjs";
+import { registerTests } from "./tests.mjs";
 import { registerHandlebars } from "./helpers/handlebars.mjs";
 import { loadCompendiumTranslations, applyCompendiumTranslations } from "./compendium-i18n.mjs";
 import { runMigrations } from "./migration.mjs";
@@ -102,6 +103,7 @@ Hooks.once("init", () => {
   registerHandlebars();
   registerEnrichers();
   registerIntegrations();
+  registerTests();
   document.body.classList.add(`hitos-theme-${g.theme}`, `hitos-game-${currentGameId()}`);
 });
 

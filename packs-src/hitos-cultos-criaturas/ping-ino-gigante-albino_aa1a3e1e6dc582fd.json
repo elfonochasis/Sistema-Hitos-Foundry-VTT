@@ -73,7 +73,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Pingüino mutado por los Mitos</li><li><b>Puntos fuertes:</b> Grandote (Fortaleza 4), 2   Andares ridículos (Reflejos 2), Nadar (Forma física 7), Sentir al shoggoth (Percepción 7), Camuflarse en la nieve (Subterfugio 6)</li><li><b>Punto débil:</b> Estúpido (Intelecto 1)</li><li><b>Papel sugerido:</b> Perseguidor, explorador o trabajador; Amenaza que provoca terror</li><li><b>En combate:</b> Iniciativa 2; Defensa 14; Aguante 4; RD 2</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Cultos Innombrables, pág. 148.</i></p>"
   },
   "items": [
     {
@@ -98,7 +99,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
@@ -121,7 +122,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -139,7 +140,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Pingüino Gigante Albino",

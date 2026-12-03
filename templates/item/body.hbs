@@ -51,6 +51,9 @@
       {{#if (hitosEq system.categoria "glifo")}}
       <label class="hitos-check"><input type="checkbox" name="system.alertaAIT" {{checked system.alertaAIT}}/> {{localize "Hitos.Glifo.AlertaSiempre"}}</label>
       {{/if}}
+      {{#if (hitosEq system.categoria "tecnochamanismo")}}
+      <label class="hitos-check"><input type="checkbox" name="system.fuerce" {{checked system.fuerce}}/> {{localize "Hitos.Poder.Fuerce"}}</label>
+      {{/if}}
     {{/if}}
     {{#if isImplant}}
       <label class="hitos-field"><span>{{localize "Hitos.Tipo"}}</span>

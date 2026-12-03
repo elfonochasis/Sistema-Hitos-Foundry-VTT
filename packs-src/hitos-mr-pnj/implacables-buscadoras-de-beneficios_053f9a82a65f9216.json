@@ -106,7 +106,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> (Puedes usar la misma ficha para ambas gemelas)</li><li><b>Puntos fuertes:</b> Mente matemática (Intelecto 7), Exigencia de resultados (Voluntad 6), Estudios de beneficio (Cultura 4), No descansan nunca (Forma física 4), Controlar la producción (Percepción 4)</li><li><b>Punto débil:</b> Problemas renales (Fortaleza 3)</li><li><b>Papel sugerido:</b> Fuente de información o consejero</li><li><b>En combate:</b> Iniciativa 7; Defensa 12; Aguante 6; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 263.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -123,7 +124,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Implacables buscadoras de beneficios",

@@ -97,6 +97,7 @@ export class HitosCharacterData extends foundry.abstract.TypeDataModel {
       habilidadesExtra: array(schema({
         nombre: str(),
         categoria: str("profesion"),
+        tipo: str(""),            // "" | magia | brujeria | psiquica (marca de la Guía Genérica)
         valor: num(0),
         spent: bool()
       })),
@@ -349,7 +350,8 @@ export class HitosVehicleData extends foundry.abstract.TypeDataModel {
       // Daño recibido (Integridad): Resistencia = Aguante × 3
       resistencia: schema({ value: num(0), max: num(0), status: str(), mod: num(0) }),
       especial: str(),
-      tripulantes: str()
+      tripulantes: str(),
+      piloto: str()             // UUID del actor que lo pilota (sus Reflejos y habilidades se usan en las tiradas)
     };
   }
 
@@ -387,6 +389,8 @@ export class HitosOrganizationData extends foundry.abstract.TypeDataModel {
       ...hitosSchema(4),
       ...extraFieldsSchema(),
       motivacion: str(),
+      puntosCreacion: num(15),   // 10 menor, 15 intermedia, 20 mayor (Guía Genérica)
+      miembros: array(schema({ uuid: str(), rango: str() })),
       atributos: schema({
         rec: attribute("Hitos.REC"),
         inf: attribute("Hitos.INF"),

@@ -73,7 +73,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Levantan el vuelo rápido (Reflejos 3), Más grandes que sus antecesoras (Fortaleza 1), Volar (Forma física 4), Buscar en la basura (Percepción 4), Arrullo desagradable (Interacción 3)</li><li><b>Punto débil:</b> Estúpidas (Intelecto 0)</li><li><b>Papel sugerido:</b> Perseguidor, explorador o trabajador</li><li><b>En combate:</b> Iniciativa 3; Defensa 12; Aguante 1; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en 2084, pág. 147.</i></p>"
   },
   "items": [
     {
@@ -98,7 +99,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -116,7 +117,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Paloma",

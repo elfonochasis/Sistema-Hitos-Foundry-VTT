@@ -94,7 +94,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Hombre en posesión de su verdad</li><li><b>Puntos fuertes:</b> Apasionado (Voluntad 7), Ambicioso (Intelecto 6), La Senda del Agua (Profesión 7), Voz templada (Cultura 6), Ocultar sus intenciones (Subterfugio 4)</li><li><b>Punto débil:</b> Lento (Reflejos 2)</li><li><b>Papel sugerido:</b> Experto que presta un servicio</li><li><b>En combate:</b> Iniciativa 5; Defensa 8; Aguante 5; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 229.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -111,7 +112,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Sumo sacerdote Nica",

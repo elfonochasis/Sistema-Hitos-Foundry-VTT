@@ -81,7 +81,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Implante potenciador (Fortaleza 8), Reflejos 8, Protocolos de combate (Combate 8), Imponente superioridad (Forma física 8), Seguridad privada corporativa (Profesión 8)</li><li><b>Punto débil:</b> Mente colmena (Intelecto 4)</li><li><b>Papel sugerido:</b> Rival, matón o guardaespaldas</li><li><b>En combate:</b> Iniciativa 10; Defensa 21; Aguante 10; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Trauma Unit, pág. 276.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -98,7 +99,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Titán",

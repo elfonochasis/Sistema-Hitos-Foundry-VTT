@@ -24,6 +24,35 @@ export function ringData() {
   return { enabled: true, colors: { ring: c.ring, background: c.ringBg } };
 }
 
+/**
+ * Pone el anillo del juego activo a los actores y tokens que ya existían.
+ * @param {object} [opts]
+ * @param {object} [opts.previous]  Colores del juego anterior: los anillos con esos colores pasan a los del juego nuevo.
+ * @param {boolean} [opts.enable=true]  Activa el anillo en los que no lo tienen.
+ * @returns {Promise<number>} Número de documentos actualizados.
+ */
+export async function applyRingsToWorld({ previous = null, enable = true } = {}) {
+  if (!game.user.isGM) return 0;
+  const ring = ringData();
+  const same = (c, o) => String(c?.ring ?? "").toLowerCase() === String(o?.ring ?? "").toLowerCase()
+    && String(c?.background ?? "").toLowerCase() === String(o?.background ?? "").toLowerCase();
+  const needs = r => (enable && !r?.enabled) || (previous && r?.enabled && same(r.colors, previous) && !same(r.colors, ring.colors));
+  let n = 0;
+  const actorUpdates = game.actors
+    .filter(a => a.type !== "organization" && needs(a.prototypeToken.ring))
+    .map(a => ({ _id: a.id, "prototypeToken.ring.enabled": true, "prototypeToken.ring.colors": ring.colors }));
+  if (actorUpdates.length) await Actor.implementation.updateDocuments(actorUpdates);
+  n += actorUpdates.length;
+  for (const scene of game.scenes) {
+    const updates = scene.tokens
+      .filter(t => t.actor?.type !== "organization" && needs(t.ring))
+      .map(t => ({ _id: t.id, "ring.enabled": true, "ring.colors": ring.colors }));
+    if (updates.length) await scene.updateEmbeddedDocuments("Token", updates);
+    n += updates.length;
+  }
+  return n;
+}
+
 export class HitosActor extends Actor {
   /** @override */
   async _preCreate(data, options, user) {
@@ -241,6 +270,48 @@ export class HitosItem extends Item {
   _onCreate(data, options, userId) {
     super._onCreate(data, options, userId);
     if (this.type === "implante" && this.parent?.type === "character" && userId === game.user.id) this.parent._checkCyberpsychosis?.();
+  }
+
+  /** @override */
+  prepareDerivedData() {
+    super.prepareDerivedData();
+    // Precio numérico deducido del texto («150 créditos», «1.200 €») si no se ha puesto a mano.
+    if ("precioNum" in this.system && !this.system.precioNum && this.system.price) {
+      const m = String(this.system.price).replace(/(\d)[.\s](?=\d{3}\b)/g, "$1").match(/\d+(?:,\d+)?/);
+      if (m) this.system.precioNum = Number(m[0].replace(",", "."));
+    }
+  }
+
+  /** Publica en el chat una tarjeta con la imagen, el resumen y la descripción del objeto (#40). */
+  async toChat({ rollMode = null } = {}) {
+    const TE = foundry.applications.ux.TextEditor.implementation;
+    const content = await foundry.applications.handlebars.renderTemplate("systems/hitos/templates/chat/item-card.hbs", {
+      item: this, summary: this.summary, uses: this.uses, theme: currentGame().theme,
+      typeLabel: game.i18n.localize(`TYPES.Item.${this.type}`),
+      description: await TE.enrichHTML(this.system.description ?? "", { relativeTo: this, secrets: this.isOwner })
+    });
+    const data = { content, speaker: ChatMessage.getSpeaker({ actor: this.actor }), flags: { hitos: { itemUuid: this.uuid } } };
+    const { applyVisibility } = await import("../dice/dice.mjs");
+    applyVisibility(data, rollMode);
+    return ChatMessage.create(data);
+  }
+
+  /** Munición o cargas restantes (null si el objeto no las cuenta). */
+  get uses() {
+    const u = this.system.usos;
+    return u && toInt(u.max) > 0 ? { value: toInt(u.value), max: toInt(u.max) } : null;
+  }
+
+  /** Gasta usos (munición, cargas). Devuelve false si no quedan. */
+  async spendUse(n = 1) {
+    const u = this.uses;
+    if (!u) return true;
+    if (u.value < n) {
+      ui.notifications.warn(game.i18n.format("Hitos.Usos.SinUsos", { name: this.name }));
+      return false;
+    }
+    await this.update({ "system.usos.value": u.value - n });
+    return true;
   }
 
   /** Texto corto que se muestra en las listas de la hoja. */

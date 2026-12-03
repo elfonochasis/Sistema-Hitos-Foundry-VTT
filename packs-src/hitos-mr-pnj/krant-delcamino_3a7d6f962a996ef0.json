@@ -95,7 +95,8 @@
     "estabilidadMental": {
       "value": 0,
       "max": 24
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Comerciante necesitado</li><li><b>Puntos fuertes:</b> Autoritario (Voluntad 6), Práctico (Intelecto 5), Cerrar tratos (Interacción 6), Acostumbrado a mandar (Cultura 6), Exagera la calidad de su mercancía (Subterfugio 5)</li><li><b>Punto débil:</b> Leves temblores en manos (Reflejos 3)</li><li><b>Papel sugerido:</b> Negociador, informante o líder</li><li><b>En combate:</b> Iniciativa 5; Defensa 12; Aguante 7; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 364.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -112,7 +113,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Krant Delcamino",

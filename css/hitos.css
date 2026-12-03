@@ -663,3 +663,36 @@ body.hitos-theme-mundoroto #pause figcaption { font-family: "Black Ops One", san
 .hitos-statblock__attr { min-width: 0; grid-template-columns: minmax(0, 1fr) 3rem; }
 .hitos-statblock__attr input { min-width: 0; width: 100%; box-sizing: border-box; }
 .hitos-game-card__title { overflow-wrap: normal; word-break: normal; hyphens: none; line-height: 1.1; }
+
+/* ---------- 2.2: usos, tripulación, organizaciones, asistentes ---------- */
+.hitos .hitos-item__uses { font-size: .75rem; padding: 0 .3rem; border-radius: 3px; background: var(--h-accent-soft, rgba(0, 0, 0, .08)); white-space: nowrap; }
+.hitos .hitos-item__uses.empty { color: #b3261e; font-weight: 700; }
+.hitos .hitos-field--uses .hitos-uses { display: inline-flex; align-items: center; gap: .2rem; }
+.hitos .hitos-field--uses .hitos-uses input, .hitos .hitos-field--short input { width: 4rem; }
+.hitos .hitos-skill__type { width: 2.2rem; min-width: 2.2rem; font-size: .75rem; height: 1.6rem; padding: 0; }
+.hitos .hitos-skill__mark { opacity: .75; margin: 0 .15rem; }
+.hitos .hitos-crew { display: flex; align-items: center; justify-content: space-between; gap: .5rem; margin: .5rem 0; padding: .4rem .5rem; border: 1px dashed var(--h-border, rgba(0, 0, 0, .25)); border-radius: 4px; }
+.hitos .hitos-crew__pilot { display: flex; align-items: center; gap: .4rem; min-width: 0; }
+.hitos .hitos-crew__label { font-weight: 700; text-transform: uppercase; font-size: .75rem; letter-spacing: .04em; }
+.hitos .hitos-crew__who { display: inline-flex; align-items: center; gap: .3rem; }
+.hitos .hitos-crew__who img { width: 28px; height: 28px; border: 0; border-radius: 50%; object-fit: cover; }
+.hitos .hitos-org-points { display: flex; align-items: center; gap: .8rem; margin: .4rem 0; }
+.hitos .hitos-org-points.over .hitos-org-points__used b { color: #b3261e; }
+.hitos .hitos-item__rank { flex: 0 0 10rem; height: 1.5rem; font-size: .8rem; }
+.hitos-card__list { margin: .3rem .2rem; padding-left: 1.1rem; font-size: .85rem; }
+.hitos-card__list li { margin-bottom: .15rem; }
+.hitos-wizard h4 { display: flex; justify-content: space-between; align-items: baseline; margin: .6rem 0 .3rem; border-bottom: 1px solid currentColor; }
+.hitos-wizard__count { font-size: .85rem; font-weight: 400; }
+.hitos-wizard__count.bad { color: #b3261e; font-weight: 700; }
+.hitos-wizard__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .25rem .8rem; }
+.hitos-wizard__row { display: flex; align-items: center; justify-content: space-between; gap: .4rem; }
+.hitos-wizard__row span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hitos-wizard__row input[type="number"] { width: 3.5rem; flex: 0 0 3.5rem; text-align: center; }
+.hitos-wizard__row input[type="text"] { flex: 1; }
+.hitos-wizard input.bad { outline: 2px solid #b3261e; }
+.hitos-wizard__custom { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .3rem; font-size: .75rem; }
+.hitos-wizard__custom[hidden] { display: none; }
+.hitos-wizard__custom input { width: 100%; }
+.hitos-wizard__problems { color: #b3261e; font-size: .85rem; margin: .5rem 0 0; padding-left: 1.1rem; }
+.hitos-evolution__log { max-height: 12rem; overflow-y: auto; font-size: .85rem; padding-left: 1.2rem; }
+.hitos-evolution__log li { margin-bottom: .35rem; }

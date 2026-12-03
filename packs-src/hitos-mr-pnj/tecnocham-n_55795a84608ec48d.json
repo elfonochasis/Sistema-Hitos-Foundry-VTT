@@ -95,7 +95,8 @@
     "estabilidadMental": {
       "value": 0,
       "max": 24
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Empatía tecnológica (Voluntad 6), Comprensión tecnológica (Intelecto 5), Maneja piezas diminutas (Combate 6), Mecánica (Profesión 6), Doctrina del Gran Relojero (Cultura 5)</li><li><b>Punto débil:</b> Maneja piezas pesadas (Fortaleza 2)</li><li><b>Papel sugerido:</b> Rival, matón o guardaespaldas</li><li><b>En combate:</b> Iniciativa 5; Defensa 11; Aguante 5; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 335.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -112,7 +113,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Tecnochamán",

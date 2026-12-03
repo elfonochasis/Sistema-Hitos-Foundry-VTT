@@ -1,0 +1,177 @@
+{
+  "_id": "30cfa5af235b44cb",
+  "_key": "!tables!30cfa5af235b44cb",
+  "name": "Guía Genérica · Ganchos de aventura",
+  "img": "icons/sundries/gaming/dice-runed-brown.webp",
+  "description": "<p>Ideas rápidas para arrancar una historia.</p>",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "e004dda23fe7c7e3",
+      "_key": "!tables.results!30cfa5af235b44cb.e004dda23fe7c7e3",
+      "type": "text",
+      "name": "Un encargo sencillo que esconde un secreto peligroso.",
+      "description": "Un encargo sencillo que esconde un secreto peligroso.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7d2912f3ea08e24b",
+      "_key": "!tables.results!30cfa5af235b44cb.7d2912f3ea08e24b",
+      "type": "text",
+      "name": "Un viejo conocido aparece muerto con una nota para los personajes.",
+      "description": "Un viejo conocido aparece muerto con una nota para los personajes.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "afd5bf40f16c0d98",
+      "_key": "!tables.results!30cfa5af235b44cb.afd5bf40f16c0d98",
+      "type": "text",
+      "name": "Desaparece un objeto valioso y todos sospechan de ellos.",
+      "description": "Desaparece un objeto valioso y todos sospechan de ellos.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a087c39e356e1349",
+      "_key": "!tables.results!30cfa5af235b44cb.a087c39e356e1349",
+      "type": "text",
+      "name": "Una comunidad pide protección frente a una amenaza creciente.",
+      "description": "Una comunidad pide protección frente a una amenaza creciente.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c6b1d31e11cb4923",
+      "_key": "!tables.results!30cfa5af235b44cb.c6b1d31e11cb4923",
+      "type": "text",
+      "name": "Un mapa, un diario o una grabación apunta a un lugar olvidado.",
+      "description": "Un mapa, un diario o una grabación apunta a un lugar olvidado.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6063b04610599038",
+      "_key": "!tables.results!30cfa5af235b44cb.6063b04610599038",
+      "type": "text",
+      "name": "Una deuda antigua de un personaje vuelve a cobrarse.",
+      "description": "Una deuda antigua de un personaje vuelve a cobrarse.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c60728cd6dad5d16",
+      "_key": "!tables.results!30cfa5af235b44cb.c60728cd6dad5d16",
+      "type": "text",
+      "name": "Dos facciones quieren contratar a los personajes a la vez.",
+      "description": "Dos facciones quieren contratar a los personajes a la vez.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8072480d108dca19",
+      "_key": "!tables.results!30cfa5af235b44cb.8072480d108dca19",
+      "type": "text",
+      "name": "Un mensajero muere en sus brazos con un encargo a medias.",
+      "description": "Un mensajero muere en sus brazos con un encargo a medias.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7a6497928b5324d6",
+      "_key": "!tables.results!30cfa5af235b44cb.7a6497928b5324d6",
+      "type": "text",
+      "name": "Un rumor promete una recompensa demasiado buena para ser cierta.",
+      "description": "Un rumor promete una recompensa demasiado buena para ser cierta.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ffc449b2d710f980",
+      "_key": "!tables.results!30cfa5af235b44cb.ffc449b2d710f980",
+      "type": "text",
+      "name": "Alguien se hace pasar por uno de los personajes.",
+      "description": "Alguien se hace pasar por uno de los personajes.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 100,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.2.0"
+  }
+}

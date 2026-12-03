@@ -65,7 +65,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Ciudadano infectado con el virus T</li><li><b>Puntos fuertes:</b> ¡Corre por tu vida! (Reflejos 5), Descarga de adrenalina (Fortaleza 4), Te encontrará (Percepción 6), Correr más que tú (Forma física 5), Matarte antes de que te des cuenta (Combate 5)</li><li><b>Punto débil:</b> Intelecto 0</li><li><b>Papel sugerido:</b> Vigía, testigo o rastreador</li><li><b>En combate:</b> Iniciativa 5; Defensa 15; Aguante 4; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Hitos: Guía Genérica, pág. 186.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -82,7 +83,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Zombi infectado",

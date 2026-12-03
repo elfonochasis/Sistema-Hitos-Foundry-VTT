@@ -88,7 +88,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Coordinada (Reflejos 4), Asustadiza (Voluntad 3), Evitar al baboso de turno (Subterfugio 5), Recitar la alineación de su equipo (Profesión 5), Bailar con estilo (Forma física 4)</li><li><b>Punto débil:</b> A mí no me preguntes, solo soy una chica (Intelecto 2)</li><li><b>Papel sugerido:</b> Espía, ladrón o infiltrado</li><li><b>En combate:</b> Iniciativa 5; Defensa 14; Aguante 3; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Hitos: Guía Genérica, pág. 233.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -105,7 +106,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Animadora",

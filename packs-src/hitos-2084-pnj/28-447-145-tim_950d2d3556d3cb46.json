@@ -1,7 +1,7 @@
 {
   "_id": "950d2d3556d3cb46",
   "_key": "!actors!950d2d3556d3cb46",
-  "name": "28 447 145 «tim»",
+  "name": "28 447 145 «Tim»",
   "type": "npc",
   "img": "systems/hitos/assets/tokens/humano.svg",
   "system": {
@@ -88,7 +88,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Operario entusiasta</li><li><b>Puntos fuertes:</b> Impulsivo (Voluntad 5), Infatigable (Fortaleza 4), Contagiar entusiasmo y caer bien (Interacción 6), Oído fino (Percepción 5), Matar alimañanas (Combate 4)</li><li><b>Punto débil:</b> Ingenuo (Intelecto 3)</li><li><b>Papel sugerido:</b> Negociador, informante o líder</li><li><b>En combate:</b> Iniciativa 5; Defensa 13; Aguante 6; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en 2084, pág. 188.</i></p>"
   },
   "items": [
     {
@@ -113,7 +114,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -131,10 +132,10 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
-    "name": "28 447 145 «tim»",
+    "name": "28 447 145 «Tim»",
     "actorLink": false,
     "bar1": {
       "attribute": "resistencia"

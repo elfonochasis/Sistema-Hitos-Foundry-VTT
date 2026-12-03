@@ -81,7 +81,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Felino enigmático</li><li><b>Puntos fuertes:</b> Del tamaño de una pantera (Fortaleza 5), 4   Algo más lento que un gato (Reflejos 5), Todos los sentidos (Percepción 8), Se mueve en silencio (Subterfugio 7), Odia a los gatos (Profesión 7)</li><li><b>Punto débil:</b> Inteligencia casi humana (Intelecto 2)</li><li><b>Papel sugerido:</b> Vigía, testigo o rastreador; Amenaza que provoca terror</li><li><b>En combate:</b> Iniciativa 6; Defensa 15; Aguante 6; RD 1</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Cultos Innombrables, pág. 133.</i></p>"
   },
   "items": [
     {
@@ -106,7 +107,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
@@ -129,7 +130,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -147,7 +148,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Gato de Saturno",

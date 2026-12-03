@@ -66,7 +66,8 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Resistencia al daño:</b> Su cuerpo blando absorbe los impactos (RD 1). Se cuela en el cuerpo de quien lo toca: detectarlo a tiempo exige Intelecto + Percepción a 20. En dos días puede dominar a la víctima (salvo que supere una tirada a 14) o se multiplica hasta matarla en cinco días.</li></ul><p><i>Fuente: Postapocalyptica: Mundo roto, pág. 341.</i></p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Resistencia al daño:</b> Su cuerpo blando absorbe los impactos (RD 1). Se cuela en el cuerpo de quien lo toca: detectarlo a tiempo exige Intelecto + Percepción a 20. En dos días puede dominar a la víctima (salvo que supere una tirada a 14) o se multiplica hasta matarla en cinco días.</li></ul><p><i>Fuente: Postapocalyptica: Mundo roto, pág. 341.</i></p>",
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Adherirse a cualquier superficie (Reflejos 2), Blando y diminuto (Fortaleza 1), Mordisco (Combate 1), Cuerpo húmedo (Forma física 1), Ciego (Percepción 1)</li><li><b>Punto débil:</b> Intelecto 0</li><li><b>Papel sugerido:</b> Rival, matón o guardaespaldas</li><li><b>En combate:</b> Iniciativa 1; Defensa 8; Aguante 1; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 341.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -83,7 +84,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Gusano de los páramos",

@@ -108,7 +108,8 @@
     "complicacion": {
       "value": "Su actividad religiosa atenta contra los preceptos de la ONU",
       "spent": false
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Sacerdote clandestino</li><li><b>Puntos fuertes:</b> Abnegado (Voluntad 6), El Señor tiene un plan para todo (Intelecto 4), Líder de congregación (Subterfugio 6), Retórica (Interacción 5), Sagradas escrituras (Cultura 5)</li><li><b>Punto débil:</b> Horas en la ventanilla (Reflejos 3)</li><li><b>Papel sugerido:</b> Espía, ladrón o infiltrado</li><li><b>En combate:</b> Iniciativa 5; Defensa 12; Aguante 6; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en 2084, pág. 142.</i></p>"
   },
   "items": [
     {
@@ -133,7 +134,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -151,7 +152,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "21 052 405 «Dexter»",

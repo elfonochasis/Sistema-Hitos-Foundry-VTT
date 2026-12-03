@@ -1,0 +1,177 @@
+{
+  "_id": "86acf6cd183d8901",
+  "_key": "!tables!86acf6cd183d8901",
+  "name": "2084 · Infracciones cotidianas",
+  "img": "icons/environment/settlement/watchtower-cliff.webp",
+  "description": "<p>Faltas que un casco azul puede sancionar en el acto.</p>",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "86c7fe4f223ae64e",
+      "_key": "!tables.results!86acf6cd183d8901.86c7fe4f223ae64e",
+      "type": "text",
+      "name": "Saltarse el toque de queda unos minutos (leve).",
+      "description": "Saltarse el toque de queda unos minutos (leve).",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "481d9003f1db98de",
+      "_key": "!tables.results!86acf6cd183d8901.481d9003f1db98de",
+      "type": "text",
+      "name": "Usar una palabra antigua no autorizada (leve).",
+      "description": "Usar una palabra antigua no autorizada (leve).",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ad833f9cd78b3465",
+      "_key": "!tables.results!86acf6cd183d8901.ad833f9cd78b3465",
+      "type": "text",
+      "name": "Llegar tarde al turno de trabajo (leve).",
+      "description": "Llegar tarde al turno de trabajo (leve).",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e75bb1100e274660",
+      "_key": "!tables.results!86acf6cd183d8901.e75bb1100e274660",
+      "type": "text",
+      "name": "Quedarse con material sin valor de la fábrica (leve).",
+      "description": "Quedarse con material sin valor de la fábrica (leve).",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cfe3dbfdf8a04a05",
+      "_key": "!tables.results!86acf6cd183d8901.cfe3dbfdf8a04a05",
+      "type": "text",
+      "name": "Contestar con insolencia a un casco azul (leve).",
+      "description": "Contestar con insolencia a un casco azul (leve).",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d7ccc4287434ae1b",
+      "_key": "!tables.results!86acf6cd183d8901.d7ccc4287434ae1b",
+      "type": "text",
+      "name": "Faltar al trabajo sin justificación (grave).",
+      "description": "Faltar al trabajo sin justificación (grave).",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "766ecc3fc34d19ea",
+      "_key": "!tables.results!86acf6cd183d8901.766ecc3fc34d19ea",
+      "type": "text",
+      "name": "Comerciar con material clandestino (grave).",
+      "description": "Comerciar con material clandestino (grave).",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "551f921acb8724e8",
+      "_key": "!tables.results!86acf6cd183d8901.551f921acb8724e8",
+      "type": "text",
+      "name": "Pelear con otro ciudadano (grave).",
+      "description": "Pelear con otro ciudadano (grave).",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b1a7de7c48ffe165",
+      "_key": "!tables.results!86acf6cd183d8901.b1a7de7c48ffe165",
+      "type": "text",
+      "name": "Repetir una infracción leve ya sancionada (grave).",
+      "description": "Repetir una infracción leve ya sancionada (grave).",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1ab8fc2373ce9ae3",
+      "_key": "!tables.results!86acf6cd183d8901.1ab8fc2373ce9ae3",
+      "type": "text",
+      "name": "Difundir ideas contrarias al sistema (muy grave).",
+      "description": "Difundir ideas contrarias al sistema (muy grave).",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 400,
+  "flags": {
+    "hitos": {
+      "game": "2084"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.2.0"
+  }
+}

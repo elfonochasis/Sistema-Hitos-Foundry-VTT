@@ -1,7 +1,7 @@
 {
   "_id": "22460f005fb301f6",
   "_key": "!actors!22460f005fb301f6",
-  "name": "Hombre serpiente al servicio de la Sociedad del Re",
+  "name": "Hombre serpiente al servicio de la Sociedad del Resurgir",
   "type": "npc",
   "img": "systems/hitos/assets/tokens/animal.svg",
   "system": {
@@ -89,7 +89,8 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Ofuscación de Yig:</b> Su forma humana es una máscara que puede quitarse o cambiar por otra; imita a la perfección voz, gestos y costumbres humanas.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 260.</i></p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Ofuscación de Yig:</b> Su forma humana es una máscara que puede quitarse o cambiar por otra; imita a la perfección voz, gestos y costumbres humanas.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 260.</i></p>",
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Hombre serpiente al servicio de la Sociedad del Re-</li><li><b>Puntos fuertes:</b> 4   Rápido y silencioso (Reflejos 4), Astuto (Intelecto 4), Visión en la oscuridad (Percepción 6), Culebrear en silencio (Interacción 6), Engañar (Subterfugio 5)</li><li><b>Punto débil:</b> Carente de empatía (Voluntad 3)</li><li><b>Papel sugerido:</b> Vigía, testigo o rastreador; Amenaza que provoca terror</li><li><b>En combate:</b> Iniciativa 6; Defensa 12; Aguante 4; RD 2</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Cultos Innombrables, pág. 260.</i></p>"
   },
   "items": [
     {
@@ -114,7 +115,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
@@ -139,7 +140,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
@@ -162,7 +163,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -180,10 +181,10 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
-    "name": "Hombre serpiente al servicio de la Sociedad del Re",
+    "name": "Hombre serpiente al servicio de la Sociedad del Resurgir",
     "actorLink": false,
     "bar1": {
       "attribute": "resistencia"

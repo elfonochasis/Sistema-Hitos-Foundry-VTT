@@ -100,7 +100,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Guardián heredero</li><li><b>Puntos fuertes:</b> Grandullón (Fortaleza 6), Nunca enferma (Reflejos 4), Cumplir la ley (Cultura 5), Entrena cada día (Forma física 5), Armas personalizadas (Combate 4)</li><li><b>Punto débil:</b> Mente táctica (Intelecto 3)</li><li><b>Papel sugerido:</b> Fuente de información o consejero</li><li><b>En combate:</b> Iniciativa 5; Defensa 14; Aguante 7; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 220.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -117,7 +118,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Seb Guard",

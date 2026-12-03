@@ -88,7 +88,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Criadora veterana</li><li><b>Puntos fuertes:</b> Brazos fuertes (Fortaleza 5), Atenta a los pequeños (Reflejos 4), Criar a pequeños (Profesión 7), Criadora curtida en mil batallas (Forma física 5), Analizar a las personas (Percepción 5)</li><li><b>Punto débil:</b> Centrada en su labor (Intelecto 3)</li><li><b>Papel sugerido:</b> Experto que presta un servicio</li><li><b>En combate:</b> Iniciativa 5; Defensa 10; Aguante 7; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 271.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -105,7 +106,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Tulsa",

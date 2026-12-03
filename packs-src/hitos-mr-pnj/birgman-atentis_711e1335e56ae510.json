@@ -100,7 +100,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Líder de los recolectores</li><li><b>Puntos fuertes:</b> Cuerpo trabajado (Fortaleza 6), Apariencia imponente (Voluntad 6), Detectar grietas y aberturas en el metal (Percepción 6), Liderazgo (Interacción 5), Desenvolverse en el agua (Forma física 5)</li><li><b>Punto débil:</b> Poco ambicioso (Intelecto 4)</li><li><b>Papel sugerido:</b> Vigía, testigo o rastreador</li><li><b>En combate:</b> Iniciativa 6; Defensa 14; Aguante 9; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 255.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -117,7 +118,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Birgman Atentis",

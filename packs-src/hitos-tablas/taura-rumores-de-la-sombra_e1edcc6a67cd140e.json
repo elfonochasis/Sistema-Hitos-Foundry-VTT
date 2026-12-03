@@ -1,0 +1,177 @@
+{
+  "_id": "e1edcc6a67cd140e",
+  "_key": "!tables!e1edcc6a67cd140e",
+  "name": "Taura · Rumores de la Sombra",
+  "img": "icons/weapons/swords/sword-guard-steel-green.webp",
+  "description": "<p>Lo que se cuenta a media voz en los caminos.</p>",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "e7c102fdf552ac79",
+      "_key": "!tables.results!e1edcc6a67cd140e.e7c102fdf552ac79",
+      "type": "text",
+      "name": "En el pueblo del valle los niños nacen sin sombra.",
+      "description": "En el pueblo del valle los niños nacen sin sombra.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "dcb57d9ff893c522",
+      "_key": "!tables.results!e1edcc6a67cd140e.dcb57d9ff893c522",
+      "type": "text",
+      "name": "Un inquisidor quema libros que él mismo estudia.",
+      "description": "Un inquisidor quema libros que él mismo estudia.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2b78ec6cb0b28910",
+      "_key": "!tables.results!e1edcc6a67cd140e.2b78ec6cb0b28910",
+      "type": "text",
+      "name": "Una fisura se ha abierto bajo un monasterio.",
+      "description": "Una fisura se ha abierto bajo un monasterio.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8bdda5dba4ad2734",
+      "_key": "!tables.results!e1edcc6a67cd140e.8bdda5dba4ad2734",
+      "type": "text",
+      "name": "Un alquimista paga bien por sangre de corrupto.",
+      "description": "Un alquimista paga bien por sangre de corrupto.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7cf83578d17ae5f9",
+      "_key": "!tables.results!e1edcc6a67cd140e.7cf83578d17ae5f9",
+      "type": "text",
+      "name": "Los templarios custodian algo en las ruinas del norte.",
+      "description": "Los templarios custodian algo en las ruinas del norte.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "01c44ec1459f7dc5",
+      "_key": "!tables.results!e1edcc6a67cd140e.01c44ec1459f7dc5",
+      "type": "text",
+      "name": "Un brujo cura a quien nadie más quiere curar.",
+      "description": "Un brujo cura a quien nadie más quiere curar.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "36f0b2c59e9e941e",
+      "_key": "!tables.results!e1edcc6a67cd140e.36f0b2c59e9e941e",
+      "type": "text",
+      "name": "La niebla de la ciénaga habla con voz de mujer.",
+      "description": "La niebla de la ciénaga habla con voz de mujer.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f00f689deb097fd2",
+      "_key": "!tables.results!e1edcc6a67cd140e.f00f689deb097fd2",
+      "type": "text",
+      "name": "Un noble ha comprado un homúnculo.",
+      "description": "Un noble ha comprado un homúnculo.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6a6a9146853ff5ca",
+      "_key": "!tables.results!e1edcc6a67cd140e.6a6a9146853ff5ca",
+      "type": "text",
+      "name": "Se ha visto una procesión sin rostros al amanecer.",
+      "description": "Se ha visto una procesión sin rostros al amanecer.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "971a54f13b79e843",
+      "_key": "!tables.results!e1edcc6a67cd140e.971a54f13b79e843",
+      "type": "text",
+      "name": "El último eclipse dejó marcas en las puertas de la ciudad.",
+      "description": "El último eclipse dejó marcas en las puertas de la ciudad.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 1300,
+  "flags": {
+    "hitos": {
+      "game": "taura"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.2.0"
+  }
+}

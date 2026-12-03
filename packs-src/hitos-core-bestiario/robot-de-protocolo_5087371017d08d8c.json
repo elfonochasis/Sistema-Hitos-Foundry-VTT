@@ -88,7 +88,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Mayordomo robótico</li><li><b>Puntos fuertes:</b> Procesadores en paralelo (Intelecto 7), Materiales livianos (Fortaleza 2), Protocolos de bienvenida (Combate 6), Reconocimiento facial (Cultura 5), Cotilleos triviales (Percepción 5)</li><li><b>Punto débil:</b> Voluntad 0</li><li><b>Papel sugerido:</b> Rival, matón o guardaespaldas</li><li><b>En combate:</b> Iniciativa 5; Defensa 9; Aguante 2; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Hitos: Guía Genérica, pág. 183.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -105,7 +106,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Robot de protocolo",

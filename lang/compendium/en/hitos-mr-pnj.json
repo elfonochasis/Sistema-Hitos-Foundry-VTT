@@ -1,465 +1,1832 @@
 {
  "10b4723729d875d5": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Foreign technoshaman and guild master</li><li><b>Strengths:</b> Great determination (Willpower 5), Precise movements (Reflexes 4), Detect the gift in others (Perception 7), Scatterbrained (Subterfuge 4), Improvise blows (Combat 3)</li><li><b>Weakness:</b> Strong legs (Strength 3)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 6; Defence 12; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 256.</i></p>",
    "system.concepto": "Foreign technoshaman and guild master",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 256"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 256",
+   "system.atributos.for.concept": "Strong legs",
+   "system.atributos.ref.concept": "Precise movements",
+   "system.atributos.vol.concept": "Great determination",
+   "system.atributos.int.concept": "Watches and learns",
+   "system.habilidades.combate.concept": "Improvise blows",
+   "system.habilidades.percepcion.concept": "Detect the gift in others",
+   "system.habilidades.ffisica.concept": "Used to hard work",
+   "system.habilidades.subterfugio.concept": "Scatterbrained",
+   "system.habilidades.interaccion.concept": "Find what she needs in her pockets",
+   "system.habilidades.cultura.concept": "Fosters her aura of mystery",
+   "system.habilidades.profesion.concept": "Flamboyant presence",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Self-taught",
+     "categoria": "otra",
+     "valor": 6,
+     "spent": false
+    },
+    {
+     "nombre": "Repairs",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    }
+   ]
   }
  },
  "0baacf3cd0dee719": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Outstanding autowarrior</li><li><b>Strengths:</b> COMBAT (Reflexes 6), Willpower 6, Car duels (Combat 7), Car warrior (Profession 7), Attend to fans (Interaction 6)</li><li><b>Weakness:</b> Accelerated (Intellect 2)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 7; Defence 18; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 318.</i></p>",
    "system.concepto": "Outstanding autowarrior",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 318"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 318",
+   "system.atributos.for.concept": "Luxury chassis",
+   "system.atributos.ref.concept": "COMBAT",
+   "system.atributos.int.concept": "Accelerated",
+   "system.habilidades.percepcion.concept": "Look for rivals on the road",
+   "system.habilidades.ffisica.concept": "Delicate joints",
+   "system.habilidades.combate.concept": "Car duels",
+   "system.habilidades.subterfugio.concept": "Seem shallow",
+   "system.habilidades.interaccion.concept": "Attend to fans",
+   "system.habilidades.cultura.concept": "Parts and basic workings of buggies",
+   "system.habilidades.profesion.concept": "Car warrior"
   }
  },
  "6f23a41da7e83b48": {
   "name": "Anker of the East",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Weary old Magistrate</li><li><b>Strengths:</b> Respectable (Willpower 7), Traditional (Intellect 4), Local laws (Culture 7), Lie when necessary (Subterfuge 4), Ailing (Fitness 4)</li><li><b>Weakness:</b> Slow to react (Reflexes 2)</li><li><b>Suggested role:</b> Source of information or adviser</li><li><b>In combat:</b> Initiative 4; Defence 11; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 228.</i></p>",
    "system.concepto": "Weary old Magistrate",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 228"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 228",
+   "system.atributos.for.concept": "Good bearing",
+   "system.atributos.ref.concept": "Slow to react",
+   "system.atributos.vol.concept": "Respectable",
+   "system.atributos.int.concept": "Traditional",
+   "system.habilidades.combate.concept": "Fists",
+   "system.habilidades.percepcion.concept": "Tired eyes",
+   "system.habilidades.subterfugio.concept": "Lie when necessary",
+   "system.habilidades.interaccion.concept": "Close deals that benefit him",
+   "system.habilidades.cultura.concept": "Local laws",
+   "system.habilidades.ffisica.concept": "Ailing",
+   "system.habilidades.profesion.concept": "Family pistol",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Present his arguments convincingly",
+     "categoria": "otra",
+     "valor": 5,
+     "spent": false
+    },
+    {
+     "nombre": "Give speeches at important moments",
+     "categoria": "interaccion",
+     "valor": 3,
+     "spent": false
+    },
+    {
+     "nombre": "Path of Water",
+     "categoria": "otra",
+     "valor": 1,
+     "spent": false
+    },
+    {
+     "nombre": "Keep The Families happy",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    }
+   ]
   }
  },
  "40a7774b6404f402": {
   "name": "Spider",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 336"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Many legs to run and jump (Reflexes 6), Hunt and breed (Willpower 2)</li><li><b>Weakness:</b> Intellect 0</li><li><b>In combat:</b> Initiative 6; Defence 15; Endurance 2; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 336.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 336",
+   "system.atributos.for.concept": "Has the strength of a spider",
+   "system.atributos.ref.concept": "Many legs to run and jump",
+   "system.atributos.vol.concept": "Hunt and breed"
   }
  },
  "e49a9509c3fa2cf7": {
   "name": "Artisan",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 328"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Work with his hands (Reflexes 6), Endure fatigue (Willpower 4), Notice the finish (Perception 6), Sell his wares (Subterfuge 5), Improvised weapons (Combat 4)</li><li><b>Weakness:</b> Practical (Intellect 3)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 7; Defence 11; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 328.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 328",
+   "system.atributos.for.concept": "Toil long hours",
+   "system.atributos.ref.concept": "Work with his hands",
+   "system.atributos.vol.concept": "Endure fatigue",
+   "system.atributos.int.concept": "Practical",
+   "system.habilidades.combate.concept": "Improvised weapons",
+   "system.habilidades.interaccion.concept": "Haggle",
+   "system.habilidades.ffisica.concept": "Chronic pain",
+   "system.habilidades.percepcion.concept": "Notice the finish",
+   "system.habilidades.subterfugio.concept": "Sell his wares"
   }
  },
  "a78ee0c7ed3da65e": {
   "name": "Artist",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 328"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Coordinated (Reflexes 6), Eccentric (Willpower 4), Sleight of hand (Fitness 6), Music (Culture 6), Show the world his gift (Profession 6)</li><li><b>Weakness:</b> Creative (Intellect 3)</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 7; Defence 17; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 328.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 328",
+   "system.atributos.for.concept": "Practises every day",
+   "system.atributos.ref.concept": "Coordinated",
+   "system.atributos.vol.concept": "Eccentric",
+   "system.atributos.int.concept": "Creative",
+   "system.habilidades.combate.concept": "Bladed weapons",
+   "system.habilidades.percepcion.concept": "Look for places to perform",
+   "system.habilidades.ffisica.concept": "Sleight of hand",
+   "system.habilidades.subterfugio.concept": "Petty theft or scams",
+   "system.habilidades.interaccion.concept": "Draw a crowd",
+   "system.habilidades.cultura.concept": "Music",
+   "system.habilidades.profesion.concept": "Show the world his gift"
   }
  },
  "8a45724517bdf53d": {
   "name": "Adventurer",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 329"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Tough (Strength 5), Flexible (Reflexes 4), Tireless explorer (Fitness 6), Embark on dangerous journeys (Profession 6), Handguns (Combat 5)</li><li><b>Weakness:</b> Curious (Intellect 3)</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 5; Defence 15; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 329.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 329",
+   "system.atributos.for.concept": "Tough",
+   "system.atributos.vol.concept": "Determined",
+   "system.atributos.int.concept": "Curious",
+   "system.habilidades.combate.concept": "Handguns",
+   "system.habilidades.percepcion.concept": "Notices details hidden to the naked eye",
+   "system.habilidades.subterfugio.concept": "Lie to get out of trouble",
+   "system.habilidades.interaccion.concept": "Use smooth talk to get what she wants",
+   "system.habilidades.cultura.concept": "Rumours and legends",
+   "system.habilidades.ffisica.concept": "Tireless explorer",
+   "system.habilidades.profesion.concept": "Embark on dangerous journeys"
   }
  },
  "559a4d8b071a3338": {
   "name": "Broken",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Incomprehensible mad old woman</li><li><b>Strengths:</b> Completely gone (Intellect 7), Never stops babbling nonsense (Willpower 6), Know what is to come (Culture 7), Hermit (Profession 7), See what others don't (Perception 6)</li><li><b>Weakness:</b> Scrawny (Strength 1)</li><li><b>Suggested role:</b> Source of information or adviser</li><li><b>In combat:</b> Initiative 5; Defence 10; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 290.</i></p>",
    "system.concepto": "Incomprehensible mad old woman",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 290"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 290",
+   "system.atributos.for.concept": "Scrawny",
+   "system.atributos.ref.concept": "Used to dodging stones",
+   "system.atributos.vol.concept": "Never stops babbling nonsense",
+   "system.atributos.int.concept": "Completely gone",
+   "system.habilidades.percepcion.concept": "See what others don't",
+   "system.habilidades.cultura.concept": "Know what is to come",
+   "system.habilidades.ffisica.concept": "Climb onto her roof",
+   "system.habilidades.combate.concept": "Withstand blows",
+   "system.habilidades.subterfugio.concept": "Incomprehensible messages",
+   "system.habilidades.interaccion.concept": "Cryptic",
+   "system.habilidades.profesion.concept": "Hermit"
   }
  },
  "b446cca7b8af806b": {
   "name": "Berenise of the Lake",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Priest devoted to the people</li><li><b>Strengths:</b> Strong vocation (Willpower 6), Think long-term (Intellect 4), Notice those in need (Perception 4), Empathise (Culture 4), Physical work (Fitness 3)</li><li><b>Weakness:</b> Energetic (Reflexes 3)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 5; Defence 11; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 227.</i></p>",
    "system.concepto": "Priest devoted to the people",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 227"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 227",
+   "system.atributos.for.concept": "Sturdy body",
+   "system.atributos.ref.concept": "Energetic",
+   "system.atributos.vol.concept": "Strong vocation",
+   "system.atributos.int.concept": "Think long-term",
+   "system.habilidades.ffisica.concept": "Physical work",
+   "system.habilidades.combate.concept": "Has never had to fight",
+   "system.habilidades.subterfugio.concept": "White lies",
+   "system.habilidades.interaccion.concept": "Convince of the truth",
+   "system.habilidades.percepcion.concept": "Notice those in need",
+   "system.habilidades.cultura.concept": "Empathise",
+   "system.habilidades.profesion.concept": "Counsel the grieving",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Path of Water",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    },
+    {
+     "nombre": "People of Nueva Presa",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    },
+    {
+     "nombre": "Give sermons",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    },
+    {
+     "nombre": "General repairs",
+     "categoria": "otra",
+     "valor": 2,
+     "spent": false
+    },
+    {
+     "nombre": "Uplift hearts",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    }
+   ]
   }
  },
  "f751819b10b04bf4": {
   "name": "Librarian",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 329"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Learns from books (Intellect 6), Prefers books to people (Willpower 4), Ancient World (Culture 6), Withhold information (Subterfuge 5), Scholar (Interaction 5)</li><li><b>Weakness:</b> Slow to react (Reflexes 3)</li><li><b>Suggested role:</b> Source of information or adviser</li><li><b>In combat:</b> Initiative 6; Defence 10; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 329.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 329",
+   "system.atributos.for.concept": "Sedentary",
+   "system.atributos.ref.concept": "Slow to react",
+   "system.atributos.vol.concept": "Prefers books to people",
+   "system.atributos.int.concept": "Learns from books",
+   "system.habilidades.percepcion.concept": "Tired eyes",
+   "system.habilidades.subterfugio.concept": "Withhold information",
+   "system.habilidades.ffisica.concept": "Slow",
+   "system.habilidades.combate.concept": "Protect the Collection at all costs",
+   "system.habilidades.interaccion.concept": "Scholar",
+   "system.habilidades.cultura.concept": "Ancient World",
+   "system.habilidades.profesion.concept": "Ancient languages",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Care and upkeep of his Collection",
+     "categoria": "otra",
+     "valor": 6,
+     "spent": false
+    }
+   ]
   }
  },
  "15f98a3a8b62d1a6": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Trucker at a crossroads</li><li><b>Strengths:</b> Huge (Strength 6), Scarred face (Willpower 6), Road stories (Culture 4), Chubby (Fitness 4), Shoot wildly (Combat 3)</li><li><b>Weakness:</b> Simple man (Intellect 2)</li><li><b>Suggested role:</b> Source of information or adviser</li><li><b>In combat:</b> Initiative 3; Defence 11; Endurance 9; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 265.</i></p>",
    "system.concepto": "Trucker at a crossroads",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 265"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 265",
+   "system.atributos.for.concept": "Huge",
+   "system.atributos.ref.concept": "Calm",
+   "system.atributos.vol.concept": "Scarred face",
+   "system.atributos.int.concept": "Simple man",
+   "system.habilidades.combate.concept": "Shoot wildly",
+   "system.habilidades.percepcion.concept": "Watchful on the road",
+   "system.habilidades.interaccion.concept": "Haggle over fuel",
+   "system.habilidades.cultura.concept": "Road stories",
+   "system.habilidades.ffisica.concept": "Chubby",
+   "system.habilidades.subterfugio.concept": "Knife fight",
+   "system.habilidades.profesion.concept": "Look for resting places",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "«Chatting» with a beer in hand",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    },
+    {
+     "nombre": "Drive a truck",
+     "categoria": "otra",
+     "valor": 6,
+     "spent": false
+    },
+    {
+     "nombre": "Basic mechanics",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    }
+   ]
   }
  },
  "711e1335e56ae510": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Leader of the gatherers</li><li><b>Strengths:</b> Toned body (Strength 6), Imposing appearance (Willpower 6), Detect cracks and openings in metal (Perception 6), Leadership (Interaction 5), Handle himself in the water (Fitness 5)</li><li><b>Weakness:</b> Not very ambitious (Intellect 4)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 6; Defence 14; Endurance 9; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 255.</i></p>",
    "system.concepto": "Leader of the gatherers",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 255"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 255",
+   "system.atributos.for.concept": "Toned body",
+   "system.atributos.vol.concept": "Imposing appearance",
+   "system.atributos.int.concept": "Not very ambitious",
+   "system.habilidades.combate.concept": "Hook strike",
+   "system.habilidades.percepcion.concept": "Detect cracks and openings in metal",
+   "system.habilidades.subterfugio.concept": "Hide small objects",
+   "system.habilidades.interaccion.concept": "Leadership",
+   "system.habilidades.ffisica.concept": "Handle himself in the water",
+   "system.habilidades.cultura.concept": "Keep the best part",
+   "system.habilidades.profesion.concept": "Sea vehicles",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Pilot",
+     "categoria": "otra",
+     "valor": 5,
+     "spent": false
+    },
+    {
+     "nombre": "Find resources",
+     "categoria": "percepcion",
+     "valor": 4,
+     "spent": false
+    },
+    {
+     "nombre": "Equipment maintenance",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    }
+   ]
   }
  },
  "2be27e01ba50fe7c": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Budding driver</li><li><b>Strengths:</b> Quick reaction (Reflexes 5), Many scars (Strength 4), Drive anything (Profession 6), Nothing escapes him (Perception 5), Resistant to blows (Combat 4)</li><li><b>Weakness:</b> Thick-headed (Intellect 3)</li><li><b>Suggested role:</b> Expert who provides a service</li><li><b>In combat:</b> Initiative 6; Defence 14; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 256.</i></p>",
    "system.concepto": "Budding driver",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 256"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 256",
+   "system.atributos.for.concept": "Many scars",
+   "system.atributos.ref.concept": "Quick reaction",
+   "system.atributos.vol.concept": "Obstinate",
+   "system.atributos.int.concept": "Thick-headed",
+   "system.habilidades.combate.concept": "Resistant to blows",
+   "system.habilidades.subterfugio.concept": "Move silently",
+   "system.habilidades.ffisica.concept": "Dodge attacks",
+   "system.habilidades.percepcion.concept": "Nothing escapes him",
+   "system.habilidades.interaccion.concept": "Talk about cars",
+   "system.habilidades.cultura.concept": "Four-wheeled vehicles",
+   "system.habilidades.profesion.concept": "Drive anything"
   }
  },
  "9495e18dae5a7778": {
   "name": "Camel",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 336"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Great endurance (Strength 7), Slow to get going (Reflexes 3), Used to lack of food (Fitness 3), Bite (Combat 2), Sense threats in the desert (Perception 2)</li><li><b>Weakness:</b> Intellect 0</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 3; Defence 11; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 336.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 336",
+   "system.atributos.for.concept": "Great endurance",
+   "system.atributos.ref.concept": "Slow to get going",
+   "system.atributos.vol.concept": "Look for nutrients",
+   "system.habilidades.combate.concept": "Bite",
+   "system.habilidades.percepcion.concept": "Sense threats in the desert",
+   "system.habilidades.ffisica.concept": "Used to lack of food"
   }
  },
  "ca42b091276ad152": {
   "name": "Hound",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 337"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Fierce (Strength 5), Chase its prey (Reflexes 5), Sniff out trails (Perception 6), Knock down and bite (Combat 4), Catch its prey (Fitness 4)</li><li><b>Weakness:</b> /1 (Intellect 0)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 5; Defence 14; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 337.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 337",
+   "system.atributos.for.concept": "Fierce",
+   "system.atributos.ref.concept": "Chase its prey",
+   "system.atributos.vol.concept": "Loyal",
+   "system.habilidades.combate.concept": "Knock down and bite",
+   "system.habilidades.percepcion.concept": "Sniff out trails",
+   "system.habilidades.ffisica.concept": "Catch its prey"
   }
  },
  "aec83e2a993cd399": {
   "name": "Purple Crab",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Hard shell (Strength 3), Agile in damp environments (Reflexes 2), Tireless fighter (Combat 4), Pincer grip (Fitness 3), Defend its territory (Perception 2)</li><li><b>Weakness:</b> Intellect 0</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 2; Defence 11; Endurance 3; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 337.</i></p>",
    "system.especial": "<h3>Special abilities</h3><ul><li><b>Damage reduction:</b> Its shell gives it DR 1.</li></ul><p><i>Source: Postapocalyptica: Mundo roto, p. 337.</i></p>",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 337"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 337",
+   "system.atributos.for.concept": "Hard shell",
+   "system.atributos.ref.concept": "Agile in damp environments",
+   "system.atributos.vol.concept": "Eliminate rivals in its territory",
+   "system.habilidades.combate.concept": "Tireless fighter",
+   "system.habilidades.ffisica.concept": "Pincer grip",
+   "system.habilidades.percepcion.concept": "Defend its territory"
   }
  },
  "d3f3b472a8675fdf": {
   "name": "Captain Al",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Respectable slaver</li><li><b>Strengths:</b> Confident (Willpower 5), Sturdy (Strength 4), Veteran slaver (Perception 6), Nothing gets past him (Interaction 6), Pit fighting (Combat 5)</li><li><b>Weakness:</b> Calm (Reflexes 3)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 5; Defence 13; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 219.</i></p>",
    "system.concepto": "Respectable slaver",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 219"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 219",
+   "system.atributos.for.concept": "Sturdy",
+   "system.atributos.ref.concept": "Calm",
+   "system.atributos.vol.concept": "Confident",
+   "system.atributos.int.concept": "Experienced",
+   "system.habilidades.combate.concept": "Pit fighting",
+   "system.habilidades.subterfugio.concept": "Hide flaws",
+   "system.habilidades.percepcion.concept": "Veteran slaver",
+   "system.habilidades.ffisica.concept": "Worked as a lumberjack when young",
+   "system.habilidades.interaccion.concept": "Nothing gets past him",
+   "system.habilidades.cultura.concept": "Magnetic personality",
+   "system.habilidades.profesion.concept": "The slave market"
   }
  },
  "ae1c911374a04c71": {
   "name": "Hunter",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 329"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Strong arms (Strength 5), Always alert (Reflexes 5), Find prey (Perception 6), Practically lives outdoors (Fitness 6), Make the most of the hunt (Profession 6)</li><li><b>Weakness:</b> Observant (Intellect 3)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 6; Defence 16; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 329.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 329",
+   "system.atributos.for.concept": "Strong arms",
+   "system.atributos.ref.concept": "Always alert",
+   "system.atributos.vol.concept": "Patient",
+   "system.atributos.int.concept": "Observant",
+   "system.habilidades.combate.concept": "Hunting weapons",
+   "system.habilidades.percepcion.concept": "Find prey",
+   "system.habilidades.subterfugio.concept": "Hide",
+   "system.habilidades.interaccion.concept": "Dealing with animals",
+   "system.habilidades.ffisica.concept": "Practically lives outdoors",
+   "system.habilidades.cultura.concept": "Wildlife of his region",
+   "system.habilidades.profesion.concept": "Make the most of the hunt"
   }
  },
  "ca89cd5bd9eaa277": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> The One Who Saw Them First</li><li><b>Strengths:</b> Iron health (Strength 7), Skilful hands (Reflexes 5), Find useful things (Perception 6), Kill with one blow (Combat 5), Exaggerate his stories (Culture 5)</li><li><b>Weakness:</b> Learns by doing (Intellect 3)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 6; Defence 15; Endurance 9; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 270.</i></p>",
    "system.concepto": "The One Who Saw Them First",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 270"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 270",
+   "system.atributos.for.concept": "Iron health",
+   "system.atributos.ref.concept": "Skilful hands",
+   "system.atributos.vol.concept": "All for the Family",
+   "system.atributos.int.concept": "Learns by doing",
+   "system.habilidades.combate.concept": "Kill with one blow",
+   "system.habilidades.cultura.concept": "Exaggerate his stories",
+   "system.habilidades.ffisica.concept": "Flee from predators",
+   "system.habilidades.percepcion.concept": "Find useful things",
+   "system.habilidades.subterfugio.concept": "Win at bartering",
+   "system.habilidades.interaccion.concept": "Make himself understood",
+   "system.habilidades.profesion.concept": "Tell stories around the fire",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "The outside",
+     "categoria": "otra",
+     "valor": 2,
+     "spent": false
+    },
+    {
+     "nombre": "Hunter",
+     "categoria": "otra",
+     "valor": 5,
+     "spent": false
+    }
+   ]
   }
  },
  "3da8c3a7be43e5a3": {
   "name": "Bloodsucker",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 338"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Fast in the water (Reflexes 4), Big as a rat (Strength 2)</li><li><b>Weakness:</b> Intellect 0</li><li><b>In combat:</b> Initiative 4; Defence 13; Endurance 2; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 338.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 338",
+   "system.atributos.for.concept": "Big as a rat",
+   "system.atributos.ref.concept": "Fast in the water",
+   "system.atributos.vol.concept": "Work as a swarm"
   }
  },
  "bd61eaf6141b1651": {
   "name": "Trader",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 330"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Analyst (Intellect 6), Overbearing (Willpower 5), Come out ahead in deals (Interaction 6), Sweet-talk people (Subterfuge 6), Get rich at your expense (Profession 6)</li><li><b>Weakness:</b> Slow (Reflexes 2)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 5; Defence 11; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 330.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 330",
+   "system.atributos.for.concept": "Well fed",
+   "system.atributos.ref.concept": "Slow",
+   "system.atributos.vol.concept": "Overbearing",
+   "system.atributos.int.concept": "Analyst",
+   "system.habilidades.interaccion.concept": "Come out ahead in deals",
+   "system.habilidades.ffisica.concept": "Lives well",
+   "system.habilidades.combate.concept": "Lackeys to defend him",
+   "system.habilidades.percepcion.concept": "Appraise goods",
+   "system.habilidades.subterfugio.concept": "Sweet-talk people",
+   "system.habilidades.cultura.concept": "Trade routes",
+   "system.habilidades.profesion.concept": "Get rich at your expense"
   }
  },
  "0cbed744ddd59e3c": {
   "name": "Plains runner",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 338"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Fast as the wind (Reflexes 7), Bony (Strength 4), Natural camouflage (Subterfuge 6), Run (Fitness 4), Claw and bite (Combat 4)</li><li><b>Weakness:</b> Intellect 0</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 7; Defence 16; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 338.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 338",
+   "system.atributos.for.concept": "Bony",
+   "system.atributos.ref.concept": "Fast as the wind",
+   "system.atributos.vol.concept": "Personal survival",
+   "system.habilidades.ffisica.concept": "Run",
+   "system.habilidades.combate.concept": "Claw and bite",
+   "system.habilidades.percepcion.concept": "Watch its victims",
+   "system.habilidades.subterfugio.concept": "Natural camouflage"
   }
  },
  "3eb490b2411f68e6": {
   "name": "Swamp devourer",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Elongated limbs (Reflexes 5), Covered in damp scales (Strength 4), Swamp life (Fitness 4), Bite and tail strike (Combat 3), Short-sighted (Perception 3)</li><li><b>Weakness:</b> Innate strategy (Intellect 2)</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 6; Defence 14; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 339.</i></p>",
    "system.especial": "<h3>Special abilities</h3><ul><li><b>Damage resistance:</b> Its scales give it DR 2.</li></ul><p><i>Source: Postapocalyptica: Mundo roto, p. 339.</i></p>",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 339"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 339",
+   "system.atributos.for.concept": "Covered in damp scales",
+   "system.atributos.ref.concept": "Elongated limbs",
+   "system.atributos.vol.concept": "Must feed its tribe",
+   "system.atributos.int.concept": "Innate strategy",
+   "system.habilidades.combate.concept": "Bite and tail strike",
+   "system.habilidades.percepcion.concept": "Short-sighted",
+   "system.habilidades.subterfugio.concept": "Lurk in the waters",
+   "system.habilidades.ffisica.concept": "Swamp life",
+   "system.habilidades.interaccion.concept": "Hissing language"
   }
  },
  "88a9263c93725427": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Ambitious artist</li><li><b>Strengths:</b> Abstract (Intellect 6), Inspired (Willpower 5), See beyond the mundane (Perception 5), Come across as charming (Interaction 5), Hang from a rope for hours (Fitness 4)</li><li><b>Weakness:</b> Calm (Reflexes 2)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 5; Defence 11; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 228.</i></p>",
    "system.concepto": "Ambitious artist",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 228"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 228",
+   "system.atributos.for.concept": "Short",
+   "system.atributos.ref.concept": "Calm",
+   "system.atributos.vol.concept": "Inspired",
+   "system.atributos.int.concept": "Abstract",
+   "system.habilidades.combate.concept": "Improvised weapons",
+   "system.habilidades.percepcion.concept": "See beyond the mundane",
+   "system.habilidades.interaccion.concept": "Come across as charming",
+   "system.habilidades.ffisica.concept": "Hang from a rope for hours",
+   "system.habilidades.subterfugio.concept": "Dagger",
+   "system.habilidades.cultura.concept": "Detail-oriented",
+   "system.habilidades.profesion.concept": "Speak confusingly to bewilder the listener",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Art",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    },
+    {
+     "nombre": "Paint",
+     "categoria": "otra",
+     "valor": 7,
+     "spent": false
+    },
+    {
+     "nombre": "Water engineering",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    }
+   ]
   }
  },
  "a705e019aeb77187": {
   "name": "Sand Fountain",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Sand shadow</li><li><b>Strengths:</b> Feline movements (Reflexes 6), Cold (Willpower 5), Sand Shadow (Profession 7), Blackmail (Fitness 6), Shoot from a distance (Combat 5)</li><li><b>Weakness:</b> Practical (Intellect 2)</li><li><b>Suggested role:</b> Expert who provides a service</li><li><b>In combat:</b> Initiative 7; Defence 16; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 315.</i></p>",
    "system.concepto": "Sand shadow",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 315"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 315",
+   "system.atributos.for.concept": "Slender",
+   "system.atributos.ref.concept": "Feline movements",
+   "system.atributos.vol.concept": "Cold",
+   "system.atributos.int.concept": "Practical",
+   "system.habilidades.subterfugio.concept": "Stealthy",
+   "system.habilidades.combate.concept": "Shoot from a distance",
+   "system.habilidades.percepcion.concept": "Guard the caravan",
+   "system.habilidades.ffisica.concept": "Blackmail",
+   "system.habilidades.interaccion.concept": "Look down on others",
+   "system.habilidades.cultura.concept": "Secrets of the caravan",
+   "system.habilidades.profesion.concept": "Sand Shadow"
   }
  },
  "8cf722bdd8a10341": {
   "name": "Great Father",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Master pillar</li><li><b>Strengths:</b> Vision of the future (Intellect 6), Cautious (Willpower 5), Trader (Interaction 7), Argue until he gets his way (Subterfuge 6), People's true face (Profession 5)</li><li><b>Weakness:</b> Barely moves (Reflexes 1)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 4; Defence 8; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 314.</i></p>",
    "system.concepto": "Master pillar",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 314"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 314",
+   "system.atributos.for.concept": "Huge hulk",
+   "system.atributos.ref.concept": "Barely moves",
+   "system.atributos.vol.concept": "Cautious",
+   "system.atributos.int.concept": "Vision of the future",
+   "system.habilidades.interaccion.concept": "Trader",
+   "system.habilidades.ffisica.concept": "Lives in his Great Van",
+   "system.habilidades.combate.concept": "Evasive manoeuvres",
+   "system.habilidades.percepcion.concept": "Short-sighted",
+   "system.habilidades.subterfugio.concept": "Argue until he gets his way",
+   "system.habilidades.cultura.concept": "Laugh loudly and buy food for everyone",
+   "system.habilidades.profesion.concept": "People's true face",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Knows his own people",
+     "categoria": "otra",
+     "valor": 5,
+     "spent": false
+    }
+   ]
   }
  },
  "03afc9e1270068b9": {
   "name": "Farmer",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 332"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Carry calves in her arms (Strength 5), «Hunger gores harder than bulls» (Willpower 5), Guard the vegetable plot (Perception 6), Folk wisdom (Culture 6), Earn food through her effort (Profession 6)</li><li><b>Weakness:</b> Calculate provisions for winter (Intellect 2)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 5; Defence 13; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 332.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 332",
+   "system.atributos.for.concept": "Carry calves in her arms",
+   "system.atributos.ref.concept": "Dodge horns",
+   "system.atributos.vol.concept": "«Hunger gores harder than bulls»",
+   "system.atributos.int.concept": "Calculate provisions for winter",
+   "system.habilidades.combate.concept": "Defend her family and her land",
+   "system.habilidades.percepcion.concept": "Guard the vegetable plot",
+   "system.habilidades.cultura.concept": "Folk wisdom",
+   "system.habilidades.ffisica.concept": "Works from dawn to dusk",
+   "system.habilidades.subterfugio.concept": "Exaggerate",
+   "system.habilidades.interaccion.concept": "Popular sayings",
+   "system.habilidades.profesion.concept": "Earn food through her effort"
   }
  },
  "bed06f1904adeaab": {
   "name": "Guardian",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 332"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Big (Strength 6), Attentive (Reflexes 4), Immobilise (Combat 6), Surveillance and control (Profession 6), Intimidate (Interaction 5)</li><li><b>Weakness:</b> Tactical (Intellect 3)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 5; Defence 15; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 332.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 332",
+   "system.atributos.for.concept": "Big",
+   "system.atributos.ref.concept": "Attentive",
+   "system.atributos.vol.concept": "Authoritarian",
+   "system.atributos.int.concept": "Tactical",
+   "system.habilidades.percepcion.concept": "Watch suspects",
+   "system.habilidades.interaccion.concept": "Intimidate",
+   "system.habilidades.ffisica.concept": "Trained",
+   "system.habilidades.combate.concept": "Immobilise",
+   "system.habilidades.subterfugio.concept": "Blackmail",
+   "system.habilidades.cultura.concept": "Underworld",
+   "system.habilidades.profesion.concept": "Surveillance and control"
   }
  },
  "f8b9693c7e2af71e": {
   "name": "Little Pebble",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Dreaming driver</li><li><b>Strengths:</b> Attentive (Reflexes 7), Strong arms (Strength 4), Spend hours watching the road (Perception 6), Sinewy (Fitness 5), Great Van maintenance (Culture 5)</li><li><b>Weakness:</b> Dreamer (Intellect 2)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 8; Defence 17; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 314.</i></p>",
    "system.concepto": "Dreaming driver",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 314"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 314",
+   "system.atributos.for.concept": "Strong arms",
+   "system.atributos.ref.concept": "Attentive",
+   "system.atributos.vol.concept": "Affable",
+   "system.atributos.int.concept": "Dreamer",
+   "system.habilidades.percepcion.concept": "Spend hours watching the road",
+   "system.habilidades.ffisica.concept": "Sinewy",
+   "system.habilidades.combate.concept": "Car duel",
+   "system.habilidades.subterfugio.concept": "Sleep with his eyes open",
+   "system.habilidades.interaccion.concept": "Talk about his dreams",
+   "system.habilidades.cultura.concept": "Great Van maintenance",
+   "system.habilidades.profesion.concept": "Love",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Driver",
+     "categoria": "otra",
+     "valor": 6,
+     "spent": false
+    }
+   ]
   }
  },
  "f4216d9105b63467": {
   "name": "Wasteland worm",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Stick to any surface (Reflexes 2), Soft and tiny (Strength 1), Bite (Combat 1), Damp body (Fitness 1), Blind (Perception 1)</li><li><b>Weakness:</b> Intellect 0</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 1; Defence 8; Endurance 1; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 341.</i></p>",
    "system.especial": "<h3>Special abilities</h3><ul><li><b>Damage resistance:</b> Its soft body absorbs impacts (DR 1). It slips into the body of whoever touches it: detecting it in time requires Intellect + Perception at 20. In two days it can dominate the victim (unless they beat a roll at 14) or it multiplies until it kills them in five days.</li></ul><p><i>Source: Postapocalyptica: Mundo roto, p. 341.</i></p>",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 341"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 341",
+   "system.atributos.for.concept": "Soft and tiny",
+   "system.atributos.ref.concept": "Stick to any surface",
+   "system.atributos.vol.concept": "Travel and breed",
+   "system.habilidades.combate.concept": "Bite",
+   "system.habilidades.ffisica.concept": "Damp body",
+   "system.habilidades.percepcion.concept": "Blind"
   }
  },
  "0cb2feb274d02246": {
   "name": "Moth man",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 342"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Attentive (Reflexes 7), Intelligent presence (Intellect 4), See beyond (Perception 8), Stay still (Subterfuge 6), Knock to the ground with its flight (Combat 5)</li><li><b>Weakness:</b> Enigmatic (Willpower 3)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 9; Defence 17; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 342.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 342",
+   "system.atributos.for.concept": "Dark silhouette",
+   "system.atributos.ref.concept": "Attentive",
+   "system.atributos.vol.concept": "Enigmatic",
+   "system.atributos.int.concept": "Intelligent presence",
+   "system.habilidades.ffisica.concept": "Low flight",
+   "system.habilidades.percepcion.concept": "See beyond",
+   "system.habilidades.combate.concept": "Knock to the ground with its flight",
+   "system.habilidades.subterfugio.concept": "Stay still",
+   "system.habilidades.interaccion.concept": "Non-human mind",
+   "system.habilidades.cultura.concept": "Time and space"
   }
  },
  "3582755dc0b8b6ae": {
   "name": "Broken bones",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Warlock with a dark purpose</li><li><b>Strengths:</b> A well-defined purpose (Willpower 7), Machiavellian (Intellect 7), Dead world (Profession 7), Trade favours that benefit him (Subterfuge 5), Shake the maracas dramatically while praying (Interaction 5)</li><li><b>Weakness:</b> Always watchful (Reflexes 3)</li><li><b>Suggested role:</b> Expert who provides a service</li><li><b>In combat:</b> Initiative 6; Defence 12; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 296.</i></p>",
    "system.concepto": "Warlock with a dark purpose",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 296"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 296",
+   "system.atributos.for.concept": "Weak bones",
+   "system.atributos.ref.concept": "Always watchful",
+   "system.atributos.vol.concept": "A well-defined purpose",
+   "system.atributos.int.concept": "Machiavellian",
+   "system.habilidades.combate.concept": "Bone spear",
+   "system.habilidades.percepcion.concept": "See the signs",
+   "system.habilidades.ffisica.concept": "Small bony scabs all over his body",
+   "system.habilidades.subterfugio.concept": "Trade favours that benefit him",
+   "system.habilidades.interaccion.concept": "Shake the maracas dramatically while praying",
+   "system.habilidades.cultura.concept": "Famous wise man",
+   "system.habilidades.profesion.concept": "Dead world",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Dark warlock",
+     "categoria": "otra",
+     "valor": 7,
+     "spent": false
+    }
+   ]
   }
  },
  "053f9a82a65f9216": {
   "name": "Relentless profit seekers",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> (You can use the same sheet for both twins)</li><li><b>Strengths:</b> Mathematical mind (Intellect 7), Demand results (Willpower 6), Profit studies (Culture 4), They never rest (Fitness 4), Control production (Perception 4)</li><li><b>Weakness:</b> Kidney problems (Strength 3)</li><li><b>Suggested role:</b> Source of information or adviser</li><li><b>In combat:</b> Initiative 7; Defence 12; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 263.</i></p>",
    "system.concepto": "(You can use the same sheet for both twins)",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 263"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 263",
+   "system.atributos.for.concept": "Kidney problems",
+   "system.atributos.ref.concept": "Coordinated",
+   "system.atributos.vol.concept": "Demand results",
+   "system.atributos.int.concept": "Mathematical mind",
+   "system.habilidades.combate.concept": "Defend each other",
+   "system.habilidades.subterfugio.concept": "Lie about the results",
+   "system.habilidades.cultura.concept": "Profit studies",
+   "system.habilidades.ffisica.concept": "They never rest",
+   "system.habilidades.percepcion.concept": "Control production",
+   "system.habilidades.interaccion.concept": "Ignore your problems",
+   "system.habilidades.profesion.concept": "Oil refining",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Work organisation",
+     "categoria": "otra",
+     "valor": 5,
+     "spent": false
+    },
+    {
+     "nombre": "Resource management",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    },
+    {
+     "nombre": "Industrial machinery",
+     "categoria": "otra",
+     "valor": 5,
+     "spent": false
+    },
+    {
+     "nombre": "Network of minds",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    }
+   ]
   }
  },
  "c58408993d917063": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Little explorer down on his luck</li><li><b>Strengths:</b> Rubber bones (Reflexes 7), Tough for his age (Strength 3), The inside of ships (Culture 7), Little ship explorer (Profession 7), Find things in the dark (Perception 6)</li><li><b>Weakness:</b> Traumatised by something unknown (Intellect 3)</li><li><b>Suggested role:</b> Source of information or adviser</li><li><b>In combat:</b> Initiative 8; Defence 18; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 309.</i></p>",
    "system.concepto": "Little explorer down on his luck",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 309"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 309",
+   "system.atributos.for.concept": "Tough for his age",
+   "system.atributos.ref.concept": "Rubber bones",
+   "system.atributos.vol.concept": "Fearless",
+   "system.atributos.int.concept": "Traumatised by something unknown",
+   "system.habilidades.combate.concept": "Flurry of kicks and punches",
+   "system.habilidades.percepcion.concept": "Find things in the dark",
+   "system.habilidades.ffisica.concept": "Crawl through tight spaces",
+   "system.habilidades.subterfugio.concept": "Keep trinkets",
+   "system.habilidades.interaccion.concept": "Can only say «elpieptu»",
+   "system.habilidades.cultura.concept": "The inside of ships",
+   "system.habilidades.profesion.concept": "Little ship explorer"
   }
  },
  "72594190c621b912": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Machine-like mechawoman</li><li><b>Strengths:</b> Machine mind (Intellect 7), Armoured (Strength 5), Maintenance and repair (Profession 7), The Heart (Culture 6), Little things (Perception 5)</li><li><b>Weakness:</b> Too much metal (Reflexes 3)</li><li><b>Suggested role:</b> Expert who provides a service</li><li><b>In combat:</b> Initiative 6; Defence 11; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 231.</i></p>",
    "system.concepto": "Machine-like mechawoman",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 231"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 231",
+   "system.atributos.for.concept": "Armoured",
+   "system.atributos.ref.concept": "Too much metal",
+   "system.atributos.vol.concept": "Focused",
+   "system.atributos.int.concept": "Machine mind",
+   "system.habilidades.ffisica.concept": "Tired bones",
+   "system.habilidades.combate.concept": "Mechanical arm",
+   "system.habilidades.percepcion.concept": "Little things",
+   "system.habilidades.subterfugio.concept": "Manipulate helpers",
+   "system.habilidades.interaccion.concept": "Demand results",
+   "system.habilidades.cultura.concept": "The Heart",
+   "system.habilidades.profesion.concept": "Maintenance and repair",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Binary thinking",
+     "categoria": "otra",
+     "valor": 7,
+     "spent": false
+    }
+   ]
   }
  },
  "3a7d6f962a996ef0": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Trader in need</li><li><b>Strengths:</b> Authoritarian (Willpower 6), Practical (Intellect 5), Close deals (Interaction 6), Used to giving orders (Culture 6), Exaggerates the quality of his wares (Subterfuge 5)</li><li><b>Weakness:</b> Slight tremor in his hands (Reflexes 3)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 5; Defence 12; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 364.</i></p>",
    "system.concepto": "Trader in need",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 364"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 364",
+   "system.atributos.for.concept": "Big-boned",
+   "system.atributos.ref.concept": "Slight tremor in his hands",
+   "system.atributos.vol.concept": "Authoritarian",
+   "system.atributos.int.concept": "Practical",
+   "system.habilidades.interaccion.concept": "Close deals",
+   "system.habilidades.ffisica.concept": "Lives on the road",
+   "system.habilidades.combate.concept": "Revolver",
+   "system.habilidades.percepcion.concept": "Somewhat short-sighted",
+   "system.habilidades.subterfugio.concept": "Exaggerates the quality of his wares",
+   "system.habilidades.cultura.concept": "Used to giving orders",
+   "system.habilidades.profesion.concept": "Roads and trails",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Drive",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    }
+   ]
   }
  },
  "e4035706b07223e9": {
   "name": "Lain «smart guy»",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Shameless opportunist</li><li><b>Strengths:</b> Sharp (Intellect 6), Ambitious (Willpower 4), A new kind of merchant (Interaction 7), His betting system (Profession 7), Always knows what you want (Culture 6)</li><li><b>Weakness:</b> Sleight of hand (Reflexes 3)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 6; Defence 12; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 319.</i></p>",
    "system.concepto": "Shameless opportunist",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 319"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 319",
+   "system.atributos.for.concept": "Pale",
+   "system.atributos.ref.concept": "Sleight of hand",
+   "system.atributos.vol.concept": "Ambitious",
+   "system.atributos.int.concept": "Sharp",
+   "system.habilidades.percepcion.concept": "Find customers",
+   "system.habilidades.interaccion.concept": "A new kind of merchant",
+   "system.habilidades.ffisica.concept": "Suffers from mild rheumatism",
+   "system.habilidades.combate.concept": "Tricks up his sleeve",
+   "system.habilidades.subterfugio.concept": "Read people",
+   "system.habilidades.cultura.concept": "Always knows what you want",
+   "system.habilidades.profesion.concept": "His betting system"
   }
  },
  "69a21117303bd27b": {
   "name": "Lion",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 342"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Natural predator (Strength 8), Elastic and fast (Reflexes 6), Watch without being seen (Perception 6), Claws and teeth (Fitness 6), Pounce (Combat 4)</li><li><b>Weakness:</b> Intellect 0</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 6; Defence 17; Endurance 8; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 342.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 342",
+   "system.atributos.for.concept": "Natural predator",
+   "system.atributos.ref.concept": "Elastic and fast",
+   "system.atributos.vol.concept": "Survival of the pack",
+   "system.habilidades.combate.concept": "Pounce",
+   "system.habilidades.percepcion.concept": "Watch without being seen",
+   "system.habilidades.ffisica.concept": "Claws and teeth",
+   "system.habilidades.subterfugio.concept": "Find food"
   }
  },
  "07fb42da8395b502": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> A true free woman of Promontorio</li><li><b>Strengths:</b> Performs best without pressure (Intellect 6), Smooth movements (Reflexes 4), Loses track of time among her plants (Culture 6), Keen hearing (Perception 4), Hide small objects on her body (Subterfuge 4)</li><li><b>Weakness:</b> Serene aura (Willpower 3)</li><li><b>Suggested role:</b> Source of information or adviser</li><li><b>In combat:</b> Initiative 7; Defence 13; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 302.</i></p>",
    "system.concepto": "A true free woman of Promontorio",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 302"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 302",
+   "system.atributos.for.concept": "Tall for a woman",
+   "system.atributos.ref.concept": "Smooth movements",
+   "system.atributos.vol.concept": "Serene aura",
+   "system.atributos.int.concept": "Performs best without pressure",
+   "system.habilidades.percepcion.concept": "Keen hearing",
+   "system.habilidades.subterfugio.concept": "Hide small objects on her body",
+   "system.habilidades.ffisica.concept": "Hands somewhat stiff from work",
+   "system.habilidades.combate.concept": "Poisoned dagger",
+   "system.habilidades.interaccion.concept": "Talk to plants",
+   "system.habilidades.cultura.concept": "Loses track of time among her plants",
+   "system.habilidades.profesion.concept": "Poisonous plants and their uses",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Devoted to improving harvests",
+     "categoria": "otra",
+     "valor": 7,
+     "spent": false
+    }
+   ]
   }
  },
  "77dc95bd02815381": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> The sitting woman who walks</li><li><b>Strengths:</b> Learns easily (Intellect 6), Always tense (Reflexes 4), Spot people (Perception 4), Hide (Subterfuge 4), Block blows (Combat 3)</li><li><b>Weakness:</b> Marked (Strength 2)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 7; Defence 12; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 244.</i></p>",
    "system.concepto": "The sitting woman who walks",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 244"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 244",
+   "system.atributos.for.concept": "Marked",
+   "system.atributos.ref.concept": "Always tense",
+   "system.atributos.vol.concept": "Deep traumas",
+   "system.atributos.int.concept": "Learns easily",
+   "system.habilidades.combate.concept": "Block blows",
+   "system.habilidades.percepcion.concept": "Spot people",
+   "system.habilidades.subterfugio.concept": "Hide",
+   "system.habilidades.interaccion.concept": "Dealing with animals",
+   "system.habilidades.cultura.concept": "Nomad culture",
+   "system.habilidades.ffisica.concept": "Elastic",
+   "system.habilidades.profesion.concept": "Horrible scars",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Anatomy",
+     "categoria": "otra",
+     "valor": 2,
+     "spent": false
+    },
+    {
+     "nombre": "Techno creed",
+     "categoria": "otra",
+     "valor": 1,
+     "spent": false
+    },
+    {
+     "nombre": "Mechanics",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    },
+    {
+     "nombre": "Drive",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    },
+    {
+     "nombre": "Tend livestock",
+     "categoria": "otra",
+     "valor": 2,
+     "spent": false
+    },
+    {
+     "nombre": "See both worlds at once",
+     "categoria": "percepcion",
+     "valor": 3,
+     "spent": false
+    }
+   ]
   }
  },
  "cceca761a2628298": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Always active (Reflexes 7), Semi-corporeal (Strength 6), Tempting offers (Interaction 8), Imaginative combat (Combat 6), Beautiful to behold (Perception 5)</li><li><b>Weakness:</b> Simple-minded (Intellect 5)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 9; Defence 18; Endurance 9; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 343.</i></p>",
    "system.especial": "<h3>Special abilities</h3><ul><li><b>Damage resistance:</b> Its barely tangible body gives it DR 4. A spirit bound to a natural place; if its physical form is destroyed, it returns to the spirit plane for a while.</li></ul><p><i>Source: Postapocalyptica: Mundo roto, p. 343.</i></p>",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 343"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 343",
+   "system.atributos.for.concept": "Semi-corporeal",
+   "system.atributos.ref.concept": "Always active",
+   "system.atributos.vol.concept": "Fickle personality",
+   "system.atributos.int.concept": "Simple-minded",
+   "system.habilidades.combate.concept": "Imaginative combat",
+   "system.habilidades.percepcion.concept": "Beautiful to behold",
+   "system.habilidades.ffisica.concept": "Illusory appearance",
+   "system.habilidades.subterfugio.concept": "Absorbed in its own things",
+   "system.habilidades.interaccion.concept": "Tempting offers",
+   "system.habilidades.cultura.concept": "The victim's desires"
   }
  },
  "b1ff24b4bb813a1f": {
   "name": "Lutrine",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 343"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Tough (Strength 3), Fast in the water (Reflexes 3), Good underwater sight (Perception 3), Swim silently (Subterfuge 3), Bite and tail lash (Combat 2)</li><li><b>Weakness:</b> Intellect 0</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 3; Defence 10; Endurance 3; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 343.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 343",
+   "system.atributos.for.concept": "Tough",
+   "system.atributos.ref.concept": "Fast in the water",
+   "system.atributos.vol.concept": "Look after the family",
+   "system.habilidades.combate.concept": "Bite and tail lash",
+   "system.habilidades.percepcion.concept": "Good underwater sight",
+   "system.habilidades.subterfugio.concept": "Swim silently",
+   "system.habilidades.ffisica.concept": "Well fed"
   }
  },
  "ede88b001ec5fbff": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Obsessed librarian</li><li><b>Strengths:</b> Determined to translate his Collection (Willpower 6), Absorbs knowledge by reading (Intellect 5), Librarian (Culture 7), Find merchants (Perception 5), Stutters (Interaction 3)</li><li><b>Weakness:</b> Sedentary life (Reflexes 2)</li><li><b>Suggested role:</b> Source of information or adviser</li><li><b>In combat:</b> Initiative 4; Defence 9; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 308.</i></p>",
    "system.concepto": "Obsessed librarian",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 308"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 308",
+   "system.atributos.for.concept": "Used to indoors",
+   "system.atributos.ref.concept": "Sedentary life",
+   "system.atributos.vol.concept": "Determined to translate his Collection",
+   "system.atributos.int.concept": "Absorbs knowledge by reading",
+   "system.habilidades.subterfugio.concept": "Hide his stutter at times",
+   "system.habilidades.cultura.concept": "Librarian",
+   "system.habilidades.ffisica.concept": "Flabby",
+   "system.habilidades.combate.concept": "Flee danger",
+   "system.habilidades.percepcion.concept": "Find merchants",
+   "system.habilidades.interaccion.concept": "Stutters",
+   "system.habilidades.profesion.concept": "Ancient World",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Dead languages",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    },
+    {
+     "nombre": "Translate writings",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    },
+    {
+     "nombre": "Document conservation",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    }
+   ]
   }
  },
  "83151bd577757b4c": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Demented outlaw leader</li><li><b>Strengths:</b> Enormous (Strength 7), Ruthless (Willpower 6), Use his muscle (Fitness 6), Mechanical arm (Combat 6), Leader (Profession 6)</li><li><b>Weakness:</b> Just about enough (Intellect 3)</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 5; Defence 15; Endurance 10; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 275.</i></p>",
    "system.concepto": "Demented outlaw leader",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 275"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 275",
+   "system.atributos.for.concept": "Enormous",
+   "system.atributos.ref.concept": "Agile for his size",
+   "system.atributos.vol.concept": "Ruthless",
+   "system.atributos.int.concept": "Just about enough",
+   "system.habilidades.percepcion.concept": "One eye",
+   "system.habilidades.subterfugio.concept": "Deceive",
+   "system.habilidades.interaccion.concept": "Negotiate",
+   "system.habilidades.ffisica.concept": "Use his muscle",
+   "system.habilidades.combate.concept": "Mechanical arm",
+   "system.habilidades.cultura.concept": "The outside world",
+   "system.habilidades.profesion.concept": "Leader",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Raider",
+     "categoria": "otra",
+     "valor": 6,
+     "spent": false
+    }
+   ]
   }
  },
  "fc0f85d8bdd16124": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Spoiled technoshaman</li><li><b>Strengths:</b> Insensitive to pain (Reflexes 6), Authoritarian (Willpower 5), Gunsmith (Profession 5), Power schemes (Culture 4), Find people who obey him (Perception 3)</li><li><b>Weakness:</b> Sturdy (Strength 3)</li><li><b>Suggested role:</b> Expert who provides a service</li><li><b>In combat:</b> Initiative 8; Defence 14; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 219.</i></p>",
    "system.concepto": "Spoiled technoshaman",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 219"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 219",
+   "system.atributos.for.concept": "Sturdy",
+   "system.atributos.ref.concept": "Insensitive to pain",
+   "system.atributos.vol.concept": "Authoritarian",
+   "system.atributos.int.concept": "Logical",
+   "system.habilidades.combate.concept": "Weapons hidden on his body",
+   "system.habilidades.percepcion.concept": "Find people who obey him",
+   "system.habilidades.interaccion.concept": "Give orders",
+   "system.habilidades.ffisica.concept": "Stays awake as long as needed",
+   "system.habilidades.subterfugio.concept": "Creative interrogation",
+   "system.habilidades.cultura.concept": "Power schemes",
+   "system.habilidades.profesion.concept": "Gunsmith",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Forge",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    },
+    {
+     "nombre": "Welder",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    },
+    {
+     "nombre": "Senses the secrets of fusion with the machine",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    }
+   ]
   }
  },
  "07dea1e5057535e0": {
   "name": "Messenger",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 332"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Runner (Reflexes 6), Strong legs (Strength 5), Find the best route (Subterfuge 6), Routes and settlements several days around (Profession 6), Run for hours (Fitness 5)</li><li><b>Weakness:</b> Read and write (Intellect 2)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 7; Defence 16; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 332.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 332",
+   "system.atributos.for.concept": "Strong legs",
+   "system.atributos.ref.concept": "Runner",
+   "system.atributos.vol.concept": "Keeps the goal in mind",
+   "system.atributos.int.concept": "Read and write",
+   "system.habilidades.ffisica.concept": "Run for hours",
+   "system.habilidades.combate.concept": "Avoid fights",
+   "system.habilidades.percepcion.concept": "Go unnoticed",
+   "system.habilidades.subterfugio.concept": "Find the best route",
+   "system.habilidades.interaccion.concept": "Recite memorised messages",
+   "system.habilidades.cultura.concept": "The outside world",
+   "system.habilidades.profesion.concept": "Routes and settlements several days around"
   }
  },
  "10d50e74f27e0fe2": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Tireless innkeeper</li><li><b>Strengths:</b> A nice pair of... (Willpower 6), Sturdy constitution (Strength 4), Blackmail former lovers about paternity (Culture 4), Spot good-looking lads (Perception 3), Years at the stove (Fitness 3)</li><li><b>Weakness:</b> Thoughtless (Intellect 3)</li><li><b>Suggested role:</b> Source of information or adviser</li><li><b>In combat:</b> Initiative 4; Defence 11; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 249.</i></p>",
    "system.concepto": "Tireless innkeeper",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 249"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 249",
+   "system.atributos.for.concept": "Sturdy constitution",
+   "system.atributos.ref.concept": "Instinctive",
+   "system.atributos.vol.concept": "A nice pair of...",
+   "system.atributos.int.concept": "Thoughtless",
+   "system.habilidades.percepcion.concept": "Spot good-looking lads",
+   "system.habilidades.interaccion.concept": "Seduce",
+   "system.habilidades.ffisica.concept": "Years at the stove",
+   "system.habilidades.combate.concept": "Kitchen utensils",
+   "system.habilidades.subterfugio.concept": "Lash out with her hand",
+   "system.habilidades.cultura.concept": "Blackmail former lovers about paternity",
+   "system.habilidades.profesion.concept": "Deny evidence",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Make things clear",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    },
+    {
+     "nombre": "Food and drink recipes",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    },
+    {
+     "nombre": "Other people's gossip",
+     "categoria": "otra",
+     "valor": 2,
+     "spent": false
+    },
+    {
+     "nombre": "Run her place",
+     "categoria": "otra",
+     "valor": 5,
+     "spent": false
+    }
+   ]
   }
  },
  "5ca9f0b5cd3cee36": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> A savage civilised against her will</li><li><b>Strengths:</b> Skittish (Reflexes 6), Depressed (Intellect 4), Pretend in front of her husband (Subterfuge 5), Be a good wife (Profession 5), Longs to run free (Fitness 4)</li><li><b>Weakness:</b> Subjugated (Willpower 3)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 8; Defence 15; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 367.</i></p>",
    "system.concepto": "A savage civilised against her will",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 367"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 367",
+   "system.atributos.for.concept": "Born free",
+   "system.atributos.ref.concept": "Skittish",
+   "system.atributos.vol.concept": "Subjugated",
+   "system.atributos.int.concept": "Depressed",
+   "system.habilidades.ffisica.concept": "Longs to run free",
+   "system.habilidades.combate.concept": "Handles short weapons well",
+   "system.habilidades.percepcion.concept": "Watch from the windows",
+   "system.habilidades.subterfugio.concept": "Pretend in front of her husband",
+   "system.habilidades.interaccion.concept": "Keep quiet",
+   "system.habilidades.cultura.concept": "The open-air world",
+   "system.habilidades.profesion.concept": "Be a good wife"
   }
  },
  "59a26ccf76a27a18": {
   "name": "Mitra Stone",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Huntress with a great destiny</li><li><b>Strengths:</b> Willing to improve (Willpower 7), Tough (Reflexes 6), Stay still and silent (Subterfuge 5), Bow (Interaction 5), Knife (Combat 4)</li><li><b>Weakness:</b> Practical (Intellect 3)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 7; Defence 16; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 226.</i></p>",
    "system.concepto": "Huntress with a great destiny",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 226"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 226",
+   "system.atributos.for.concept": "Wiry",
+   "system.atributos.ref.concept": "Tough",
+   "system.atributos.vol.concept": "Willing to improve",
+   "system.atributos.int.concept": "Practical",
+   "system.habilidades.combate.concept": "Knife",
+   "system.habilidades.percepcion.concept": "Peripheral vision",
+   "system.habilidades.subterfugio.concept": "Stay still and silent",
+   "system.habilidades.cultura.concept": "Pass on her knowledge",
+   "system.habilidades.ffisica.concept": "The years take their toll",
+   "system.habilidades.interaccion.concept": "Bow",
+   "system.habilidades.profesion.concept": "Woman of few words",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Animal world",
+     "categoria": "otra",
+     "valor": 5,
+     "spent": false
+    },
+    {
+     "nombre": "Track",
+     "categoria": "percepcion",
+     "valor": 4,
+     "spent": false
+    },
+    {
+     "nombre": "Skin",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    },
+    {
+     "nombre": "Identify plants",
+     "categoria": "otra",
+     "valor": 1,
+     "spent": false
+    }
+   ]
   }
  },
  "15649b90bceadfbc": {
   "name": "Monkey",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 344"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Sprinter in the heights (Reflexes 7), Small (Strength 2), Watch and imitate (Perception 6), Leap from the trees (Fitness 3), Life among the trees (Subterfuge 3)</li><li><b>Weakness:</b> Mimic (Intellect 1)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 7; Defence 15; Endurance 3; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 344.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 344",
+   "system.atributos.for.concept": "Small",
+   "system.atributos.ref.concept": "Sprinter in the heights",
+   "system.atributos.vol.concept": "Obstinate",
+   "system.atributos.int.concept": "Mimic",
+   "system.habilidades.combate.concept": "Bite, scratch and throw excrement",
+   "system.habilidades.percepcion.concept": "Watch and imitate",
+   "system.habilidades.ffisica.concept": "Leap from the trees",
+   "system.habilidades.cultura.concept": "Ape culture",
+   "system.habilidades.subterfugio.concept": "Life among the trees",
+   "system.habilidades.interaccion.concept": "Shrill cries"
   }
  },
  "da15072cb8f7ea3f": {
   "name": "Dweller",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 345"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Monstrous (Strength 4), Fast (Reflexes 4), Additional skill (Profession 7), City (Culture 5), Move quickly (Fitness 4)</li><li><b>Weakness:</b> Practical (Intellect 3)</li><li><b>Suggested role:</b> Expert who provides a service</li><li><b>In combat:</b> Initiative 5; Defence 13; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 345.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 345",
+   "system.atributos.for.concept": "Monstrous",
+   "system.atributos.ref.concept": "Fast",
+   "system.atributos.vol.concept": "Whatever it takes to survive",
+   "system.atributos.int.concept": "Practical",
+   "system.habilidades.ffisica.concept": "Move quickly",
+   "system.habilidades.combate.concept": "Fight its kin",
+   "system.habilidades.percepcion.concept": "Detect danger",
+   "system.habilidades.subterfugio.concept": "Hide and deceive",
+   "system.habilidades.interaccion.concept": "Argue",
+   "system.habilidades.cultura.concept": "City",
+   "system.habilidades.profesion.concept": "Additional skill"
   }
  },
  "9d67d640e3a75ae3": {
   "name": "Mutie",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 346"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Long legs (Reflexes 6), /4 (Strength 2), Camouflage and tremble (Subterfuge 6), Flee predators and seek a mate (Perception 5), Nervous (Fitness 4)</li><li><b>Weakness:</b> Intellect 0</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 6; Defence 15; Endurance 2; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 346.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 346",
+   "system.atributos.ref.concept": "Long legs",
+   "system.atributos.vol.concept": "Primal instinct",
+   "system.habilidades.combate.concept": "Leap and bite",
+   "system.habilidades.percepcion.concept": "Flee predators and seek a mate",
+   "system.habilidades.subterfugio.concept": "Camouflage and tremble",
+   "system.habilidades.ffisica.concept": "Nervous"
   }
  },
  "7406b2eb9a791a1e": {
   "name": "Nomad",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 333"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Used to the unexpected (Reflexes 5), Raised in the open (Strength 4), The outside world (Interaction 6), Nomad (Profession 6), In good shape (Fitness 5)</li><li><b>Weakness:</b> Learns by watching (Intellect 3)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 6; Defence 15; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 333.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 333",
+   "system.atributos.for.concept": "Raised in the open",
+   "system.atributos.ref.concept": "Used to the unexpected",
+   "system.atributos.vol.concept": "Always moving forward",
+   "system.atributos.int.concept": "Learns by watching",
+   "system.habilidades.subterfugio.concept": "Lie",
+   "system.habilidades.cultura.concept": "Tell stories",
+   "system.habilidades.ffisica.concept": "In good shape",
+   "system.habilidades.combate.concept": "Protect what's his",
+   "system.habilidades.percepcion.concept": "Find old routes",
+   "system.habilidades.interaccion.concept": "The outside world",
+   "system.habilidades.profesion.concept": "Nomad"
   }
  },
  "8c82581a0e9b8069": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Worried watchman</li><li><b>Strengths:</b> Good lungs (Strength 5), Flexible (Reflexes 5), Automatic pistol (Combat 5), Trains to release tension (Fitness 5), Spot the discontented (Perception 4)</li><li><b>Weakness:</b> Good hearing (Intellect 3)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 6; Defence 15; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 265.</i></p>",
    "system.concepto": "Worried watchman",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 265"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 265",
+   "system.atributos.for.concept": "Good lungs",
+   "system.atributos.vol.concept": "Frustrated",
+   "system.atributos.int.concept": "Good hearing",
+   "system.habilidades.combate.concept": "Automatic pistol",
+   "system.habilidades.percepcion.concept": "Spot the discontented",
+   "system.habilidades.subterfugio.concept": "Lie to superiors",
+   "system.habilidades.ffisica.concept": "Trains to release tension",
+   "system.habilidades.interaccion.concept": "Cudgel",
+   "system.habilidades.cultura.concept": "Feign authority",
+   "system.habilidades.profesion.concept": "Too empathetic",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Power hierarchy",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    },
+    {
+     "nombre": "Stand guard",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    },
+    {
+     "nombre": "Arrest workers",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    }
+   ]
   }
  },
  "d2ba89a0e7a47270": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Passionate in her last moments</li><li><b>Strengths:</b> Going all out (Willpower 7), Among the smartest in the tribe (Intellect 4), Find edible plants (Perception 5), Read faces (Culture 5), Lie about her health (Subterfuge 4)</li><li><b>Weakness:</b> The disease is killing her (Strength 2)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 5; Defence 11; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 270.</i></p>",
    "system.concepto": "Passionate in her last moments",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 270"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 270",
+   "system.atributos.for.concept": "The disease is killing her",
+   "system.atributos.ref.concept": "Pain holds her back",
+   "system.atributos.vol.concept": "Going all out",
+   "system.atributos.int.concept": "Among the smartest in the tribe",
+   "system.habilidades.ffisica.concept": "Climb trees",
+   "system.habilidades.subterfugio.concept": "Lie about her health",
+   "system.habilidades.percepcion.concept": "Find edible plants",
+   "system.habilidades.combate.concept": "Has seen better days",
+   "system.habilidades.interaccion.concept": "Throw stones",
+   "system.habilidades.cultura.concept": "Read faces",
+   "system.habilidades.profesion.concept": "Speak clearly",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "The tribe",
+     "categoria": "otra",
+     "valor": 5,
+     "spent": false
+    },
+    {
+     "nombre": "Cook",
+     "categoria": "otra",
+     "valor": 5,
+     "spent": false
+    }
+   ]
   }
  },
  "7b0d420d914ef011": {
   "name": "Eightfingers",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Scarred master trainer</li><li><b>Strengths:</b> Great stamina (Strength 6), Always reacts in time (Reflexes 5), Tunnel Dogs (Culture 7), Beastmaster (Profession 7), Dealing with animals (Interaction 5)</li><li><b>Weakness:</b> Impatient (Willpower 2)</li><li><b>Suggested role:</b> Source of information or adviser</li><li><b>In combat:</b> Initiative 6; Defence 15; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 291.</i></p>",
    "system.concepto": "Scarred master trainer",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 291"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 291",
+   "system.atributos.for.concept": "Great stamina",
+   "system.atributos.ref.concept": "Always reacts in time",
+   "system.atributos.vol.concept": "Impatient",
+   "system.atributos.int.concept": "Animal empathy",
+   "system.habilidades.interaccion.concept": "Dealing with animals",
+   "system.habilidades.ffisica.concept": "Two fingers missing on his left hand",
+   "system.habilidades.combate.concept": "Use his pack",
+   "system.habilidades.percepcion.concept": "Follow trails",
+   "system.habilidades.subterfugio.concept": "Play deaf when it suits him",
+   "system.habilidades.cultura.concept": "Tunnel Dogs",
+   "system.habilidades.profesion.concept": "Beastmaster"
   }
  },
  "33c2b64cd8b2535a": {
   "name": "Bear",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Enormous beast (Strength 10), Slow (Reflexes 3), Lives in the wild (Fitness 6), Claw and bite (Combat 4), Find food (Perception 4)</li><li><b>Weakness:</b> Intellect 0</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 3; Defence 14; Endurance 10; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 347.</i></p>",
    "system.especial": "<h3>Special abilities</h3><ul><li><b>Damage resistance:</b> Its thick hide gives it DR 1.</li></ul><p><i>Source: Postapocalyptica: Mundo roto, p. 347.</i></p>",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 347"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 347",
+   "system.atributos.for.concept": "Enormous beast",
+   "system.atributos.ref.concept": "Slow",
+   "system.atributos.vol.concept": "Defend its den",
+   "system.habilidades.combate.concept": "Claw and bite",
+   "system.habilidades.percepcion.concept": "Find food",
+   "system.habilidades.ffisica.concept": "Lives in the wild"
   }
  },
  "d7cd2169ef575698": {
   "name": "Little earthquakes",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> (You can use the same sheet for both)</li><li><b>Strengths:</b> Unstoppable (Reflexes 6), Driven by the urge for fun (Willpower 4), Hide (Subterfuge 5), Find the right moment (Perception 5), «It wasn't us» (Interaction 4)</li><li><b>Weakness:</b> Dry as straws (Strength 2)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 8; Defence 15; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 284.</i></p>",
    "system.concepto": "(You can use the same sheet for both)",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 284"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 284",
+   "system.atributos.for.concept": "Dry as straws",
+   "system.atributos.ref.concept": "Unstoppable",
+   "system.atributos.vol.concept": "Driven by the urge for fun",
+   "system.atributos.int.concept": "Plan mischief",
+   "system.habilidades.combate.concept": "Defend the caravan",
+   "system.habilidades.subterfugio.concept": "Hide",
+   "system.habilidades.ffisica.concept": "Never stop all day and collapse at night",
+   "system.habilidades.percepcion.concept": "Find the right moment",
+   "system.habilidades.interaccion.concept": "«It wasn't us»",
+   "system.habilidades.cultura.concept": "Play with other children",
+   "system.habilidades.profesion.concept": "«Innocent» pranks",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Be children",
+     "categoria": "otra",
+     "valor": 7,
+     "spent": false
+    }
+   ]
   }
  },
  "c957cbb2e9cdc3a5": {
   "name": "Firestone",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Retired legendary autoduellist</li><li><b>Strengths:</b> Stubborn old man (Willpower 6), Long experience (Intellect 6), Spends hours cleaning the buggies in his collection (Fitness 4), Chase off unwanted visitors shotgun in hand (Perception 4), Frequent walks (Combat 2)</li><li><b>Weakness:</b> Keeps some of his energy (Reflexes 2)</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 5; Defence 7; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 320.</i></p>",
    "system.concepto": "Retired legendary autoduellist",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 320"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 320",
+   "system.atributos.for.concept": "An old body",
+   "system.atributos.ref.concept": "Keeps some of his energy",
+   "system.atributos.vol.concept": "Stubborn old man",
+   "system.atributos.int.concept": "Long experience",
+   "system.habilidades.ffisica.concept": "Spends hours cleaning the buggies in his collection",
+   "system.habilidades.combate.concept": "Frequent walks",
+   "system.habilidades.percepcion.concept": "Chase off unwanted visitors shotgun in hand",
+   "system.habilidades.subterfugio.concept": "Often mixes up faces"
   }
  },
  "697af011bdc73669": {
   "name": "What is inside the tunnel?",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 290"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Great lung capacity (Strength 5), Astonishingly in sync (Reflexes 5), A sedentary life has changed her figure (Fitness 6), Knows how to seduce when she wants something (Interaction 5), Notice valuable things (Perception 5)</li><li><b>Weakness:</b> Used to routine (Intellect 2)</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 6; Defence 16; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 290.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 290",
+   "system.atributos.for.concept": "Great lung capacity",
+   "system.atributos.ref.concept": "Astonishingly in sync",
+   "system.atributos.vol.concept": "Gullible",
+   "system.atributos.int.concept": "Used to routine",
+   "system.habilidades.combate.concept": "Start a fistfight",
+   "system.habilidades.interaccion.concept": "Knows how to seduce when she wants something",
+   "system.habilidades.ffisica.concept": "A sedentary life has changed her figure",
+   "system.habilidades.percepcion.concept": "Notice valuable things",
+   "system.habilidades.subterfugio.concept": "Twist the sacred message to suit him",
+   "system.habilidades.cultura.concept": "Preach the teachings of The Manual",
+   "system.habilidades.profesion.concept": "The Manual",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Sing with a powerful voice",
+     "categoria": "otra",
+     "valor": 6,
+     "spent": false
+    }
+   ]
   }
  },
  "6bcc9bf68d1d6f69": {
   "name": "Ratite",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 347"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Slippery (Reflexes 4), Hairy (Strength 1), Hide (Subterfuge 5), Find food (Perception 4), Runner (Fitness 3)</li><li><b>Weakness:</b> Primitive reasoning (Intellect 1)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 4; Defence 12; Endurance 1; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 347.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 347",
+   "system.atributos.for.concept": "Hairy",
+   "system.atributos.ref.concept": "Slippery",
+   "system.atributos.vol.concept": "Obedient",
+   "system.atributos.int.concept": "Primitive reasoning",
+   "system.habilidades.combate.concept": "Bite and scratch",
+   "system.habilidades.percepcion.concept": "Find food",
+   "system.habilidades.subterfugio.concept": "Hide",
+   "system.habilidades.interaccion.concept": "High-pitched squeals",
+   "system.habilidades.ffisica.concept": "Runner",
+   "system.habilidades.cultura.concept": "Learned commands"
   }
  },
  "2c9571be802aa4c4": {
   "name": "Gatherer",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 333"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Brave (Willpower 5), Move rubble (Strength 4), Find old sites (Perception 6), Outside world (Culture 6), Plan his expeditions (Profession 6)</li><li><b>Weakness:</b> Weigh up the situation (Intellect 3)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 5; Defence 14; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 333.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 333",
+   "system.atributos.for.concept": "Move rubble",
+   "system.atributos.ref.concept": "React in time",
+   "system.atributos.vol.concept": "Brave",
+   "system.atributos.int.concept": "Weigh up the situation",
+   "system.habilidades.combate.concept": "Ancient weapons",
+   "system.habilidades.ffisica.concept": "Dodge rockfalls",
+   "system.habilidades.percepcion.concept": "Find old sites",
+   "system.habilidades.subterfugio.concept": "Trade goods at the best price",
+   "system.habilidades.interaccion.concept": "Scavenger slang",
+   "system.habilidades.cultura.concept": "Outside world",
+   "system.habilidades.profesion.concept": "Plan his expeditions"
   }
  },
  "a2bc660eeaa60722": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Old technoshaman with a great secret</li><li><b>Strengths:</b> Nice little old lady (Willpower 7), Life experience (Intellect 6), Locals and their problems (Culture 6), Dealing with children (Interaction 5), Hide secrets (Subterfuge 3)</li><li><b>Weakness:</b> Dry bones (Reflexes 1)</li><li><b>Suggested role:</b> Source of information or adviser</li><li><b>In combat:</b> Initiative 4; Defence 7; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 248.</i></p>",
    "system.concepto": "Old technoshaman with a great secret",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 248"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 248",
+   "system.atributos.for.concept": "Too old",
+   "system.atributos.ref.concept": "Dry bones",
+   "system.atributos.vol.concept": "Nice little old lady",
+   "system.atributos.int.concept": "Life experience",
+   "system.habilidades.percepcion.concept": "Old eyes",
+   "system.habilidades.subterfugio.concept": "Hide secrets",
+   "system.habilidades.interaccion.concept": "Dealing with children",
+   "system.habilidades.ffisica.concept": "Hunched figure",
+   "system.habilidades.combate.concept": "Gnarled staff",
+   "system.habilidades.cultura.concept": "Locals and their problems",
+   "system.habilidades.profesion.concept": "Home remedies",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "How the mill works",
+     "categoria": "otra",
+     "valor": 7,
+     "spent": false
+    },
+    {
+     "nombre": "Understand mechanisms",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    },
+    {
+     "nombre": "Temporary repairs",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    }
+   ]
   }
  },
  "3a8b5678bfc0f37c": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> The Foretold Girl</li><li><b>Strengths:</b> Predestined (Willpower 7), A supernatural intelligence (Intellect 7), Her mission in the world (Profession 7), A gaze that pierces the soul (Perception 5), Intense captivating gaze (Interaction 5)</li><li><b>Weakness:</b> Calm temperament (Reflexes 1)</li><li><b>Suggested role:</b> Expert who provides a service</li><li><b>In combat:</b> Initiative 4; Defence 10; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 297.</i></p>",
    "system.concepto": "The Foretold Girl",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 297"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 297",
+   "system.atributos.for.concept": "Delicate",
+   "system.atributos.ref.concept": "Calm temperament",
+   "system.atributos.vol.concept": "Predestined",
+   "system.atributos.int.concept": "A supernatural intelligence",
+   "system.habilidades.percepcion.concept": "A gaze that pierces the soul",
+   "system.habilidades.ffisica.concept": "Graceful and perfect",
+   "system.habilidades.combate.concept": "Never hostile",
+   "system.habilidades.subterfugio.concept": "Not be found by those who want to take advantage of her",
+   "system.habilidades.interaccion.concept": "Intense captivating gaze",
+   "system.habilidades.cultura.concept": "Wisely counsel those who come to her",
+   "system.habilidades.profesion.concept": "Her mission in the world",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Little girl",
+     "categoria": "otra",
+     "valor": 7,
+     "spent": false
+    }
+   ]
   }
  },
  "7e35fac3d1aef6ee": {
   "name": "Priest",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 334"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> I don't abandon my beliefs (Willpower 6), I possess The Absolute Truth (Intellect 5), His own religion (Profession 6), Interpret events to suit him (Subterfuge 5), Give sermons (Culture 5)</li><li><b>Weakness:</b> God guides my hands (Reflexes 2)</li><li><b>Suggested role:</b> Expert who provides a service</li><li><b>In combat:</b> Initiative 4; Defence 10; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 334.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 334",
+   "system.atributos.for.concept": "Give everything for his faith",
+   "system.atributos.ref.concept": "God guides my hands",
+   "system.atributos.vol.concept": "I don't abandon my beliefs",
+   "system.atributos.int.concept": "I possess The Absolute Truth",
+   "system.habilidades.combate.concept": "Defend his faith",
+   "system.habilidades.interaccion.concept": "Convince the flock",
+   "system.habilidades.ffisica.concept": "Used to sacrifice",
+   "system.habilidades.percepcion.concept": "Know the sinner",
+   "system.habilidades.subterfugio.concept": "Interpret events to suit him",
+   "system.habilidades.cultura.concept": "Give sermons",
+   "system.habilidades.profesion.concept": "His own religion",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Spread The Word",
+     "categoria": "otra",
+     "valor": 6,
+     "spent": false
+    }
+   ]
   }
  },
  "d69a570e428613b8": {
   "name": "Healer",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 334"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Empathetic (Intellect 6), Used to seeing wounds (Willpower 4), Locate useful plants (Perception 6), Local plants and their properties (Culture 6), Use of medicinal plants (Profession 6)</li><li><b>Weakness:</b> Balanced (Reflexes 3)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 6; Defence 12; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 334.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 334",
+   "system.atributos.for.concept": "Disease-resistant",
+   "system.atributos.ref.concept": "Balanced",
+   "system.atributos.vol.concept": "Used to seeing wounds",
+   "system.atributos.int.concept": "Empathetic",
+   "system.habilidades.ffisica.concept": "Walks the countryside every day",
+   "system.habilidades.combate.concept": "Doesn't like causing harm",
+   "system.habilidades.percepcion.concept": "Locate useful plants",
+   "system.habilidades.subterfugio.concept": "Downplay a wound",
+   "system.habilidades.interaccion.concept": "Reassure the patient",
+   "system.habilidades.cultura.concept": "Local plants and their properties",
+   "system.habilidades.profesion.concept": "Use of medicinal plants"
   }
  },
  "22850f2fea595892": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Heir guardian</li><li><b>Strengths:</b> Big fellow (Strength 6), Never gets sick (Reflexes 4), Enforce the law (Culture 5), Trains every day (Fitness 5), Customised weapons (Combat 4)</li><li><b>Weakness:</b> Tactical mind (Intellect 3)</li><li><b>Suggested role:</b> Source of information or adviser</li><li><b>In combat:</b> Initiative 5; Defence 14; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 220.</i></p>",
    "system.concepto": "Heir guardian",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 220"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 220",
+   "system.atributos.for.concept": "Big fellow",
+   "system.atributos.ref.concept": "Never gets sick",
+   "system.atributos.vol.concept": "Insecure",
+   "system.atributos.int.concept": "Tactical mind",
+   "system.habilidades.combate.concept": "Customised weapons",
+   "system.habilidades.percepcion.concept": "Watch crowds",
+   "system.habilidades.subterfugio.concept": "Catch lies on the fly",
+   "system.habilidades.interaccion.concept": "Intimidate the rabble",
+   "system.habilidades.cultura.concept": "Enforce the law",
+   "system.habilidades.ffisica.concept": "Trains every day",
+   "system.habilidades.profesion.concept": "Pit fighting",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Baton",
+     "categoria": "combate",
+     "valor": 3,
+     "spent": false
+    },
+    {
+     "nombre": "Suck up to Skull Kid",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    },
+    {
+     "nombre": "Pozadero hustles",
+     "categoria": "otra",
+     "valor": 2,
+     "spent": false
+    }
+   ]
   }
  },
  "5d29ca2d66848e5a": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> The Voice on the Road</li><li><b>Strengths:</b> Quick reaction (Reflexes 6), Born leader (Willpower 6), Nomad fighting (Combat 6), Negotiate (Interaction 6), Good climber (Fitness 6)</li><li><b>Weakness:</b> Resilient muscles (Strength 4)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 7; Defence 16; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 243.</i></p>",
    "system.concepto": "The Voice on the Road",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 243"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 243",
+   "system.atributos.for.concept": "Resilient muscles",
+   "system.atributos.ref.concept": "Quick reaction",
+   "system.atributos.vol.concept": "Born leader",
+   "system.atributos.int.concept": "Knows what he's doing",
+   "system.habilidades.combate.concept": "Nomad fighting",
+   "system.habilidades.interaccion.concept": "Negotiate",
+   "system.habilidades.percepcion.concept": "Cold stare",
+   "system.habilidades.ffisica.concept": "Good climber",
+   "system.habilidades.subterfugio.concept": "Staff",
+   "system.habilidades.cultura.concept": "Find old trails",
+   "system.habilidades.profesion.concept": "Win strangers' trust",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Routes",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    },
+    {
+     "nombre": "Drive",
+     "categoria": "otra",
+     "valor": 2,
+     "spent": false
+    }
+   ]
   }
  },
  "a1102b1e5c4abb6f": {
   "name": "High priest Nica",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Man in possession of his truth</li><li><b>Strengths:</b> Passionate (Willpower 7), Ambitious (Intellect 6), The Path of Water (Profession 7), Steady voice (Culture 6), Hide his intentions (Subterfuge 4)</li><li><b>Weakness:</b> Slow (Reflexes 2)</li><li><b>Suggested role:</b> Expert who provides a service</li><li><b>In combat:</b> Initiative 5; Defence 8; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 229.</i></p>",
    "system.concepto": "Man in possession of his truth",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 229"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 229",
+   "system.atributos.for.concept": "Small",
+   "system.atributos.ref.concept": "Slow",
+   "system.atributos.vol.concept": "Passionate",
+   "system.atributos.int.concept": "Ambitious",
+   "system.habilidades.percepcion.concept": "Watch over his flock",
+   "system.habilidades.subterfugio.concept": "Hide his intentions",
+   "system.habilidades.interaccion.concept": "Impose divine commands",
+   "system.habilidades.ffisica.concept": "Well preserved",
+   "system.habilidades.combate.concept": "Priestly staff",
+   "system.habilidades.cultura.concept": "Steady voice",
+   "system.habilidades.profesion.concept": "The Path of Water",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Passionate sermons",
+     "categoria": "otra",
+     "valor": 5,
+     "spent": false
+    },
+    {
+     "nombre": "Subjugate minds",
+     "categoria": "otra",
+     "valor": 5,
+     "spent": false
+    }
+   ]
   }
  },
  "f4b50ea6a1db1e2c": {
   "name": "Rusty Furrow",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Owner of El Nicho</li><li><b>Strengths:</b> Fixed ideas (Willpower 5), Worked muscles (Strength 4), Shotgun (Subterfuge 4), Knows how to listen (Culture 4), Look for trouble (Perception 3)</li><li><b>Weakness:</b> Quick-witted (Intellect 3)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 6; Defence 13; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 220.</i></p>",
    "system.concepto": "Owner of El Nicho",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 220"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 220",
+   "system.atributos.for.concept": "Worked muscles",
+   "system.atributos.ref.concept": "Tireless",
+   "system.atributos.vol.concept": "Fixed ideas",
+   "system.atributos.int.concept": "Quick-witted",
+   "system.habilidades.combate.concept": "Iron fist",
+   "system.habilidades.percepcion.concept": "Look for trouble",
+   "system.habilidades.ffisica.concept": "Chronic pain",
+   "system.habilidades.subterfugio.concept": "Shotgun",
+   "system.habilidades.interaccion.concept": "Take cover behind the bar",
+   "system.habilidades.cultura.concept": "Knows how to listen",
+   "system.habilidades.profesion.concept": "Makes things crystal clear",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Dive rumours",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    },
+    {
+     "nombre": "Make drinks",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    },
+    {
+     "nombre": "Throw out drunks",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    }
+   ]
   }
  },
  "55795a84608ec48d": {
   "name": "Technoshaman",
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 335"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Technological empathy (Willpower 6), Technological understanding (Intellect 5), Handles tiny parts (Combat 6), Mechanics (Profession 6), Doctrine of the Great Watchmaker (Culture 5)</li><li><b>Weakness:</b> Handles heavy parts (Strength 2)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 5; Defence 11; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 335.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 335",
+   "system.atributos.for.concept": "Handles heavy parts",
+   "system.atributos.ref.concept": "Moves around the workshop a lot",
+   "system.atributos.vol.concept": "Technological empathy",
+   "system.atributos.int.concept": "Technological understanding",
+   "system.habilidades.percepcion.concept": "Rummage through scrap",
+   "system.habilidades.ffisica.concept": "Wrench",
+   "system.habilidades.combate.concept": "Handles tiny parts",
+   "system.habilidades.subterfugio.concept": "Downplay a mechanism's value",
+   "system.habilidades.interaccion.concept": "Technobabble",
+   "system.habilidades.cultura.concept": "Doctrine of the Great Watchmaker",
+   "system.habilidades.profesion.concept": "Mechanics",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Able to listen to machines",
+     "categoria": "otra",
+     "valor": 5,
+     "spent": false
+    }
+   ]
   }
  },
  "91f6fb4cd46f0dca": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Veteran breeder</li><li><b>Strengths:</b> Strong arms (Strength 5), Watchful of the little ones (Reflexes 4), Raise children (Profession 7), Nurse hardened in a thousand battles (Fitness 5), Analyse people (Perception 5)</li><li><b>Weakness:</b> Focused on her work (Intellect 3)</li><li><b>Suggested role:</b> Expert who provides a service</li><li><b>In combat:</b> Initiative 5; Defence 10; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 271.</i></p>",
    "system.concepto": "Veteran breeder",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 271"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 271",
+   "system.atributos.for.concept": "Strong arms",
+   "system.atributos.ref.concept": "Watchful of the little ones",
+   "system.atributos.vol.concept": "Won't back down",
+   "system.atributos.int.concept": "Focused on her work",
+   "system.habilidades.subterfugio.concept": "Get children to obey with little tricks",
+   "system.habilidades.ffisica.concept": "Nurse hardened in a thousand battles",
+   "system.habilidades.combate.concept": "Protect the weak",
+   "system.habilidades.percepcion.concept": "Analyse people",
+   "system.habilidades.interaccion.concept": "Teach the little ones with metaphors",
+   "system.habilidades.cultura.concept": "Pupil of the great Maltusa",
+   "system.habilidades.profesion.concept": "Raise children",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Breastfeed",
+     "categoria": "otra",
+     "valor": 2,
+     "spent": false
+    }
+   ]
   }
  },
  "9beffc2c28074828": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Preacher librarian</li><li><b>Strengths:</b> Lost in thought (Willpower 6), Fanciful (Intellect 5), The Iron World (Profession 6), Goes running every morning (Fitness 5), Poor distance vision (Perception 4)</li><li><b>Weakness:</b> A bit slow (Reflexes 2)</li><li><b>Suggested role:</b> Expert who provides a service</li><li><b>In combat:</b> Initiative 4; Defence 12; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 254.</i></p>",
    "system.concepto": "Preacher librarian",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 254"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 254",
+   "system.atributos.for.concept": "Thin",
+   "system.atributos.ref.concept": "A bit slow",
+   "system.atributos.vol.concept": "Lost in thought",
+   "system.atributos.int.concept": "Fanciful",
+   "system.habilidades.ffisica.concept": "Goes running every morning",
+   "system.habilidades.combate.concept": "Has never had to fight",
+   "system.habilidades.percepcion.concept": "Poor distance vision",
+   "system.habilidades.subterfugio.concept": "Whispers of warning",
+   "system.habilidades.interaccion.concept": "Prowl",
+   "system.habilidades.cultura.concept": "Preach in the streets",
+   "system.habilidades.profesion.concept": "The Iron World",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "His version of the past",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    },
+    {
+     "nombre": "Read and write the Ancient Tongue",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    },
+    {
+     "nombre": "Book classification",
+     "categoria": "otra",
+     "valor": 5,
+     "spent": false
+    }
+   ]
   }
  },
  "797d4f097648792c": {
   "fields": {
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 348"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Imposing (Strength 7), Heavy (Reflexes 3), Nomad (Fitness 6), Charge and headbutt (Combat 4), Look for food and predators (Perception 3)</li><li><b>Weakness:</b> Intellect 0</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 3; Defence 14; Endurance 7; DR 2</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 348.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 348",
+   "system.atributos.for.concept": "Imposing",
+   "system.atributos.ref.concept": "Heavy",
+   "system.atributos.vol.concept": "Feed and breed",
+   "system.habilidades.percepcion.concept": "Look for food and predators",
+   "system.habilidades.ffisica.concept": "Nomad",
+   "system.habilidades.combate.concept": "Charge and headbutt",
+   "system.habilidades.subterfugio.concept": "Stay still and watch"
   },
   "items": {
    "3a2343a8daefd1e9": {
@@ -470,26 +1837,116 @@
  "815ee684ee38245f": {
   "name": "Valarico the Old",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Weary governor on the brink of disaster</li><li><b>Strengths:</b> Starting to get exhausted (Willpower 7), Hasn't reached the central massif because of (Intellect 5), Governor of Promontorio (Profession 7), Strengths and weaknesses of the other families (Culture 6), Betrayals and deceptions (Subterfuge 5)</li><li><b>Weakness:</b> Obese (Reflexes 2)</li><li><b>Suggested role:</b> Expert who provides a service</li><li><b>In combat:</b> Initiative 4; Defence 11; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 303.</i></p>",
    "system.concepto": "Weary governor on the brink of disaster",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 303"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 303",
+   "system.atributos.for.concept": "Ailing",
+   "system.atributos.ref.concept": "Obese",
+   "system.atributos.vol.concept": "Starting to get exhausted",
+   "system.atributos.int.concept": "Hasn't reached the central massif because of",
+   "system.habilidades.percepcion.concept": "Blurred sight",
+   "system.habilidades.subterfugio.concept": "Betrayals and deceptions",
+   "system.habilidades.ffisica.concept": "Once a good athlete",
+   "system.habilidades.combate.concept": "Duels of his youth",
+   "system.habilidades.interaccion.concept": "Be obeyed",
+   "system.habilidades.cultura.concept": "Strengths and weaknesses of the other families",
+   "system.habilidades.profesion.concept": "Governor of Promontorio"
   }
  },
  "cf5ab1bffd15ff4a": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Explorer marked by the strange</li><li><b>Strengths:</b> Restless leg syndrome (Reflexes 6), Curious (Intellect 4), Scavenge for valuables (Perception 5), The outside world (Profession 5), Slight limp (Fitness 4)</li><li><b>Weakness:</b> Unsettling presence with the mask (Willpower 3)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 8; Defence 15; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 283.</i></p>",
    "system.concepto": "Explorer marked by the strange",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 283"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 283",
+   "system.atributos.for.concept": "Grew up on a motorbike",
+   "system.atributos.ref.concept": "Restless leg syndrome",
+   "system.atributos.vol.concept": "Unsettling presence with the mask",
+   "system.atributos.int.concept": "Curious",
+   "system.habilidades.percepcion.concept": "Scavenge for valuables",
+   "system.habilidades.subterfugio.concept": "Blend into the surroundings",
+   "system.habilidades.interaccion.concept": "Haggle for fuel",
+   "system.habilidades.ffisica.concept": "Slight limp",
+   "system.habilidades.combate.concept": "Expert at feints",
+   "system.habilidades.cultura.concept": "Tell his strange experience",
+   "system.habilidades.profesion.concept": "The outside world",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Explorer",
+     "categoria": "otra",
+     "valor": 5,
+     "spent": false
+    },
+    {
+     "nombre": "Ride motorbikes",
+     "categoria": "otra",
+     "valor": 5,
+     "spent": false
+    }
+   ]
   }
  },
  "4ccc9be1a93272e5": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Frustrated technoshaman</li><li><b>Strengths:</b> Can't handle frustration (Willpower 5), Restless (Reflexes 4), Communication with techno-spirits (Interaction 5), Thin as a rail (Fitness 4), Shotgun (Combat 4)</li><li><b>Weakness:</b> Tough (Strength 3)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 6; Defence 13; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 238.</i></p>",
    "system.concepto": "Frustrated technoshaman",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 238"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 238",
+   "system.atributos.for.concept": "Tough",
+   "system.atributos.ref.concept": "Restless",
+   "system.atributos.vol.concept": "Can't handle frustration",
+   "system.atributos.int.concept": "Hard of hearing",
+   "system.habilidades.interaccion.concept": "Communication with techno-spirits",
+   "system.habilidades.ffisica.concept": "Thin as a rail",
+   "system.habilidades.combate.concept": "Shotgun",
+   "system.habilidades.percepcion.concept": "Tell quality metals apart",
+   "system.habilidades.subterfugio.concept": "Feign loyalties",
+   "system.habilidades.cultura.concept": "Small talk",
+   "system.habilidades.profesion.concept": "The Ether",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Technoshamanic creed",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    },
+    {
+     "nombre": "Blacksmith",
+     "categoria": "otra",
+     "valor": 6,
+     "spent": false
+    }
+   ]
   }
  },
  "1ae814c51303b029": {
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Lucky librarian</li><li><b>Strengths:</b> Prodigious memory (Intellect 7), Shrunken (Strength 4), Library cataloguing and order (Culture 7), Go outside unseen (Interaction 5), Tired eyes (Perception 4)</li><li><b>Weakness:</b> Obsessive (Willpower 2)</li><li><b>Suggested role:</b> Source of information or adviser</li><li><b>In combat:</b> Initiative 6; Defence 11; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Postapocalyptica: Mundo roto, p. 239.</i></p>",
    "system.concepto": "Lucky librarian",
-   "system.fuente": "Postapocalyptica: Mundo roto, p. 239"
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 239",
+   "system.atributos.for.concept": "Shrunken",
+   "system.atributos.ref.concept": "Distracted",
+   "system.atributos.vol.concept": "Obsessive",
+   "system.atributos.int.concept": "Prodigious memory",
+   "system.habilidades.combate.concept": "Throw objects that aren't books",
+   "system.habilidades.percepcion.concept": "Tired eyes",
+   "system.habilidades.cultura.concept": "Library cataloguing and order",
+   "system.habilidades.ffisica.concept": "Chronic back pain.",
+   "system.habilidades.subterfugio.concept": "Look for typos",
+   "system.habilidades.interaccion.concept": "Go outside unseen",
+   "system.habilidades.profesion.concept": "Talk without paying attention",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Read and write",
+     "categoria": "otra",
+     "valor": 7,
+     "spent": false
+    },
+    {
+     "nombre": "Ancient World",
+     "categoria": "otra",
+     "valor": 7,
+     "spent": false
+    }
+   ]
   }
  }
 }

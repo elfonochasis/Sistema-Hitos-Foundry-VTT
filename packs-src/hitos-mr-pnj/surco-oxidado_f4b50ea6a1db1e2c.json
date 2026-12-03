@@ -100,7 +100,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Propietario de El Nicho</li><li><b>Puntos fuertes:</b> De ideas fijas (Voluntad 5), Músculos trabajados (Fortaleza 4), Escopeta (Subterfugio 4), Sabe escuchar (Cultura 4), Buscar problemas (Percepción 3)</li><li><b>Punto débil:</b> Espabilado (Intelecto 3)</li><li><b>Papel sugerido:</b> Espía, ladrón o infiltrado</li><li><b>En combate:</b> Iniciativa 6; Defensa 13; Aguante 6; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 220.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -117,7 +118,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Surco Oxidado",

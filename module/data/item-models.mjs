@@ -1,10 +1,12 @@
-import { num, str, bool, html, cleanNumbers } from "./fields.mjs";
+import { num, str, bool, html, schema, cleanNumbers } from "./fields.mjs";
 
 /** Campos comunes a todos los objetos. */
 function base() {
   return {
     description: html(),
     price: str(),
+    precioNum: num(0),          // precio numérico (tiendas de Item Piles); si es 0 se deduce del texto
+    usos: schema({ value: num(0), max: num(0) }),   // munición, cargas o usos (0 = no se cuentan)
     aspectos: str(),
     fuente: str()
   };
@@ -54,6 +56,7 @@ export class HitosArmorData extends foundry.abstract.TypeDataModel {
 export class HitosPowerData extends foundry.abstract.TypeDataModel {
   static defineSchema() {
     return {
+      fuerce: bool(),             // Mundo roto: uso menor del tecnochamanismo (Drama y «Agotado», sin tirada)
       ...base(),
       categoria: str("otro"),
       valor: num(0),              // puntuación de la habilidad arcana / poder / Ocultismo del tomo

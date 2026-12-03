@@ -88,7 +88,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> (Puedes usar la misma ficha para ambos)</li><li><b>Puntos fuertes:</b> Imparables (Reflejos 6), Les impulsa las ganas de diversión (Voluntad 4), Esconderse (Subterfugio 5), Encontrar el momento justo (Percepción 5), «Nosotros no hemos sido» (Interacción 4)</li><li><b>Punto débil:</b> Secos como espigas (Fortaleza 2)</li><li><b>Papel sugerido:</b> Espía, ladrón o infiltrado</li><li><b>En combate:</b> Iniciativa 8; Defensa 15; Aguante 4; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 284.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -105,7 +106,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Pequeños terremotos",

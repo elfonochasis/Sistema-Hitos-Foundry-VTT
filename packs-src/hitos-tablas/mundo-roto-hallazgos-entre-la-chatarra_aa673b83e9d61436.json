@@ -1,0 +1,177 @@
+{
+  "_id": "aa673b83e9d61436",
+  "_key": "!tables!aa673b83e9d61436",
+  "name": "Mundo roto · Hallazgos entre la chatarra",
+  "img": "icons/commodities/tech/cog-brass.webp",
+  "description": "<p>Lo que aparece al rebuscar en una ruina.</p>",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "9b17a3f6f2543861",
+      "_key": "!tables.results!aa673b83e9d61436.9b17a3f6f2543861",
+      "type": "text",
+      "name": "Una lata de conserva intacta (y sospechosa).",
+      "description": "Una lata de conserva intacta (y sospechosa).",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ee395556767d0b49",
+      "_key": "!tables.results!aa673b83e9d61436.ee395556767d0b49",
+      "type": "text",
+      "name": "Un juguete de plástico que todavía hace ruido.",
+      "description": "Un juguete de plástico que todavía hace ruido.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "21af62fe85534f68",
+      "_key": "!tables.results!aa673b83e9d61436.21af62fe85534f68",
+      "type": "text",
+      "name": "Un bidón con algo de combustible.",
+      "description": "Un bidón con algo de combustible.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4aa53c77c52c317e",
+      "_key": "!tables.results!aa673b83e9d61436.4aa53c77c52c317e",
+      "type": "text",
+      "name": "Una herramienta oxidada pero útil.",
+      "description": "Una herramienta oxidada pero útil.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3824f4443c15aa61",
+      "_key": "!tables.results!aa673b83e9d61436.3824f4443c15aa61",
+      "type": "text",
+      "name": "Un libro hinchado de humedad con dibujos de máquinas.",
+      "description": "Un libro hinchado de humedad con dibujos de máquinas.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "66bb7cb91d21875d",
+      "_key": "!tables.results!aa673b83e9d61436.66bb7cb91d21875d",
+      "type": "text",
+      "name": "Munición de un calibre que nadie usa ya.",
+      "description": "Munición de un calibre que nadie usa ya.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5d522314073f39c6",
+      "_key": "!tables.results!aa673b83e9d61436.5d522314073f39c6",
+      "type": "text",
+      "name": "Una pieza que a un tecnochamán le parecerá sagrada.",
+      "description": "Una pieza que a un tecnochamán le parecerá sagrada.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5d572b4de63fed8d",
+      "_key": "!tables.results!aa673b83e9d61436.5d572b4de63fed8d",
+      "type": "text",
+      "name": "Restos de otro recolector y su mochila.",
+      "description": "Restos de otro recolector y su mochila.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "af7c79d133d685b7",
+      "_key": "!tables.results!aa673b83e9d61436.af7c79d133d685b7",
+      "type": "text",
+      "name": "Un aparato que se enciende solo al tocarlo.",
+      "description": "Un aparato que se enciende solo al tocarlo.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "90d0725b20ac2783",
+      "_key": "!tables.results!aa673b83e9d61436.90d0725b20ac2783",
+      "type": "text",
+      "name": "Nada útil, pero el Murmullo se hace más fuerte.",
+      "description": "Nada útil, pero el Murmullo se hace más fuerte.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 600,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.2.0"
+  }
+}

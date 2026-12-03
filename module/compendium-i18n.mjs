@@ -58,6 +58,7 @@ function translateDocument(pack, doc) {
   for (const [id, u] of Object.entries(tr.items ?? {})) doc.items?.get(id)?.updateSource(u);
   for (const [id, u] of Object.entries(tr.pages ?? {})) doc.pages?.get(id)?.updateSource(u);
   for (const [id, u] of Object.entries(tr.effects ?? {})) doc.effects?.get(id)?.updateSource(u);
+  for (const [id, u] of Object.entries(tr.results ?? {})) doc.results?.get(id)?.updateSource(u);
   Object.defineProperty(doc, "_hitosTranslated", { value: true, enumerable: false });
   return doc;
 }

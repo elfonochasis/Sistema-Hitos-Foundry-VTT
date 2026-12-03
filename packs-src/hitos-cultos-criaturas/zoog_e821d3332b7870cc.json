@@ -82,7 +82,8 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Conocimiento de los sueños:</b> Conocen las Tierras del Sueño y a sus habitantes: encuentran objetos útiles para sus amigos o trampas para quienes les desagradan.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 155.</i></p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Conocimiento de los sueños:</b> Conocen las Tierras del Sueño y a sus habitantes: encuentran objetos útiles para sus amigos o trampas para quienes les desagradan.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 155.</i></p>",
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Roedor del Bosque Encantado</li><li><b>Puntos fuertes:</b> 6   En constante movimiento (Reflejos 6), Prudente (Intelecto 4), Moverse muy rápido (Forma física 8), Permanecer oculto (Subterfugio 7), Conocimiento de los sueños (Cultura 6)</li><li><b>Punto débil:</b> Diminuto (Fortaleza 1)</li><li><b>Papel sugerido:</b> Perseguidor, explorador o trabajador; Amenaza que provoca terror</li><li><b>En combate:</b> Iniciativa 8; Defensa 19; Aguante 2; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Cultos Innombrables, pág. 155.</i></p>"
   },
   "items": [
     {
@@ -107,7 +108,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -125,7 +126,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Zoog",

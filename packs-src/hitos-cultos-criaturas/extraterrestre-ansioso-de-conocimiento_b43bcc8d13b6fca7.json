@@ -82,7 +82,8 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Tecnología avanzada:</b> Su ciencia es indistinguible de la magia: con materiales, laboratorio y tiempo pueden reproducir el efecto de cualquier habilidad arcana que el director considere oportuna.</li><li><b>Vuelo espacial:</b> Viajan por el espacio a velocidades cercanas a la de la luz una vez fuera de la atmósfera.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 147.</i></p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Tecnología avanzada:</b> Su ciencia es indistinguible de la magia: con materiales, laboratorio y tiempo pueden reproducir el efecto de cualquier habilidad arcana que el director considere oportuna.</li><li><b>Vuelo espacial:</b> Viajan por el espacio a velocidades cercanas a la de la luz una vez fuera de la atmósfera.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 147.</i></p>",
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Extraterrestre ansioso de conocimiento</li><li><b>Puntos fuertes:</b> Mente evolucionada (Intelecto 6), 4   Movimiento hipnótico (Reflejos 4), Tecnología avanzada (Cultura 7), Intuir su entorno (Percepción 5), Vuelo espacial (Forma física 5)</li><li><b>Punto débil:</b> La fuerza de un humano (Fortaleza 3)</li><li><b>Papel sugerido:</b> Fuente de información o consejero; Amenaza que provoca terror</li><li><b>En combate:</b> Iniciativa 7; Defensa 12; Aguante 5; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Cultos Innombrables, pág. 147.</i></p>"
   },
   "items": [
     {
@@ -107,7 +108,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
@@ -132,7 +133,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -150,7 +151,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Extraterrestre ansioso de conocimiento",

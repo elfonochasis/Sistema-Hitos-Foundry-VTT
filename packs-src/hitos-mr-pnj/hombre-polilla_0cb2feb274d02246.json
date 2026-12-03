@@ -77,7 +77,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Atento (Reflejos 7), Presencia inteligente (Intelecto 4), Ver más allá (Percepción 8), Mantenerse inmóvil (Subterfugio 6), Arrojar al suelo con el vuelo (Combate 5)</li><li><b>Punto débil:</b> Enigmático (Voluntad 3)</li><li><b>Papel sugerido:</b> Vigía, testigo o rastreador</li><li><b>En combate:</b> Iniciativa 9; Defensa 17; Aguante 4; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 342.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -94,7 +95,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Hombre polilla",

@@ -13,9 +13,21 @@ export class HitosItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
     actions: {
       effectCreate: HitosItemSheet.#onEffectCreate,
       effectEdit: HitosItemSheet.#onEffectEdit,
-      effectDelete: HitosItemSheet.#onEffectDelete
+      effectDelete: HitosItemSheet.#onEffectDelete,
+      postChat: HitosItemSheet.#onPostChat
     }
   };
+
+  /** @override */
+  _getHeaderControls() {
+    const controls = super._getHeaderControls();
+    controls.unshift({ icon: "fa-solid fa-comment", label: "Hitos.MostrarChat", action: "postChat" });
+    return controls;
+  }
+
+  static #onPostChat() {
+    return this.item.toChat();
+  }
 
   static async #onEffectCreate() {
     const consumable = this.item.type === "poder" && this.item.system.categoria === "alquimia";

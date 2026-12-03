@@ -81,7 +81,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> El camino del puño interceptor (Reflejos 7), Nadie puede pararme (Voluntad 6), Gatillo fácil (Combate 7), Tráfico de drogas (Subterfugio 7), Aquí se hace lo que yo diga (Interacción 6)</li><li><b>Punto débil:</b> Cuerpo nervudo (Fortaleza 4)</li><li><b>Papel sugerido:</b> Rival, matón o guardaespaldas</li><li><b>En combate:</b> Iniciativa 9; Defensa 19; Aguante 7; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Trauma Unit, pág. 76.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -98,7 +99,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Wa-Sing Ku",

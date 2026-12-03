@@ -2,8 +2,21 @@
  "ce27d42d0222f2ab": {
   "name": "Agent of the Society of Resurgence",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Covert operations agent</li><li><b>Strengths:</b> Burly (Strength 5), 4   Trained to react quickly (Reflexes 4), Mixed martial arts (Combat 6), Regular training (Fitness 5), Undercover tailing (Interaction 5)</li><li><b>Weakness:</b> Working for a greater purpose (Intellect 3)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 5; Defence 15; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 256.</i></p>",
    "system.concepto": "Covert operations agent",
-   "system.fuente": "Cultos Innombrables, p. 256"
+   "system.fuente": "Cultos Innombrables, p. 256",
+   "system.atributos.for.concept": "Burly",
+   "system.atributos.ref.concept": "4   Trained to react quickly",
+   "system.atributos.vol.concept": "Trained to withstand pain",
+   "system.atributos.int.concept": "Working for a greater purpose",
+   "system.habilidades.ffisica.concept": "Regular training",
+   "system.habilidades.combate.concept": "Mixed martial arts",
+   "system.habilidades.percepcion.concept": "Interrogate",
+   "system.habilidades.subterfugio.concept": "Search and frisk",
+   "system.habilidades.interaccion.concept": "Undercover tailing",
+   "system.habilidades.cultura.concept": "No time for leisure",
+   "system.habilidades.profesion.concept": "I know there's something beyond",
+   "system.ataques": "Taser +10 (M+1), Small pistol +10 (mM+1), Knife +10 (C+2)"
   },
   "items": {
    "b2ff65439a6ae804": {
@@ -21,11 +34,33 @@
   }
  },
  "22460f005fb301f6": {
-  "name": "Serpent man in the service of the Society of Re",
+  "name": "Serpent man in the service of the Society of Resurgence",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Serpent man in the service of the Society of Re-</li><li><b>Strengths:</b> 4   Fast and silent (Reflexes 4), Cunning (Intellect 4), Darkvision (Perception 6), Slither silently (Interaction 6), Deceive (Subterfuge 5)</li><li><b>Weakness:</b> Devoid of empathy (Willpower 3)</li><li><b>Suggested role:</b> Lookout, witness or tracker; Threat that causes terror</li><li><b>In combat:</b> Initiative 6; Defence 12; Endurance 4; DR 2</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 260.</i></p>",
    "system.especial": "<h3>Special abilities</h3><ul><li><b>Obfuscation of Yig:</b> Its human form is a mask it can remove or swap for another; it imitates human voices, gestures and customs perfectly.</li></ul><p><i>Source: Cultos Innombrables, p. 260.</i></p>",
    "system.concepto": "Serpent man in the service of the Society of Re-",
-   "system.fuente": "Cultos Innombrables, p. 260"
+   "system.fuente": "Cultos Innombrables, p. 260",
+   "system.atributos.for.concept": "Rubbery",
+   "system.atributos.ref.concept": "4   Fast and silent",
+   "system.atributos.vol.concept": "Devoid of empathy",
+   "system.atributos.int.concept": "Cunning",
+   "system.habilidades.ffisica.concept": "Reptilian agility",
+   "system.habilidades.subterfugio.concept": "Deceive",
+   "system.habilidades.percepcion.concept": "Darkvision",
+   "system.habilidades.cultura.concept": "Mythos lore",
+   "system.habilidades.combate.concept": "Spit venom",
+   "system.habilidades.interaccion.concept": "Slither silently",
+   "system.habilidades.profesion.concept": "Technology",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Obfuscation of Yig",
+     "categoria": "otra",
+     "valor": 6,
+     "spent": false
+    }
+   ],
+   "system.ataques": "Pistol +7 (mM), Spit venom +7 (0 and venom: difficulty 15, m/mM)",
+   "system.terror": "Shock (medium, 1/m)."
   },
   "items": {
    "17a0100dca9f0d0a": {
@@ -41,29 +76,17 @@
    }
   }
  },
- "7424bf074ae70046": {
-  "name": "Initiate in the sacrifices to the Red Idol",
-  "fields": {
-   "system.especial": "<h3>Special abilities</h3><ul><li><b>Red Gift:</b> The power of the Red Idol empowers the body or destroys with a touch. Offensive: minor use at difficulty 9 + the victim's Willpower (M damage); intermediate at 14 + Willpower (CM to one or C to up to ten); greater at 19 + Willpower (mCM to one or M to up to ten). Empowering: a minor use (difficulty 7–11) grants a temporary aspect of enhanced physical ability for a scene.</li></ul><p><i>Source: Cultos Innombrables, p. 265.</i></p>",
-   "system.concepto": "Initiate in the sacrifices to the Red Idol",
-   "system.fuente": "Cultos Innombrables, p. 265"
-  },
-  "items": {
-   "bc5844cb7e818015": {
-    "name": "Switchblade",
-    "system.description": "<p>Stat block attack: +6 (C+1).</p>"
-   },
-   "d68f6c28b77ae9d6": {
-    "name": "Pistol",
-    "system.description": "<p>Stat block attack: +6 (mM).</p>"
-   }
-  }
- },
  "a8c5d226b1ea1510": {
-  "name": "Initiate in the sacrifices to the Red Idol",
+  "name": "Initiate in the sacrifices to the Red Idol (2)",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Initiate in the sacrifices to the Red Idol</li><li><b>Strengths:</b> Anger fuels his strength (Strength 4), 3   He who strikes first strikes twice (Reflexes 3)</li><li><b>Weakness:</b> Violence is the right answer (Intellect 2)</li><li><b>In combat:</b> Initiative 4; Defence 13; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 265.</i></p>",
    "system.concepto": "Initiate in the sacrifices to the Red Idol",
-   "system.fuente": "Cultos Innombrables, p. 265"
+   "system.fuente": "Cultos Innombrables, p. 265",
+   "system.atributos.for.concept": "Anger fuels his strength",
+   "system.atributos.ref.concept": "3   He who strikes first strikes twice",
+   "system.atributos.vol.concept": "I only obey the Red Idol",
+   "system.atributos.int.concept": "Violence is the right answer",
+   "system.ataques": "Claws +8 (C+2), Aluminium bat +8 (M+2), Pistol +8 (mM+1)"
   },
   "items": {
    "2ea7b8baff4680c4": {
@@ -80,11 +103,55 @@
    }
   }
  },
- "35a4aabeae9aae36": {
-  "name": "Minor cult member in search of their big",
+ "7424bf074ae70046": {
+  "name": "Initiate in the sacrifices to the Red Idol",
   "fields": {
-   "system.concepto": "Minor cult member in search of their big",
-   "system.fuente": "Cultos Innombrables, p. 255"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Initiate in the sacrifices to the Red Idol</li><li><b>Strengths:</b> Used to violence (Strength 3), 3   Reacciona primero, piensa después (Reflexes 3)</li><li><b>Weakness:</b> We do as we're told (Intellect 2)</li><li><b>In combat:</b> Initiative 4; Defence 11; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 265.</i></p>",
+   "system.especial": "<h3>Special abilities</h3><ul><li><b>Red Gift:</b> The power of the Red Idol empowers the body or destroys with a touch. Offensive: minor use at difficulty 9 + the victim's Willpower (M damage); intermediate at 14 + Willpower (CM to one or C to up to ten); greater at 19 + Willpower (mCM to one or M to up to ten). Empowering: a minor use (difficulty 7–11) grants a temporary aspect of enhanced physical ability for a scene.</li></ul><p><i>Source: Cultos Innombrables, p. 265.</i></p>",
+   "system.concepto": "Initiate in the sacrifices to the Red Idol",
+   "system.fuente": "Cultos Innombrables, p. 265",
+   "system.atributos.for.concept": "Used to violence",
+   "system.atributos.ref.concept": "3   React first, think later",
+   "system.atributos.vol.concept": "Easy to provoke",
+   "system.atributos.int.concept": "We do as we're told",
+   "system.ataques": "Knife +6 (C+1), Pistol +6 (mM)"
+  },
+  "items": {
+   "bc5844cb7e818015": {
+    "name": "Switchblade",
+    "system.description": "<p>Stat block attack: +6 (C+1).</p>"
+   },
+   "d68f6c28b77ae9d6": {
+    "name": "Pistol",
+    "system.description": "<p>Stat block attack: +6 (mM).</p>"
+   }
+  }
+ },
+ "35a4aabeae9aae36": {
+  "name": "Minor cult member looking for his big break",
+  "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Minor cult member looking for his big break</li><li><b>Strengths:</b> Finds hidden connections (Intellect 8), 6   Knows how to win people over (Willpower 6), No detail escapes him (Subterfuge 6), Conveys confidence (Perception 5), Doesn't like drawing attention (Interaction 5)</li><li><b>Weakness:</b> 3   Always alert (Reflexes 3)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 7; Defence 11; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Cultos Innombrables, p. 255.</i></p>",
+   "system.concepto": "Minor cult member looking for his big break",
+   "system.fuente": "Cultos Innombrables, p. 255",
+   "system.atributos.for.concept": "Doesn't neglect his physique",
+   "system.atributos.ref.concept": "3   Always alert",
+   "system.atributos.vol.concept": "6   Knows how to win people over",
+   "system.atributos.int.concept": "Finds hidden connections",
+   "system.habilidades.ffisica.concept": "Often goes running",
+   "system.habilidades.combate.concept": "Notions of self-defence",
+   "system.habilidades.percepcion.concept": "Conveys confidence",
+   "system.habilidades.subterfugio.concept": "No detail escapes him",
+   "system.habilidades.interaccion.concept": "Doesn't like drawing attention",
+   "system.habilidades.cultura.concept": "Talented autodidact",
+   "system.habilidades.profesion.concept": "Internet scams",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "What his cult tells him in dreams",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    }
+   ]
   },
   "items": {
    "d201c988e0a6c254": {

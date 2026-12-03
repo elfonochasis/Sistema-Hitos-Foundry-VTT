@@ -40,10 +40,17 @@ export const HITOS = {
     30: "Hitos.Dif.extrema",
     35: "Hitos.Dif.casiImposible"
   },
+  /** Marcas de las habilidades especiales (Guía Genérica: magia, brujería y capacidades psíquicas). */
+  skillTypes: {
+    "": { label: "Hitos.TipoHab.normal", icon: "" },
+    magia: { label: "Hitos.TipoHab.magia", icon: "fa-solid fa-wand-sparkles" },
+    brujeria: { label: "Hitos.TipoHab.brujeria", icon: "fa-solid fa-hat-wizard" },
+    psiquica: { label: "Hitos.TipoHab.psiquica", icon: "fa-solid fa-brain" }
+  },
   /** Exposición al terror: dificultad y desequilibrio menor (éxito) / mayor (fallo). */
   terror: {
     desasosiego: { label: "Hitos.Terror.desasosiego", dif: 10, menor: "0", mayor: "1" },
-    estupor: { label: "Hitos.Terror.estupor", dif: 10, menor: "0", mayor: "m" },
+    estupor: { label: "Hitos.Terror.estupor", dif: 15, menor: "1", mayor: "m" },
     miedo: { label: "Hitos.Terror.miedo", dif: 15, menor: "m", mayor: "M" },
     panico: { label: "Hitos.Terror.panico", dif: 20, menor: "C", mayor: "CM" },
     horror: { label: "Hitos.Terror.horror", dif: 25, menor: "M", mayor: "mCM" }

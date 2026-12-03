@@ -88,7 +88,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Mecamujer maquinal</li><li><b>Puntos fuertes:</b> Mente máquina (Intelecto 7), Acorazada (Fortaleza 5), Mantenimiento y reparación (Profesión 7), El Corazón (Cultura 6), Cosas pequeñas (Percepción 5)</li><li><b>Punto débil:</b> Demasiado metal (Reflejos 3)</li><li><b>Papel sugerido:</b> Experto que presta un servicio</li><li><b>En combate:</b> Iniciativa 6; Defensa 11; Aguante 7; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 231.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -105,7 +106,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Karessa",

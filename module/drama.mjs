@@ -26,7 +26,18 @@ export async function restActor(actor, { drama = false } = {}) {
   if (s.habilidadesExtra?.some(e => e.spent)) update["system.habilidadesExtra"] = s._source.habilidadesExtra.map(e => ({ ...e, spent: false }));
   if (s.estados?.some(e => e.spent)) update["system.estados"] = s._source.estados.map(e => ({ ...e, spent: false }));
   if (drama && s.drama) update["system.drama.value"] = toInt(s.drama.max);
+  // Taura: el descanso elimina la toxicidad y recupera la Fatiga.
+  if (s.taura && currentGame().engine === "taura") {
+    if (toInt(s.taura.toxicidad?.value)) update["system.taura.toxicidad.value"] = 0;
+    if (s.taura.fatiga && toInt(s.taura.fatiga.value) < toInt(s.taura.fatiga.max)) update["system.taura.fatiga.value"] = toInt(s.taura.fatiga.max);
+  }
+  // Mundo roto: el descanso quita el aspecto «Exhausto» de los rituales y el «Agotado» de los usos menores.
+  const tired = [game.i18n.localize("Hitos.Ritual.Exhausto"), game.i18n.localize("Hitos.MR.Agotado")];
+  if (s.estados?.some(e => tired.includes(e.nombre))) {
+    update["system.estados"] = (update["system.estados"] ?? s._source.estados).filter(e => !tired.includes(e.nombre));
+  }
   if (!foundry.utils.isEmpty(update)) await actor.update(update);
+  if (actor.getFlag("hitos", "murmulloExposiciones")) await actor.unsetFlag("hitos", "murmulloExposiciones");
 }
 
 /** Nueva sesión: todos los personajes recuperan aspectos y Drama. */
@@ -133,5 +144,55 @@ export function registerDrama() {
   });
   Hooks.on("updateActor", (actor, changes) => {
     if (foundry.utils.hasProperty(changes, "system.drama") && game.users.some(u => u.character === actor)) ui.players?.render();
+  });
+}
+
+/* -------------------------------------------- */
+/*  2084: puntos de ciudadanía                  */
+/* -------------------------------------------- */
+
+/** Sanción por defecto según la gravedad (la leve es la del ejemplo del manual; el resto, orientativo). */
+export const INFRACCIONES = { leve: 5, grave: 15, muyGrave: 30 };
+
+/**
+ * El director registra una infracción (resta puntos) o un mérito (los suma) en el expediente.
+ * Si el saldo llega a 0, la licencia queda revocada y el ciudadano se da de baja.
+ */
+export async function citizenshipDialog(actor) {
+  if (!game.user.isGM || !actor.system.ciudadania) return;
+  const L = k => game.i18n.localize(k);
+  const options = Object.entries(INFRACCIONES).map(([k, v]) => `<option value="${k}" data-points="${v}">${L(`Hitos.Ciudadania.${k}`)} (−${v})</option>`).join("");
+  const res = await DialogV2.wait({
+    window: { title: `${L("Hitos.Ciudadania.Titulo")}: ${actor.name}`, icon: "fa-solid fa-scale-balanced" },
+    content: `<div class="form-group"><label>${L("Hitos.Ciudadania.Saldo")}</label><div class="form-fields"><b>${toInt(actor.system.ciudadania.value)}</b></div></div>
+      <div class="form-group"><label>${L("Hitos.Ciudadania.Gravedad")}</label><select name="gravedad" onchange="this.form.elements.puntos.value=this.selectedOptions[0].dataset.points">${options}</select></div>
+      <div class="form-group"><label>${L("Hitos.Ciudadania.Puntos")}</label><input type="number" name="puntos" value="${INFRACCIONES.leve}" min="0"/></div>
+      <div class="form-group"><label>${L("Hitos.Ciudadania.Motivo")}</label><input type="text" name="motivo" placeholder="${L("Hitos.Ciudadania.MotivoEj")}"/></div>`,
+    buttons: [
+      { action: "infraccion", label: L("Hitos.Ciudadania.Sancionar"), icon: "fa-solid fa-gavel", default: true,
+        callback: (ev, b) => ({ sign: -1, puntos: toInt(b.form.elements.puntos.value), motivo: b.form.elements.motivo.value, gravedad: b.form.elements.gravedad.value }) },
+      { action: "merito", label: L("Hitos.Ciudadania.Merito"), icon: "fa-solid fa-award",
+        callback: (ev, b) => ({ sign: 1, puntos: toInt(b.form.elements.puntos.value), motivo: b.form.elements.motivo.value }) }
+    ],
+    rejectClose: false
+  });
+  if (!res?.puntos) return;
+  return changeCitizenship(actor, res.sign * res.puntos, res.motivo, res.gravedad);
+}
+
+export async function changeCitizenship(actor, delta, motivo = "", gravedad = null) {
+  const before = toInt(actor.system.ciudadania.value);
+  const after = Math.max(0, before + delta);
+  await actor.update({ "system.ciudadania.value": after });
+  const revoked = after <= 0 && delta < 0;
+  const L = k => game.i18n.localize(k);
+  const head = delta < 0 ? `${L("Hitos.Ciudadania.Infraccion")}${gravedad ? ` ${L(`Hitos.Ciudadania.${gravedad}`).toLowerCase()}` : ""}` : L("Hitos.Ciudadania.Merito");
+  return ChatMessage.create({
+    speaker: { alias: L("Hitos.Ciudadania.Ministerio") },
+    content: `<div class="hitos-card hitos-theme-${currentGame().theme} ${revoked ? "is-fumble" : ""}"><header class="hitos-card__head"><h3><i class="fa-solid fa-${delta < 0 ? "gavel" : "award"}"></i> ${head}</h3>
+      <span class="hitos-card__sub">${actor.name}</span></header>
+      ${motivo ? `<p class="hitos-card__note">${foundry.utils.escapeHTML(motivo)}</p>` : ""}
+      <p class="hitos-card__note">${game.i18n.format("Hitos.Ciudadania.Cambio", { before, after, delta: delta > 0 ? `+${delta}` : delta })}</p>
+      ${revoked ? `<div class="hitos-card__banner fumble">${L("Hitos.Ciudadania.Revocada")}</div>` : ""}</div>`
   });
 }

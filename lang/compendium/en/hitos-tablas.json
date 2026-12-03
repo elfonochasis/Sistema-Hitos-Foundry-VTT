@@ -1,0 +1,722 @@
+{
+ "86acf6cd183d8901": {
+  "name": "2084 · Everyday infractions",
+  "results": {
+   "86c7fe4f223ae64e": {
+    "name": "Breaking curfew by a few minutes (minor).",
+    "description": "Breaking curfew by a few minutes (minor)."
+   },
+   "481d9003f1db98de": {
+    "name": "Using an unauthorised old word (minor).",
+    "description": "Using an unauthorised old word (minor)."
+   },
+   "ad833f9cd78b3465": {
+    "name": "Arriving late for a work shift (minor).",
+    "description": "Arriving late for a work shift (minor)."
+   },
+   "e75bb1100e274660": {
+    "name": "Keeping worthless material from the factory (minor).",
+    "description": "Keeping worthless material from the factory (minor)."
+   },
+   "cfe3dbfdf8a04a05": {
+    "name": "Talking back to a Blue Helmet (minor).",
+    "description": "Talking back to a Blue Helmet (minor)."
+   },
+   "d7ccc4287434ae1b": {
+    "name": "Missing work without justification (serious).",
+    "description": "Missing work without justification (serious)."
+   },
+   "766ecc3fc34d19ea": {
+    "name": "Trading clandestine material (serious).",
+    "description": "Trading clandestine material (serious)."
+   },
+   "551f921acb8724e8": {
+    "name": "Fighting another citizen (serious).",
+    "description": "Fighting another citizen (serious)."
+   },
+   "b1a7de7c48ffe165": {
+    "name": "Repeating an already sanctioned minor infraction (serious).",
+    "description": "Repeating an already sanctioned minor infraction (serious)."
+   },
+   "1ab8fc2373ce9ae3": {
+    "name": "Spreading anti-system ideas (very serious).",
+    "description": "Spreading anti-system ideas (very serious)."
+   }
+  },
+  "fields": {
+   "description": "<p>Offences a Blue Helmet can sanction on the spot.</p>"
+  }
+ },
+ "33eda2a719a90e7e": {
+  "name": "2084 · Canteen rumours",
+  "results": {
+   "4f394554a455f189": {
+    "name": "They say there's a door in sector 4 that isn't on the plans.",
+    "description": "They say there's a door in sector 4 that isn't on the plans."
+   },
+   "b731404fa379862c": {
+    "name": "A Blue Helmet was decommissioned for helping an anticitizen.",
+    "description": "A Blue Helmet was decommissioned for helping an anticitizen."
+   },
+   "5516c79f56588cc9": {
+    "name": "The next citizenship exam will have new questions.",
+    "description": "The next citizenship exam will have new questions."
+   },
+   "79b1365b0113d11d": {
+    "name": "Someone sells old books in exchange for coupons.",
+    "description": "Someone sells old books in exchange for coupons."
+   },
+   "320f97adc75f6850": {
+    "name": "Terraforming is going slower than they say.",
+    "description": "Terraforming is going slower than they say."
+   },
+   "c0763d6256e903ce": {
+    "name": "Trucks are heard near the depot at night.",
+    "description": "Trucks are heard near the depot at night."
+   },
+   "740a3ca2ff2e5ed2": {
+    "name": "A delegate has gained points suspiciously.",
+    "description": "A delegate has gained points suspiciously."
+   },
+   "1ba9540feb4fb199": {
+    "name": "Outside the city there are people living without a licence.",
+    "description": "Outside the city there are people living without a licence."
+   },
+   "18077827c5aa41db": {
+    "name": "They're going to clone an exemplary citizen from the neighbourhood.",
+    "description": "They're going to clone an exemplary citizen from the neighbourhood."
+   },
+   "d53eab1b629a22d3": {
+    "name": "The square's cameras were replaced with ones that can hear.",
+    "description": "The square's cameras were replaced with ones that can hear."
+   }
+  },
+  "fields": {
+   "description": "<p>What's whispered over ration trays.</p>"
+  }
+ },
+ "ba44e8403d25c0d7": {
+  "name": "Cultos · Signs of the Mythos",
+  "results": {
+   "e7269d5379e6c3bb": {
+    "name": "A carved symbol nobody remembers making.",
+    "description": "A carved symbol nobody remembers making."
+   },
+   "d26e9d156d69e54f": {
+    "name": "Animals that avoid one particular part of the neighbourhood.",
+    "description": "Animals that avoid one particular part of the neighbourhood."
+   },
+   "feb44d5e92b7a020": {
+    "name": "A briny smell far from any coast.",
+    "description": "A briny smell far from any coast."
+   },
+   "8044c247b73a21ca": {
+    "name": "Several neighbours dream of the same impossible city.",
+    "description": "Several neighbours dream of the same impossible city."
+   },
+   "2bb9f3456ed7b025": {
+    "name": "Pages torn from a book in a public library.",
+    "description": "Pages torn from a book in a public library."
+   },
+   "9a0952aef5f318b3": {
+    "name": "A recording with a sound that shouldn't exist.",
+    "description": "A recording with a sound that shouldn't exist."
+   },
+   "43c00f1c990bb294": {
+    "name": "Disappearances that coincide with a lunar phase.",
+    "description": "Disappearances that coincide with a lunar phase."
+   },
+   "b75598d6648564df": {
+    "name": "A greenish stone figurine in an antique shop.",
+    "description": "A greenish stone figurine in an antique shop."
+   },
+   "74fc2a94d77cc88a": {
+    "name": "Wet footprints coming out of a sealed basement.",
+    "description": "Wet footprints coming out of a sealed basement."
+   },
+   "f34db5a0575f86c9": {
+    "name": "An internet forum where someone knows too much.",
+    "description": "An internet forum where someone knows too much."
+   }
+  },
+  "fields": {
+   "description": "<p>Unsettling details to seed an investigation.</p>"
+  }
+ },
+ "30e42d5cadde177c": {
+  "name": "Cultos · Cult names",
+  "results": {
+   "20a0cd3af8e48c7a": {
+    "name": "The Order of the Sunken Lighthouse",
+    "description": "The Order of the Sunken Lighthouse"
+   },
+   "f5ac04322709a2e9": {
+    "name": "The Children of the Echo",
+    "description": "The Children of the Echo"
+   },
+   "e150ce8235fbbc50": {
+    "name": "The Brotherhood of the Third Key",
+    "description": "The Brotherhood of the Third Key"
+   },
+   "c9d0ffbac95c2249": {
+    "name": "The Circle of the Black Tide",
+    "description": "The Circle of the Black Tide"
+   },
+   "8479e4f553b18671": {
+    "name": "The Keepers of the Threshold",
+    "description": "The Keepers of the Threshold"
+   },
+   "141463cd09962782": {
+    "name": "The Lodge of the Veiled Eye",
+    "description": "The Lodge of the Veiled Eye"
+   },
+   "c473921b2b3db72b": {
+    "name": "The Clay Sleepers",
+    "description": "The Clay Sleepers"
+   },
+   "299c0c5901627159": {
+    "name": "The Assembly of the Yellow Wind",
+    "description": "The Assembly of the Yellow Wind"
+   },
+   "3907ca8c3e8b1920": {
+    "name": "The Star Counters",
+    "description": "The Star Counters"
+   },
+   "046c3904a1f0a3b0": {
+    "name": "The New Dawn Foundation (legal front)",
+    "description": "The New Dawn Foundation (legal front)"
+   }
+  },
+  "fields": {
+   "description": "<p>For minor cults invented by the director.</p>"
+  }
+ },
+ "cf9be49641e4265c": {
+  "name": "Generic Guide · Scene complications",
+  "results": {
+   "f40d8cc43716dd63": {
+    "name": "An unexpected witness turns up who saw everything.",
+    "description": "An unexpected witness turns up who saw everything."
+   },
+   "67c5fd443d855395": {
+    "name": "The weather suddenly worsens: rain, fog or wind.",
+    "description": "The weather suddenly worsens: rain, fog or wind."
+   },
+   "cec22e742e477b74": {
+    "name": "An important tool or weapon fails at the worst moment.",
+    "description": "An important tool or weapon fails at the worst moment."
+   },
+   "2c25ccaa546fda61": {
+    "name": "Someone close to a character asks for urgent help.",
+    "description": "Someone close to a character asks for urgent help."
+   },
+   "f8b105b0d2b4bfef": {
+    "name": "The authorities start asking questions.",
+    "description": "The authorities start asking questions."
+   },
+   "43a00707eb51aa6b": {
+    "name": "A rival uses the distraction to get ahead.",
+    "description": "A rival uses the distraction to get ahead."
+   },
+   "e67b249dc9286935": {
+    "name": "It turns out the initial information was false.",
+    "description": "It turns out the initial information was false."
+   },
+   "7f3c545c0c8302d5": {
+    "name": "The power, the radio or the escape route is cut off.",
+    "description": "The power, the radio or the escape route is cut off."
+   },
+   "3f0ab3f64223e4cc": {
+    "name": "An ally switches sides or hesitates at the last moment.",
+    "description": "An ally switches sides or hesitates at the last moment."
+   },
+   "4a41dd61bf57c4b8": {
+    "name": "Something that seemed minor turns out to be the key.",
+    "description": "Something that seemed minor turns out to be the key."
+   }
+  },
+  "fields": {
+   "description": "<p>When the scene stalls or a player fumbles.</p>"
+  }
+ },
+ "30cfa5af235b44cb": {
+  "name": "Generic Guide · Adventure hooks",
+  "results": {
+   "e004dda23fe7c7e3": {
+    "name": "A simple job that hides a dangerous secret.",
+    "description": "A simple job that hides a dangerous secret."
+   },
+   "7d2912f3ea08e24b": {
+    "name": "An old acquaintance turns up dead with a note for the characters.",
+    "description": "An old acquaintance turns up dead with a note for the characters."
+   },
+   "afd5bf40f16c0d98": {
+    "name": "A valuable object disappears and everyone suspects them.",
+    "description": "A valuable object disappears and everyone suspects them."
+   },
+   "a087c39e356e1349": {
+    "name": "A community asks for protection from a growing threat.",
+    "description": "A community asks for protection from a growing threat."
+   },
+   "c6b1d31e11cb4923": {
+    "name": "A map, a diary or a recording points to a forgotten place.",
+    "description": "A map, a diary or a recording points to a forgotten place."
+   },
+   "6063b04610599038": {
+    "name": "A character's old debt comes back to be collected.",
+    "description": "A character's old debt comes back to be collected."
+   },
+   "c60728cd6dad5d16": {
+    "name": "Two factions want to hire the characters at the same time.",
+    "description": "Two factions want to hire the characters at the same time."
+   },
+   "8072480d108dca19": {
+    "name": "A messenger dies in their arms with an unfinished errand.",
+    "description": "A messenger dies in their arms with an unfinished errand."
+   },
+   "7a6497928b5324d6": {
+    "name": "A rumour promises a reward too good to be true.",
+    "description": "A rumour promises a reward too good to be true."
+   },
+   "ffc449b2d710f980": {
+    "name": "Someone is impersonating one of the characters.",
+    "description": "Someone is impersonating one of the characters."
+   }
+  },
+  "fields": {
+   "description": "<p>Quick ideas to start a story.</p>"
+  }
+ },
+ "45752b9677cc1afc": {
+  "name": "The Currents of Time · Temporal anomalies",
+  "results": {
+   "60fb4e644060b72e": {
+    "name": "An anachronistic object in an old photo.",
+    "description": "An anachronistic object in an old photo."
+   },
+   "e5015401006d720c": {
+    "name": "Someone remembers an event that never happened.",
+    "description": "Someone remembers an event that never happened."
+   },
+   "48d2ecea988b2ec2": {
+    "name": "A landmark building has changed colour.",
+    "description": "A landmark building has changed colour."
+   },
+   "7239839a1ddf5282": {
+    "name": "A word nobody else knows.",
+    "description": "A word nobody else knows."
+   },
+   "9e43d7315dd6707f": {
+    "name": "A clock that runs backwards near one character.",
+    "description": "A clock that runs backwards near one character."
+   },
+   "c6e8bb182f6bc1c9": {
+    "name": "A letter addressed to a character, dated centuries ago.",
+    "description": "A letter addressed to a character, dated centuries ago."
+   },
+   "5a8d8fc18a925ca0": {
+    "name": "A relative who no longer exists… or now does.",
+    "description": "A relative who no longer exists… or now does."
+   },
+   "4f234a4a302225f3": {
+    "name": "An echo of conversation arriving seconds late.",
+    "description": "An echo of conversation arriving seconds late."
+   },
+   "e7019356ef17e310": {
+    "name": "A history book with a different chapter.",
+    "description": "A history book with a different chapter."
+   },
+   "9ca450e7da61dc32": {
+    "name": "The same stranger appears in every era visited.",
+    "description": "The same stranger appears in every era visited."
+   }
+  },
+  "fields": {
+   "description": "<p>Signs that something has shifted in the timeline.</p>"
+  }
+ },
+ "1f52ca8ec489e11c": {
+  "name": "Broken World · Wasteland encounters",
+  "results": {
+   "28362ff82e1cfa40": {
+    "name": "A caravan offering barter and news.",
+    "description": "A caravan offering barter and news."
+   },
+   "cc071520043f1dbb": {
+    "name": "A hungry pack follows the group from afar.",
+    "description": "A hungry pack follows the group from afar."
+   },
+   "1f35a646df20d9f4": {
+    "name": "Raider buggies kicking up dust on the horizon.",
+    "description": "Raider buggies kicking up dust on the horizon."
+   },
+   "166b254c661a566a": {
+    "name": "A pilgrim who claims to have spoken with the City.",
+    "description": "A pilgrim who claims to have spoken with the City."
+   },
+   "6fe44c3d461c7c18": {
+    "name": "A sandstorm forces them to take shelter.",
+    "description": "A sandstorm forces them to take shelter."
+   },
+   "a6ad17a9262306bc": {
+    "name": "An abandoned settlement with the table still laid.",
+    "description": "An abandoned settlement with the table still laid."
+   },
+   "b82e4577183f8e45": {
+    "name": "A wandering technoshaman seeks helpers for a ritual.",
+    "description": "A wandering technoshaman seeks helpers for a ritual."
+   },
+   "a68ad496cbd3f5ea": {
+    "name": "Slavers with chained prisoners.",
+    "description": "Slavers with chained prisoners."
+   },
+   "8843c73e65e89805": {
+    "name": "A well of clean water… guarded.",
+    "description": "A well of clean water… guarded."
+   },
+   "57cde6a610484e2b": {
+    "name": "Old-world ruins that weren't on the map.",
+    "description": "Old-world ruins that weren't on the map."
+   }
+  },
+  "fields": {
+   "description": "<p>For journeys between settlements.</p>"
+  }
+ },
+ "aa673b83e9d61436": {
+  "name": "Broken World · Finds in the scrap",
+  "results": {
+   "9b17a3f6f2543861": {
+    "name": "An intact (and suspicious) tin can.",
+    "description": "An intact (and suspicious) tin can."
+   },
+   "ee395556767d0b49": {
+    "name": "A plastic toy that still makes noise.",
+    "description": "A plastic toy that still makes noise."
+   },
+   "21af62fe85534f68": {
+    "name": "A drum with some fuel.",
+    "description": "A drum with some fuel."
+   },
+   "4aa53c77c52c317e": {
+    "name": "A rusty but useful tool.",
+    "description": "A rusty but useful tool."
+   },
+   "3824f4443c15aa61": {
+    "name": "A damp-swollen book with drawings of machines.",
+    "description": "A damp-swollen book with drawings of machines."
+   },
+   "66bb7cb91d21875d": {
+    "name": "Ammunition of a calibre nobody uses any more.",
+    "description": "Ammunition of a calibre nobody uses any more."
+   },
+   "5d522314073f39c6": {
+    "name": "A part a technoshaman will find sacred.",
+    "description": "A part a technoshaman will find sacred."
+   },
+   "5d572b4de63fed8d": {
+    "name": "The remains of another scavenger and their backpack.",
+    "description": "The remains of another scavenger and their backpack."
+   },
+   "af7c79d133d685b7": {
+    "name": "A device that switches on by itself when touched.",
+    "description": "A device that switches on by itself when touched."
+   },
+   "90d0725b20ac2783": {
+    "name": "Nothing useful, but the Murmur grows stronger.",
+    "description": "Nothing useful, but the Murmur grows stronger."
+   }
+  },
+  "fields": {
+   "description": "<p>What turns up when scavenging a ruin.</p>"
+  }
+ },
+ "04991ce1c4738bd1": {
+  "name": "Taura · Reasons for a duel",
+  "results": {
+   "08edcb28e12415c0": {
+    "name": "An insult to the family's honour.",
+    "description": "An insult to the family's honour."
+   },
+   "810371f2e4788948": {
+    "name": "An unpaid gambling debt.",
+    "description": "An unpaid gambling debt."
+   },
+   "f981e34c355cd042": {
+    "name": "A glance at the wrong person.",
+    "description": "A glance at the wrong person."
+   },
+   "db7834c58745bb95": {
+    "name": "A dispute between fencing schools.",
+    "description": "A dispute between fencing schools."
+   },
+   "c3a2e8c97037cb57": {
+    "name": "A commission from a noble who wants someone humiliated.",
+    "description": "A commission from a noble who wants someone humiliated."
+   },
+   "1fb90bca59248503": {
+    "name": "An accusation of witchcraft.",
+    "description": "An accusation of witchcraft."
+   },
+   "c9cc45c420ed9586": {
+    "name": "A betrayed former master.",
+    "description": "A betrayed former master."
+   },
+   "0253b336dabd4931": {
+    "name": "A drunken bet that got out of hand.",
+    "description": "A drunken bet that got out of hand."
+   },
+   "5ce884b5af234b69": {
+    "name": "Defending someone weaker.",
+    "description": "Defending someone weaker."
+   },
+   "56ede40b71bc061d": {
+    "name": "Nobody remembers any more, but neither wants to back down.",
+    "description": "Nobody remembers any more, but neither wants to back down."
+   }
+  },
+  "fields": {
+   "description": "<p>Why someone draws steel in an inn.</p>"
+  }
+ },
+ "e1edcc6a67cd140e": {
+  "name": "Taura · Rumours of the Shadow",
+  "results": {
+   "e7c102fdf552ac79": {
+    "name": "In the valley village children are born without a shadow.",
+    "description": "In the valley village children are born without a shadow."
+   },
+   "dcb57d9ff893c522": {
+    "name": "An inquisitor burns books he studies himself.",
+    "description": "An inquisitor burns books he studies himself."
+   },
+   "2b78ec6cb0b28910": {
+    "name": "A rift has opened beneath a monastery.",
+    "description": "A rift has opened beneath a monastery."
+   },
+   "8bdda5dba4ad2734": {
+    "name": "An alchemist pays well for corrupted blood.",
+    "description": "An alchemist pays well for corrupted blood."
+   },
+   "7cf83578d17ae5f9": {
+    "name": "The templars guard something in the northern ruins.",
+    "description": "The templars guard something in the northern ruins."
+   },
+   "01c44ec1459f7dc5": {
+    "name": "A warlock heals those nobody else will.",
+    "description": "A warlock heals those nobody else will."
+   },
+   "36f0b2c59e9e941e": {
+    "name": "The swamp mist speaks with a woman's voice.",
+    "description": "The swamp mist speaks with a woman's voice."
+   },
+   "f00f689deb097fd2": {
+    "name": "A noble has bought a homunculus.",
+    "description": "A noble has bought a homunculus."
+   },
+   "6a6a9146853ff5ca": {
+    "name": "A faceless procession was seen at dawn.",
+    "description": "A faceless procession was seen at dawn."
+   },
+   "971a54f13b79e843": {
+    "name": "The last eclipse left marks on the city gates.",
+    "description": "The last eclipse left marks on the city gates."
+   }
+  },
+  "fields": {
+   "description": "<p>What's told in hushed voices on the roads.</p>"
+  }
+ },
+ "927ad5dffdbc3cf1": {
+  "name": "Trauma Unit · Dispatch calls",
+  "results": {
+   "516952860bdafaaf": {
+    "name": "Platinum-contract client caught in a gang shoot-out.",
+    "description": "Platinum-contract client caught in a gang shoot-out."
+   },
+   "35cfb0ef44417e12": {
+    "name": "Executive with a rejecting implant in the middle of a meeting.",
+    "description": "Executive with a rejecting implant in the middle of a meeting."
+   },
+   "f365031f63a90b3f": {
+    "name": "Multiple crash on the elevated motorway.",
+    "description": "Multiple crash on the elevated motorway."
+   },
+   "af1dc5827af8f51a": {
+    "name": "Designer-drug overdose in an exclusive club.",
+    "description": "Designer-drug overdose in an exclusive club."
+   },
+   "9800b5caec7b46d7": {
+    "name": "Intermittent life signal from beyond the Fence.",
+    "description": "Intermittent life signal from beyond the Fence."
+   },
+   "03612c4cd7a50440": {
+    "name": "A client requests extraction… but is in rival territory.",
+    "description": "A client requests extraction… but is in rival territory."
+   },
+   "d10f4b825c8865f8": {
+    "name": "Fire in a laboratory with hazardous material.",
+    "description": "Fire in a laboratory with hazardous material."
+   },
+   "9525dfdc6e34aae0": {
+    "name": "Cyberpsychosis attack in a shopping centre.",
+    "description": "Cyberpsychosis attack in a shopping centre."
+   },
+   "4e3d46f6afa213a3": {
+    "name": "A false alarm that turns out to be an ambush.",
+    "description": "A false alarm that turns out to be an ambush."
+   },
+   "93e57b4d4f404ce5": {
+    "name": "Two injured clients, there's only room for one.",
+    "description": "Two injured clients, there's only room for one."
+   }
+  },
+  "fields": {
+   "description": "<p>Emergencies to start the shift.</p>"
+  }
+ },
+ "42358bd4d476c560": {
+  "name": "Trauma Unit · Extraction complications",
+  "results": {
+   "21ca722d7664a841": {
+    "name": "The vehicle takes a hit and loses power.",
+    "description": "The vehicle takes a hit and loses power."
+   },
+   "10c56d0eb984537f": {
+    "name": "The media broadcast the operation live.",
+    "description": "The media broadcast the operation live."
+   },
+   "d6b9f08a04bde4d4": {
+    "name": "The client's contract expired an hour ago.",
+    "description": "The client's contract expired an hour ago."
+   },
+   "a55190bd4123fa30": {
+    "name": "The boundary police block the route.",
+    "description": "The boundary police block the route."
+   },
+   "fa7885da4adcbb98": {
+    "name": "The patient needs an organ they don't carry.",
+    "description": "The patient needs an organ they don't carry."
+   },
+   "197b848a724ad297": {
+    "name": "A hostile drone follows the team.",
+    "description": "A hostile drone follows the team."
+   },
+   "ac0cb42f0b696e74": {
+    "name": "Interference cuts communication with base.",
+    "description": "Interference cuts communication with base."
+   },
+   "fb4561566c39d5be": {
+    "name": "The client doesn't want to be rescued.",
+    "description": "The client doesn't want to be rescued."
+   },
+   "026ea8c979b149bf": {
+    "name": "A competing rescue unit appears.",
+    "description": "A competing rescue unit appears."
+   },
+   "5e395f47da022f18": {
+    "name": "One of the team's implants starts failing.",
+    "description": "One of the team's implants starts failing."
+   }
+  },
+  "fields": {
+   "description": "<p>When everything seems under control.</p>"
+  }
+ },
+ "e2e749e66db35cfe": {
+  "name": "Unrealms · Jobs",
+  "results": {
+   "e622cffe1c858269": {
+    "name": "Recover a haunted object from a holiday flat.",
+    "description": "Recover a haunted object from a holiday flat."
+   },
+   "da0b6ae6aad4f1d3": {
+    "name": "Protect a newly arrived unreal who understands nothing.",
+    "description": "Protect a newly arrived unreal who understands nothing."
+   },
+   "167d63f2a110e296": {
+    "name": "Erase traces before the AIT arrives.",
+    "description": "Erase traces before the AIT arrives."
+   },
+   "d873a6b7b9d85702": {
+    "name": "Mediate between two feuding unreal communities.",
+    "description": "Mediate between two feuding unreal communities."
+   },
+   "899dee331b016115": {
+    "name": "Find a mage who has lost their cover.",
+    "description": "Find a mage who has lost their cover."
+   },
+   "0b6d66a22e9c2f3b": {
+    "name": "Investigate a rift that opens every night at the same time.",
+    "description": "Investigate a rift that opens every night at the same time."
+   },
+   "c272bcf260e2feab": {
+    "name": "Deliver a package without opening it… and without anyone else opening it.",
+    "description": "Deliver a package without opening it… and without anyone else opening it."
+   },
+   "babdafb1c62f3852": {
+    "name": "Infiltrate a suspicious corporation's party.",
+    "description": "Infiltrate a suspicious corporation's party."
+   },
+   "b324e03ab0a47bca": {
+    "name": "Recover a stolen glyph before it's used.",
+    "description": "Recover a stolen glyph before it's used."
+   },
+   "57933f10b982c4df": {
+    "name": "Convince a witness they didn't see what they saw.",
+    "description": "Convince a witness they didn't see what they saw."
+   }
+  },
+  "fields": {
+   "description": "<p>Jobs for a group living between two worlds.</p>"
+  }
+ },
+ "3f79d080cab0ca1e": {
+  "name": "Unrealms · Arcanotech oddities",
+  "results": {
+   "3efc71d25cf1d69c": {
+    "name": "A traffic light that only changes when asked nicely.",
+    "description": "A traffic light that only changes when asked nicely."
+   },
+   "f4330d390118f941": {
+    "name": "A phone that receives messages from another reality.",
+    "description": "A phone that receives messages from another reality."
+   },
+   "7d023706cb916501": {
+    "name": "Graffiti that rearranges itself overnight.",
+    "description": "Graffiti that rearranges itself overnight."
+   },
+   "dbd32a9777cef952": {
+    "name": "A café frequented only by unreal beings.",
+    "description": "A café frequented only by unreal beings."
+   },
+   "ad199fb8d48a5ed2": {
+    "name": "Security cameras that record what isn't there.",
+    "description": "Security cameras that record what isn't there."
+   },
+   "c575b64df91dabb9": {
+    "name": "A half-erased glyph at a metro stop.",
+    "description": "A half-erased glyph at a metro stop."
+   },
+   "a3c64d80705e86bb": {
+    "name": "An app that locates rifts… and alerts the AIT.",
+    "description": "An app that locates rifts… and alerts the AIT."
+   },
+   "a8a2c23008bfbb79": {
+    "name": "A building with one more floor inside than outside.",
+    "description": "A building with one more floor inside than outside."
+   },
+   "3ab235ce081432f4": {
+    "name": "Streetlights that go out as an unreal passes by.",
+    "description": "Streetlights that go out as an unreal passes by."
+   },
+   "e140255b95147d2f": {
+    "name": "A taxi driver who knows impossible shortcuts.",
+    "description": "A taxi driver who knows impossible shortcuts."
+   }
+  },
+  "fields": {
+   "description": "<p>Strange things in the city streets.</p>"
+  }
+ }
+}

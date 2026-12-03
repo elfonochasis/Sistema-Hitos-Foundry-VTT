@@ -70,7 +70,8 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Metálico:</b> Hecho de hojalata, pesa y resiste más de lo que su tamaño sugiere: RD 3.</li></ul><p><i>Fuente: Hitos: Guía Genérica, pág. 178.</i></p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Metálico:</b> Hecho de hojalata, pesa y resiste más de lo que su tamaño sugiere: RD 3.</li></ul><p><i>Fuente: Hitos: Guía Genérica, pág. 178.</i></p>",
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Autómata</li><li><b>Puntos fuertes:</b> Tenaz (Fortaleza 5), Quiere ser como tú (Intelecto 4), Hacerte tropezar (Combate 5), Ya está aquí... a tu espalda (Subterfugio 5), Te busca entre las sombras (Percepción 4)</li><li><b>Punto débil:</b> Voluntad 0</li><li><b>Papel sugerido:</b> Rival, matón o guardaespaldas</li><li><b>En combate:</b> Iniciativa 5; Defensa 13; Aguante 5; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Hitos: Guía Genérica, pág. 178.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -87,7 +88,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Autómata",

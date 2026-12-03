@@ -35,7 +35,7 @@ export function registerIntegrations() {
         ITEM_CLASS_WEAPON_TYPE: "weapon",
         ITEM_CLASS_EQUIPMENT_TYPE: "armor",
         ITEM_QUANTITY_ATTRIBUTE: "system.quantity",
-        ITEM_PRICE_ATTRIBUTE: "system.price",
+        ITEM_PRICE_ATTRIBUTE: "system.precioNum",
         ITEM_FILTERS: [{ path: "type", filters: "poder,raza" }],
         ITEM_SIMILARITIES: ["name", "type"],
         UNSTACKABLE_ITEM_TYPES: ["weapon", "armor", "implante"],

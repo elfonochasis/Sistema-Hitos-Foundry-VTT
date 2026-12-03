@@ -74,7 +74,8 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Resistencia al daño:</b> Sus escamas le dan RD 2.</li></ul><p><i>Fuente: Postapocalyptica: Mundo roto, pág. 339.</i></p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Resistencia al daño:</b> Sus escamas le dan RD 2.</li></ul><p><i>Fuente: Postapocalyptica: Mundo roto, pág. 339.</i></p>",
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Extremidades alargadas (Reflejos 5), Cubierto de escamas húmedas (Fortaleza 4), Vida en el pantano (Forma física 4), Mordisco y golpe de cola (Combate 3), Corto de vista (Percepción 3)</li><li><b>Punto débil:</b> Estrategia innata (Intelecto 2)</li><li><b>Papel sugerido:</b> Perseguidor, explorador o trabajador</li><li><b>En combate:</b> Iniciativa 6; Defensa 14; Aguante 5; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 339.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -91,7 +92,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Devorador de pantano",

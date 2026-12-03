@@ -65,7 +65,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Gran resistencia (Fortaleza 7), Le cuesta ponerse en marcha (Reflejos 3), Acostumbrado a la carencia de alimentos (Forma física 3), Morder (Combate 2), Sentir amenazas en el desierto (Percepción 2)</li><li><b>Punto débil:</b> Intelecto 0</li><li><b>Papel sugerido:</b> Perseguidor, explorador o trabajador</li><li><b>En combate:</b> Iniciativa 3; Defensa 11; Aguante 7; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 336.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -82,7 +83,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Camello",

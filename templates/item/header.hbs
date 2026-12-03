@@ -7,6 +7,11 @@
     <input class="hitos-header__name" name="name" type="text" value="{{item.name}}" placeholder="{{localize 'Hitos.Nombre'}}"/>
     <div class="hitos-header__fields">
       <label class="hitos-field"><span>{{localize "Hitos.Precio"}}</span><input type="text" name="system.price" value="{{system.price}}"/></label>
+      <label class="hitos-field hitos-field--short" data-tooltip="Hitos.CosteHint"><span>{{localize "Hitos.Coste"}}</span><input type="number" name="system.precioNum" value="{{item._source.system.precioNum}}" min="0" step="any"/></label>
+      {{#unless (hitosEq item.type "raza")}}
+      <label class="hitos-field hitos-field--uses" data-tooltip="Hitos.Usos.Hint"><span>{{localize "Hitos.Usos.Titulo"}}</span>
+        <span class="hitos-uses"><input type="number" name="system.usos.value" value="{{system.usos.value}}" min="0"/> / <input type="number" name="system.usos.max" value="{{system.usos.max}}" min="0"/></span></label>
+      {{/unless}}
       <label class="hitos-field"><span>{{localize "Hitos.Fuente"}}</span><input type="text" name="system.fuente" value="{{system.fuente}}" placeholder="{{localize 'Hitos.FuenteEjemplo'}}"/></label>
     </div>
   </div>

@@ -81,7 +81,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Conductor en ciernes</li><li><b>Puntos fuertes:</b> Rápida reacción (Reflejos 5), Numerosas cicatrices (Fortaleza 4), Conducir cualquier cosa (Profesión 6), No se le escapa nada (Percepción 5), Resistente a los golpes (Combate 4)</li><li><b>Punto débil:</b> Duro de mollera (Intelecto 3)</li><li><b>Papel sugerido:</b> Experto que presta un servicio</li><li><b>En combate:</b> Iniciativa 6; Defensa 14; Aguante 6; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 256.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -98,7 +99,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Bris Tol",

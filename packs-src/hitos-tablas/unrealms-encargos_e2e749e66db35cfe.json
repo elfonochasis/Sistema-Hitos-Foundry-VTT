@@ -1,0 +1,177 @@
+{
+  "_id": "e2e749e66db35cfe",
+  "_key": "!tables!e2e749e66db35cfe",
+  "name": "Unrealms · Encargos",
+  "img": "icons/magic/symbols/rune-sigil-black-pink.webp",
+  "description": "<p>Trabajos para un grupo que vive entre dos mundos.</p>",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "e622cffe1c858269",
+      "_key": "!tables.results!e2e749e66db35cfe.e622cffe1c858269",
+      "type": "text",
+      "name": "Recuperar un objeto embrujado de un piso turístico.",
+      "description": "Recuperar un objeto embrujado de un piso turístico.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "da0b6ae6aad4f1d3",
+      "_key": "!tables.results!e2e749e66db35cfe.da0b6ae6aad4f1d3",
+      "type": "text",
+      "name": "Proteger a un irreal recién llegado que no entiende nada.",
+      "description": "Proteger a un irreal recién llegado que no entiende nada.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "167d63f2a110e296",
+      "_key": "!tables.results!e2e749e66db35cfe.167d63f2a110e296",
+      "type": "text",
+      "name": "Borrar rastros antes de que llegue la AIT.",
+      "description": "Borrar rastros antes de que llegue la AIT.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d873a6b7b9d85702",
+      "_key": "!tables.results!e2e749e66db35cfe.d873a6b7b9d85702",
+      "type": "text",
+      "name": "Mediar entre dos comunidades irreales enfrentadas.",
+      "description": "Mediar entre dos comunidades irreales enfrentadas.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "899dee331b016115",
+      "_key": "!tables.results!e2e749e66db35cfe.899dee331b016115",
+      "type": "text",
+      "name": "Encontrar a un mago que ha perdido su cobertura.",
+      "description": "Encontrar a un mago que ha perdido su cobertura.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0b6d66a22e9c2f3b",
+      "_key": "!tables.results!e2e749e66db35cfe.0b6d66a22e9c2f3b",
+      "type": "text",
+      "name": "Investigar una fisura que se abre cada noche a la misma hora.",
+      "description": "Investigar una fisura que se abre cada noche a la misma hora.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c272bcf260e2feab",
+      "_key": "!tables.results!e2e749e66db35cfe.c272bcf260e2feab",
+      "type": "text",
+      "name": "Entregar un paquete sin abrirlo… y sin que lo abran.",
+      "description": "Entregar un paquete sin abrirlo… y sin que lo abran.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "babdafb1c62f3852",
+      "_key": "!tables.results!e2e749e66db35cfe.babdafb1c62f3852",
+      "type": "text",
+      "name": "Infiltrarse en una fiesta de una corporación sospechosa.",
+      "description": "Infiltrarse en una fiesta de una corporación sospechosa.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b324e03ab0a47bca",
+      "_key": "!tables.results!e2e749e66db35cfe.b324e03ab0a47bca",
+      "type": "text",
+      "name": "Recuperar un glifo robado antes de que lo usen.",
+      "description": "Recuperar un glifo robado antes de que lo usen.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "57933f10b982c4df",
+      "_key": "!tables.results!e2e749e66db35cfe.57933f10b982c4df",
+      "type": "text",
+      "name": "Convencer a un testigo de que no vio lo que vio.",
+      "description": "Convencer a un testigo de que no vio lo que vio.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 1100,
+  "flags": {
+    "hitos": {
+      "game": "unrealms"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.2.0"
+  }
+}

@@ -77,7 +77,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Escurridizo (Reflejos 4), Peludo (Fortaleza 1), Esconderse (Subterfugio 5), Buscar comida (Percepción 4), Corredor (Forma física 3)</li><li><b>Punto débil:</b> Razonamiento primitivo (Intelecto 1)</li><li><b>Papel sugerido:</b> Espía, ladrón o infiltrado</li><li><b>En combate:</b> Iniciativa 4; Defensa 12; Aguante 1; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 347.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -94,7 +95,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Rátido",

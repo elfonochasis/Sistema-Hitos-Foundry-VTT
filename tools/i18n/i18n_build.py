@@ -4,9 +4,12 @@ SRC, DICT, OUT = sys.argv[1], sys.argv[2], sys.argv[3]
 D = json.load(open(DICT))
 TAG = re.compile(r"(<[^>]+>)")
 UUID = re.compile(r"(@UUID\[[^\]]+\]\{)([^}]*)(\})")
-FIELDS = ("description", "especial", "concepto", "beneficio", "perjuicio", "rasgos", "taras", "caracteristica", "rasgoComun",
+FIELDS = ("description", "biografia", "especial", "concepto", "beneficio", "perjuicio", "rasgos", "taras", "caracteristica", "rasgoComun",
           "aspectos", "componentes", "dificultad", "duracion", "coste", "ejemplos", "zona", "fuente")
 miss = {}
+STAT_WORDS = {"Fortaleza": "Strength", "Reflejos": "Reflexes", "Voluntad": "Willpower", "Intelecto": "Intellect",
+              "Forma física": "Fitness", "Combate": "Combat", "Percepción": "Perception", "Subterfugio": "Subterfuge",
+              "Interacción": "Interaction", "Cultura": "Culture", "Profesión": "Profession", "Ocultismo": "Occultism"}
 
 def name_lookup(n):
     n = n.strip()
@@ -20,6 +23,7 @@ def name_lookup(n):
         if base is not None:
             tail = m.group(2)
             tail = D.get(tail.strip(), tail) if tail.strip().startswith("(") and tail.strip() in D else tail
+            tail = re.sub(r"\b(" + "|".join(STAT_WORDS) + r")\b", lambda x: STAT_WORDS[x.group(1)], tail)
             return base + tail
     return None
 
@@ -47,6 +51,14 @@ def tr(seg):
             m = re.fullmatch(r"(.*), pág\. (\d+)", s)
             if m:
                 out = f"{m.group(1)}, p. {m.group(2)}"
+        if out is None:
+            m = re.fullmatch(r"Iniciativa (\d+); Defensa (\d+); Aguante (\d+); RD (\d+)", s)
+            if m:
+                out = "Initiative {}; Defence {}; Endurance {}; DR {}".format(*m.groups())
+        if out is None:
+            m = re.fullmatch(r"Resumen generado a partir de sus puntuaciones\. Su historia, motivaciones y capacidades completas están en (.*), pág\. (\d+)\.", s)
+            if m:
+                out = f"Summary generated from its scores. Its full story, motivations and abilities are in {m.group(1)}, p. {m.group(2)}."
         if out is None:
             m = re.fullmatch(r"Época: (.*)", s)
             if m and m.group(1) in D:
@@ -122,6 +134,34 @@ for d in sorted(glob.glob(os.path.join(SRC, "*/"))):
             v = doc.get("system", {}).get(k)
             t = tr_html(v) if isinstance(v, str) else None
             if t: fields[f"system.{k}"] = t
+        # Rasgos de las puntuaciones, habilidades adicionales, ataques y terror de los PNJ
+        sy = doc.get("system", {})
+        for grp in ("atributos", "habilidades"):
+            for k, v in (sy.get(grp) or {}).items():
+                if isinstance(v, dict) and isinstance(v.get("concept"), str):
+                    t = tr_html(v["concept"])
+                    if t: fields[f"system.{grp}.{k}.concept"] = t
+        extra = sy.get("habilidadesExtra")
+        if isinstance(extra, list) and extra:
+            new = []
+            changed = False
+            for h in extra:
+                h2 = dict(h)
+                for k in ("nombre", "name", "concept"):
+                    if isinstance(h.get(k), str):
+                        t = tr_html(h[k])
+                        if t: h2[k] = t; changed = True
+                new.append(h2)
+            if changed: fields["system.habilidadesExtra"] = new
+        for i in range(1, 6):
+            h = sy.get(f"hito{i}")
+            if isinstance(h, dict) and isinstance(h.get("value"), str):
+                t = tr_html(h["value"])
+                if t: fields[f"system.hito{i}.value"] = t
+        for k in ("ataques", "terror"):
+            if isinstance(sy.get(k), str):
+                t = tr_html(sy[k])
+                if t: fields[f"system.{k}"] = t
         if fields: e["fields"] = fields
         items = {}
         for it in doc.get("items", []):
@@ -141,6 +181,18 @@ for d in sorted(glob.glob(os.path.join(SRC, "*/"))):
             if cc: x["text.content"] = cc
             if x: pages[p["_id"]] = x
         if pages: e["pages"] = pages
+        results = {}
+        for r in doc.get("results", []):
+            x = {}
+            for k in ("name", "description", "text"):
+                if isinstance(r.get(k), str):
+                    t = tr_html(r[k])
+                    if t: x[k] = t
+            if x: results[r["_id"]] = x
+        if results: e["results"] = results
+        if isinstance(doc.get("description"), str):
+            t = tr_html(doc["description"])
+            if t: e.setdefault("fields", {})["description"] = t
         effects = {}
         for ef in doc.get("effects", []):
             nn = tr_html(ef["name"])

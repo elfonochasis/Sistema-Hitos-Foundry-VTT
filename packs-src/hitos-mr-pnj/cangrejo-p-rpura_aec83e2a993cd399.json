@@ -66,7 +66,8 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Reducción de daño:</b> Su caparazón le da RD 1.</li></ul><p><i>Fuente: Postapocalyptica: Mundo roto, pág. 337.</i></p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Reducción de daño:</b> Su caparazón le da RD 1.</li></ul><p><i>Fuente: Postapocalyptica: Mundo roto, pág. 337.</i></p>",
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Duro caparazón (Fortaleza 3), Ágil en entornos húmedos (Reflejos 2), Incansable luchador (Combate 4), Agarre con pinzas (Forma física 3), Defender su territorio (Percepción 2)</li><li><b>Punto débil:</b> Intelecto 0</li><li><b>Papel sugerido:</b> Rival, matón o guardaespaldas</li><li><b>En combate:</b> Iniciativa 2; Defensa 11; Aguante 3; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 337.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -83,7 +84,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Cangrejo Púrpura",

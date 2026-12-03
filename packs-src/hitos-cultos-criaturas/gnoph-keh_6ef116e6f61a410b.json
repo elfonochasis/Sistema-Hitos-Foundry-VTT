@@ -78,7 +78,8 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Provocar ventisca:</b> Hace bajar la temperatura de una zona y levanta ráfagas de viento helado, que funcionan como un conjuro ofensivo. Es inmune al frío.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 134.</i></p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Provocar ventisca:</b> Hace bajar la temperatura de una zona y levanta ráfagas de viento helado, que funcionan como un conjuro ofensivo. Es inmune al frío.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 134.</i></p>",
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Morador de la tundra</li><li><b>Puntos fuertes:</b> Embestida mortal (Fortaleza 11), Impresionante (Voluntad 8), Provocar ventisca (Interacción 10), Camuflarse en la nieve (Subterfugio 8), Correr con seis patas (Forma física 7)</li><li><b>Punto débil:</b> Tiene múltiples recursos (Intelecto 2)</li><li><b>Papel sugerido:</b> Negociador, informante o líder; Amenaza que provoca terror</li><li><b>En combate:</b> Iniciativa 5; Defensa 16; Aguante 15; RD 3</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Cultos Innombrables, pág. 134.</i></p>"
   },
   "items": [
     {
@@ -103,7 +104,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
@@ -126,7 +127,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -144,7 +145,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Gnoph-keh",

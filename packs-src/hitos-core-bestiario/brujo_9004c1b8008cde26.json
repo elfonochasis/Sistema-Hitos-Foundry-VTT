@@ -106,7 +106,8 @@
         "value": 5,
         "description": ""
       }
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Hechicero ambicioso</li><li><b>Puntos fuertes:</b> Ambición colosal (Voluntad 5), El combustible del Protectorado (Fortaleza 4), Chivatazo (Subterfugio 5), Mandato imperioso (Interacción 4), Intrigas de los Mundos Libres (Profesión 4)</li><li><b>Punto débil:</b> Aspirar a lo más alto (Reflejos 3)</li><li><b>Papel sugerido:</b> Espía, ladrón o infiltrado</li><li><b>En combate:</b> Iniciativa 5; Defensa 11; Aguante 6; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Hitos: Guía Genérica, pág. 216.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -123,7 +124,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Brujo",

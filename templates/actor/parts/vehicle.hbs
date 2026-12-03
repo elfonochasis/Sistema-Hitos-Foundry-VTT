@@ -39,6 +39,39 @@
       <p class="hitos-hint">{{localize "Hitos.Vehiculo.Hint"}}</p>
     </div>
     {{/with}}
+    <div class="hitos-crew">
+      <div class="hitos-crew__pilot">
+        <span class="hitos-crew__label">{{localize "Hitos.Vehiculo.Piloto"}}</span>
+        {{#if pilot}}
+        <a class="hitos-crew__who" data-action="pilotOpen"><img src="{{pilot.img}}" alt=""/> {{pilot.name}}</a>
+        {{#if editable}}<a data-action="pilotClear" title="{{localize 'Hitos.Borrar'}}"><i class="fa-solid fa-xmark"></i></a>{{/if}}
+        {{else}}
+        <span class="hitos-hint">{{localize "Hitos.Vehiculo.PilotoHint"}}</span>
+        {{/if}}
+      </div>
+      <a class="hitos-inline-button" data-action="vehicleManeuver"><i class="fa-solid fa-car-side"></i> {{localize "Hitos.Vehiculo.Maniobra"}}</a>
+    </div>
+    <h4 class="hitos-subtitle">
+      {{localize "Hitos.Vehiculo.Armas"}}
+      {{#if editable}}<a class="hitos-panel__add" data-action="itemCreate" data-type="weapon" data-kind="distancia" title="{{localize 'Hitos.Anadir'}}"><i class="fa-solid fa-plus"></i></a>{{/if}}
+    </h4>
+    <ol class="hitos-list">
+      {{#each vehicleWeapons}}
+      <li class="hitos-item" data-item-id="{{id}}">
+        <img class="hitos-item__img" src="{{img}}" alt="" data-action="vehicleAttack"/>
+        <a class="hitos-item__name rollable" data-action="vehicleAttack">{{name}}</a>
+        <span class="hitos-item__summary">{{summary}}</span>
+        <span class="hitos-item__controls">
+          {{#if uses}}<span class="hitos-item__uses {{#unless uses.value}}empty{{/unless}}">{{uses.value}}/{{uses.max}}</span>
+          <a data-action="itemReload" title="{{localize 'Hitos.Usos.Recargar'}}"><i class="fa-solid fa-rotate"></i></a>{{/if}}
+          <a data-action="itemEdit" title="{{localize 'Hitos.Editar'}}"><i class="fa-solid fa-pen"></i></a>
+          <a data-action="itemDelete" title="{{localize 'Hitos.Borrar'}}"><i class="fa-solid fa-trash"></i></a>
+        </span>
+      </li>
+      {{else}}
+      <li class="hitos-empty">{{localize "Hitos.Vehiculo.ArmasHint"}}</li>
+      {{/each}}
+    </ol>
     <label class="hitos-field hitos-field--wide"><span>{{localize "Hitos.Tripulantes"}}</span><input type="text" name="system.tripulantes" value="{{system.tripulantes}}"/></label>
     <label class="hitos-field hitos-field--wide"><span>{{localize "Hitos.Especial"}}</span><textarea name="system.especial" rows="3">{{system.especial}}</textarea></label>
   </section>

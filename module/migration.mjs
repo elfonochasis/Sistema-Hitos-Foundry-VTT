@@ -16,5 +16,11 @@ export async function runMigrations() {
   if (previous && foundry.utils.isNewerVersion("2.0.0", previous)) {
     ui.notifications.info(game.i18n.localize("Hitos.Migracion.Hecha"), { permanent: false });
   }
+  // 2.2.0: los actores y tokens creados antes de los anillos los reciben ahora.
+  if (previous && foundry.utils.isNewerVersion("2.2.0", previous) && game.settings.get("hitos", "tokenRings")) {
+    const { applyRingsToWorld } = await import("./documents/documents.mjs");
+    const n = await applyRingsToWorld();
+    if (n) ui.notifications.info(game.i18n.format("Hitos.Anillos.Hecho", { n }));
+  }
   await game.settings.set("hitos", "systemVersion", current);
 }
