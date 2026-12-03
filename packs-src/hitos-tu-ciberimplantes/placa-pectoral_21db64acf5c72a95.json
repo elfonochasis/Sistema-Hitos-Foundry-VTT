@@ -1,0 +1,29 @@
+{
+  "_id": "21db64acf5c72a95",
+  "_key": "!items!21db64acf5c72a95",
+  "name": "Placa pectoral",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Caja torácica",
+    "beneficio": "RD 4",
+    "coste": 2,
+    "transhumanismo": 1,
+    "rd": 4,
+    "damage": "",
+    "fuente": "Trauma Unit, pág. 13",
+    "description": "<p>Blindaje fijado a la caja torácica que protege órganos vitales: RD 4.</p><ul><li><b>Tipo:</b> Ciberimplante</li><li><b>Zona:</b> Caja torácica</li><li><b>Beneficio:</b> RD 4</li></ul><p><b>Transhumanismo:</b> cada ciberimplante suma su valor a la puntuación de Transhumanismo del personaje (los que causan daño suman un punto extra). Cuanto más alta, más cerca estará de sufrir ciberneurosis. El coste se paga en Drama como en las reglas generales de implantes.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1200,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

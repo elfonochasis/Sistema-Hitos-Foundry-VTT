@@ -1,0 +1,26 @@
+{
+  "_id": "98e41f3fb21b32d2",
+  "_key": "!items!98e41f3fb21b32d2",
+  "name": "Armadura de antidisturbios o cota de malla",
+  "type": "armor",
+  "img": "systems/hitos/assets/icons/armor.svg",
+  "system": {
+    "rd": 4,
+    "equipped": false,
+    "aspectos": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 115",
+    "description": "<p>Protección corporal pensada para el cuerpo a cuerpo.</p><p><b>RD:</b> 4.</p><p><i>La Resistencia al Daño (RD) se resta de cada impacto recibido mientras la protección está equipada.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

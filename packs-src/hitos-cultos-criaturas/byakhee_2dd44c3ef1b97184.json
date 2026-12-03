@@ -1,0 +1,176 @@
+{
+  "_id": "2dd44c3ef1b97184",
+  "_key": "!actors!2dd44c3ef1b97184",
+  "name": "Byakhee",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/horror.svg",
+  "system": {
+    "concepto": "Mensajero de Hastur",
+    "atributos": {
+      "for": {
+        "value": 6,
+        "concept": "Puede transportar un humano"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "4   Saltos torpes"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Solo obedece a su amo"
+      },
+      "int": {
+        "value": 3,
+        "concept": "No toma decisiones"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 7,
+        "concept": "Vuelo"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Picotazo mortal"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Chillido ensordecedor"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Quieto como una estatua"
+      },
+      "percepcion": {
+        "value": 2,
+        "concept": "Moverse en lugares cerrados"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Patrulla aérea"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Conoce a sus amos"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 7
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 21,
+      "consolidated": 0
+    },
+    "rd": 2,
+    "defensa": {
+      "normal": 16,
+      "des": 13
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 0
+    },
+    "ataques": "Pico +9 (C+2)",
+    "terror": "Miedo (media, m/M).",
+    "fuente": "Cultos Innombrables, pág. 131",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "112fab4b0a19dce7",
+      "_key": "!actors.items!2dd44c3ef1b97184.112fab4b0a19dce7",
+      "name": "Pico",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "C",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 131",
+        "description": "<p>Ataque del perfil: +9 (C+2).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    },
+    {
+      "_id": "80644a5752981ead",
+      "_key": "!actors.items!2dd44c3ef1b97184.80644a5752981ead",
+      "name": "Protección natural",
+      "type": "armor",
+      "img": "systems/hitos/assets/icons/armor.svg",
+      "system": {
+        "rd": 2,
+        "equipped": true,
+        "fuente": "Cultos Innombrables, pág. 131"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 400,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Byakhee",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/horror.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#8fb04a",
+        "background": "#0e0d0a"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

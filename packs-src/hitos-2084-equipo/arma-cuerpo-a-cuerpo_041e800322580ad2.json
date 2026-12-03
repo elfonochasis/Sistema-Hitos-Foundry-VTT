@@ -1,0 +1,26 @@
+{
+  "_id": "041e800322580ad2",
+  "_key": "!items!041e800322580ad2",
+  "name": "Arma cuerpo a cuerpo",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "cuerpo",
+    "damage": "M",
+    "aspectos": "Espadas, hachas, bates, porras",
+    "fuente": "2084, pág. 59",
+    "description": "<p>Espadas, hachas, bates, porras y armas de tamaño similar.</p><p><b>Daño:</b> M. <b>Aspectos:</b> Espadas, hachas, bates, porras.</p><p><i>Daño en notación Hitos: m (dado menor), C (central) y M (mayor) de la tirada de ataque, combinables (mM, CM, mCM). «+1d», «+2d»… añaden dados extra. Se suma la bonificación al daño del atacante y la RD del blanco lo reduce.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

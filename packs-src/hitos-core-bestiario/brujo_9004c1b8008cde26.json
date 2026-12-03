@@ -1,0 +1,152 @@
+{
+  "_id": "9004c1b8008cde26",
+  "_key": "!actors!9004c1b8008cde26",
+  "name": "Brujo",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Hechicero ambicioso",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "El combustible del Protectorado"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Aspirar a lo más alto"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Ambición colosal"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Magia demoníaca"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 3,
+        "concept": "El cuchillo del ritual"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Burocracia y normas del Protectorado"
+      },
+      "ffisica": {
+        "value": 2,
+        "concept": "Espalda encorvada"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Todos los detalles están dispuestos"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Chivatazo"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Mandato imperioso"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "Intrigas de los Mundos Libres"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Dimensiones demoníacas",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      },
+      {
+        "nombre": "Transformaciones de Rexnnar",
+        "categoria": "otra",
+        "valor": 5,
+        "spent": false
+      },
+      {
+        "nombre": "Viaje estelar mediante almas",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 216",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "estabilidadMental": {
+      "degeneracion": {
+        "value": 5,
+        "description": ""
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1900,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Brujo",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#0f6b74",
+        "background": "#1d2a33"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_id": "536baefd3d152e73",
+  "_key": "!items!536baefd3d152e73",
+  "name": "Casco azul (solo casco)",
+  "type": "armor",
+  "img": "systems/hitos/assets/icons/armor.svg",
+  "system": {
+    "rd": 2,
+    "aspectos": "Intimidante; Pareces uno de ellos; Modulador de voz",
+    "fuente": "2084, pág. 119",
+    "description": "<p>Radio, visión térmica o nocturna y purificador de aire.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1800,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

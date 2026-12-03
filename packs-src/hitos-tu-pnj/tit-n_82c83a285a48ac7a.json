@@ -1,0 +1,127 @@
+{
+  "_id": "82c83a285a48ac7a",
+  "_key": "!actors!82c83a285a48ac7a",
+  "name": "Titán",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 8,
+        "concept": "Implante potenciador"
+      },
+      "ref": {
+        "value": 8,
+        "concept": ""
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Obedecer al Cerbero"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Mente colmena"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 8,
+        "concept": "Protocolos de combate"
+      },
+      "cultura": {
+        "value": 2,
+        "concept": "Cultura popular"
+      },
+      "ffisica": {
+        "value": 8,
+        "concept": "Imponente superioridad"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Identificar sospechosos"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Registro de actividades criminales"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "¡Documentación y permisos!"
+      },
+      "profesion": {
+        "value": 8,
+        "concept": "Seguridad privada corporativa"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 10
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 30,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 21,
+      "des": 19
+    },
+    "iniciativa": 10,
+    "danio": {
+      "cuerpo": 4,
+      "distancia": 2
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 276",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 5800,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Titán",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#00e5ff",
+        "background": "#0d1117"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

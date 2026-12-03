@@ -1,0 +1,25 @@
+{
+  "_id": "dd84eb9df41b2961",
+  "_key": "!items!dd84eb9df41b2961",
+  "name": "Dones psíquicos",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "psionica",
+    "atributo": "vol",
+    "fuente": "Taura, pág. 87",
+    "description": "<p>Los dones psíquicos permiten leer, influir o mover el mundo con la mente. El jugador narra qué quiere lograr y el director fija la dificultad y la magnitud del efecto con la tabla de lanzamientos. Los efectos de un fallo o una pifia los narra el director.</p><p><i>Lanzamiento libre: el jugador narra el efecto y el director fija su magnitud según la tabla de oro de los lanzamientos.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1700,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

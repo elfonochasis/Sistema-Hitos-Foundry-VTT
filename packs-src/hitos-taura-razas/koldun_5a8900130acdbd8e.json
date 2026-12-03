@@ -1,0 +1,28 @@
+{
+  "_id": "5a8900130acdbd8e",
+  "_key": "!items!5a8900130acdbd8e",
+  "name": "Koldun",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "Ninguna",
+    "rasgos": "Hito: integrado en la sociedad humana o en la Hermandad; talento: una disciplina psiónica obligatoria",
+    "taras": "",
+    "ejemplos": "Época: Edad Oscura y Presente",
+    "fuente": "Taura, pág. 35",
+    "description": "<p>Humanos nacidos con dones psíquicos. Arrastran un hito que define su lugar en el mundo (integrados entre los humanos o en la Hermandad que los acoge) y una disciplina psiónica obligatoria.</p><ul><li><b>Bonificación de característica:</b> Ninguna</li><li><b>Rasgos:</b> Hito: integrado en la sociedad humana o en la Hermandad; talento: una disciplina psiónica obligatoria</li><li><b>Época jugable:</b> Edad Oscura y Presente</li></ul><p><i>Los aspectos raciales indican entre paréntesis las características a las que pueden asociarse. Cuantos más rasgos raciales tiene una raza, menos margen deja para personalizar al personaje.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

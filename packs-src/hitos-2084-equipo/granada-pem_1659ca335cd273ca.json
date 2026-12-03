@@ -1,0 +1,23 @@
+{
+  "_id": "1659ca335cd273ca",
+  "_key": "!items!1659ca335cd273ca",
+  "name": "Granada PEM",
+  "type": "item",
+  "img": "systems/hitos/assets/icons/item.svg",
+  "system": {
+    "fuente": "2084, pág. 121",
+    "description": "<p>Inofensiva para seres vivos; inutiliza dispositivos electrónicos.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

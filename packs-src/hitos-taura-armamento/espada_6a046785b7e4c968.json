@@ -1,0 +1,27 @@
+{
+  "_id": "6a046785b7e4c968",
+  "_key": "!items!6a046785b7e4c968",
+  "name": "Espada",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "cuerpo",
+    "damage": "M",
+    "tipoDanio": "L",
+    "fortaleza": "2-5",
+    "fuente": "Taura, pág. 66",
+    "description": "<p>Daño M de tipo lacerante; requiere Fortaleza 2-5 para manejarla con soltura. El nivel de daño puede variar según la calidad del arma (m, C o M).</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

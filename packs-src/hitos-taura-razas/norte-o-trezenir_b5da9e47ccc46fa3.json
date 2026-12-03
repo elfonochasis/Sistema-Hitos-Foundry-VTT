@@ -1,0 +1,25 @@
+{
+  "_id": "b5da9e47ccc46fa3",
+  "_key": "!items!b5da9e47ccc46fa3",
+  "name": "Norteño (Trezenir)",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "linaje",
+    "rasgos": "Soporta el frío; Hecho a la montaña; Ojos rojos",
+    "fuente": "Taura, pág. 37",
+    "description": "<p>Montañeses del norte acostumbrados al frío; sus ojos rojos perciben el espectro infrarrojo.</p><p><b>Aspectos de linaje:</b> Soporta el frío; Hecho a la montaña; Ojos rojos.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "_id": "b3642f560fc57558",
+  "_key": "!actors!b3642f560fc57558",
+  "name": "Matón Mantis",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Duro"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Pistolero"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Fanático"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Tradicionalista"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 6,
+        "concept": "Tiroteo"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Ocultarse en las sombras"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Leyes del clan"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Acrobacias"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "A través de la mira del arma"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Mirar y callar"
+      },
+      "profesion": {
+        "value": 2,
+        "concept": "Técnicas poco ortodoxas"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 15,
+      "des": 13
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 277",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 6000,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Matón Mantis",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#00e5ff",
+        "background": "#0d1117"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

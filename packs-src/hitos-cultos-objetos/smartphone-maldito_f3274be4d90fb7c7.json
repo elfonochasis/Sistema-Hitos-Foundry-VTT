@@ -1,0 +1,27 @@
+{
+  "_id": "f3274be4d90fb7c7",
+  "_key": "!items!f3274be4d90fb7c7",
+  "name": "Smartphone maldito",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 2,
+    "componentes": "Fotografiar lo oculto 2",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 209",
+    "description": "<p>Teléfono transformado por fuerzas mágicas. En sus llamadas se oyen susurros que revelan secretos, mentiras y miedos del interlocutor; sus fotos y vídeos muestran lo oculto.</p><p><b>Habilidad arcana:</b> Fotografiar lo oculto 2.</p><p>El objeto usa su propia puntuación en la habilidad arcana indicada; quien lo emplea tira su Voluntad + esa puntuación y sufre las pérdidas de Estabilidad mental habituales.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

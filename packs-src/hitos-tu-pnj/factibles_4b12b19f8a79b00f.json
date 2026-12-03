@@ -1,0 +1,127 @@
+{
+  "_id": "4b12b19f8a79b00f",
+  "_key": "!actors!4b12b19f8a79b00f",
+  "name": "Factibles",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 6,
+        "concept": "Músculos de acero"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "Listo para la acción"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "La misión es lo que importa"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Muy preparado"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 6,
+        "concept": "Entrenamiento semanal"
+      },
+      "interaccion": {
+        "value": 9,
+        "concept": "Suprimir amenaza"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Técnicas de infiltración"
+      },
+      "combate": {
+        "value": 6,
+        "concept": "Te tengo en la mira"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Parco y escueto"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Información relevante para la misión"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "Paramilitar"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 8
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 24,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 20,
+      "des": 18
+    },
+    "iniciativa": 8,
+    "danio": {
+      "cuerpo": 3,
+      "distancia": 2
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 274",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 5500,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Factibles",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#00e5ff",
+        "background": "#0d1117"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

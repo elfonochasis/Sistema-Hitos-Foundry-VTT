@@ -1,0 +1,115 @@
+{
+  "_id": "9d67d640e3a75ae3",
+  "_key": "!actors!9d67d640e3a75ae3",
+  "name": "Mutanejo",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 2,
+        "concept": "/4"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "Patas largas"
+      },
+      "vol": {
+        "value": 1,
+        "concept": "Instinto primario"
+      },
+      "int": {
+        "value": 0,
+        "concept": ""
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 2,
+        "concept": "Salto y mordisco"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Huir de depredadores y buscar pareja"
+      },
+      "subterfugio": {
+        "value": 6,
+        "concept": "Camuflarse y temblar"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Nervioso"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 2
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 6,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 15,
+      "des": 13
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 346",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 7200,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Mutanejo",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "6d2578ddc4cf17de",
+  "_key": "!items!6d2578ddc4cf17de",
+  "name": "Arma de fuego media (fusil, subfusil, escopeta)",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "CM",
+    "aspectos": "Ruidosa",
+    "fuente": "Trauma Unit, pág. 22",
+    "description": "<p>Armas largas y subfusiles: potentes y ruidosas.</p><p><b>Daño:</b> CM. <b>Aspectos:</b> Ruidosa.</p><p><i>Daño en notación Hitos: m (dado menor), C (central) y M (mayor) de la tirada de ataque, combinables (mM, CM, mCM). «+1d», «+2d»… añaden dados extra. Se suma la bonificación al daño del atacante y la RD del blanco lo reduce.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

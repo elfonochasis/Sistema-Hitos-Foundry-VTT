@@ -1,0 +1,28 @@
+{
+  "_id": "ec46363457c78c1b",
+  "_key": "!items!ec46363457c78c1b",
+  "name": "Poción: Esencia de Dahba",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "alquimia",
+    "componentes": "1 vitriolo, 1 rebis, 2 azogue",
+    "duracion": "Instantáneo",
+    "coste": "Toxicidad 3",
+    "atributo": "int",
+    "fuente": "Taura, pág. 101",
+    "description": "<p>Recuperas 3 puntos de Fatiga.</p><ul><li><b>Componentes:</b> 1 vitriolo, 1 rebis, 2 azogue</li><li><b>Duración:</b> Instantáneo</li><li><b>Toxicidad:</b> 3</li></ul><p><i>Elaborar la poción requiere los componentes indicados. Cada dosis tiene el valor de Toxicidad señalado, que se acumula en quien la bebe según las reglas de alquimia del manual.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

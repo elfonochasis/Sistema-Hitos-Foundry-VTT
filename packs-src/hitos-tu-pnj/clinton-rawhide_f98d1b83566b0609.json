@@ -1,0 +1,127 @@
+{
+  "_id": "f98d1b83566b0609",
+  "_key": "!actors!f98d1b83566b0609",
+  "name": "Clinton Rawhide",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 8,
+        "concept": "Inquebrantable"
+      },
+      "ref": {
+        "value": 9,
+        "concept": "Donde pone el ojo pone la bala"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Alquien tiene que hacerlo"
+      },
+      "int": {
+        "value": 3,
+        "concept": "No se plantea mucho las cosas"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 10,
+        "concept": "Arsenal de combate"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Sentidos aumentados"
+      },
+      "ffisica": {
+        "value": 7,
+        "concept": "Bíceps de acero"
+      },
+      "subterfugio": {
+        "value": 2,
+        "concept": "Siempre de frente"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Alégrame el día"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Militar"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Jefe de seguridad"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 10
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 30,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 24,
+      "des": 22
+    },
+    "iniciativa": 10,
+    "danio": {
+      "cuerpo": 4,
+      "distancia": 2
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 175",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3200,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Clinton Rawhide",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#00e5ff",
+        "background": "#0d1117"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

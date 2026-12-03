@@ -1,0 +1,29 @@
+{
+  "_id": "6a0c1a710aa19f3a",
+  "_key": "!items!6a0c1a710aa19f3a",
+  "name": "Necronomicón (manuscrito completo en latín)",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/background.svg",
+  "system": {
+    "categoria": "tomo",
+    "valor": 12,
+    "dificultad": "16",
+    "componentes": "Una a criterio del director con máximo 12, hasta tres con máximo 8 y las que quiera con máximo 4; Hasta cinco que funcionen, según la copia",
+    "aspectos": "Es el tomo más codiciado; Escrito en latín; Algunos de sus fragmentos son locura en estado puro; Es mucho más que cuero, papel y tinta; Contiene fragmentos desvirtuados por las traducciones o las copias sucesivas",
+    "atributo": "int",
+    "fuente": "Cultos Innombrables, pág. 217",
+    "description": "<p>Escasísimo y celosamente guardado; cada copia difiere porque no todo se copió bien.</p><ul><li><b>Complejidad:</b> 16</li><li><b>Ocultismo:</b> 12</li><li><b>Habilidades arcanas:</b> Una a criterio del director con máximo 12, hasta tres con máximo 8 y las que quiera con máximo 4</li><li><b>Poderes superiores:</b> Hasta cinco que funcionen, según la copia</li></ul><p><b>Uso del tomo:</b> consultarlo exige horas de lectura y una prueba de Intelecto + Ocultismo (u otra habilidad adecuada) a una dificultad igual a su Complejidad; con éxito puede usarse su valor de Ocultismo en lugar del propio (con crítico, el máximo). Estudiar una habilidad arcana requiere Complejidad × puntuación horas y la misma prueba; después puede ejecutarse teniendo el tomo delante. Cada lectura o estudio hace perder m de Estabilidad mental. Los poderes superiores se realizan siguiendo sus instrucciones.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 4700,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

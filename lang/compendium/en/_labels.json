@@ -1,0 +1,37 @@
+{
+ "packs": {
+  "hitos-guia": "Hitos · System guide",
+  "hitos-macros": "Hitos · Macros",
+  "hitos-core-equipo": "Hitos · Equipment",
+  "hitos-core-implantes": "Hitos · Implants and mutations",
+  "hitos-core-razas": "Hitos · Races",
+  "hitos-core-bestiario": "Hitos · Bestiary and setting NPCs",
+  "hitos-core-arquetipos": "Hitos · Archetypal characters",
+  "hitos-cultos-equipo": "Cultos · Weapons and protection",
+  "hitos-cultos-magia": "Cultos · Arcane skills and greater powers",
+  "hitos-cultos-objetos": "Cultos · Objects of power and tomes",
+  "hitos-cultos-criaturas": "Cultos · Mythos creatures",
+  "hitos-cultos-pnj": "Cultos · Adventure NPCs",
+  "hitos-2084-equipo": "2084 · Equipment",
+  "hitos-2084-pnj": "2084 · Citizens, anticitizens and fauna",
+  "hitos-mr-equipo": "Mundo roto · Weapons and protection",
+  "hitos-mr-implantes": "Mundo roto · Implants",
+  "hitos-mr-despertados": "Mundo roto · Gifts of the Awakened",
+  "hitos-mr-pnj": "Mundo roto · Archetypes, beasts and NPCs",
+  "hitos-tu-equipo": "Trauma Unit · Equipment",
+  "hitos-tu-ciberimplantes": "Trauma Unit · Cyberimplants",
+  "hitos-tu-pnj": "Trauma Unit · Characters and antagonists",
+  "hitos-ur-equipo": "Unrealms · Weapons and protection",
+  "hitos-ur-razas": "Unrealms · Unreal races",
+  "hitos-ur-magia": "Unrealms · Official glyphs",
+  "hitos-taura-razas": "Taura · Races and lineages",
+  "hitos-taura-armamento": "Taura · Weapons and armour",
+  "hitos-taura-poderes": "Taura · Alchemy and fighting styles",
+  "hitos-taura-tretas": "Taura · Fencing tricks"
+ },
+ "folders": {
+  "Sistema Hitos": "Hitos System",
+  "Hitos · Guía": "Hitos · Guide",
+  "Hitos: Guía Genérica": "Hitos: Generic Guide"
+ }
+}

@@ -1,0 +1,123 @@
+{
+  "_id": "d819ce43b8fa3485",
+  "_key": "!actors!d819ce43b8fa3485",
+  "name": "Vecino psicópata",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Esconde fuerza tras su fachada"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Peligroso"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "El tipo que querrías como vecino"
+      },
+      "int": {
+        "value": 5,
+        "concept": "Ladino"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Apuñalarte en cuanto te das la vuelta"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Buscar al niño escondido"
+      },
+      "subterfugio": {
+        "value": 6,
+        "concept": "Monstruo oculto"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Cuida su cuerpo"
+      },
+      "interaccion": {
+        "value": 6,
+        "concept": "Sonrisa de oreja a oreja"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Conducir el carrito de los helados"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 12,
+      "des": 10
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 249",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4400,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Vecino psicópata",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#0f6b74",
+        "background": "#1d2a33"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

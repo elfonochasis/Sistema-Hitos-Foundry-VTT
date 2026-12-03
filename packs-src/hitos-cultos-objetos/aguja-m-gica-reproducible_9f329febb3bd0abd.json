@@ -1,0 +1,27 @@
+{
+  "_id": "9f329febb3bd0abd",
+  "_key": "!items!9f329febb3bd0abd",
+  "name": "Aguja Mágica (reproducible)",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 0,
+    "componentes": "Grabar símbolos mágicos (1-10 según su calidad)",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 203",
+    "description": "<p>Varilla de metal oscuro de un palmo terminada en punta, a veces con mango o símbolos. Graba casi cualquier superficie y permite inscribir hechizos en la propia esencia de un objeto, por lo que es esencial para muchos rituales. Como arma hace el daño de un arma similar.</p><p><b>Habilidad arcana:</b> Grabar símbolos mágicos (1-10 según su calidad).</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

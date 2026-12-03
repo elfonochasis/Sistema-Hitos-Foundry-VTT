@@ -1,0 +1,26 @@
+{
+  "_id": "6363b87dfc4a0ee4",
+  "_key": "!items!6363b87dfc4a0ee4",
+  "name": "Maldición horrenda",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "superior",
+    "atributo": "vol",
+    "coste": "Entereza: M / CM de Estabilidad mental",
+    "fuente": "Cultos Innombrables, pág. 200",
+    "description": "<p>Condena a la víctima a un final horrible. Se transforma sangre de la víctima en un polvo negro; la víctima debe ingerir o inhalar la mitad y el cultista la otra. La próxima vez que ambos duerman se encuentran en las Tierras del Sueño, donde se lanza la maldición: prueba enfrentada contra la Voluntad + Ocultismo (o habilidad arcana) de la víctima, superando además la dificultad. Al despertar estará maldita: una criatura de los Mitos acudirá a matarla y devorar su alma. Complicación: casi siempre tiene efectos inesperados.</p><p><b>Poder superior:</b> no se aprende como una habilidad; se ejecuta siguiendo instrucciones precisas (normalmente de un tomo) y cumpliendo sus condiciones. Tras la preparación, prueba de Voluntad + Ocultismo a la dificultad indicada. Si tiene éxito, quien lo realiza queda expuesto al pánico: prueba de Entereza, pierde M de Estabilidad mental si la supera y CM si falla. Si fracasa o no se siguen bien las instrucciones, no hay efecto ni pérdida, pero se pierden el tiempo y los materiales. Una pifia desata algo terrible. Varios cultistas pueden colaborar: basta un éxito, pero una sola pifia arruina el ritual. Memorizarlo cuesta un punto de habilidad (por cambio o mejora) tras semanas de estudio o cuatro o cinco ejecuciones con éxito.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 5600,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

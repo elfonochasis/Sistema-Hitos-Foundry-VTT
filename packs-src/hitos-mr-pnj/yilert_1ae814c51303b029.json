@@ -1,0 +1,140 @@
+{
+  "_id": "1ae814c51303b029",
+  "_key": "!actors!1ae814c51303b029",
+  "name": "Yilert",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Bibliotecario afortunado",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Encogido"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Distraído"
+      },
+      "vol": {
+        "value": 2,
+        "concept": "Obsesivo"
+      },
+      "int": {
+        "value": 7,
+        "concept": "Memoria prodigiosa"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 2,
+        "concept": "Lanzamiento de objetos que no sean libros"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Vista cansada"
+      },
+      "cultura": {
+        "value": 7,
+        "concept": "Clasificación y orden de la biblioteca"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Dolores de espalda crónicos."
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Buscar erratas"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Salir al exterior sin ser visto"
+      },
+      "profesion": {
+        "value": 1,
+        "concept": "Hablar sin prestar atención"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Leer y escribir",
+        "categoria": "otra",
+        "valor": 7,
+        "spent": false
+      },
+      {
+        "nombre": "Mundo Antiguo",
+        "categoria": "otra",
+        "valor": 7,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 239",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1100,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Yilert",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

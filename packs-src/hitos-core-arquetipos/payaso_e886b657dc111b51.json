@@ -1,0 +1,134 @@
+{
+  "_id": "e886b657dc111b51",
+  "_key": "!actors!e886b657dc111b51",
+  "name": "Payaso",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Fofo"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Movimientos torpes"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Tronchante"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Ingenioso"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 2,
+        "concept": "Lanzar tartas"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Disfraz"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Cabriolas graciosas"
+      },
+      "percepcion": {
+        "value": 2,
+        "concept": "Martillo gigante"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Trucos de magia"
+      },
+      "cultura": {
+        "value": 1,
+        "concept": "Tratar con las fieras"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "Hacer reír"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Globoflexia",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 245",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3100,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Payaso",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#0f6b74",
+        "background": "#1d2a33"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

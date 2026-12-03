@@ -1,0 +1,127 @@
+{
+  "_id": "1deb01b6ef26b163",
+  "_key": "!actors!1deb01b6ef26b163",
+  "name": "Packard",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Curtido"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "Esquivo"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Atrevido"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Insolente"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 5,
+        "concept": "Estar atento"
+      },
+      "ffisica": {
+        "value": 6,
+        "concept": "Huir de la policía"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Guerrilla urbana"
+      },
+      "subterfugio": {
+        "value": 7,
+        "concept": "Colarse sin ser visto"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Pedir ayuda"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Piratear"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Un poco de todo"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 17,
+      "des": 15
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 275",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 5600,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Packard",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#00e5ff",
+        "background": "#0d1117"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "_id": "87669cfcc93990c3",
+  "_key": "!items!87669cfcc93990c3",
+  "name": "Quimeras",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "+1 a elección",
+    "rasgos": "Aspecto: Instinto animal. Talento: una habilidad animal. Armas naturales",
+    "taras": "",
+    "ejemplos": "Época: Presente",
+    "fuente": "Taura, pág. 35",
+    "description": "<p>Criaturas fabricadas a partir de animales. Sus instintos marcan su carácter y sus tics, tienen una habilidad animal obligatoria y las armas naturales de los animales que las componen.</p><ul><li><b>Bonificación de característica:</b> +1 a elección</li><li><b>Rasgos:</b> Aspecto: Instinto animal. Talento: una habilidad animal. Armas naturales</li><li><b>Época jugable:</b> Presente</li></ul><p><i>Los aspectos raciales indican entre paréntesis las características a las que pueden asociarse. Cuantos más rasgos raciales tiene una raza, menos margen deja para personalizar al personaje.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

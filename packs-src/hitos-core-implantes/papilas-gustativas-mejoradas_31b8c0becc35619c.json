@@ -1,0 +1,30 @@
+{
+  "_id": "31b8c0becc35619c",
+  "_key": "!items!31b8c0becc35619c",
+  "name": "Papilas gustativas mejoradas",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Boca",
+    "tipo": "implante",
+    "beneficio": "Analizar sustancias y detectar venenos",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "",
+    "fuente": "Hitos: Guía Genérica, pág. 84",
+    "description": "<p>Sensores químicos en la lengua que identifican la composición de lo que se prueba y delatan la presencia de venenos.</p><ul><li><b>Tipo:</b> Ciberimplante</li><li><b>Zona:</b> Boca</li><li><b>Beneficio:</b> Analizar sustancias y detectar venenos</li></ul><p><b>Adquisición:</b> los ciberimplantes y mutaciones se pagan con Drama. Cada punto invertido equivale a 2 puntos de característica, 4 de habilidad, una capacidad nueva (que se anota como aspecto) o a mejorar una categoría de daño / ganar 2 de RD. Según la ambientación, el director puede dar una reserva de Drama propia para estas mejoras. La bonificación numérica de un modelo concreto puede variar entre +1 y +4.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

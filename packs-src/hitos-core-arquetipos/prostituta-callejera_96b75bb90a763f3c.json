@@ -1,0 +1,127 @@
+{
+  "_id": "96b75bb90a763f3c",
+  "_key": "!actors!96b75bb90a763f3c",
+  "name": "Prostituta callejera",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "La mala vida"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "A veces hay que salir corriendo"
+      },
+      "vol": {
+        "value": 2,
+        "concept": "Lo que sea por dinero"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Su escuela fue la calle"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 2,
+        "concept": "Lleva una navaja en el bolso"
+      },
+      "ffisica": {
+        "value": 2,
+        "concept": "Calle arriba, calle abajo"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Encontrar al pardillo es fácil, si sabes cómo"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "No sé de qué me habla, agente"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Hola, guapo, ¿quieres pasar un buen rato?"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Conozco cada baldosa de este barrio"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Su cuerpo como herramienta de trabajo"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 10,
+      "des": 8
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 246",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3500,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Prostituta callejera",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#0f6b74",
+        "background": "#1d2a33"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

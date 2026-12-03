@@ -1,0 +1,173 @@
+{
+  "_id": "96a2bd1401cbc62a",
+  "_key": "!actors!96a2bd1401cbc62a",
+  "name": "21 349 004 «orson»",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Locutor estrella",
+    "atributos": {
+      "for": {
+        "value": 2,
+        "concept": "Enjuto"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Dieciséis horas al día sobre una silla"
+      },
+      "vol": {
+        "value": 7,
+        "concept": "Voz casi hipnótica"
+      },
+      "int": {
+        "value": 5,
+        "concept": "Ingenioso"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 3,
+        "concept": "No necesita hacer trabajo físico"
+      },
+      "combate": {
+        "value": 1,
+        "concept": "Más de hablar que de pelear"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Tiene mil oídos"
+      },
+      "interaccion": {
+        "value": 6,
+        "concept": "Técnico de radiocomunicaciones"
+      },
+      "subterfugio": {
+        "value": 6,
+        "concept": "El rey de los dobles sentidos"
+      },
+      "cultura": {
+        "value": 8,
+        "concept": "La voz de Ciudad 22"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Normas"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 8,
+      "des": 6
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 0,
+      "distancia": 0
+    },
+    "ataques": "Sin armas +3 (m)",
+    "terror": "",
+    "fuente": "2084, pág. 183",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "hito1": {
+      "value": "Aunque tiene el permiso tácito de la ONU, su actividad no es del todo legal",
+      "spent": false
+    },
+    "hito2": {
+      "value": "En ocasiones da chivatazos a gente que está en el punto de mira de la ONU",
+      "spent": false
+    },
+    "hito3": {
+      "value": "Desde su oficina se ve prácticamente toda la ciudad",
+      "spent": false
+    },
+    "hito4": {
+      "value": "Ha hecho caer a gente que se creía intocable",
+      "spent": false
+    },
+    "complicacion": {
+      "value": "Mucha gente lo odia",
+      "spent": false
+    }
+  },
+  "items": [
+    {
+      "_id": "2d13698c1548f557",
+      "_key": "!actors.items!96a2bd1401cbc62a.2d13698c1548f557",
+      "name": "Sin armas",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "m",
+        "aspectos": "",
+        "fuente": "2084, pág. 183",
+        "description": "<p>Ataque del perfil: +3 (m).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 1200,
+  "flags": {
+    "hitos": {
+      "game": "2084"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "21 349 004 «orson»",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#2a6ebb",
+        "background": "#e6e9ec"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

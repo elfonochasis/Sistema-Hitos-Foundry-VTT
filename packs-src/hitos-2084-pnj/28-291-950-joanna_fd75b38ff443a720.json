@@ -1,0 +1,180 @@
+{
+  "_id": "fd75b38ff443a720",
+  "_key": "!actors!fd75b38ff443a720",
+  "name": "28 291 950 «joanna»",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Orgullosa de su herencia",
+    "atributos": {
+      "for": {
+        "value": 5,
+        "concept": "Alta y fuerte"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Nunca está dormida del todo"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Siempre hacia delante"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Solo confía en si misma"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 3,
+        "concept": "Con una mirada te calla"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Reparar armas de fuego"
+      },
+      "ffisica": {
+        "value": 2,
+        "concept": "Operaria de limpieza a la fuerza"
+      },
+      "subterfugio": {
+        "value": 6,
+        "concept": "Se machaca el cuerpo"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Su padre le enseñó capoeira"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Puro instinto"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "Escurrirse en la noche"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Se sabe las infracciones de memoria",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 7
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 21,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 14,
+      "des": 12
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "Sin armas +7 (m+2)",
+    "terror": "",
+    "fuente": "2084, pág. 190",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "hito1": {
+      "value": "Estudió mucho con la esperanza de llegar a casco azul, como su padre",
+      "spent": false
+    },
+    "hito2": {
+      "value": "En las pruebas físicas de su examen de ciudadanía tuvo que traicionar a su novio para aprobar",
+      "spent": false
+    },
+    "hito3": {
+      "value": "Ha conocido la opulencia y la pobreza extrema",
+      "spent": false
+    },
+    "hito4": {
+      "value": "Rechazó a uno de los instructores que le ofreció subir la nota del examen de ciudadanía a cambio de favores sexuales",
+      "spent": false
+    },
+    "complicacion": {
+      "value": "Su padre, un casco azul, fue declarado traidor y dado de baja",
+      "spent": false
+    }
+  },
+  "items": [
+    {
+      "_id": "8968ec1ac5fbf211",
+      "_key": "!actors.items!fd75b38ff443a720.8968ec1ac5fbf211",
+      "name": "Sin armas",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "m",
+        "aspectos": "",
+        "fuente": "2084, pág. 190",
+        "description": "<p>Ataque del perfil: +7 (m+2).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 2000,
+  "flags": {
+    "hitos": {
+      "game": "2084"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "28 291 950 «joanna»",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#2a6ebb",
+        "background": "#e6e9ec"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

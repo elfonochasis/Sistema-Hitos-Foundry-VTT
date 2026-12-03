@@ -1,0 +1,24 @@
+<section class="tab hitos-tab {{tab.cssClass}}" data-group="primary" data-tab="bio">
+  {{#if isNPC}}
+  <section class="hitos-panel">
+    <h3 class="hitos-panel__title">{{localize "Hitos.PNJ.Especial"}}</h3>
+    {{#if editable}}{{formInput fields.especial value=system.especial enriched=enriched.especial toggled=true name="system.especial"}}
+    {{else}}<div class="hitos-rich">{{{enriched.especial}}}</div>{{/if}}
+  </section>
+  {{/if}}
+  <section class="hitos-panel">
+    <h3 class="hitos-panel__title">{{localize "Hitos.Biografia"}}</h3>
+    {{#if editable}}{{formInput fields.biografia value=system.biografia enriched=enriched.biografia toggled=true name="system.biografia"}}
+    {{else}}<div class="hitos-rich">{{{enriched.biografia}}}</div>{{/if}}
+  </section>
+  <section class="hitos-panel">
+    <h3 class="hitos-panel__title">{{localize "Hitos.Descripcion"}}</h3>
+    {{#if editable}}{{formInput fields.descripcion value=system.descripcion enriched=enriched.descripcion toggled=true name="system.descripcion"}}
+    {{else}}<div class="hitos-rich">{{{enriched.descripcion}}}</div>{{/if}}
+  </section>
+  <section class="hitos-panel">
+    <h3 class="hitos-panel__title">{{localize "Hitos.Notas"}}</h3>
+    {{#if editable}}{{formInput fields.notas value=system.notas enriched=enriched.notas toggled=true name="system.notas"}}
+    {{else}}<div class="hitos-rich">{{{enriched.notas}}}</div>{{/if}}
+  </section>
+</section>

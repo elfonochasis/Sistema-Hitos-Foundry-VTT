@@ -1,0 +1,28 @@
+{
+  "_id": "f386574e95110dc5",
+  "_key": "!items!f386574e95110dc5",
+  "name": "Humanos",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "Ninguna",
+    "rasgos": "Libre acceso a metamagia, estilos de lucha y tecnología",
+    "taras": "",
+    "ejemplos": "Época: Cualquier época",
+    "fuente": "Taura, pág. 35",
+    "description": "<p>La raza dominante de Këllon. Sin rasgos especiales, pero con acceso libre a la metamagia, a todos los estilos de lucha y a la tecnología de su época: son los personajes más personalizables.</p><ul><li><b>Bonificación de característica:</b> Ninguna</li><li><b>Rasgos:</b> Libre acceso a metamagia, estilos de lucha y tecnología</li><li><b>Época jugable:</b> Cualquier época</li></ul><p><i>Los aspectos raciales indican entre paréntesis las características a las que pueden asociarse. Cuantos más rasgos raciales tiene una raza, menos margen deja para personalizar al personaje.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

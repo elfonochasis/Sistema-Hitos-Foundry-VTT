@@ -1,0 +1,127 @@
+{
+  "_id": "0d38149e37ccfd58",
+  "_key": "!actors!0d38149e37ccfd58",
+  "name": "Annais (Nina) Willkinson",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Energía para rato"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Vivaz"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "Querer es poder"
+      },
+      "int": {
+        "value": 6,
+        "concept": "Coherente"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 4,
+        "concept": "Observadora sagaz"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Siempre va en bici"
+      },
+      "combate": {
+        "value": 1,
+        "concept": "Llamar a seguridad"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Cualquier cosa por el bien de la naturaleza"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Colocar a cada uno en su sitio"
+      },
+      "cultura": {
+        "value": 8,
+        "concept": "Ecología"
+      },
+      "profesion": {
+        "value": 8,
+        "concept": "Administración sostenible"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 12,
+      "des": 10
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 146",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2600,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Annais (Nina) Willkinson",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#00e5ff",
+        "background": "#0d1117"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

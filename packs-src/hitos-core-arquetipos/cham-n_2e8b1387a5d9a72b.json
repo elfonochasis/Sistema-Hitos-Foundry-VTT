@@ -1,0 +1,134 @@
+{
+  "_id": "2e8b1387a5d9a72b",
+  "_key": "!actors!2e8b1387a5d9a72b",
+  "name": "Chamán",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Aborigen",
+    "atributos": {
+      "for": {
+        "value": 2,
+        "concept": "Todo tendones y huesos"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Movimientos fluidos"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Convincente"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Astuto"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 2,
+        "concept": "Lanza"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Historias de la tribu"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Vida salvaje"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Reconocer plantas y raíces"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Trucos de manos"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Maldiciones"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "Doctor brujo"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Venenos naturales",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 236",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1200,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Chamán",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#0f6b74",
+        "background": "#1d2a33"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

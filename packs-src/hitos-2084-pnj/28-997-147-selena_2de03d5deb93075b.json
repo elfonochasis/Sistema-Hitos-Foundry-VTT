@@ -1,0 +1,180 @@
+{
+  "_id": "2de03d5deb93075b",
+  "_key": "!actors!2de03d5deb93075b",
+  "name": "28 997 147 «selena»",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Archivista eficiente",
+    "atributos": {
+      "for": {
+        "value": 2,
+        "concept": "Poquita cosa"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Teclea muy rápido"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Mona"
+      },
+      "int": {
+        "value": 6,
+        "concept": "Organizada"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 4,
+        "concept": "Corretear"
+      },
+      "combate": {
+        "value": 1,
+        "concept": "Defenderse a duras penas"
+      },
+      "percepcion": {
+        "value": 7,
+        "concept": "Observar minuciosamente"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Pasar inadvertida"
+      },
+      "interaccion": {
+        "value": 6,
+        "concept": "Argumentar de forma lógica"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Números y normas"
+      },
+      "profesion": {
+        "value": 2,
+        "concept": "Pequeñas reparaciones"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Gestión de carpetas y expedientes",
+        "categoria": "combate",
+        "valor": 5,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 13,
+      "des": 11
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "Sin armas +5 (m+1)",
+    "terror": "",
+    "fuente": "2084, pág. 188",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "hito1": {
+      "value": "Raramente consigue dormir más de cinco horas en una noche",
+      "spent": false
+    },
+    "hito2": {
+      "value": "Se las ingenió para sacar una nota más alta de la que le tocaba en las pruebas de agudeza visual",
+      "spent": false
+    },
+    "hito3": {
+      "value": "Está convencida de que tenía que haber sacado una nota mucho más alta en su examen de ciudadanía",
+      "spent": false
+    },
+    "hito4": {
+      "value": "De niña pasaba su tiempo libre resolviendo acertijos matemáticos",
+      "spent": false
+    },
+    "complicacion": {
+      "value": "Padece un ligero problema de visión",
+      "spent": false
+    }
+  },
+  "items": [
+    {
+      "_id": "cd4eb2364b73a6f8",
+      "_key": "!actors.items!2de03d5deb93075b.cd4eb2364b73a6f8",
+      "name": "Sin armas",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "m",
+        "aspectos": "",
+        "fuente": "2084, pág. 188",
+        "description": "<p>Ataque del perfil: +5 (m+1).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 1600,
+  "flags": {
+    "hitos": {
+      "game": "2084"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "28 997 147 «selena»",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#2a6ebb",
+        "background": "#e6e9ec"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

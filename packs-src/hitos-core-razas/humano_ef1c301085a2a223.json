@@ -1,0 +1,28 @@
+{
+  "_id": "ef1c301085a2a223",
+  "_key": "!items!ef1c301085a2a223",
+  "name": "Humano",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "rasgoComun": "",
+    "rasgos": "",
+    "taras": "",
+    "caracteristica": "Puntuaciones según el nivel de poder (ver tabla)",
+    "fuente": "Hitos: Guía Genérica, pág. 58",
+    "description": "<p>La especie de referencia: versátil, ambiciosa y repartida por cualquier ambientación. No recibe rasgos especiales ni ajustes a las puntuaciones, de modo que reparte sus puntos de creación con total libertad según el nivel de poder de la partida.</p><p><i>Los rasgos raciales funcionan como aspectos: se activan para repetir o mejorar una tirada cuando la situación los hace relevantes, y el director puede activar las taras en contra (concediendo Drama).</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

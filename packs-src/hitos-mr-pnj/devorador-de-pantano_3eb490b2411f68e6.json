@@ -1,0 +1,120 @@
+{
+  "_id": "3eb490b2411f68e6",
+  "_key": "!actors!3eb490b2411f68e6",
+  "name": "Devorador de pantano",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/animal.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Cubierto de escamas húmedas"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Extremidades alargadas"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Debe alimentar a su tribu"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Estrategia innata"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 3,
+        "concept": "Mordisco y golpe de cola"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Corto de vista"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Acechar desde las aguas"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Vida en el pantano"
+      },
+      "interaccion": {
+        "value": 1,
+        "concept": "Lenguaje a base de siseos"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 14,
+      "des": 12
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 339",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Resistencia al daño:</b> Sus escamas le dan RD 2.</li></ul><p><i>Fuente: Postapocalyptica: Mundo roto, pág. 339.</i></p>"
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 6400,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Devorador de pantano",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/animal.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

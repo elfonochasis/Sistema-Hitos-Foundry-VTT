@@ -1,0 +1,95 @@
+{
+ "ce27d42d0222f2ab": {
+  "name": "Agent of the Society of Resurgence",
+  "fields": {
+   "system.concepto": "Covert operations agent",
+   "system.fuente": "Cultos Innombrables, p. 256"
+  },
+  "items": {
+   "b2ff65439a6ae804": {
+    "name": "Taser",
+    "system.description": "<p>Stat block attack: +10 (M+1).</p>"
+   },
+   "35ee56b90e8cefe4": {
+    "name": "Small pistol",
+    "system.description": "<p>Stat block attack: +10 (mM+1).</p>"
+   },
+   "3cc0132f35e65b04": {
+    "name": "Switchblade",
+    "system.description": "<p>Stat block attack: +10 (C+2).</p>"
+   }
+  }
+ },
+ "22460f005fb301f6": {
+  "name": "Serpent man in the service of the Society of Re",
+  "fields": {
+   "system.especial": "<h3>Special abilities</h3><ul><li><b>Obfuscation of Yig:</b> Its human form is a mask it can remove or swap for another; it imitates human voices, gestures and customs perfectly.</li></ul><p><i>Source: Cultos Innombrables, p. 260.</i></p>",
+   "system.concepto": "Serpent man in the service of the Society of Re-",
+   "system.fuente": "Cultos Innombrables, p. 260"
+  },
+  "items": {
+   "17a0100dca9f0d0a": {
+    "name": "Pistol",
+    "system.description": "<p>Stat block attack: +7 (mM).</p>"
+   },
+   "487f2daaa2fda8eb": {
+    "name": "Spit venom",
+    "system.description": "<p>Stat block attack: +7 (0 and venom: difficulty 15, m/mM).</p>"
+   },
+   "8d2af1b1756359e3": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "7424bf074ae70046": {
+  "name": "Initiate in the sacrifices to the Red Idol",
+  "fields": {
+   "system.especial": "<h3>Special abilities</h3><ul><li><b>Red Gift:</b> The power of the Red Idol empowers the body or destroys with a touch. Offensive: minor use at difficulty 9 + the victim's Willpower (M damage); intermediate at 14 + Willpower (CM to one or C to up to ten); greater at 19 + Willpower (mCM to one or M to up to ten). Empowering: a minor use (difficulty 7–11) grants a temporary aspect of enhanced physical ability for a scene.</li></ul><p><i>Source: Cultos Innombrables, p. 265.</i></p>",
+   "system.concepto": "Initiate in the sacrifices to the Red Idol",
+   "system.fuente": "Cultos Innombrables, p. 265"
+  },
+  "items": {
+   "bc5844cb7e818015": {
+    "name": "Switchblade",
+    "system.description": "<p>Stat block attack: +6 (C+1).</p>"
+   },
+   "d68f6c28b77ae9d6": {
+    "name": "Pistol",
+    "system.description": "<p>Stat block attack: +6 (mM).</p>"
+   }
+  }
+ },
+ "a8c5d226b1ea1510": {
+  "name": "Initiate in the sacrifices to the Red Idol",
+  "fields": {
+   "system.concepto": "Initiate in the sacrifices to the Red Idol",
+   "system.fuente": "Cultos Innombrables, p. 265"
+  },
+  "items": {
+   "2ea7b8baff4680c4": {
+    "name": "Claws",
+    "system.description": "<p>Stat block attack: +8 (C+2).</p>"
+   },
+   "c49d8e1729c8dfd8": {
+    "name": "Aluminium bat",
+    "system.description": "<p>Stat block attack: +8 (M+2).</p>"
+   },
+   "d68f6c28b77ae9d6": {
+    "name": "Pistol",
+    "system.description": "<p>Stat block attack: +8 (mM+1).</p>"
+   }
+  }
+ },
+ "35a4aabeae9aae36": {
+  "name": "Minor cult member in search of their big",
+  "fields": {
+   "system.concepto": "Minor cult member in search of their big",
+   "system.fuente": "Cultos Innombrables, p. 255"
+  },
+  "items": {
+   "d201c988e0a6c254": {
+    "system.description": "<p>Stat block attack: +6 (mM).</p>"
+   }
+  }
+ }
+}

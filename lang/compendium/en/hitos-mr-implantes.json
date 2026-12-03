@@ -1,0 +1,65 @@
+{
+ "38ed260abf2ddc78": {
+  "name": "Mechanical arm",
+  "fields": {
+   "system.description": "<p>A complete limb of pistons and gears that replaces the lost one.</p><ul><li><b>Possible benefits (choose one):</b> +2 to Reflexes / C melee damage / New skill</li><li><b>Possible complications:</b> Noisy / Jams / Uncontrollable spasms</li></ul><p><b>Use:</b> implants are grafted with the technoshamanic ritual «Supreme fusion» and paid for with Drama (each point gives 2 attribute points, 4 skill points, a new capability or +1 damage category / 2 DR). Choose <b>one</b> of the listed benefits and note <b>at least one</b> complication: it is the implant's source of drama. Using the superior capability the implant grants over the organic body costs a temporary drama point, and the points invested are subtracted from the total Drama pool.</p>",
+   "system.beneficio": "+2 to Reflexes / C melee damage / New skill",
+   "system.zona": "Arm",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 132"
+  }
+ },
+ "dbb2f7067b8bb592": {
+  "name": "Metal teeth or jaw",
+  "fields": {
+   "system.description": "<p>Pieces of metal riveted to the bone that allow biting like a fighting dog.</p><ul><li><b>Possible benefits (choose one):</b> C damage bite / New skill</li><li><b>Possible complications:</b> Eternal grin / Trouble speaking / Metallic taste</li></ul><p><b>Use:</b> implants are grafted with the technoshamanic ritual «Supreme fusion» and paid for with Drama (each point gives 2 attribute points, 4 skill points, a new capability or +1 damage category / 2 DR). Choose <b>one</b> of the listed benefits and note <b>at least one</b> complication: it is the implant's source of drama. Using the superior capability the implant grants over the organic body costs a temporary drama point, and the points invested are subtracted from the total Drama pool.</p>",
+   "system.beneficio": "C damage bite / New skill",
+   "system.zona": "Teeth",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 132"
+  }
+ },
+ "34dfaad1c55c3396": {
+  "name": "Mechanical hand",
+  "fields": {
+   "system.description": "<p>An articulated steel claw able to crush and pierce protection.</p><ul><li><b>Possible benefits (choose one):</b> C melee damage / Ignores the opponent's DR / New skill</li><li><b>Possible complications:</b> Poor precision / Stiff fingers / Shrill squeaking</li></ul><p><b>Use:</b> implants are grafted with the technoshamanic ritual «Supreme fusion» and paid for with Drama (each point gives 2 attribute points, 4 skill points, a new capability or +1 damage category / 2 DR). Choose <b>one</b> of the listed benefits and note <b>at least one</b> complication: it is the implant's source of drama. Using the superior capability the implant grants over the organic body costs a temporary drama point, and the points invested are subtracted from the total Drama pool.</p>",
+   "system.beneficio": "C melee damage / Ignores the opponent's DR / New skill",
+   "system.zona": "Hand",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 132"
+  }
+ },
+ "f44d3e880ccf13c4": {
+  "name": "Artificial ear",
+  "fields": {
+   "system.description": "<p>A metal ear with salvaged membranes that restores hearing, and sometimes improves it.</p><ul><li><b>Possible benefits (choose one):</b> +1 to Perception by hearing / Hear further or inaudible frequencies / New skill</li><li><b>Possible complications:</b> Distracted / Static noise / Sensitive to loud bangs</li></ul><p><b>Use:</b> implants are grafted with the technoshamanic ritual «Supreme fusion» and paid for with Drama (each point gives 2 attribute points, 4 skill points, a new capability or +1 damage category / 2 DR). Choose <b>one</b> of the listed benefits and note <b>at least one</b> complication: it is the implant's source of drama. Using the superior capability the implant grants over the organic body costs a temporary drama point, and the points invested are subtracted from the total Drama pool.</p>",
+   "system.beneficio": "+1 to Perception by hearing / Hear further or inaudible frequencies / New skill",
+   "system.zona": "Ear",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 132"
+  }
+ },
+ "a9e76999bec0c3b8": {
+  "name": "Artificial eye",
+  "fields": {
+   "system.description": "<p>An eyeball of glass and circuits that technoshamans graft into the empty socket.</p><ul><li><b>Possible benefits (choose one):</b> +1 to Perception by sight / Infrared or thermal vision / New skill</li><li><b>Possible complications:</b> Constant itch / Annoying hum / Too hot</li></ul><p><b>Use:</b> implants are grafted with the technoshamanic ritual «Supreme fusion» and paid for with Drama (each point gives 2 attribute points, 4 skill points, a new capability or +1 damage category / 2 DR). Choose <b>one</b> of the listed benefits and note <b>at least one</b> complication: it is the implant's source of drama. Using the superior capability the implant grants over the organic body costs a temporary drama point, and the points invested are subtracted from the total Drama pool.</p>",
+   "system.beneficio": "+1 to Perception by sight / Infrared or thermal vision / New skill",
+   "system.zona": "Eye",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 132"
+  }
+ },
+ "6d07ad9b0692cf74": {
+  "name": "Mechanical leg",
+  "fields": {
+   "system.description": "<p>A leg of iron and springs that supports, runs and kicks hard.</p><ul><li><b>Possible benefits (choose one):</b> +2 to Reflexes / C melee damage / New skill</li><li><b>Possible complications:</b> Random stiffness / Unstoppable / The joints need care</li></ul><p><b>Use:</b> implants are grafted with the technoshamanic ritual «Supreme fusion» and paid for with Drama (each point gives 2 attribute points, 4 skill points, a new capability or +1 damage category / 2 DR). Choose <b>one</b> of the listed benefits and note <b>at least one</b> complication: it is the implant's source of drama. Using the superior capability the implant grants over the organic body costs a temporary drama point, and the points invested are subtracted from the total Drama pool.</p>",
+   "system.beneficio": "+2 to Reflexes / C melee damage / New skill",
+   "system.zona": "Leg",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 132"
+  }
+ },
+ "284f9ce3beca3f8d": {
+  "name": "Chest plate",
+  "fields": {
+   "system.description": "<p>Forged sheet metal fixed to the chest; it protects and can hide small compartments.</p><ul><li><b>Possible benefits (choose one):</b> DR 4 / Compartments / New skill</li><li><b>Possible complications:</b> Stiffness / Inner cold / Stabbing pains</li></ul><p><b>Use:</b> implants are grafted with the technoshamanic ritual «Supreme fusion» and paid for with Drama (each point gives 2 attribute points, 4 skill points, a new capability or +1 damage category / 2 DR). Choose <b>one</b> of the listed benefits and note <b>at least one</b> complication: it is the implant's source of drama. Using the superior capability the implant grants over the organic body costs a temporary drama point, and the points invested are subtracted from the total Drama pool.</p>",
+   "system.beneficio": "DR 4 / Compartments / New skill",
+   "system.zona": "Plate",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 132"
+  }
+ }
+}

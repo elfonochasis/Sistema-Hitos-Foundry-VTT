@@ -1,0 +1,29 @@
+{
+  "_id": "ee609918418d37b7",
+  "_key": "!items!ee609918418d37b7",
+  "name": "No muertos",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "Fortaleza",
+    "rasgoComun": "Autonomía",
+    "rasgos": "Arma natural (fauces), Devorar, Difícil de matar, Infravisión, Orientación bajo tierra, Robusto",
+    "taras": "Hedor putrefacto o Sustancia exterminadora",
+    "ejemplos": "Baja autoestima, Callado, Desconfiado, Olor a descomposición, Inquietante",
+    "fuente": "Unrealms, pág. 29",
+    "description": "<p>Personas que volvieron de la muerte con su alma y su voluntad intactas, atadas a un cuerpo que se descompone. Resisten un castigo enorme, pero para curarse deben reemplazar partes o devorar carne fresca.</p><ul><li><b>Característica irreal:</b> Fortaleza (2 puntos extra en creación, máximo 12).</li><li><b>Rasgo racial común:</b> Autonomía — No necesita comer, beber, dormir ni respirar, no se cansa, no enferma y no puede ser envenenado.</li></ul><h3>Rasgos raciales (elige uno al crear; el resto se gana con la experiencia)</h3><ul><li><b>Arma natural (fauces):</b> Cuernos, garras, fauces, aguijón o similar: ataca como con un arma ligera cuerpo a cuerpo (daño C salvo indicación).</li><li><b>Devorar:</b> Comiendo un cadáver o bebiendo su sangre durante al menos un minuto, recupera Resistencia como si activara un aspecto (M en lugar de C si está herido; C en lugar de m si está incapacitado).</li><li><b>Difícil de matar:</b> No sufre penalización por estar herido; solo al quedar incapacitado.</li><li><b>Infravisión:</b> Ve las masas de calor en grises y rojos (es su única forma de ver); distingue nervios o mentiras por los cambios de temperatura.</li><li><b>Orientación bajo tierra:</b> Bajo tierra siempre sabe la hora del día, dónde está el norte y cómo volver.</li><li><b>Robusto:</b> Nunca sufre daño masivo.</li></ul><h3>Tara racial (una)</h3><ul><li><b>Hedor putrefacto:</b> Olor a podredumbre: aspecto negativo en todas sus interacciones.</li><li><b>Sustancia exterminadora:</b> Una sustancia (plata, hierro frío, sal…) le da un aspecto negativo y le causa daño doble.</li></ul><p><b>Aspectos típicos:</b> Baja autoestima, Callado, Desconfiado, Olor a descomposición, Inquietante.</p><p><i>Los rasgos marcados con «requiere Drama» se activan gastando un punto dramático o agotando el aspecto. Cuando una tara da un aspecto negativo, se usa el dado m en las tiradas afectadas (o C si a la vez se activa un aspecto positivo).</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

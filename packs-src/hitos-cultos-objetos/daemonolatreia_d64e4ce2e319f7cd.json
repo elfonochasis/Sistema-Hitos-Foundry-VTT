@@ -1,0 +1,29 @@
+{
+  "_id": "d64e4ce2e319f7cd",
+  "_key": "!items!d64e4ce2e319f7cd",
+  "name": "Daemonolatreia",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/background.svg",
+  "system": {
+    "categoria": "tomo",
+    "valor": 5,
+    "dificultad": "10",
+    "componentes": "Ninguna; Ninguno",
+    "aspectos": "No contiene hechizos, solo insinuaciones y descripciones; Contiene mucha información histórica; Contiene poca información fiable sobre los Mitos",
+    "atributo": "int",
+    "fuente": "Cultos Innombrables, pág. 213",
+    "description": "<p>Guía de 1595 del juez Nicholas Remy (Remigius) sobre la brujería y cómo perseguirla, llena de leyendas.</p><ul><li><b>Complejidad:</b> 10</li><li><b>Ocultismo:</b> 5</li><li><b>Habilidades arcanas:</b> Ninguna</li><li><b>Poderes superiores:</b> Ninguno</li></ul><p><b>Uso del tomo:</b> consultarlo exige horas de lectura y una prueba de Intelecto + Ocultismo (u otra habilidad adecuada) a una dificultad igual a su Complejidad; con éxito puede usarse su valor de Ocultismo en lugar del propio (con crítico, el máximo). Estudiar una habilidad arcana requiere Complejidad × puntuación horas y la misma prueba; después puede ejecutarse teniendo el tomo delante. Cada lectura o estudio hace perder m de Estabilidad mental. Los poderes superiores se realizan siguiendo sus instrucciones.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 3100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

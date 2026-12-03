@@ -1,0 +1,127 @@
+{
+  "_id": "fdf8138148523a12",
+  "_key": "!actors!fdf8138148523a12",
+  "name": "Yolanda Banks",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Resistente"
+      },
+      "ref": {
+        "value": 4,
+        "concept": ""
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Alta moralidad"
+      },
+      "int": {
+        "value": 7,
+        "concept": "Adelantada a su tiempo"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 5,
+        "concept": "Acostumbrada a correr"
+      },
+      "subterfugio": {
+        "value": 7,
+        "concept": "Sabe pasar inadvertida"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Cultura popular"
+      },
+      "combate": {
+        "value": 3,
+        "concept": "Espray de pimienta"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Atención por los detalles"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "Demasiado introvertida"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Artista callejera"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 14,
+      "des": 12
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 140",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2300,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Yolanda Banks",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#00e5ff",
+        "background": "#0d1117"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

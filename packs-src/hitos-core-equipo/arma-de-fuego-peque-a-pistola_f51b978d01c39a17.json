@@ -1,0 +1,26 @@
+{
+  "_id": "f51b978d01c39a17",
+  "_key": "!items!f51b978d01c39a17",
+  "name": "Arma de fuego pequeña (pistola)",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "mM",
+    "aspectos": "Se puede esconder",
+    "fuente": "Hitos: Guía Genérica, pág. 41",
+    "description": "<p>Pistolas y revólveres: fáciles de esconder.</p><p><b>Daño:</b> mM. <b>Aspectos:</b> Se puede esconder.</p><p><i>Daño en notación Hitos: m (dado menor), C (central) y M (mayor) de la tirada de ataque, combinables (mM, CM, mCM). «+1d», «+2d»… añaden dados extra. Se suma la bonificación al daño del atacante y la RD del blanco lo reduce.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

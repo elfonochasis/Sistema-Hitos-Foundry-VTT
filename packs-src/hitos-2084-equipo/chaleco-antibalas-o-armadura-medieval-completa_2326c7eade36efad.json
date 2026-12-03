@@ -1,0 +1,26 @@
+{
+  "_id": "2326c7eade36efad",
+  "_key": "!items!2326c7eade36efad",
+  "name": "Chaleco antibalas o armadura medieval completa",
+  "type": "armor",
+  "img": "systems/hitos/assets/icons/armor.svg",
+  "system": {
+    "rd": 8,
+    "equipped": false,
+    "aspectos": "Pesada; Incómoda",
+    "fuente": "2084, pág. 59",
+    "description": "<p>Protección pesada: muy eficaz, pero entorpece los movimientos.</p><p><b>RD:</b> 8 · aspectos «Pesada» e «Incómoda».</p><p><i>La Resistencia al Daño (RD) se resta de cada impacto recibido mientras la protección está equipada.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

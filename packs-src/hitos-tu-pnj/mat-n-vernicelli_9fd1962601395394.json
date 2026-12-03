@@ -1,0 +1,127 @@
+{
+  "_id": "9fd1962601395394",
+  "_key": "!actors!9fd1962601395394",
+  "name": "Matón Vernicelli",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Amedrentadores"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Letales"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Baciamano"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Nunca digas lo que piensas"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 5,
+        "concept": "Deja el arma, coge los cannoli"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Boca cerrada y ojos abiertos"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "No me preguntes por mis negocios"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Corpulentos"
+      },
+      "subterfugio": {
+        "value": 6,
+        "concept": "Una oferta que no podrá rechazar"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Dinero y amistad, agua y aceite"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Lunes, martes, jueves, miércoles…"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 15,
+      "des": 13
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 268",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4500,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Matón Vernicelli",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#00e5ff",
+        "background": "#0d1117"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

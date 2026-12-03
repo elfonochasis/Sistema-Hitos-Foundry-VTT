@@ -1,0 +1,127 @@
+{
+  "_id": "2be27e01ba50fe7c",
+  "_key": "!actors!2be27e01ba50fe7c",
+  "name": "Bris Tol",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Conductor en ciernes",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Numerosas cicatrices"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Rápida reacción"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Empecinado"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Duro de mollera"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Resistente a los golpes"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Moverse en silencio"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Esquivar ataques"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "No se le escapa nada"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Hablar de coches"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Vehículos de cuatro ruedas"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Conducir cualquier cosa"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 14,
+      "des": 12
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 256",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1900,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Bris Tol",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

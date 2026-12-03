@@ -1,0 +1,27 @@
+{
+  "_id": "aa1d167ebef2d7af",
+  "_key": "!items!aa1d167ebef2d7af",
+  "name": "Cuerno Negro",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 8,
+    "componentes": "Llamada al infinito 8",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 205",
+    "description": "<p>Cuerno retorcido de ninguna criatura terrestre, pegajoso al tacto y tallado con runas y formas tentaculares. Su sonido ululante parece arañar la realidad y atrae seres de más allá; sus resultados son imprevisibles.</p><p><b>Habilidad arcana:</b> Llamada al infinito 8.</p><p>El objeto usa su propia puntuación en la habilidad arcana indicada; quien lo emplea tira su Voluntad + esa puntuación y sufre las pérdidas de Estabilidad mental habituales.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

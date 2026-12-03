@@ -1,0 +1,27 @@
+{
+  "_id": "c1c124e8dd8052f3",
+  "_key": "!items!c1c124e8dd8052f3",
+  "name": "Arma de fuego grande",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "mCM",
+    "tipoDanio": "P",
+    "fortaleza": "5",
+    "fuente": "Taura, pág. 66",
+    "description": "<p>Daño mCM de tipo penetrante; requiere Fortaleza 5 para manejarla con soltura. El nivel de daño puede variar según la calidad del arma (m, C o M). Recargar un arma de fuego requiere un turno.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

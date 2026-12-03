@@ -1,0 +1,127 @@
+{
+  "_id": "559a4d8b071a3338",
+  "_key": "!actors!559a4d8b071a3338",
+  "name": "Averiada",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Vieja loca incomprensible",
+    "atributos": {
+      "for": {
+        "value": 1,
+        "concept": "Escuchimizada"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Acostumbrada a esquivar piedras"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "Nunca deja de parlotear incoherencias"
+      },
+      "int": {
+        "value": 7,
+        "concept": "Totalmente ida"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 6,
+        "concept": "Ver lo que otros no ven"
+      },
+      "cultura": {
+        "value": 7,
+        "concept": "Saber lo que está por venir"
+      },
+      "ffisica": {
+        "value": 2,
+        "concept": "Subirse al tejado de su casa"
+      },
+      "combate": {
+        "value": 3,
+        "concept": "Aguantar impactos"
+      },
+      "subterfugio": {
+        "value": 6,
+        "concept": "Incomprensibles mensajes"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Críptica"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Ermitaña"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 10,
+      "des": 8
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 290",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3000,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Averiada",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

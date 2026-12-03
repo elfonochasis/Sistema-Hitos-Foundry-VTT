@@ -1,0 +1,25 @@
+{
+  "_id": "25d58a58b81073d4",
+  "_key": "!items!25d58a58b81073d4",
+  "name": "Omnisciencia",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "sacerdocio",
+    "atributo": "vol",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 183",
+    "description": "<p>Lectura de mente fugaz: un destello de ideas, imágenes o recuerdos breves sobre lo que el jugador quiera averiguar. Un éxito da un fragmento útil; cada 2 puntos de margen, la información es más amplia o más clara.</p><p><b>Sometimiento:</b> la tirada es Voluntad + la habilidad de Sometimiento (cuyo nombre debe ser concreto, como «Voz penetrante»). Requiere percibir al blanco. Contra otro personaje, la dificultad es 10 + su Voluntad + modificadores: quiere ser afectado −5; dormido o relajado −2; resiste activamente +2; herido −2; incapacitado o moribundo −5; orden acorde con sus creencias −2, contraria +2, peligrosa +4; no humano +2 a +4; de otra cultura +1; sin inteligencia superior −2. En ataques mentales: solo dolor −2; cada categoría extra de daño +2.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

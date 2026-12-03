@@ -1,0 +1,26 @@
+{
+  "_id": "c909ebd3e42e7af9",
+  "_key": "!items!c909ebd3e42e7af9",
+  "name": "Traje completo de kevlar",
+  "type": "armor",
+  "img": "systems/hitos/assets/icons/armor.svg",
+  "system": {
+    "rd": 10,
+    "equipped": false,
+    "aspectos": "Pesada; Incómoda",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 115",
+    "description": "<p>Protección integral de uso militar o policial; pesada e incómoda.</p><p><b>RD:</b> 10 · aspectos «Pesada» e «Incómoda».</p><p><i>La Resistencia al Daño (RD) se resta de cada impacto recibido mientras la protección está equipada.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

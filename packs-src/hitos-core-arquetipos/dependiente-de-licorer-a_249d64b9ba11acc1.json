@@ -1,0 +1,123 @@
+{
+  "_id": "249d64b9ba11acc1",
+  "_key": "!actors!249d64b9ba11acc1",
+  "name": "Dependiente de licorería",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Le han disparado ya tres veces"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Mejor sentado que de pie"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Despierto las 24 horas"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Suspicaz"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 4,
+        "concept": "Vigilar posibles hurtos"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Bajar cajas al almacén"
+      },
+      "combate": {
+        "value": 1,
+        "concept": "Forcejear con atracadores"
+      },
+      "subterfugio": {
+        "value": 2,
+        "concept": "Escopeta bajo el mostrador"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Timar al pardillo"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Tendero"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 10,
+      "des": 8
+    },
+    "iniciativa": 3,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 238",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1600,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Dependiente de licorería",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#0f6b74",
+        "background": "#1d2a33"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

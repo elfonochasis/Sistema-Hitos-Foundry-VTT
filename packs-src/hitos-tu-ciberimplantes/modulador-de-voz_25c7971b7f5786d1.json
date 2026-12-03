@@ -1,0 +1,60 @@
+{
+  "_id": "25c7971b7f5786d1",
+  "_key": "!items!25c7971b7f5786d1",
+  "name": "Modulador de voz",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Laringe",
+    "beneficio": "+2 a Interacción y Subterfugio con la voz",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "",
+    "fuente": "Trauma Unit, pág. 13",
+    "description": "<p>Altera timbre, tono y acento a voluntad: +2 a Interacción y a Subterfugio cuando la voz es determinante.</p><ul><li><b>Tipo:</b> Ciberimplante</li><li><b>Zona:</b> Laringe</li><li><b>Beneficio:</b> +2 a Interacción y Subterfugio con la voz</li></ul><p><b>Transhumanismo:</b> cada ciberimplante suma su valor a la puntuación de Transhumanismo del personaje (los que causan daño suman un punto extra). Cuanto más alta, más cerca estará de sufrir ciberneurosis. El coste se paga en Drama como en las reglas generales de implantes.</p>"
+  },
+  "effects": [
+    {
+      "_id": "bca28b19e929b00c",
+      "_key": "!items.effects!25c7971b7f5786d1.bca28b19e929b00c",
+      "name": "Modulador de voz",
+      "img": "systems/hitos/assets/icons/implant.svg",
+      "changes": [
+        {
+          "key": "system.habilidades.interaccion.value",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "description": "",
+      "origin": null,
+      "statuses": [],
+      "flags": {},
+      "tint": "#ffffff",
+      "type": "base",
+      "system": {},
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "flags": {},
+  "folder": null,
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "_id": "55795a84608ec48d",
+  "_key": "!actors!55795a84608ec48d",
+  "name": "Tecnochamán",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 2,
+        "concept": "Maneja piezas pesadas"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Se mueve mucho en el taller"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "Empatía tecnológica"
+      },
+      "int": {
+        "value": 5,
+        "concept": "Comprensión tecnológica"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 3,
+        "concept": "Rebuscar entre chatarra"
+      },
+      "ffisica": {
+        "value": 2,
+        "concept": "Llave inglesa"
+      },
+      "combate": {
+        "value": 6,
+        "concept": "Maneja piezas diminutas"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Quitarle importancia al valor de un mecanismo"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Tecnojerga"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Doctrina del Gran Relojero"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Mecánica"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Capaz de escuchar a las máquinas",
+        "categoria": "otra",
+        "valor": 5,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 335",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "entereza": {
+      "value": 8
+    },
+    "estabilidadMental": {
+      "value": 0,
+      "max": 24
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 5700,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Tecnochamán",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

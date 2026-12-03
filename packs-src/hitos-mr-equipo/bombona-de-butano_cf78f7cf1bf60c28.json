@@ -1,0 +1,26 @@
+{
+  "_id": "cf78f7cf1bf60c28",
+  "_key": "!items!cf78f7cf1bf60c28",
+  "name": "Bombona de butano",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "m+C+M",
+    "aspectos": "Explosivo",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 117",
+    "description": "<p>Explosivo improvisado o recuperado. Quien esté en el centro de la explosión sufre el daño total (m+C+M); quien tenga cobertura o consiga alejarse a tiempo recibe solo el daño parcial (M).</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "_id": "f2e2cd842007eef4",
+  "_key": "!actors!f2e2cd842007eef4",
+  "name": "Yukiko Nohara",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 2,
+        "concept": "Delgada"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "Senshi Ketto"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "Compañía, honor, familia"
+      },
+      "int": {
+        "value": 8,
+        "concept": "Respiro la red"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 5,
+        "concept": "Curso de defensa personal"
+      },
+      "percepcion": {
+        "value": 7,
+        "concept": "Sexto sentido"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Siempre detrás de un teclado"
+      },
+      "subterfugio": {
+        "value": 6,
+        "concept": "Trampas informáticas"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "¿Nos conocemos? :("
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "La red me lo explica todo"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Programadora informática"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 16,
+      "des": 14
+    },
+    "iniciativa": 10,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 126",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1800,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Yukiko Nohara",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#00e5ff",
+        "background": "#0d1117"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

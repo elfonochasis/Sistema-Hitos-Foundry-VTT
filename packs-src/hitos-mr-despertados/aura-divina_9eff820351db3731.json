@@ -1,0 +1,25 @@
+{
+  "_id": "9eff820351db3731",
+  "_key": "!items!9eff820351db3731",
+  "name": "Aura divina",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "sacerdocio",
+    "atributo": "vol",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 183",
+    "description": "<p>El sacerdote se convierte en un faro que atrae todas las miradas. Los afectados descuidan lo demás: penalización en sus tiradas de Percepción sobre cualquier otra cosa y bonificación a las tiradas sociales del sacerdote con ellos. Dura tantos asaltos como el margen de éxito, o una escena entera si el contexto ayuda (por ejemplo, durante un oficio). Afectar a más blancos encarece la tirada: +1 por un blanco extra, +3 por dos a cuatro, +5 por una reunión pequeña y +10 por toda una congregación (se usa la Voluntad más alta del grupo).</p><p><b>Sometimiento:</b> la tirada es Voluntad + la habilidad de Sometimiento (cuyo nombre debe ser concreto, como «Voz penetrante»). Requiere percibir al blanco. Contra otro personaje, la dificultad es 10 + su Voluntad + modificadores: quiere ser afectado −5; dormido o relajado −2; resiste activamente +2; herido −2; incapacitado o moribundo −5; orden acorde con sus creencias −2, contraria +2, peligrosa +4; no humano +2 a +4; de otra cultura +1; sin inteligencia superior −2. En ataques mentales: solo dolor −2; cada categoría extra de daño +2.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "bdc770d00ecf2555",
+  "_key": "!items!bdc770d00ecf2555",
+  "name": "Ataque de animal pequeño o enjambre",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "cuerpo",
+    "damage": "1",
+    "aspectos": "Inofensivo salvo en grupo",
+    "fuente": "2084, pág. 59",
+    "description": "<p>Picaduras, arañazos o mordiscos de criaturas diminutas. Solo inflige 1 punto, pero en grupo puede ser letal.</p><p><b>Daño:</b> 1. <b>Aspectos:</b> Inofensivo salvo en grupo.</p><p><i>Daño en notación Hitos: m (dado menor), C (central) y M (mayor) de la tirada de ataque, combinables (mM, CM, mCM). «+1d», «+2d»… añaden dados extra. Se suma la bonificación al daño del atacante y la RD del blanco lo reduce.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

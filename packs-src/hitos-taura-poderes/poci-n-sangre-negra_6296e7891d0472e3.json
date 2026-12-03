@@ -1,0 +1,28 @@
+{
+  "_id": "6296e7891d0472e3",
+  "_key": "!items!6296e7891d0472e3",
+  "name": "Poción: Sangre negra",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "alquimia",
+    "componentes": "1 cinabrio, 3 vitriolo, 1 rebis, 1 éter",
+    "duracion": "Larga",
+    "coste": "Toxicidad 3",
+    "atributo": "int",
+    "fuente": "Taura, pág. 101",
+    "description": "<p>Mejora el sistema inmunitario.</p><ul><li><b>Componentes:</b> 1 cinabrio, 3 vitriolo, 1 rebis, 1 éter</li><li><b>Duración:</b> Larga</li><li><b>Toxicidad:</b> 3</li></ul><p><i>Elaborar la poción requiere los componentes indicados. Cada dosis tiene el valor de Toxicidad señalado, que se acumula en quien la bebe según las reglas de alquimia del manual.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

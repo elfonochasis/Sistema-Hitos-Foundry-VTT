@@ -1,0 +1,27 @@
+{
+  "_id": "6ca664e613c306af",
+  "_key": "!items!6ca664e613c306af",
+  "name": "Polvo de Ibn Ghazi (reproducible)",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 0,
+    "componentes": "Signo de Voor (1-10 según su calidad)",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 209",
+    "description": "<p>Polvo alquímico que revela lo oculto, incluso lo invisible por medios mágicos; cada uso consume un pellizco. Su magia puede delatar la posición y naturaleza de quien lo usa ante criaturas sobrenaturales.</p><p><b>Habilidad arcana:</b> Signo de Voor (1-10 según su calidad).</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

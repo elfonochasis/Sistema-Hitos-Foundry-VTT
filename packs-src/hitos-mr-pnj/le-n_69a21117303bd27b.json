@@ -1,0 +1,115 @@
+{
+  "_id": "69a21117303bd27b",
+  "_key": "!actors!69a21117303bd27b",
+  "name": "León",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 8,
+        "concept": "Depredador natural"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "Elástico y veloz"
+      },
+      "vol": {
+        "value": 1,
+        "concept": "Supervivencia de la manada"
+      },
+      "int": {
+        "value": 0,
+        "concept": ""
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Abalanzarse"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Observar sin ser visto"
+      },
+      "ffisica": {
+        "value": 6,
+        "concept": "Garras y dientes"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Encontrar comida"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 8
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 24,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 17,
+      "des": 15
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 3,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 342",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 6700,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "León",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

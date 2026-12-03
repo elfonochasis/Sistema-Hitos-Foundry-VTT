@@ -1,0 +1,29 @@
+{
+  "_id": "4db71fb86d976de7",
+  "_key": "!items!4db71fb86d976de7",
+  "name": "Daemons",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "Intelecto o Reflejos",
+    "rasgoComun": "Arma natural (cuernos)",
+    "rasgos": "Alas planeadoras, Ataque elemental (aliento de fuego), Cola, Ocultarse en las sombras, Teleportación cercana, Visión en la penumbra",
+    "taras": "Hedor a azufre o Los animales lo odian",
+    "ejemplos": "Adusto, Intimidante, Introspectivo, Voz profunda",
+    "fuente": "Unrealms, pág. 24",
+    "description": "<p>Seres de piel rojiza, cuernos, cola o pezuñas que inspiraron a los demonios de muchas culturas. Serios, calculadores e introspectivos, prefieren mover los hilos desde la sombra en despachos y consejos.</p><ul><li><b>Característica irreal:</b> Intelecto o Reflejos (2 puntos extra en creación, máximo 12).</li><li><b>Rasgo racial común:</b> Arma natural (cuernos) — Cuernos, garras, fauces, aguijón o similar: ataca como con un arma ligera cuerpo a cuerpo (daño C salvo indicación).</li></ul><h3>Rasgos raciales (elige uno al crear; el resto se gana con la experiencia)</h3><ul><li><b>Alas planeadoras:</b> Alas de cuero o plumas para planear desde lo alto sin daño por caída; planeando, salta el triple de lo normal.</li><li><b>Ataque elemental (aliento de fuego):</b> (Requiere Drama o agotar el aspecto.) Aliento o mirada de un elemento elegido al crear el personaje, en un área de 3 m: los afectados hacen Reflejos + Forma física a 16; si lo superan sufren m, si no, M.</li><li><b>Cola:</b> Cola prensil (sujeta pero no manipula) que también sirve de arma natural de daño C.</li><li><b>Ocultarse en las sombras:</b> (Requiere Drama o agotar el aspecto.) Se funde con la oscuridad: aspecto positivo en penumbra durante tantos asaltos como su Voluntad.</li><li><b>Teleportación cercana:</b> (Requiere Drama o agotar el aspecto.) Se teletransporta a un lugar visible a Intelecto + 3 metros.</li><li><b>Visión en la penumbra:</b> Ve con claridad con la mínima luz, pero nada en oscuridad total.</li></ul><h3>Tara racial (una)</h3><ul><li><b>Hedor a azufre:</b> Olor que le otorga un aspecto negativo en todas sus interacciones.</li><li><b>Los animales lo odian:</b> Los animales se alteran a su lado y pueden atacarle si está a menos de 5 m.</li></ul><p><b>Aspectos típicos:</b> Adusto, Intimidante, Introspectivo, Voz profunda.</p><p><i>Los rasgos marcados con «requiere Drama» se activan gastando un punto dramático o agotando el aspecto. Cuando una tara da un aspecto negativo, se usa el dado m en las tiradas afectadas (o C si a la vez se activa un aspecto positivo).</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

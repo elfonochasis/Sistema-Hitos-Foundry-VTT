@@ -1,0 +1,134 @@
+{
+  "_id": "bed06f1904adeaab",
+  "_key": "!actors!bed06f1904adeaab",
+  "name": "Guardián",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 6,
+        "concept": "Grande"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Atento"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Autoritario"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Táctico"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 4,
+        "concept": "Vigilar sospechosos"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Intimidar"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Entrenado"
+      },
+      "combate": {
+        "value": 6,
+        "concept": "Inmovilizar"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Chantajear"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Bajos fondos"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Vigilancia y control"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 7
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 21,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 15,
+      "des": 13
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 3,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 332",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "entereza": {
+      "value": 4
+    },
+    "estabilidadMental": {
+      "value": 0,
+      "max": 12
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 5100,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Guardián",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

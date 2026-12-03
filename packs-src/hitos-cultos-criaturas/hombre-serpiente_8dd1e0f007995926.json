@@ -1,0 +1,149 @@
+{
+  "_id": "8dd1e0f007995926",
+  "_key": "!actors!8dd1e0f007995926",
+  "name": "Hombre Serpiente",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/animal.svg",
+  "system": {
+    "concepto": "Siervo de las bestias lunares",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Inasequible al cansancio"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "3   Movimientos mecánicos"
+      },
+      "vol": {
+        "value": 1,
+        "concept": "Vive para servir"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Simple"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 2,
+        "concept": "Defenderse"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Vigilar"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Conocimiento de Leng"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Trabajo extenuante"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Servir a sus amos"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "Aplacar a su amo"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 3
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 9,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 8
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "Sin armas +5 (m+1)",
+    "terror": "Desasosiego (fácil, 0/1). casi completa eliminación de casi todos los herejes. Además, el propio Yig maldijo a los super",
+    "fuente": "Cultos Innombrables, pág. 141",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "4644a6b01e127dcd",
+      "_key": "!actors.items!8dd1e0f007995926.4644a6b01e127dcd",
+      "name": "Sin armas",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "m",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 141",
+        "description": "<p>Ataque del perfil: +5 (m+1).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 1200,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Hombre Serpiente",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/animal.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#8fb04a",
+        "background": "#0e0d0a"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

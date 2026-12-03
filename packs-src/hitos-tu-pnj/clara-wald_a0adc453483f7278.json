@@ -1,0 +1,127 @@
+{
+  "_id": "a0adc453483f7278",
+  "_key": "!actors!a0adc453483f7278",
+  "name": "Clara Wald",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Complexión fuerte"
+      },
+      "ref": {
+        "value": 10,
+        "concept": "Soy una hoja al viento…"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Serenidad contagiosa"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Siempre hay una manera"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 5,
+        "concept": "Ha estado en algún que otro tiroteo"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Vuelo sigiloso"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Cargar con pesadas piezas"
+      },
+      "percepcion": {
+        "value": 7,
+        "concept": "Enlace neuronal con la valquiria"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Prefiero los VTOL"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Piezas y engranajes"
+      },
+      "profesion": {
+        "value": 9,
+        "concept": "Piloto de valquiria"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 20,
+      "des": 18
+    },
+    "iniciativa": 12,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 174",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3100,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Clara Wald",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#00e5ff",
+        "background": "#0d1117"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

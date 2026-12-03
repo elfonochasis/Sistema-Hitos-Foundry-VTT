@@ -1,0 +1,30 @@
+{
+  "_id": "52a60ce3b4a07beb",
+  "_key": "!items!52a60ce3b4a07beb",
+  "name": "Acontecimiento de estocada",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "categoria": "treta",
+    "escuela": "Sable",
+    "maestria": 1,
+    "beneficio": "Generas el aspecto «Distancia corta segura».",
+    "perjuicio": "Ninguno.",
+    "danioNivel": 0,
+    "atributo": "ref",
+    "fuente": "Taura, pág. 82",
+    "description": "<p>Estocadas o cortes marcados para acortar distancia con un rival en guardia.</p><ul><li><b>Escuela:</b> Sable</li><li><b>Beneficio al tener éxito:</b> Generas el aspecto «Distancia corta segura».</li><li><b>Perjuicio al fracasar:</b> Ninguno.</li></ul><p><i>Declara las tretas antes de tirar con el arma predilecta de tu escuela (las generales valen para cualquier arma). La suma de Maestría no puede pasar de la mitad de tus Reflejos; las de Maestría 4 o 5 cuestan un punto dramático. Con éxito obtienes todos los beneficios; si fallas, todos los perjuicios. Los aspectos creados duran lo razonable (un turno para una finta, hasta recoger el arma para un desarme…).</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 3900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

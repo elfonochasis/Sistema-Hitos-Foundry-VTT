@@ -1,0 +1,25 @@
+{
+  "_id": "5279e0ca1f9a0373",
+  "_key": "!items!5279e0ca1f9a0373",
+  "name": "Castigo divino",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "sacerdocio",
+    "atributo": "vol",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 183",
+    "description": "<p>Ataque mental que hiere al blanco con daño m. Por cada +2 que el sacerdote añada voluntariamente a la dificultad, el daño sube una categoría (C, M, m+C…), a riesgo de no alcanzar la cifra y no causar nada.</p><p><b>Sometimiento:</b> la tirada es Voluntad + la habilidad de Sometimiento (cuyo nombre debe ser concreto, como «Voz penetrante»). Requiere percibir al blanco. Contra otro personaje, la dificultad es 10 + su Voluntad + modificadores: quiere ser afectado −5; dormido o relajado −2; resiste activamente +2; herido −2; incapacitado o moribundo −5; orden acorde con sus creencias −2, contraria +2, peligrosa +4; no humano +2 a +4; de otra cultura +1; sin inteligencia superior −2. En ataques mentales: solo dolor −2; cada categoría extra de daño +2.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

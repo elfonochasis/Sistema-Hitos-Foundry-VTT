@@ -1,0 +1,28 @@
+{
+  "_id": "db149e6d46c7c142",
+  "_key": "!items!db149e6d46c7c142",
+  "name": "Poción: Colibrí",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "alquimia",
+    "componentes": "1 vitriolo, 2 rebis, 1 éter",
+    "duracion": "Corta",
+    "coste": "Toxicidad 2",
+    "atributo": "int",
+    "fuente": "Taura, pág. 101",
+    "description": "<p>Cicatrización acelerada.</p><ul><li><b>Componentes:</b> 1 vitriolo, 2 rebis, 1 éter</li><li><b>Duración:</b> Corta</li><li><b>Toxicidad:</b> 2</li></ul><p><i>Elaborar la poción requiere los componentes indicados. Cada dosis tiene el valor de Toxicidad señalado, que se acumula en quien la bebe según las reglas de alquimia del manual.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

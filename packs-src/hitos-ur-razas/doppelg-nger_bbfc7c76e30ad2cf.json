@@ -1,0 +1,29 @@
+{
+  "_id": "bbfc7c76e30ad2cf",
+  "_key": "!items!bbfc7c76e30ad2cf",
+  "name": "Doppelgänger",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "Intelecto o Reflejos",
+    "rasgoComun": "Cambio del propio aspecto",
+    "rasgos": "Anodino, Camuflaje, Memoria eidética, Políglota, Telepatía, Visión en la penumbra",
+    "taras": "Los animales lo odian o Vida complicada",
+    "ejemplos": "Curioso, Engañoso, Esquivo, Manipulador, Nómada",
+    "fuente": "Unrealms, pág. 32",
+    "description": "<p>Raza de ejemplo creada con las reglas de razas propias: seres casi sin rasgos, de piel gris o marfil, capaces de adoptar cualquier apariencia. Espías e infiltrados natos.</p><ul><li><b>Característica irreal:</b> Intelecto o Reflejos (2 puntos extra en creación, máximo 12).</li><li><b>Rasgo racial común:</b> Cambio del propio aspecto — (Requiere Drama o agotar el aspecto.) Adopta cualquier forma humanoide de masa similar, voz incluida, sin patrón; dura 10 minutos por punto de Voluntad. Un ojo necesita una prueba media para ver su forma real.</li></ul><h3>Rasgos raciales (elige uno al crear; el resto se gana con la experiencia)</h3><ul><li><b>Anodino:</b> Apariencia corriente y fácil de olvidar: se cuela en casi cualquier parte y los testigos no logran describirlo.</li><li><b>Camuflaje:</b> (Requiere Drama o agotar el aspecto.) Toma el color y la textura del entorno: sus pruebas de sigilo se benefician como si hubiera gastado un punto dramático durante tantos asaltos como su Voluntad.</li><li><b>Memoria eidética:</b> Recuerda con exactitud todo lo que ha visto, oído o leído.</li><li><b>Políglota:</b> Entiende y habla cualquier idioma que oiga.</li><li><b>Telepatía:</b> Comunicación mental con criaturas que vea o que le vean.</li><li><b>Visión en la penumbra:</b> Ve con claridad con la mínima luz, pero nada en oscuridad total.</li></ul><h3>Tara racial (una)</h3><ul><li><b>Los animales lo odian:</b> Los animales se alteran a su lado y pueden atacarle si está a menos de 5 m.</li><li><b>Vida complicada:</b> Recibe una segunda complicación que no le da Drama al activarse.</li></ul><p><b>Aspectos típicos:</b> Curioso, Engañoso, Esquivo, Manipulador, Nómada.</p><p><i>Los rasgos marcados con «requiere Drama» se activan gastando un punto dramático o agotando el aspecto. Cuando una tara da un aspecto negativo, se usa el dado m en las tiradas afectadas (o C si a la vez se activa un aspecto positivo).</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

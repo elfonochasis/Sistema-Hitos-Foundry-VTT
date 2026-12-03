@@ -1,0 +1,27 @@
+{
+  "_id": "09c791c16a85544e",
+  "_key": "!items!09c791c16a85544e",
+  "name": "Anillo de Dolor de Shude’Mell",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 5,
+    "componentes": "Signo rojo de Shude’Mell 5",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 203",
+    "description": "<p>Banda de cobre con una piedra roja grabada con el signo de Shude'Mell. Puesto y pronunciando la palabra mágica, lanza el signo rojo contra quien señale su portador. Existen al menos cinco. Complicaciones: al anillo le gusta infligir dolor; no distingue amigos de enemigos.</p><p><b>Habilidad arcana:</b> Signo rojo de Shude’Mell 5.</p><p>El objeto usa su propia puntuación en la habilidad arcana indicada; quien lo emplea tira su Voluntad + esa puntuación y sufre las pérdidas de Estabilidad mental habituales.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

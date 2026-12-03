@@ -1,0 +1,141 @@
+{
+  "_id": "7e35fac3d1aef6ee",
+  "_key": "!actors!7e35fac3d1aef6ee",
+  "name": "Sacerdote",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Darlo todo por su fe"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Dios guía mis manos"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "No abandono mis creencias"
+      },
+      "int": {
+        "value": 5,
+        "concept": "Poseo La Verdad Absoluta"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 2,
+        "concept": "Defender su fe"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Convencer al rebaño"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Acostumbrado al sacrificio"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Conocer al pecador"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Interpretar los hechos a su conveniencia"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Dar sermones"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Su propia religión"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Extender La Palabra",
+        "categoria": "otra",
+        "valor": 6,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 10,
+      "des": 8
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 334",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "entereza": {
+      "value": 8
+    },
+    "estabilidadMental": {
+      "value": 0,
+      "max": 24
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 5500,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Sacerdote",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

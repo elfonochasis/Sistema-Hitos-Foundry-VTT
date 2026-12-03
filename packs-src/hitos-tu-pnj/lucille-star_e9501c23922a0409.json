@@ -1,0 +1,127 @@
+{
+  "_id": "e9501c23922a0409",
+  "_key": "!actors!e9501c23922a0409",
+  "name": "Lucille Star",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Voluptuosa"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Calmada"
+      },
+      "vol": {
+        "value": 7,
+        "concept": "Falsa inocencia"
+      },
+      "int": {
+        "value": 6,
+        "concept": "Deductiva"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 2,
+        "concept": "Sedentaria"
+      },
+      "combate": {
+        "value": 3,
+        "concept": "Patada en la entrepierna"
+      },
+      "percepcion": {
+        "value": 8,
+        "concept": "Atenta a los detalles"
+      },
+      "subterfugio": {
+        "value": 7,
+        "concept": "Parecer una mosquita muerta"
+      },
+      "interaccion": {
+        "value": 10,
+        "concept": "Puedes confiar en mí"
+      },
+      "cultura": {
+        "value": 7,
+        "concept": "Quién es quién en Detroit"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Hostelería"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 10,
+      "des": 8
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 66",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 300,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Lucille Star",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#00e5ff",
+        "background": "#0d1117"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

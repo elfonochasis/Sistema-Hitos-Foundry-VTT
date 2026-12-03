@@ -1,0 +1,28 @@
+{
+  "_id": "571f3e4986565fbb",
+  "_key": "!items!571f3e4986565fbb",
+  "name": "Impulso arcano",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "glifo",
+    "atributo": "vol",
+    "damage": "",
+    "coste": "1 punto de cobertura",
+    "fuente": "Unrealms, pág. 60",
+    "alertaAIT": false,
+    "description": "<p>Aspecto a favor en la siguiente acción del lanzador.</p><p><i>Lanzar un glifo es una prueba de la habilidad arcana correspondiente y consume puntos de cobertura; un glifo mal ocultado puede alertar a la AIT.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "_id": "9bf669d31e60c676",
+  "_key": "!items!9bf669d31e60c676",
+  "name": "Control ambiental",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "glifo",
+    "atributo": "vol",
+    "damage": "",
+    "coste": "1 punto de cobertura",
+    "fuente": "Unrealms, pág. 60",
+    "alertaAIT": false,
+    "description": "<p>Controla frío, calor, lluvia, niebla o viento en una zona pequeña durante un minuto.</p><p><i>Lanzar un glifo es una prueba de la habilidad arcana correspondiente y consume puntos de cobertura; un glifo mal ocultado puede alertar a la AIT.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

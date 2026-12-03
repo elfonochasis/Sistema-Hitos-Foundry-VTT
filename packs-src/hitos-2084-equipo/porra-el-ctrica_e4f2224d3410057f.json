@@ -1,0 +1,26 @@
+{
+  "_id": "e4f2224d3410057f",
+  "_key": "!items!e4f2224d3410057f",
+  "name": "Porra eléctrica",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "cuerpo",
+    "damage": "C",
+    "aspectos": "No es tan fácil de manejar como parece; Dolorosa; La batería dura bastante",
+    "fuente": "2084, pág. 119",
+    "description": "<p>Encendida, la víctima hace una prueba de Aguante a dificultad 12 o queda aturdida M turnos.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

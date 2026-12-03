@@ -1,0 +1,29 @@
+{
+  "_id": "848acec1d8ae901f",
+  "_key": "!items!848acec1d8ae901f",
+  "name": "Medianos",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "Reflejos",
+    "rasgoComun": "Pequeño tamaño",
+    "rasgos": "Anodino, Dedos ágiles, No deja huella, Perseverante, Precisión, Visión en la penumbra",
+    "taras": "Miedo a la soledad",
+    "ejemplos": "Bravucón, Bribón, Curioso, Descarado, Silencioso",
+    "fuente": "Unrealms, pág. 29",
+    "description": "<p>Goblins, gnomos y halflings: pequeños, de orejas puntiagudas y manos rápidas. Curiosos e inquietos, a menudo usan patrones infantiles y cambian de ciudad para evitar preguntas.</p><ul><li><b>Característica irreal:</b> Reflejos (2 puntos extra en creación, máximo 12).</li><li><b>Rasgo racial común:</b> Pequeño tamaño — No supera 1,20 m y no puede usar armas grandes.</li></ul><h3>Rasgos raciales (elige uno al crear; el resto se gana con la experiencia)</h3><ul><li><b>Anodino:</b> Apariencia corriente y fácil de olvidar: se cuela en casi cualquier parte y los testigos no logran describirlo.</li><li><b>Dedos ágiles:</b> Aspecto positivo en las pruebas de destreza manual.</li><li><b>No deja huella:</b> No deja rastro ni hace ruido al moverse: aspecto positivo en las pruebas de sigilo.</li><li><b>Perseverante:</b> +1 acumulativo por cada reintento de una prueba fallida (máximo la mitad de su Voluntad).</li><li><b>Precisión:</b> Tras apuntar al menos un asalto, puede repetir uno de sus dados en un ataque a distancia.</li><li><b>Visión en la penumbra:</b> Ve con claridad con la mínima luz, pero nada en oscuridad total.</li></ul><h3>Tara racial (una)</h3><ul><li><b>Miedo a la soledad:</b> Aspecto negativo si no tiene un compañero a tantos metros como su Voluntad.</li></ul><p><b>Aspectos típicos:</b> Bravucón, Bribón, Curioso, Descarado, Silencioso.</p><p><i>Los rasgos marcados con «requiere Drama» se activan gastando un punto dramático o agotando el aspecto. Cuando una tara da un aspecto negativo, se usa el dado m en las tiradas afectadas (o C si a la vez se activa un aspecto positivo).</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

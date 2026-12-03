@@ -1,0 +1,127 @@
+{
+  "_id": "719528e866fdda78",
+  "_key": "!actors!719528e866fdda78",
+  "name": "Fast Eddie",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Brazos de hierro"
+      },
+      "ref": {
+        "value": 7,
+        "concept": "El mejor sobre cuatro ruedas"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Sin miedo"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Listillo"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 5,
+        "concept": "Atento al retrovisor"
+      },
+      "ffisica": {
+        "value": 8,
+        "concept": "Piloto de carreras"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Deportes de velocidad"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Pendenciero"
+      },
+      "interaccion": {
+        "value": 6,
+        "concept": "Piezas del mercado negro"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Fiestas de la jet set"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Mecánica"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 17,
+      "des": 15
+    },
+    "iniciativa": 8,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 103",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1000,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Fast Eddie",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#00e5ff",
+        "background": "#0d1117"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

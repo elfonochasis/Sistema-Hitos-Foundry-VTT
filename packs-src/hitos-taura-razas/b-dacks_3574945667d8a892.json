@@ -1,0 +1,59 @@
+{
+  "_id": "3574945667d8a892",
+  "_key": "!items!3574945667d8a892",
+  "name": "Bódacks",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "+1 Voluntad",
+    "rasgos": "Aspectos: Obeso; Comerciante nato. Talento: Respiración acuática",
+    "taras": "",
+    "ejemplos": "Época: Edad Oscura y Presente",
+    "fuente": "Taura, pág. 35",
+    "description": "<p>Raza anfibia y corpulenta, famosa por su olfato para el negocio. Respiran bajo el agua y suelen cargar con los aspectos «Obeso» y «Comerciante nato».</p><ul><li><b>Bonificación de característica:</b> +1 Voluntad</li><li><b>Rasgos:</b> Aspectos: Obeso; Comerciante nato. Talento: Respiración acuática</li><li><b>Época jugable:</b> Edad Oscura y Presente</li></ul><p><i>Los aspectos raciales indican entre paréntesis las características a las que pueden asociarse. Cuantos más rasgos raciales tiene una raza, menos margen deja para personalizar al personaje.</i></p>"
+  },
+  "effects": [
+    {
+      "_id": "902a0e26f25ab363",
+      "_key": "!items.effects!3574945667d8a892.902a0e26f25ab363",
+      "name": "+1 Voluntad",
+      "img": "systems/hitos/assets/icons/race.svg",
+      "changes": [
+        {
+          "key": "system.atributos.vol.value",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "description": "",
+      "origin": null,
+      "statuses": [],
+      "flags": {},
+      "tint": "#ffffff",
+      "type": "base",
+      "system": {},
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "flags": {},
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

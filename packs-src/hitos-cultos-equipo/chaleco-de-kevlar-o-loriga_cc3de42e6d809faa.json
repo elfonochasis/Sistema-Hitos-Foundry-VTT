@@ -1,0 +1,26 @@
+{
+  "_id": "cc3de42e6d809faa",
+  "_key": "!items!cc3de42e6d809faa",
+  "name": "Chaleco de kevlar o loriga",
+  "type": "armor",
+  "img": "systems/hitos/assets/icons/armor.svg",
+  "system": {
+    "rd": 6,
+    "equipped": false,
+    "aspectos": "",
+    "fuente": "Cultos Innombrables, pág. 50",
+    "description": "<p>Protección ligera del torso, eficaz contra impactos y cortes.</p><p><b>RD:</b> 6.</p><p><i>La Resistencia al Daño (RD) se resta de cada impacto recibido mientras la protección está equipada.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

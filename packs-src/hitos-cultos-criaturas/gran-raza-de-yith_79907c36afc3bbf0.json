@@ -1,0 +1,202 @@
+{
+  "_id": "79907c36afc3bbf0",
+  "_key": "!actors!79907c36afc3bbf0",
+  "name": "Gran Raza de Yith",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/horror.svg",
+  "system": {
+    "concepto": "Viajero del espacio-tiempo",
+    "atributos": {
+      "for": {
+        "value": 15,
+        "concept": "Por algo los llaman GRAN Raza*"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "2  Se mueve con torpeza*"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Condescendiente con las razas inferiores"
+      },
+      "int": {
+        "value": 7,
+        "concept": "Más allá de la concepción humana"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 3,
+        "concept": "Moverse solo lo necesario"
+      },
+      "combate": {
+        "value": 6,
+        "concept": "Arma lanzarrayos"
+      },
+      "percepcion": {
+        "value": 7,
+        "concept": "Ojos que todo lo ven"
+      },
+      "cultura": {
+        "value": 10,
+        "concept": "Biblioteca del saber"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Pasar por humano"
+      },
+      "interaccion": {
+        "value": 7,
+        "concept": "Entrar en la mente"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Viajar en el tiempo"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 17
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 51,
+      "consolidated": 0
+    },
+    "rd": 4,
+    "defensa": {
+      "normal": 13,
+      "des": 10
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 5,
+      "distancia": 1
+    },
+    "ataques": "Pinzas +8 (C+5), Arma lanzarrayos +8 (mCM+1)",
+    "terror": "Miedo (media, m/M).",
+    "fuente": "Cultos Innombrables, pág. 136",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Entrar en la mente:</b> Intercambia su cuerpo con el de otro ser (como el poder «Cambiar de recipiente») y lee las mentes que considera inferiores.</li><li><b>Viajar en el tiempo:</b> Proyecta su consciencia a cualquier época para intercambiar el cuerpo con un ser adecuado; si no lo encuentra, solo puede observar.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 136.</i></p>"
+  },
+  "items": [
+    {
+      "_id": "6f2ff18148e0e904",
+      "_key": "!actors.items!79907c36afc3bbf0.6f2ff18148e0e904",
+      "name": "Pinzas",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "C",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 136",
+        "description": "<p>Ataque del perfil: +8 (C+5).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    },
+    {
+      "_id": "86505c48551b9984",
+      "_key": "!actors.items!79907c36afc3bbf0.86505c48551b9984",
+      "name": "Arma lanzarrayos",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "distancia",
+        "damage": "mCM",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 136",
+        "description": "<p>Ataque del perfil: +8 (mCM+1).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    },
+    {
+      "_id": "e748cacabe7a4f5b",
+      "_key": "!actors.items!79907c36afc3bbf0.e748cacabe7a4f5b",
+      "name": "Protección natural",
+      "type": "armor",
+      "img": "systems/hitos/assets/icons/armor.svg",
+      "system": {
+        "rd": 4,
+        "equipped": true,
+        "fuente": "Cultos Innombrables, pág. 136"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 700,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Gran Raza de Yith",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/horror.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#8fb04a",
+        "background": "#0e0d0a"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "_id": "027da396933a3ce2",
+  "_key": "!actors!027da396933a3ce2",
+  "name": "Femme fatale",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 2,
+        "concept": "Cuerpo frágil"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Movimientos gráciles"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Sensual"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Rubia, pero no tonta"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 2,
+        "concept": "Un arma oculta"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Buen ojo para lo caro"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Cultura de escort"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "La mejor noche de tu vida"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Hacerse la inocente"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Jugar con los hombres"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Vivir sin esfuerzo"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 14,
+      "des": 12
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 239",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1900,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Femme fatale",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#0f6b74",
+        "background": "#1d2a33"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

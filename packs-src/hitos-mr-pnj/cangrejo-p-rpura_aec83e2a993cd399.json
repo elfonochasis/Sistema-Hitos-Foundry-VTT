@@ -1,0 +1,112 @@
+{
+  "_id": "aec83e2a993cd399",
+  "_key": "!actors!aec83e2a993cd399",
+  "name": "Cangrejo Púrpura",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/animal.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Duro caparazón"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Ágil en entornos húmedos"
+      },
+      "vol": {
+        "value": 1,
+        "concept": "Eliminar rivales en su territorio"
+      },
+      "int": {
+        "value": 0,
+        "concept": ""
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Incansable luchador"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Agarre con pinzas"
+      },
+      "percepcion": {
+        "value": 2,
+        "concept": "Defender su territorio"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 3
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 9,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 2,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 337",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Reducción de daño:</b> Su caparazón le da RD 1.</li></ul><p><i>Fuente: Postapocalyptica: Mundo roto, pág. 337.</i></p>"
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 6100,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Cangrejo Púrpura",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/animal.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

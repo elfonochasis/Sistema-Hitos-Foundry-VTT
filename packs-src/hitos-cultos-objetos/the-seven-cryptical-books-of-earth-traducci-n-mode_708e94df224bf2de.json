@@ -1,0 +1,29 @@
+{
+  "_id": "708e94df224bf2de",
+  "_key": "!items!708e94df224bf2de",
+  "name": "The Seven Cryptical Books of Earth (traducción moderna al inglés)",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/background.svg",
+  "system": {
+    "categoria": "tomo",
+    "valor": 4,
+    "dificultad": "18",
+    "componentes": "Ninguna (la traducción ha desvirtuado los conjuros); Niebla maldita",
+    "aspectos": "Su contenido es un enigma que debe resolverse; Los problemas de traducción dificultan mucho interpretarlo correctamente; Sabiduría completamente enloquecedora",
+    "atributo": "int",
+    "fuente": "Cultos Innombrables, pág. 212",
+    "description": "<p>Edición inglesa relativamente asequible; puede encontrarse en librerías de viejo.</p><ul><li><b>Complejidad:</b> 18</li><li><b>Ocultismo:</b> 4</li><li><b>Habilidades arcanas:</b> Ninguna (la traducción ha desvirtuado los conjuros)</li><li><b>Poderes superiores:</b> @UUID[Compendium.hitos.hitos-cultos-magia.Item.8c7789ad7fc93833]{Niebla maldita}</li></ul><p><b>Uso del tomo:</b> consultarlo exige horas de lectura y una prueba de Intelecto + Ocultismo (u otra habilidad adecuada) a una dificultad igual a su Complejidad; con éxito puede usarse su valor de Ocultismo en lugar del propio (con crítico, el máximo). Estudiar una habilidad arcana requiere Complejidad × puntuación horas y la misma prueba; después puede ejecutarse teniendo el tomo delante. Cada lectura o estudio hace perder m de Estabilidad mental. Los poderes superiores se realizan siguiendo sus instrucciones.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 4300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

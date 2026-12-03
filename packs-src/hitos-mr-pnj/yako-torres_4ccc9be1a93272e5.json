@@ -1,0 +1,140 @@
+{
+  "_id": "4ccc9be1a93272e5",
+  "_key": "!actors!4ccc9be1a93272e5",
+  "name": "Yako Torres",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Tecnochamán frustrado",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Duro"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Inquieto"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "No aguanta la frustración"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Duro de oído"
+      }
+    },
+    "habilidades": {
+      "interaccion": {
+        "value": 5,
+        "concept": "Comunicación con tecnoespíritus"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Delgado como una vara"
+      },
+      "combate": {
+        "value": 4,
+        "concept": "Escopeta"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Distinguir metales de calidad"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Simular lealtades"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Charla intrascendente"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "El Éter"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Credo tecnochamánico",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      },
+      {
+        "nombre": "Herrero",
+        "categoria": "otra",
+        "valor": 6,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 13,
+      "des": 11
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 238",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1000,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Yako Torres",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

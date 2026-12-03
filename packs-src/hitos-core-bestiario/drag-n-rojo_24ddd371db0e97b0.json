@@ -1,0 +1,127 @@
+{
+  "_id": "24ddd371db0e97b0",
+  "_key": "!actors!24ddd371db0e97b0",
+  "name": "Dragón rojo",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/criatura.svg",
+  "system": {
+    "concepto": "Bestia mitológica",
+    "atributos": {
+      "for": {
+        "value": 20,
+        "concept": "Majestuoso"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "Depredador natural"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Avaricioso"
+      },
+      "int": {
+        "value": 8,
+        "concept": "Siglos a sus espaldas"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 6,
+        "concept": "Garras y cola"
+      },
+      "percepcion": {
+        "value": 7,
+        "concept": "Vigilar su tesoro"
+      },
+      "ffisica": {
+        "value": 8,
+        "concept": "Todo músculos y escamas"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Aliento de fuego"
+      },
+      "interaccion": {
+        "value": 9,
+        "concept": "Nunca confíes en un dragón"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Perdonar la vida"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Acertijos en la oscuridad"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 22
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 66,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 19,
+      "des": 17
+    },
+    "iniciativa": 10,
+    "danio": {
+      "cuerpo": 6,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 179",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 200,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Dragón rojo",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/criatura.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#0f6b74",
+        "background": "#1d2a33"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

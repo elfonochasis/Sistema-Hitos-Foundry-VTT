@@ -1,0 +1,26 @@
+{
+  "_id": "2e286c70be2a189a",
+  "_key": "!items!2e286c70be2a189a",
+  "name": "Fabricar arma de rayos mi-go",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "superior",
+    "atributo": "vol",
+    "coste": "Entereza: M / CM de Estabilidad mental",
+    "fuente": "Cultos Innombrables, pág. 197",
+    "description": "<p>Construye el arma de rayos a partir de los informes de los años cincuenta: culata indiferente, un helicoide metálico (mejor de plata u oro) en lugar de cañón y una punta de piedra negra de las profundidades, el componente más difícil, controlado por los mi-go. El resultado da la puntuación de su «Freír el sistema nervioso».</p><p><b>Poder superior:</b> no se aprende como una habilidad; se ejecuta siguiendo instrucciones precisas (normalmente de un tomo) y cumpliendo sus condiciones. Tras la preparación, prueba de Voluntad + Ocultismo a la dificultad indicada. Si tiene éxito, quien lo realiza queda expuesto al pánico: prueba de Entereza, pierde M de Estabilidad mental si la supera y CM si falla. Si fracasa o no se siguen bien las instrucciones, no hay efecto ni pérdida, pero se pierden el tiempo y los materiales. Una pifia desata algo terrible. Varios cultistas pueden colaborar: basta un éxito, pero una sola pifia arruina el ritual. Memorizarlo cuesta un punto de habilidad (por cambio o mejora) tras semanas de estudio o cuatro o cinco ejecuciones con éxito.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 4500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "_id": "1dadd6856aebc4c4",
+  "_key": "!items!1dadd6856aebc4c4",
+  "name": "Daourush",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "+1 Reflejos",
+    "rasgos": "Talento: Mente colmena",
+    "taras": "Secuela: Fotosensible (la luz solar te quema)",
+    "ejemplos": "Época: Presente",
+    "fuente": "Taura, pág. 35",
+    "description": "<p>Pueblo subterráneo unido por una mente colmena. Se comunican mentalmente gratis con otros daourush cercanos y, gastando un punto dramático, con el darka de su ciudad. La luz del sol los abrasa hasta matarlos, por lo que en la superficie usan trajes protectores.</p><ul><li><b>Bonificación de característica:</b> +1 Reflejos</li><li><b>Rasgos:</b> Talento: Mente colmena</li><li><b>Taras:</b> Secuela: Fotosensible (la luz solar te quema)</li><li><b>Época jugable:</b> Presente</li></ul><p><i>Los aspectos raciales indican entre paréntesis las características a las que pueden asociarse. Cuantos más rasgos raciales tiene una raza, menos margen deja para personalizar al personaje.</i></p>"
+  },
+  "effects": [
+    {
+      "_id": "9aa4a792b2f7152e",
+      "_key": "!items.effects!1dadd6856aebc4c4.9aa4a792b2f7152e",
+      "name": "+1 Reflejos",
+      "img": "systems/hitos/assets/icons/race.svg",
+      "changes": [
+        {
+          "key": "system.atributos.ref.value",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "description": "",
+      "origin": null,
+      "statuses": [],
+      "flags": {},
+      "tint": "#ffffff",
+      "type": "base",
+      "system": {},
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "flags": {},
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

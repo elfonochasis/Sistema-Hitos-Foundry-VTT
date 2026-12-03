@@ -1,0 +1,26 @@
+{
+  "_id": "ca6c604423333ae2",
+  "_key": "!items!ca6c604423333ae2",
+  "name": "Escuela: Destreza verdadera",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "estilo",
+    "atributo": "ref",
+    "tiradaRequerida": false,
+    "fuente": "Taura, pág. 77",
+    "description": "<p>Estilo racional y geométrico fundado por Jerónimo de Carrantha y difundido por Luis Pacheco de Niarváen. Movimientos rectos, precisos y sin improvisación: si la técnica es correcta, no hace falta improvisar. Sus practicantes se llaman a sí mismos «diestros verdaderos».</p><ul><li><b>País:</b> Opheth y cualquier país occidental</li><li><b>Arma predilecta:</b> Espada ropera</li><li><b>Ventaja:</b> Puedes gastar puntos dramáticos para anular cualquier aspecto de combate que activen tus rivales. Funciona como forzar un aspecto: pagas un punto al rival, que puede aceptarlo o devolverlo pagando otro de los suyos para mantener su activación.</li></ul><p><b>Tretas:</b> con el arma predilecta de la escuela, declara una o varias tretas antes de tirar (3d10, dado C + Reflejos + Disciplina, Ímpetu o Cautela contra la Defensa rival). Si aciertas, obtienes los beneficios de todas; si fallas, sufres todos sus perjuicios. La suma de Maestría de las tretas no puede superar la mitad de tus Reflejos; las de Maestría 4 o 5 cuestan además un punto dramático. Las tretas básicas se conocen por pertenecer a la escuela; las avanzadas hay que aprenderlas de un maestro y se registran como talento pagando un punto de Drama.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1200,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

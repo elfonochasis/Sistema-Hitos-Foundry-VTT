@@ -1,0 +1,146 @@
+{
+  "_id": "22850f2fea595892",
+  "_key": "!actors!22850f2fea595892",
+  "name": "Seb Guard",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Guardián heredero",
+    "atributos": {
+      "for": {
+        "value": 6,
+        "concept": "Grandullón"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Nunca enferma"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Inseguro"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Mente táctica"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Armas personalizadas"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Vigilar muchedumbres"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Pillar mentiras al vuelo"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Intimidar chusma"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Cumplir la ley"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Entrena cada día"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Lucha de pozo"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Porra",
+        "categoria": "combate",
+        "valor": 3,
+        "spent": false
+      },
+      {
+        "nombre": "Hacer la pelota a Chico Calavera",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      },
+      {
+        "nombre": "Trapicheos de Pozadero",
+        "categoria": "otra",
+        "valor": 2,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 7
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 21,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 14,
+      "des": 12
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 220",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 200,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Seb Guard",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

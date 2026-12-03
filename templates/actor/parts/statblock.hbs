@@ -1,0 +1,59 @@
+<section class="hitos-statblock">
+  <div class="hitos-statblock__attrs">
+    {{#each attributes}}
+    <div class="hitos-statblock__attr">
+      <a class="rollable" data-action="rollAttribute" data-key="{{key}}">{{short}}</a>
+      <input type="number" name="system.atributos.{{key}}.value" value="{{value}}"/>
+      <input class="hitos-aspect" type="text" name="system.atributos.{{key}}.concept" value="{{concept}}" placeholder="{{localize 'Hitos.Rasgo'}}"/>
+    </div>
+    {{/each}}
+  </div>
+
+  <div class="hitos-statblock__line">
+    <span><a class="rollable" data-action="rollStat" data-key="aguante">{{localize "Hitos.Aguante"}}</a> <input type="number" name="system.aguante.value" value="{{system.aguante.value}}" {{#unless system.manual}}disabled{{/unless}}/></span>
+    {{#if classic}}<span>{{localize "Hitos.Resistencia"}} <input type="number" name="system.resistencia.value" value="{{system.resistencia.value}}"/> / {{system.resistencia.max}}</span>{{/if}}
+    <span>{{localize "Hitos.Defensa"}} <input type="number" name="system.defensa.normal" value="{{system.defensa.normal}}" {{#unless system.manual}}disabled{{/unless}}/>
+      ({{localize "Hitos.Desprevenido"}} {{system.defensa.des}})</span>
+    <span><a class="rollable" data-action="rollInitiative">{{localize "Hitos.Iniciativa"}}</a> {{system.iniciativa}}</span>
+    <span>{{#if taura}}{{localize "Hitos.PA"}}{{else}}{{localize "Hitos.RD"}}{{/if}} {{system.rd}}</span>
+    <span>BD {{hitosSigned system.danio.cuerpo}}/{{hitosSigned system.danio.distancia}}</span>
+  </div>
+  {{#if mental}}
+  <div class="hitos-statblock__line">
+    <span><a class="rollable" data-action="rollStat" data-key="entereza">{{localize "Hitos.Entereza"}}</a> {{system.entereza.value}}</span>
+    <span>{{localize "Hitos.EstabilidadMental"}} <input type="number" name="system.estabilidadMental.value" value="{{system.estabilidadMental.value}}"/> / {{system.estabilidadMental.max}}</span>
+    {{#if system.terror}}<span><a data-action="terror"><i class="fa-solid fa-skull"></i> {{system.terror}}</a></span>{{/if}}
+  </div>
+  {{/if}}
+  <div class="hitos-statblock__status">{{system.resistencia.status}}{{#if system.resistencia.mod}} ({{hitosSigned system.resistencia.mod}}){{/if}}</div>
+
+  {{#unless taura}}
+  <h4 class="hitos-subtitle">{{localize "Hitos.Habilidades"}}</h4>
+  <div class="hitos-statblock__skills">
+    {{#each skills}}{{#if value}}
+    <a class="hitos-statblock__skill rollable" data-action="rollSkill" data-key="{{key}}" title="{{label}}"><b>{{value}}</b> {{#if concept}}{{concept}}{{else}}{{label}}{{/if}}</a>
+    {{/if}}{{/each}}
+    {{#each extras}}
+    <a class="hitos-statblock__skill rollable" data-action="rollExtra" data-index="{{index}}"><b>{{valor}}</b> {{nombre}}</a>
+    {{/each}}
+  </div>
+  {{/unless}}
+
+  <h4 class="hitos-subtitle">{{localize "Hitos.PNJ.Ataques"}}</h4>
+  <ol class="hitos-list">
+    {{#each items.weapon}}{{> "hitos.item-row" this rollable=true}}{{/each}}
+    {{#each items.poder}}{{> "hitos.item-row" this rollable=true}}{{/each}}
+  </ol>
+  {{#if system.ataques}}<p class="hitos-hint">{{system.ataques}}</p>{{/if}}
+
+  {{#if enriched.especial}}<div class="hitos-rich hitos-statblock__special">{{{enriched.especial}}}</div>{{/if}}
+
+  {{#if hitos.length}}
+  <h4 class="hitos-subtitle">{{localize "Hitos.Hitos"}}</h4>
+  <ul class="hitos-statblock__hitos">
+    {{#each hitos}}{{#if value}}<li class="{{#if spent}}spent{{/if}}" data-spent-path="system.{{key}}.spent">{{value}}</li>{{/if}}{{/each}}
+    {{#if system.complicacion.value}}<li class="hitos-negative {{#if system.complicacion.spent}}spent{{/if}}" data-spent-path="system.complicacion.spent">{{system.complicacion.value}}</li>{{/if}}
+  </ul>
+  {{/if}}
+  {{#if system.fuente}}<p class="hitos-hint">{{localize "Hitos.Fuente"}}: {{system.fuente}}</p>{{/if}}
+</section>

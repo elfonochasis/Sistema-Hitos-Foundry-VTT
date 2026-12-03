@@ -1,0 +1,193 @@
+{
+  "_id": "fde1eb2af030f5f5",
+  "_key": "!actors!fde1eb2af030f5f5",
+  "name": "PEZ",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 1,
+        "concept": "Cuerpo gomoso"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Solo en el agua"
+      },
+      "vol": {
+        "value": 2,
+        "concept": "Se espanta fácil"
+      },
+      "int": {
+        "value": 0,
+        "concept": "Sin memoria"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 8,
+        "concept": "Nadar"
+      },
+      "combate": {
+        "value": 1,
+        "concept": "Morder"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Sentidos de pez"
+      },
+      "subterfugio": {
+        "value": 1,
+        "concept": "Saltar en el agua"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Ataque en banco"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 2
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 6,
+      "consolidated": 0
+    },
+    "rd": 1,
+    "defensa": {
+      "normal": 18,
+      "des": 16
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 0,
+      "distancia": 0
+    },
+    "ataques": "Mordisco +6 (C), Ataque en grupo +10 (C)",
+    "terror": "",
+    "fuente": "2084, pág. 149",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "4b69d1d06200d524",
+      "_key": "!actors.items!fde1eb2af030f5f5.4b69d1d06200d524",
+      "name": "Mordisco",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "C",
+        "aspectos": "",
+        "fuente": "2084, pág. 149",
+        "description": "<p>Ataque del perfil: +6 (C).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    },
+    {
+      "_id": "2f24f99e98b1a503",
+      "_key": "!actors.items!fde1eb2af030f5f5.2f24f99e98b1a503",
+      "name": "Ataque en grupo",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "C",
+        "aspectos": "",
+        "fuente": "2084, pág. 149",
+        "description": "<p>Ataque del perfil: +10 (C).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    },
+    {
+      "_id": "8d24f50fd8630d8b",
+      "_key": "!actors.items!fde1eb2af030f5f5.8d24f50fd8630d8b",
+      "name": "Protección natural",
+      "type": "armor",
+      "img": "systems/hitos/assets/icons/armor.svg",
+      "system": {
+        "rd": 1,
+        "equipped": true,
+        "fuente": "2084, pág. 149"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 900,
+  "flags": {
+    "hitos": {
+      "game": "2084"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "PEZ",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#2a6ebb",
+        "background": "#e6e9ec"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

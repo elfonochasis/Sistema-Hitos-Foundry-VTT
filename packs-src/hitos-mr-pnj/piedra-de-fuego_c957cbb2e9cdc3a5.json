@@ -1,0 +1,115 @@
+{
+  "_id": "c957cbb2e9cdc3a5",
+  "_key": "!actors!c957cbb2e9cdc3a5",
+  "name": "Piedra de fuego",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Autoduelista legendario retirado",
+    "atributos": {
+      "for": {
+        "value": 2,
+        "concept": "Un cuerpo viejo"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Conserva algo de su energía"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "Viejo cabezota"
+      },
+      "int": {
+        "value": 6,
+        "concept": "Una larga experiencia"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 4,
+        "concept": "Pasa horas limpiando los bugas de su colección"
+      },
+      "combate": {
+        "value": 2,
+        "concept": "Frecuentes paseos"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Ahuyentar visitas no deseadas escopeta en mano"
+      },
+      "subterfugio": {
+        "value": 2,
+        "concept": "Confunde los rostros a menudo"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 7,
+      "des": 5
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 0,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 320",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4300,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Piedra de fuego",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

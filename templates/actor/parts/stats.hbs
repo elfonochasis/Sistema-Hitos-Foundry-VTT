@@ -1,0 +1,138 @@
+<section class="tab hitos-tab {{tab.cssClass}}" data-group="primary" data-tab="stats">
+  {{> "hitos.hitos-block"}}
+  {{> "hitos.estados"}}
+
+  <section class="hitos-panel">
+    <h3 class="hitos-panel__title">{{localize "Hitos.Atributos"}}</h3>
+    <div class="hitos-attributes">
+      {{#each attributes}}
+      <div class="hitos-attribute {{#if spent}}spent{{/if}}">
+        <a class="hitos-attribute__label rollable" data-action="rollAttribute" data-key="{{key}}" title="{{localize 'Hitos.Roll.Tirar'}}">{{label}}</a>
+        <input class="hitos-attribute__value" type="number" name="system.atributos.{{key}}.value" value="{{value}}"/>
+        <input class="hitos-aspect {{#if spent}}spent{{/if}}" type="text" name="system.atributos.{{key}}.concept" value="{{concept}}"
+          placeholder="{{localize 'Hitos.Rasgo'}}" data-spent-path="system.atributos.{{key}}.spent" title="{{localize 'Hitos.Aspecto.ClicDerecho'}}"/>
+      </div>
+      {{/each}}
+    </div>
+  </section>
+
+  {{#if taura}}
+  <section class="hitos-panel">
+    <h3 class="hitos-panel__title">{{localize "Hitos.Naturalezas"}}</h3>
+    <div class="hitos-natures">
+      {{#each config.naturalezas as |label key|}}
+      <label class="hitos-nature">
+        <span>{{localize label}}</span>
+        <input type="number" name="system.naturalezas.{{key}}" value="{{lookup ../system.naturalezas key}}"/>
+      </label>
+      {{/each}}
+    </div>
+    <p class="hitos-hint">{{localize "Hitos.Taura.NaturalezaHint"}}</p>
+  </section>
+  <section class="hitos-panel">
+    <h3 class="hitos-panel__title">
+      {{localize "Hitos.Talentos"}}
+      {{#if editable}}<a class="hitos-panel__add" data-action="talentAdd" title="{{localize 'Hitos.Anadir'}}"><i class="fa-solid fa-plus"></i></a>{{/if}}
+    </h3>
+    <ul class="hitos-list hitos-talents">
+      {{#each system.talentos}}
+      <li class="hitos-talent">
+        <input type="text" name="system.talentos.{{@index}}" value="{{this}}" placeholder="{{localize 'Hitos.TalentoEjemplo'}}"/>
+        <a data-action="talentDelete" data-index="{{@index}}" title="{{localize 'Hitos.Borrar'}}"><i class="fa-solid fa-trash"></i></a>
+      </li>
+      {{else}}
+      <li class="hitos-empty">{{localize "Hitos.SinTalentos"}}</li>
+      {{/each}}
+    </ul>
+  </section>
+  {{else}}
+  <section class="hitos-panel">
+    <h3 class="hitos-panel__title">{{localize "Hitos.Habilidades"}}</h3>
+    <div class="hitos-skills">
+      {{#each skills}}
+      <div class="hitos-skill {{#if spent}}spent{{/if}}">
+        <img class="hitos-skill__icon" src="{{icon}}" alt=""/>
+        {{#if custom}}
+        <input class="hitos-skill__custom" type="text" name="system.habilidades.{{key}}.label" value="{{label}}" placeholder="{{localize 'Hitos.Categoria'}}"/>
+        <a class="hitos-skill__roll rollable" data-action="rollSkill" data-key="{{key}}" title="{{localize 'Hitos.Roll.Tirar'}}"><i class="fa-solid fa-dice-d10"></i></a>
+        {{else}}
+        <a class="hitos-skill__label rollable" data-action="rollSkill" data-key="{{key}}" title="{{localize 'Hitos.Roll.Tirar'}}">{{label}}</a>
+        {{/if}}
+        <input class="hitos-skill__value" type="number" name="system.habilidades.{{key}}.value" value="{{value}}"/>
+        <input class="hitos-aspect {{#if spent}}spent{{/if}}" type="text" name="system.habilidades.{{key}}.concept" value="{{concept}}"
+          placeholder="{{localize 'Hitos.NombreHabilidad'}}" data-spent-path="system.habilidades.{{key}}.spent" title="{{localize 'Hitos.Aspecto.ClicDerecho'}}"/>
+      </div>
+      {{/each}}
+    </div>
+    <h4 class="hitos-subtitle">
+      {{localize "Hitos.HabilidadesExtra"}}
+      {{#if editable}}<a class="hitos-panel__add" data-action="extraAdd" title="{{localize 'Hitos.Anadir'}}"><i class="fa-solid fa-plus"></i></a>{{/if}}
+    </h4>
+    <div class="hitos-skills hitos-skills--extra">
+      {{#each extras}}
+      <div class="hitos-skill {{#if spent}}spent{{/if}}">
+        <select name="system.habilidadesExtra.{{index}}.categoria" class="hitos-skill__cat">
+          {{selectOptions ../skillCategories selected=categoria}}
+        </select>
+        <a class="hitos-skill__roll rollable" data-action="rollExtra" data-index="{{index}}" title="{{localize 'Hitos.Roll.Tirar'}}"><i class="fa-solid fa-dice-d10"></i></a>
+        <input class="hitos-skill__value" type="number" name="system.habilidadesExtra.{{index}}.valor" value="{{valor}}"/>
+        <input class="hitos-aspect" type="text" name="system.habilidadesExtra.{{index}}.nombre" value="{{nombre}}" placeholder="{{localize 'Hitos.NombreHabilidad'}}"/>
+        <a class="hitos-skill__delete" data-action="extraDelete" data-index="{{index}}" title="{{localize 'Hitos.Borrar'}}"><i class="fa-solid fa-trash"></i></a>
+      </div>
+      {{else}}
+      <p class="hitos-hint">{{localize "Hitos.HabilidadesExtraHint"}}</p>
+      {{/each}}
+    </div>
+  </section>
+  {{/if}}
+
+  {{#if counters.length}}{{#unless taura}}
+  <section class="hitos-panel hitos-panel--counters">
+    <h3 class="hitos-panel__title">{{gameShort}}</h3>
+    <div class="hitos-counters">
+      {{#each counters}}
+        {{#if (hitosEq kind "single")}}
+        <label class="hitos-counter">
+          <span>{{label}}</span>
+          <input type="number" name="{{path}}" value="{{value}}"/>
+        </label>
+        {{/if}}
+        {{#if (hitosEq kind "pair")}}
+        <label class="hitos-counter">
+          <span>{{label}}</span>
+          <span class="hitos-pair">
+            <input type="number" name="{{path}}.value" value="{{value}}"/> / <input type="number" name="{{path}}.max" value="{{max}}"/>
+          </span>
+        </label>
+        {{/if}}
+        {{#if (hitosEq kind "humanidad")}}
+        <div class="hitos-counter hitos-counter--humanidad {{#if warning}}warning{{/if}}">
+          <span>{{localize "Hitos.Contador.humanidad"}} <b>{{humanidad}}</b></span>
+          <span>{{localize "Hitos.Contador.transhumanismo"}} <b>{{transhumanismo}}</b></span>
+          {{#with ../transMeter}}
+          <div class="hitos-meter {{#if danger}}danger{{else}}{{#if warn}}warn{{/if}}{{/if}}" title="{{localize 'Hitos.Contador.transhumanismo'}} / {{localize 'Hitos.Contador.humanidad'}}">
+            <div class="hitos-meter__fill" style="width: {{pct}}%"></div>
+          </div>
+          {{/with}}
+          <label>{{localize "Hitos.Ajuste"}} <input type="number" name="system.humanidad.ajuste" value="{{ajuste}}"/></label>
+          {{#if warning}}<span class="hitos-warning"><i class="fa-solid fa-triangle-exclamation"></i> {{localize "Hitos.Ciberneurosis"}}</span>{{/if}}
+        </div>
+        {{/if}}
+      {{/each}}
+    </div>
+  </section>
+  {{/unless}}{{/if}}
+
+  {{#if isNPC}}
+  <section class="hitos-panel hitos-panel--npc">
+    <h3 class="hitos-panel__title">{{localize "Hitos.PNJ.Titulo"}}</h3>
+    <div class="hitos-row">
+      <label class="hitos-check"><input type="checkbox" name="system.secuaz" {{checked system.secuaz}}/> {{localize "Hitos.PNJ.Secuaz"}}</label>
+      <label class="hitos-check"><input type="checkbox" name="system.manual" {{checked system.manual}}/> {{localize "Hitos.PNJ.Manual"}}</label>
+    </div>
+    <label class="hitos-field hitos-field--wide"><span>{{localize "Hitos.PNJ.Ataques"}}</span><input type="text" name="system.ataques" value="{{system.ataques}}"/></label>
+    {{#if mental}}<label class="hitos-field hitos-field--wide"><span>{{localize "Hitos.PNJ.Terror"}}</span><input type="text" name="system.terror" value="{{system.terror}}"/></label>{{/if}}
+    <label class="hitos-field hitos-field--wide"><span>{{localize "Hitos.Fuente"}}</span><input type="text" name="system.fuente" value="{{system.fuente}}"/></label>
+  </section>
+  {{/if}}
+</section>

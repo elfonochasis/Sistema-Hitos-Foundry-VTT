@@ -1,0 +1,127 @@
+{
+  "_id": "815ee684ee38245f",
+  "_key": "!actors!815ee684ee38245f",
+  "name": "Valarico el viejo",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Cansado gobernador al borde del desastre",
+    "atributos": {
+      "for": {
+        "value": 2,
+        "concept": "Achacoso"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Obeso"
+      },
+      "vol": {
+        "value": 7,
+        "concept": "Comienza a estar agotado"
+      },
+      "int": {
+        "value": 5,
+        "concept": "No ha llegado al macizo central por"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 4,
+        "concept": "Vista borrosa"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Traiciones y engaños"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Antiguamente buen deportista"
+      },
+      "combate": {
+        "value": 4,
+        "concept": "Duelos de juventud"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Ser obedecido"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Fortalezas y debilidades de las demás familias"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Gobernador de Promontorio"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 303",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3500,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Valarico el viejo",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

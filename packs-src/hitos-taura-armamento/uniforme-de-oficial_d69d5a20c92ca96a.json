@@ -1,0 +1,27 @@
+{
+  "_id": "d69d5a20c92ca96a",
+  "_key": "!items!d69d5a20c92ca96a",
+  "name": "Uniforme de oficial",
+  "type": "armor",
+  "img": "systems/hitos/assets/icons/armor.svg",
+  "system": {
+    "rd": 4,
+    "defensa": 0,
+    "fortaleza": "5",
+    "tipo": "L",
+    "fuente": "Taura, pág. 66",
+    "description": "<p>La Protección de Armadura (PA) se suma al Aguante y resta la mitad a la Defensa; contra otros tipos de daño cuenta la mitad.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

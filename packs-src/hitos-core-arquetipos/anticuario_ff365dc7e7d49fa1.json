@@ -1,0 +1,127 @@
+{
+  "_id": "ff365dc7e7d49fa1",
+  "_key": "!actors!ff365dc7e7d49fa1",
+  "name": "Anticuario",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 2,
+        "concept": "Asma"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Leve cojera"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Fascinante"
+      },
+      "int": {
+        "value": 5,
+        "concept": "Pozo de sabiduría"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 2,
+        "concept": "Moverse con esfuerzo"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Mirar desde sus anteojos"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Mentira elaborada"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Historia de la Humanidad"
+      },
+      "combate": {
+        "value": 1,
+        "concept": "Bastonazo"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Captar tu atención"
+      },
+      "profesion": {
+        "value": 2,
+        "concept": "Saberes que la Humanidad desconoce"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 9,
+      "des": 7
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 0,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 233",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 400,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Anticuario",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#0f6b74",
+        "background": "#1d2a33"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "_id": "38ed260abf2ddc78",
+  "_key": "!items!38ed260abf2ddc78",
+  "name": "Brazo mecánico",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Brazo",
+    "beneficio": "+2 a Reflejos / Daño cuerpo a cuerpo C / Nueva habilidad",
+    "complicacion": "Ruidoso / Se atasca / Espasmos incontrolables",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "fuente": "Postapocalyptica: Mundo roto, pág. 132",
+    "description": "<p>Un miembro completo de pistones y engranajes que sustituye al perdido.</p><ul><li><b>Beneficios posibles (elige uno):</b> +2 a Reflejos / Daño cuerpo a cuerpo C / Nueva habilidad</li><li><b>Complicaciones posibles:</b> Ruidoso / Se atasca / Espasmos incontrolables</li></ul><p><b>Uso:</b> los implantes se injertan con el ritual tecnochamánico «Fusión suprema» y se pagan con Drama (cada punto da 2 de característica, 4 de habilidad, una capacidad nueva o +1 categoría de daño / 2 de RD). Elige <b>uno</b> de los beneficios de la lista y anota <b>al menos una</b> complicación: es la fuente de drama del implante. Usar la capacidad superior que da el implante frente al cuerpo orgánico cuesta un punto dramático temporal, y los puntos invertidos se restan de la reserva total de Drama.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

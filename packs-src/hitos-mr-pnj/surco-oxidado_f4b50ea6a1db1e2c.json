@@ -1,0 +1,146 @@
+{
+  "_id": "f4b50ea6a1db1e2c",
+  "_key": "!actors!f4b50ea6a1db1e2c",
+  "name": "Surco Oxidado",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Propietario de El Nicho",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Músculos trabajados"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Infatigable"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "De ideas fijas"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Espabilado"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 2,
+        "concept": "Puño de acero"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Buscar problemas"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Dolores crónicos"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Escopeta"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Refugiarse tras la barra"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Sabe escuchar"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Deja las cosas claritas"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Rumores de antro",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      },
+      {
+        "nombre": "Elaborar bebidas",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      },
+      {
+        "nombre": "Echar borrachos",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 13,
+      "des": 11
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 220",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 300,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Surco Oxidado",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

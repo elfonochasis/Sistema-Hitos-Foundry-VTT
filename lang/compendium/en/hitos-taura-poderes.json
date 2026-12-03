@@ -1,0 +1,182 @@
+{
+ "395b47e7fd5b02c8": {
+  "name": "Alchemy (transmutation circle)",
+  "fields": {
+   "system.description": "<p>Circle alchemy transmutes matter by drawing the right circle and supplying the components. The player declares the desired transformation and the GM sets the difficulty according to its magnitude and complexity.</p><p><i>Free casting: the player narrates the effect and the GM sets its magnitude using the golden table of castings.</i></p>",
+   "system.fuente": "Taura, p. 87"
+  }
+ },
+ "e318d117c26e53c3": {
+  "name": "Mystic arts",
+  "fields": {
+   "system.description": "<p>The mystic arts channel supernatural forces through prayers, rites and symbols. Like other castings, they are described freely and the GM sets the difficulty and scope; a failure can have unforeseen consequences.</p><p><i>Free casting: the player narrates the effect and the GM sets its magnitude using the golden table of castings.</i></p>",
+   "system.fuente": "Taura, p. 87"
+  }
+ },
+ "dd84eb9df41b2961": {
+  "name": "Psychic gifts",
+  "fields": {
+   "system.description": "<p>Psychic gifts allow reading, influencing or moving the world with the mind. The player narrates what they want to achieve and the GM sets the difficulty and magnitude of the effect with the castings table. The GM narrates the effects of a failure or fumble.</p><p><i>Free casting: the player narrates the effect and the GM sets its magnitude using the golden table of castings.</i></p>",
+   "system.fuente": "Taura, p. 87"
+  }
+ },
+ "ca6c604423333ae2": {
+  "name": "School: Destreza verdadera",
+  "fields": {
+   "system.description": "<p>A rational, geometric style founded by Jerónimo de Carrantha and spread by Luis Pacheco de Niarváen. Straight, precise movements with no improvisation: if the technique is correct, there is no need to improvise. Its practitioners call themselves «true masters» (diestros verdaderos).</p><ul><li><b>Country:</b> Opheth and any western country</li><li><b>Favoured weapon:</b> Rapier</li><li><b>Advantage:</b> You can spend drama points to cancel any combat aspect your rivals activate. It works like compelling an aspect: you pay the rival a point, and they can accept it or return it by paying one of their own to keep their activation.</li></ul><p><b>Tricks:</b> with the school's favoured weapon, declare one or more tricks before rolling (3d10, C die + Reflexes + Discipline, Impetus or Caution against the rival's Defense). On a hit you gain all their benefits; on a miss you suffer all their drawbacks. The total Mastery of the tricks cannot exceed half your Reflexes; Mastery 4 or 5 tricks also cost a drama point. Basic tricks are known by belonging to the school; advanced ones must be learned from a master and are recorded as a talent by paying a Drama point.</p>",
+   "system.fuente": "Taura, p. 77"
+  }
+ },
+ "0cc285d797de1bb2": {
+  "name": "School: Esgrima común",
+  "fields": {
+   "system.description": "<p>It gathers the traditions that predate the destreza verdadera: probing, changing the attack within a single blow, footwork and intuition. True masters scornfully call it «vulgar fencing».</p><ul><li><b>Country:</b> Valniriah, the Inner Sea and the south of Këllon</li><li><b>Favoured weapon:</b> Rapier</li><li><b>Advantage:</b> Each time you beat the rival's Defense you can lower your rapier's damage by one level to ask a question about their fighting style (nature, attribute, school, Defense…) and place a matching aspect on them («Impetuous», «Cautious», «Low defense»…).</li></ul><p><b>Tricks:</b> with the school's favoured weapon, declare one or more tricks before rolling (3d10, C die + Reflexes + Discipline, Impetus or Caution against the rival's Defense). On a hit you gain all their benefits; on a miss you suffer all their drawbacks. The total Mastery of the tricks cannot exceed half your Reflexes; Mastery 4 or 5 tricks also cost a drama point. Basic tricks are known by belonging to the school; advanced ones must be learned from a master and are recorded as a talent by paying a Drama point.</p>",
+   "system.fuente": "Taura, p. 77"
+  }
+ },
+ "9e4cb04c56962a6d": {
+  "name": "School: Espadín",
+  "fields": {
+   "system.description": "<p>A noble's weapon for how comfortable it is to carry and a mercenary's for how effective it is. With no closed tradition, anyone who charges teaches it; it plays at short distance with quick movements before and after each thrust.</p><ul><li><b>Country:</b> Any country except the eastern ones</li><li><b>Favoured weapon:</b> Smallsword</li><li><b>Advantage:</b> When a rival's attack fails to beat your Defense, you place the aspect «Deadly counterattack» on them, which you can activate on the spot (once per turn) by spending a drama point to counterattack.</li></ul><p><b>Tricks:</b> with the school's favoured weapon, declare one or more tricks before rolling (3d10, C die + Reflexes + Discipline, Impetus or Caution against the rival's Defense). On a hit you gain all their benefits; on a miss you suffer all their drawbacks. The total Mastery of the tricks cannot exceed half your Reflexes; Mastery 4 or 5 tricks also cost a drama point. Basic tricks are known by belonging to the school; advanced ones must be learned from a master and are recorded as a talent by paying a Drama point.</p>",
+   "system.fuente": "Taura, p. 77"
+  }
+ },
+ "0e6c85ef39f080c8": {
+  "name": "School: Mano y media",
+  "fields": {
+   "system.description": "<p>An ancient style preserved by the Republic of Dársul and the templar order because it is the weapon of the Paladin of Light. Direct, powerful blows to disarm, knock down or find gaps in armour, even gripping the blade.</p><ul><li><b>Country:</b> Dársul and any country except the eastern ones</li><li><b>Favoured weapon:</b> Hand-and-a-half sword or bastard sword</li><li><b>Advantage:</b> You master every use of the bastard sword without penalty: one- or two-handed, by the blade like a hammer striking with the crossguard (A, L or P damage) or with one hand on the blade to disarm and find gaps, activating the aspect «Versatile weapon».</li></ul><p><b>Tricks:</b> with the school's favoured weapon, declare one or more tricks before rolling (3d10, C die + Reflexes + Discipline, Impetus or Caution against the rival's Defense). On a hit you gain all their benefits; on a miss you suffer all their drawbacks. The total Mastery of the tricks cannot exceed half your Reflexes; Mastery 4 or 5 tricks also cost a drama point. Basic tricks are known by belonging to the school; advanced ones must be learned from a master and are recorded as a talent by paying a Drama point.</p>",
+   "system.fuente": "Taura, p. 77"
+  }
+ },
+ "3aa9b602254fc537": {
+  "name": "School: Sable",
+  "fields": {
+   "system.description": "<p>A recent weapon born in Fjord, a blend of the straight swords of the west and the curved ones of the east. Wide cuts and flowing thrusts, comfortable on foot and on horseback; sailors and pirates have spread it along every coast.</p><ul><li><b>Country:</b> Fjord and any western country</li><li><b>Favoured weapon:</b> Sabre</li><li><b>Advantage:</b> You can reroll an attack roll for free in exchange for lowering the sabre's damage by one level.</li></ul><p><b>Tricks:</b> with the school's favoured weapon, declare one or more tricks before rolling (3d10, C die + Reflexes + Discipline, Impetus or Caution against the rival's Defense). On a hit you gain all their benefits; on a miss you suffer all their drawbacks. The total Mastery of the tricks cannot exceed half your Reflexes; Mastery 4 or 5 tricks also cost a drama point. Basic tricks are known by belonging to the school; advanced ones must be learned from a master and are recorded as a talent by paying a Drama point.</p>",
+   "system.fuente": "Taura, p. 77"
+  }
+ },
+ "3da090f5c88ab5bd": {
+  "name": "Potion: Alert",
+  "fields": {
+   "system.description": "<p>Enhanced Reflexes.</p><ul><li><b>Components:</b> 2 vitriol, 2 rebis</li><li><b>Duration:</b> Short</li><li><b>Toxicity:</b> 2</li></ul><p><i>Brewing the potion requires the listed components. Each dose has the stated Toxicity value, which builds up in the drinker according to the book's alchemy rules.</i></p>",
+   "system.componentes": "2 vitriol, 2 rebis",
+   "system.duracion": "Short",
+   "system.coste": "Toxicity 2",
+   "system.fuente": "Taura, p. 101"
+  }
+ },
+ "db149e6d46c7c142": {
+  "name": "Potion: Hummingbird",
+  "fields": {
+   "system.description": "<p>Accelerated healing.</p><ul><li><b>Components:</b> 1 vitriol, 2 rebis, 1 ether</li><li><b>Duration:</b> Short</li><li><b>Toxicity:</b> 2</li></ul><p><i>Brewing the potion requires the listed components. Each dose has the stated Toxicity value, which builds up in the drinker according to the book's alchemy rules.</i></p>",
+   "system.componentes": "1 vitriol, 2 rebis, 1 ether",
+   "system.duracion": "Short",
+   "system.coste": "Toxicity 2",
+   "system.fuente": "Taura, p. 101"
+  }
+ },
+ "ec46363457c78c1b": {
+  "name": "Potion: Essence of Dahba",
+  "fields": {
+   "system.description": "<p>You recover 3 Fatigue points.</p><ul><li><b>Components:</b> 1 vitriol, 1 rebis, 2 quicksilver</li><li><b>Duration:</b> Instantaneous</li><li><b>Toxicity:</b> 3</li></ul><p><i>Brewing the potion requires the listed components. Each dose has the stated Toxicity value, which builds up in the drinker according to the book's alchemy rules.</i></p>",
+   "system.componentes": "1 vitriol, 1 rebis, 2 quicksilver",
+   "system.duracion": "Instantaneous",
+   "system.coste": "Toxicity 3",
+   "system.fuente": "Taura, p. 101"
+  }
+ },
+ "ae6f7be27150b494": {
+  "name": "Potion: Philtre of Hermes",
+  "fields": {
+   "system.description": "<p>Amplified supernatural powers.</p><ul><li><b>Components:</b> 2 rebis, 1 quicksilver, 1 cinnabar, 1 quebrith</li><li><b>Duration:</b> Long</li><li><b>Toxicity:</b> 4</li></ul><p><i>Brewing the potion requires the listed components. Each dose has the stated Toxicity value, which builds up in the drinker according to the book's alchemy rules.</i></p>",
+   "system.componentes": "2 rebis, 1 quicksilver, 1 cinnabar, 1 quebrith",
+   "system.duracion": "Long",
+   "system.coste": "Toxicity 4",
+   "system.fuente": "Taura, p. 101"
+  }
+ },
+ "eaa89d1f5e5e42be": {
+  "name": "Potion: Cat",
+  "fields": {
+   "system.description": "<p>Always lands on its feet.</p><ul><li><b>Components:</b> 2 vitriol, 2 quicksilver, 1 cinnabar</li><li><b>Duration:</b> Long</li><li><b>Toxicity:</b> 2</li></ul><p><i>Brewing the potion requires the listed components. Each dose has the stated Toxicity value, which builds up in the drinker according to the book's alchemy rules.</i></p>",
+   "system.componentes": "2 vitriol, 2 quicksilver, 1 cinnabar",
+   "system.duracion": "Long",
+   "system.coste": "Toxicity 2",
+   "system.fuente": "Taura, p. 101"
+  }
+ },
+ "71115323fde8c506": {
+  "name": "Potion: Wife's tears",
+  "fields": {
+   "system.description": "<p>Removes drunkenness and hangovers.</p><ul><li><b>Components:</b> 1 rebis, 1 ether, 1 quebrith</li><li><b>Duration:</b> Instantaneous</li><li><b>Toxicity:</b> 1</li></ul><p><i>Brewing the potion requires the listed components. Each dose has the stated Toxicity value, which builds up in the drinker according to the book's alchemy rules.</i></p>",
+   "system.componentes": "1 rebis, 1 ether, 1 quebrith",
+   "system.duracion": "Instantaneous",
+   "system.coste": "Toxicity 1",
+   "system.fuente": "Taura, p. 101"
+  }
+ },
+ "9d83f12785c68fd9": {
+  "name": "Potion: White owl",
+  "fields": {
+   "system.description": "<p>Base for any potion. Night vision.</p><ul><li><b>Components:</b> 2 vitriol, 1 rebis</li><li><b>Duration:</b> Long</li><li><b>Toxicity:</b> 2</li></ul><p><i>Brewing the potion requires the listed components. Each dose has the stated Toxicity value, which builds up in the drinker according to the book's alchemy rules.</i></p>",
+   "system.componentes": "2 vitriol, 1 rebis",
+   "system.duracion": "Long",
+   "system.coste": "Toxicity 2",
+   "system.fuente": "Taura, p. 101"
+  }
+ },
+ "4e0ee5c3d788b9c3": {
+  "name": "Potion: Wolf",
+  "fields": {
+   "system.description": "<p>Enhanced senses.</p><ul><li><b>Components:</b> 1 rebis, 2 quebrith</li><li><b>Duration:</b> Long</li><li><b>Toxicity:</b> 1</li></ul><p><i>Brewing the potion requires the listed components. Each dose has the stated Toxicity value, which builds up in the drinker according to the book's alchemy rules.</i></p>",
+   "system.duracion": "Long",
+   "system.coste": "Toxicity 1",
+   "system.fuente": "Taura, p. 101"
+  }
+ },
+ "a8a70d56e223c446": {
+  "name": "Potion: Oriole",
+  "fields": {
+   "system.description": "<p>Immune to poisons.</p><ul><li><b>Components:</b> 2 vitriol, 2 ether</li><li><b>Duration:</b> Long</li><li><b>Toxicity:</b> 2</li></ul><p><i>Brewing the potion requires the listed components. Each dose has the stated Toxicity value, which builds up in the drinker according to the book's alchemy rules.</i></p>",
+   "system.componentes": "2 vitriol, 2 ether",
+   "system.duracion": "Long",
+   "system.coste": "Toxicity 2",
+   "system.fuente": "Taura, p. 101"
+  }
+ },
+ "acc1318c75d8ed06": {
+  "name": "Potion: Thick blood",
+  "fields": {
+   "system.description": "<p>Stops bleeding.</p><ul><li><b>Components:</b> 2 cinnabar, 2 vitriol</li><li><b>Duration:</b> Long</li><li><b>Toxicity:</b> 2</li></ul><p><i>Brewing the potion requires the listed components. Each dose has the stated Toxicity value, which builds up in the drinker according to the book's alchemy rules.</i></p>",
+   "system.componentes": "2 cinnabar, 2 vitriol",
+   "system.duracion": "Long",
+   "system.coste": "Toxicity 2",
+   "system.fuente": "Taura, p. 101"
+  }
+ },
+ "6296e7891d0472e3": {
+  "name": "Potion: Black blood",
+  "fields": {
+   "system.description": "<p>Improves the immune system.</p><ul><li><b>Components:</b> 1 cinnabar, 3 vitriol, 1 rebis, 1 ether</li><li><b>Duration:</b> Long</li><li><b>Toxicity:</b> 3</li></ul><p><i>Brewing the potion requires the listed components. Each dose has the stated Toxicity value, which builds up in the drinker according to the book's alchemy rules.</i></p>",
+   "system.componentes": "1 cinnabar, 3 vitriol, 1 rebis, 1 ether",
+   "system.duracion": "Long",
+   "system.coste": "Toxicity 3",
+   "system.fuente": "Taura, p. 101"
+  }
+ },
+ "3b3bfc905b8e2dd3": {
+  "name": "Potion: Whirlwind",
+  "fields": {
+   "system.description": "<p>+3 to attack, −3 to Defense.</p><ul><li><b>Components:</b> 1 vitriol, 1 rebis, 1 quicksilver</li><li><b>Duration:</b> Long</li><li><b>Toxicity:</b> 3</li></ul><p><i>Brewing the potion requires the listed components. Each dose has the stated Toxicity value, which builds up in the drinker according to the book's alchemy rules.</i></p>",
+   "system.componentes": "1 vitriol, 1 rebis, 1 quicksilver",
+   "system.duracion": "Long",
+   "system.coste": "Toxicity 3",
+   "system.fuente": "Taura, p. 101"
+  },
+  "effects": {
+   "c15c9a3d8fb23801": {
+    "name": "Whirlwind"
+   }
+  }
+ }
+}

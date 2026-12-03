@@ -1,0 +1,27 @@
+{
+  "_id": "18e15b7f89c6f7e8",
+  "_key": "!items!18e15b7f89c6f7e8",
+  "name": "Entidad informática inteligente (reproducible)",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 0,
+    "componentes": "Ninguna",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 206",
+    "description": "<p>Cerebro (animal, humano u otro) conectado a un sistema informático mediante un punzón de hierro estelar con runas. Navega por ordenadores e Internet con gran eficacia; sus capacidades dependen del cerebro, que se degrada y solo sirve un número limitado de veces.</p><p><b>Habilidad arcana:</b> Ninguna.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1200,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

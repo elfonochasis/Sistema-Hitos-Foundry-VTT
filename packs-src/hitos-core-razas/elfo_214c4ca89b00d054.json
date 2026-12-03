@@ -1,0 +1,28 @@
+{
+  "_id": "214c4ca89b00d054",
+  "_key": "!items!214c4ca89b00d054",
+  "name": "Elfo",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "rasgoComun": "Visión",
+    "rasgos": "Visión, Longevidad",
+    "taras": "Arrogancia",
+    "caracteristica": "Puntuaciones según el nivel de poder (ver tabla)",
+    "fuente": "Hitos: Guía Genérica, pág. 58",
+    "description": "<p>Pueblo antiguo, longevo y orgulloso, de sentidos finos y gran refinamiento cultural.</p><h3>Rasgos raciales</h3><ul><li><b>Visión:</b> distingue los detalles con claridad incluso con muy poca luz, siempre que haya alguna fuente luminosa.</li><li><b>Longevidad:</b> vive varios siglos y apenas muestra el paso del tiempo.</li><li><b>Arrogancia (tara):</b> tiende a mirar por encima del hombro a las razas de vida breve; el director puede usarla como aspecto en contra en el trato social.</li></ul><h3>Ajustes de creación</h3><p>Recibe 2 puntos adicionales de característica, pero su máximo de característica baja en 1; su máximo de habilidad sube en 2. Empieza con 1 punto de Drama menos.</p><p><i>Los rasgos raciales funcionan como aspectos: se activan para repetir o mejorar una tirada cuando la situación los hace relevantes, y el director puede activar las taras en contra (concediendo Drama).</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

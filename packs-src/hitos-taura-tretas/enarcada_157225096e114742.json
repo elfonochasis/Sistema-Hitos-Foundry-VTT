@@ -1,0 +1,30 @@
+{
+  "_id": "157225096e114742",
+  "_key": "!items!157225096e114742",
+  "name": "Enarcada",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "categoria": "treta",
+    "escuela": "Esgrima común",
+    "maestria": 3,
+    "beneficio": "Eliminas «Espadas trabadas» y haces un nivel más de daño.",
+    "perjuicio": "Sufres el aspecto «Defensa comprometida».",
+    "danioNivel": 1,
+    "atributo": "ref",
+    "fuente": "Taura, pág. 82",
+    "description": "<p>Controlas su espada por encima, fintas a la cara y metes la hoja entre las costillas.</p><ul><li><b>Escuela:</b> Esgrima común</li><li><b>Beneficio al tener éxito:</b> Eliminas «Espadas trabadas» y haces un nivel más de daño.</li><li><b>Perjuicio al fracasar:</b> Sufres el aspecto «Defensa comprometida».</li></ul><p><i>Declara las tretas antes de tirar con el arma predilecta de tu escuela (las generales valen para cualquier arma). La suma de Maestría no puede pasar de la mitad de tus Reflejos; las de Maestría 4 o 5 cuestan un punto dramático. Con éxito obtienes todos los beneficios; si fallas, todos los perjuicios. Los aspectos creados duran lo razonable (un turno para una finta, hasta recoger el arma para un desarme…).</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

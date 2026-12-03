@@ -1,0 +1,27 @@
+{
+  "_id": "26453e3cb2d41db6",
+  "_key": "!items!26453e3cb2d41db6",
+  "name": "Locomotora 53",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 7,
+    "componentes": "Viajar a las Tierras del Sueño 7",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 207",
+    "description": "<p>Locomotora de vapor alemana que desapareció en 1940 con un tren cargado de bienes expoliados. Permite viajar físicamente a las Tierras del Sueño.</p><p><b>Habilidad arcana:</b> Viajar a las Tierras del Sueño 7.</p><p>El objeto usa su propia puntuación en la habilidad arcana indicada; quien lo emplea tira su Voluntad + esa puntuación y sufre las pérdidas de Estabilidad mental habituales.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1800,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

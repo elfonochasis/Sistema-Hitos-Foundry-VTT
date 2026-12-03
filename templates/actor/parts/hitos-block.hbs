@@ -1,0 +1,30 @@
+<section class="hitos-panel hitos-panel--hitos">
+  <h3 class="hitos-panel__title">{{localize "Hitos.Hitos"}}</h3>
+  <div class="hitos-hitos-grid">
+    {{#each hitos}}
+    <div class="hitos-hito {{#if spent}}spent{{/if}}">
+      <span class="hitos-hito__n">{{index}}</span>
+      <textarea name="system.{{key}}.value" rows="2" data-spent-path="system.{{key}}.spent" title="{{localize 'Hitos.Aspecto.ClicDerecho'}}">{{value}}</textarea>
+    </div>
+    {{/each}}
+  </div>
+  <div class="hitos-row hitos-row--split">
+    {{#if system.complicacion}}
+    <label class="hitos-field hitos-complicacion {{#if system.complicacion.spent}}spent{{/if}}">
+      <span>{{localize "Hitos.Complicacion"}}</span>
+      <input type="text" name="system.complicacion.value" value="{{system.complicacion.value}}" data-spent-path="system.complicacion.spent" title="{{localize 'Hitos.Aspecto.ClicDerecho'}}"/>
+    </label>
+    {{/if}}
+    <div class="hitos-adicionales">
+      <span class="hitos-mini-title">{{localize "Hitos.Adicional"}}</span>
+      <div class="hitos-adicional">
+        <input type="text" name="system.campoadicional1.label" value="{{system.campoadicional1.label}}" placeholder="—"/>
+        <input type="number" name="system.campoadicional1.value" value="{{system.campoadicional1.value}}"/>
+      </div>
+      <div class="hitos-adicional">
+        <input type="text" name="system.campoadicional2.label" value="{{system.campoadicional2.label}}" placeholder="—"/>
+        <input type="number" name="system.campoadicional2.value" value="{{system.campoadicional2.value}}"/>
+      </div>
+    </div>
+  </div>
+</section>

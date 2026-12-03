@@ -1,0 +1,25 @@
+{
+  "_id": "e123fd118b0e00df",
+  "_key": "!items!e123fd118b0e00df",
+  "name": "Confusión del pecador",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "sacerdocio",
+    "atributo": "vol",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 183",
+    "description": "<p>Aturde sin herir: el blanco sufre −1 a sus acciones, y el sacerdote puede aumentar el castigo hasta −5 sumando un punto a la dificultad por cada punto extra. Dura tantos asaltos como el margen de éxito, y la penalización también se aplica a las tiradas para resistir otros efectos de Sometimiento.</p><p><b>Sometimiento:</b> la tirada es Voluntad + la habilidad de Sometimiento (cuyo nombre debe ser concreto, como «Voz penetrante»). Requiere percibir al blanco. Contra otro personaje, la dificultad es 10 + su Voluntad + modificadores: quiere ser afectado −5; dormido o relajado −2; resiste activamente +2; herido −2; incapacitado o moribundo −5; orden acorde con sus creencias −2, contraria +2, peligrosa +4; no humano +2 a +4; de otra cultura +1; sin inteligencia superior −2. En ataques mentales: solo dolor −2; cada categoría extra de daño +2.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

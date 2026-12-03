@@ -1,0 +1,28 @@
+{
+  "_id": "be579ce94697acbc",
+  "_key": "!items!be579ce94697acbc",
+  "name": "Chokka",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "rasgoComun": "Apariencia amistosa",
+    "rasgos": "Apariencia amistosa, Pequeños, Biología diferente",
+    "taras": "",
+    "caracteristica": "Puntuaciones según el nivel de poder (ver tabla)",
+    "fuente": "Hitos: Guía Genérica, pág. 65",
+    "description": "<p>Pequeña especie alienígena de aspecto adorable y biología muy distinta a la humana.</p><h3>Rasgos raciales</h3><ul><li><b>Apariencia amistosa:</b> despierta simpatía de forma natural; funciona como aspecto en tiradas sociales conciliadoras.</li><li><b>Pequeños:</b> su tamaño reducido les permite colarse por huecos, pero les impide manejar con soltura objetos y armas grandes.</li><li><b>Biología diferente:</b> medicinas, comida o sustancias pensadas para humanos pueden sentarles mal; el director puede imponer un −2 durante una escena.</li></ul><h3>Ajustes de creación</h3><p>Su máximo de Reflejos sube en 1 y su máximo de Fortaleza baja en 3. Empieza con 1 punto de Drama adicional.</p><p><i>Los rasgos raciales funcionan como aspectos: se activan para repetir o mejorar una tirada cuando la situación los hace relevantes, y el director puede activar las taras en contra (concediendo Drama).</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

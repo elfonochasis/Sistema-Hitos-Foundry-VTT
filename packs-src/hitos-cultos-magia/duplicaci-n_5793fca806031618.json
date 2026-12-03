@@ -1,0 +1,26 @@
+{
+  "_id": "5793fca806031618",
+  "_key": "!items!5793fca806031618",
+  "name": "Duplicación",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "superior",
+    "atributo": "vol",
+    "coste": "Entereza: M / CM de Estabilidad mental",
+    "fuente": "Cultos Innombrables, pág. 196",
+    "description": "<p>Crea una copia idéntica del cultista. Requiere un espejo ante el que se haya sacrificado a un inocente y dos objetos personales que hayan estado en contacto con su piel al menos un mes. El espejo se parte en dos: un trozo y un objeto los conserva el cultista y los otros se dejan donde aparecerá la copia. La copia es igual salvo por un aspecto que cambia el director y actúa libremente tantos días como el objeto estuvo en contacto con la piel. Después, original y copia se enfrentan con Entereza: el perdedor y los fragmentos del espejo se convierten en ceniza.</p><p><b>Poder superior:</b> no se aprende como una habilidad; se ejecuta siguiendo instrucciones precisas (normalmente de un tomo) y cumpliendo sus condiciones. Tras la preparación, prueba de Voluntad + Ocultismo a la dificultad indicada. Si tiene éxito, quien lo realiza queda expuesto al pánico: prueba de Entereza, pierde M de Estabilidad mental si la supera y CM si falla. Si fracasa o no se siguen bien las instrucciones, no hay efecto ni pérdida, pero se pierden el tiempo y los materiales. Una pifia desata algo terrible. Varios cultistas pueden colaborar: basta un éxito, pero una sola pifia arruina el ritual. Memorizarlo cuesta un punto de habilidad (por cambio o mejora) tras semanas de estudio o cuatro o cinco ejecuciones con éxito.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 4200,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

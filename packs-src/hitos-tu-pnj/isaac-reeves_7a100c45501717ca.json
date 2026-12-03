@@ -1,0 +1,127 @@
+{
+  "_id": "7a100c45501717ca",
+  "_key": "!actors!7a100c45501717ca",
+  "name": "Isaac Reeves",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Esquelético"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Movimientos mecánicos"
+      },
+      "vol": {
+        "value": 7,
+        "concept": "La compañía es lo que importa"
+      },
+      "int": {
+        "value": 6,
+        "concept": "Cuadriculado"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 8,
+        "concept": "Ojos en el cielo"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "De trato difícil"
+      },
+      "cultura": {
+        "value": 8,
+        "concept": "A un clic de saberlo"
+      },
+      "ffisica": {
+        "value": 2,
+        "concept": "Sedentario"
+      },
+      "combate": {
+        "value": 2,
+        "concept": "Los drones se encargarán"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Las cartas sobre la mesa"
+      },
+      "profesion": {
+        "value": 10,
+        "concept": "Supervisor central de trenes"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 9,
+      "des": 7
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 142",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2400,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Isaac Reeves",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#00e5ff",
+        "background": "#0d1117"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

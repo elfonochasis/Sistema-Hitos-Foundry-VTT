@@ -1,0 +1,29 @@
+{
+  "_id": "2a1f6f66b3d67113",
+  "_key": "!items!2a1f6f66b3d67113",
+  "name": "http://cys2ndatfwxlp32x.onion",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/background.svg",
+  "system": {
+    "categoria": "tomo",
+    "valor": 0,
+    "dificultad": "a criterio del director",
+    "componentes": "A criterio del director de juego; A criterio del director de juego",
+    "aspectos": "Cualquier cosa puede aparecer allí",
+    "atributo": "int",
+    "fuente": "Cultos Innombrables, pág. 214",
+    "description": "<p>Página de la web oscura que aparece y desaparece coincidiendo con sucesos de los Mitos; algunos cultos creen que está detrás Nyarlathotep.</p><ul><li><b>Complejidad:</b> a criterio del director</li><li><b>Ocultismo:</b> a criterio del director</li><li><b>Habilidades arcanas:</b> A criterio del director de juego</li><li><b>Poderes superiores:</b> A criterio del director de juego</li></ul><p><b>Uso del tomo:</b> consultarlo exige horas de lectura y una prueba de Intelecto + Ocultismo (u otra habilidad adecuada) a una dificultad igual a su Complejidad; con éxito puede usarse su valor de Ocultismo en lugar del propio (con crítico, el máximo). Estudiar una habilidad arcana requiere Complejidad × puntuación horas y la misma prueba; después puede ejecutarse teniendo el tomo delante. Cada lectura o estudio hace perder m de Estabilidad mental. Los poderes superiores se realizan siguiendo sus instrucciones.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 3600,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

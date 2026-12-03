@@ -1,0 +1,29 @@
+{
+  "_id": "893c87eca080637d",
+  "_key": "!items!893c87eca080637d",
+  "name": "Huesos de polímero flexible",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Columna",
+    "beneficio": "Flexibilidad extrema (aspecto)",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "",
+    "fuente": "Trauma Unit, pág. 13",
+    "description": "<p>Vértebras y costillas de polímero que permiten contorsiones extremas; se activa como aspecto.</p><ul><li><b>Tipo:</b> Ciberimplante</li><li><b>Zona:</b> Columna</li><li><b>Beneficio:</b> Flexibilidad extrema (aspecto)</li></ul><p><b>Transhumanismo:</b> cada ciberimplante suma su valor a la puntuación de Transhumanismo del personaje (los que causan daño suman un punto extra). Cuanto más alta, más cerca estará de sufrir ciberneurosis. El coste se paga en Drama como en las reglas generales de implantes.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_id": "38568a925f2e64c5",
+  "_key": "!items!38568a925f2e64c5",
+  "name": "Resurrección de la carne",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "sacerdocio",
+    "atributo": "vol",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 183",
+    "description": "<p>Curación acelerada del propio sacerdote mediante descanso o meditación. Herido: recupera toda la Resistencia tras 8 horas con una tirada fácil. Incapacitado: cada día, a dificultad 15, recupera C puntos. Moribundo: se estabiliza superando dificultad 15, sin necesitar crítico ni aspecto.</p><p><b>Sometimiento:</b> la tirada es Voluntad + la habilidad de Sometimiento (cuyo nombre debe ser concreto, como «Voz penetrante»). Requiere percibir al blanco. Contra otro personaje, la dificultad es 10 + su Voluntad + modificadores: quiere ser afectado −5; dormido o relajado −2; resiste activamente +2; herido −2; incapacitado o moribundo −5; orden acorde con sus creencias −2, contraria +2, peligrosa +4; no humano +2 a +4; de otra cultura +1; sin inteligencia superior −2. En ataques mentales: solo dolor −2; cada categoría extra de daño +2.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "5924f2f33ad6fd8d",
+  "_key": "!items!5924f2f33ad6fd8d",
+  "name": "Anillo del Soñador",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 10,
+    "componentes": "Soñador 10",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 203",
+    "description": "<p>Según el Necronomicón, regalo de Hypnos a Abdul Alhazred. Basta llevarlo al dormir o meditar para viajar por las Tierras del Sueño. Complicación: sirve a los propósitos de Hypnos.</p><p><b>Habilidad arcana:</b> Soñador 10.</p><p>El objeto usa su propia puntuación en la habilidad arcana indicada; quien lo emplea tira su Voluntad + esa puntuación y sufre las pérdidas de Estabilidad mental habituales.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "_id": "c3c59d82d6f36bf5",
+  "_key": "!actors!c3c59d82d6f36bf5",
+  "name": "Casco Azul, Soldado",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Buena musculatura"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Bien entrenado"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Mentalidad de tropa"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Siempre atento"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 5,
+        "concept": "Entrenamiento físico"
+      },
+      "combate": {
+        "value": 4,
+        "concept": "Reducir anticiudadanos"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Buscar infracciones"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Amedrentar"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Conocimiento de la normativa"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Vigilar discretamente"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "Vehículo policial"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 14,
+      "des": 12
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "Porra +8 (C+2 más tirada de Aguante 12 para no quedar aturdido), Pistola +8 (mM+1)",
+    "terror": "",
+    "fuente": "2084, pág. 187",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "a928cd514d1bcfbe",
+      "_key": "!actors.items!c3c59d82d6f36bf5.a928cd514d1bcfbe",
+      "name": "Porra",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "C",
+        "aspectos": "",
+        "fuente": "2084, pág. 187",
+        "description": "<p>Ataque del perfil: +8 (C+2 más tirada de Aguante 12 para no quedar aturdido).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    },
+    {
+      "_id": "03fc3b1318b3d864",
+      "_key": "!actors.items!c3c59d82d6f36bf5.03fc3b1318b3d864",
+      "name": "Pistola",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "distancia",
+        "damage": "mM",
+        "aspectos": "",
+        "fuente": "2084, pág. 187",
+        "description": "<p>Ataque del perfil: +8 (mM+1).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 1300,
+  "flags": {
+    "hitos": {
+      "game": "2084"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Casco Azul, Soldado",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#2a6ebb",
+        "background": "#e6e9ec"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

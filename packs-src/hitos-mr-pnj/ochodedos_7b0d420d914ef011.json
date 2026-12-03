@@ -1,0 +1,127 @@
+{
+  "_id": "7b0d420d914ef011",
+  "_key": "!actors!7b0d420d914ef011",
+  "name": "Ochodedos",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Maestrador con cicatrices",
+    "atributos": {
+      "for": {
+        "value": 6,
+        "concept": "Gran aguante"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Siempre reacciona a tiempo"
+      },
+      "vol": {
+        "value": 2,
+        "concept": "Impaciente"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Empatía animal"
+      }
+    },
+    "habilidades": {
+      "interaccion": {
+        "value": 5,
+        "concept": "Trato con animales"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Dos dedos de menos en la mano izquierda"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Usar a su jauría"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Seguir rastros"
+      },
+      "subterfugio": {
+        "value": 2,
+        "concept": "Hacerse el sordo cuando no le interesa"
+      },
+      "cultura": {
+        "value": 7,
+        "concept": "Perros de Túnel"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Maestrador"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 7
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 21,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 15,
+      "des": 13
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 291",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3100,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Ochodedos",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

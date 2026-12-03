@@ -1,0 +1,29 @@
+{
+  "_id": "84cfca074434e25f",
+  "_key": "!items!84cfca074434e25f",
+  "name": "Resortes musculares",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Pierna",
+    "beneficio": "Saltar grandes distancias (aspecto)",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "",
+    "fuente": "Trauma Unit, pág. 13",
+    "description": "<p>Muelles en las piernas que permiten saltos de varios metros; se activa como aspecto.</p><ul><li><b>Tipo:</b> Ciberimplante</li><li><b>Zona:</b> Pierna</li><li><b>Beneficio:</b> Saltar grandes distancias (aspecto)</li></ul><p><b>Transhumanismo:</b> cada ciberimplante suma su valor a la puntuación de Transhumanismo del personaje (los que causan daño suman un punto extra). Cuanto más alta, más cerca estará de sufrir ciberneurosis. El coste se paga en Drama como en las reglas generales de implantes.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2200,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

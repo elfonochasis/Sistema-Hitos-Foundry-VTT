@@ -1,0 +1,29 @@
+{
+  "_id": "284f9ce3beca3f8d",
+  "_key": "!items!284f9ce3beca3f8d",
+  "name": "Placa pectoral",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Placa",
+    "beneficio": "RD 4 / Compartimentos / Nueva habilidad",
+    "complicacion": "Rigidez / Frío interior / Dolores punzantes",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 4,
+    "fuente": "Postapocalyptica: Mundo roto, pág. 132",
+    "description": "<p>Chapa forjada y fijada al pecho; protege y puede ocultar pequeños compartimentos.</p><ul><li><b>Beneficios posibles (elige uno):</b> RD 4 / Compartimentos / Nueva habilidad</li><li><b>Complicaciones posibles:</b> Rigidez / Frío interior / Dolores punzantes</li></ul><p><b>Uso:</b> los implantes se injertan con el ritual tecnochamánico «Fusión suprema» y se pagan con Drama (cada punto da 2 de característica, 4 de habilidad, una capacidad nueva o +1 categoría de daño / 2 de RD). Elige <b>uno</b> de los beneficios de la lista y anota <b>al menos una</b> complicación: es la fuente de drama del implante. Usar la capacidad superior que da el implante frente al cuerpo orgánico cuesta un punto dramático temporal, y los puntos invertidos se restan de la reserva total de Drama.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

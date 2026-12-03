@@ -1,0 +1,152 @@
+{
+  "_id": "10d50e74f27e0fe2",
+  "_key": "!actors!10d50e74f27e0fe2",
+  "name": "Meri",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Tabernera incansable",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Constitución recia"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Instintiva"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "Un buen par de..."
+      },
+      "int": {
+        "value": 3,
+        "concept": "Irreflexiva"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 3,
+        "concept": "Detectar mozos de buen ver"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "Seducir"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Años entre fogones"
+      },
+      "combate": {
+        "value": 3,
+        "concept": "Utensilios de cocina"
+      },
+      "subterfugio": {
+        "value": 2,
+        "concept": "Sacar la mano a pasear"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Chantajear a antiguos amantes sobre su paternidad"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Negar evidencias"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Dejar las cosas claras",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      },
+      {
+        "nombre": "Recetas de comidas y bebidas",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      },
+      {
+        "nombre": "Chismorreos ajenos",
+        "categoria": "otra",
+        "valor": 2,
+        "spent": false
+      },
+      {
+        "nombre": "Llevar su local",
+        "categoria": "otra",
+        "valor": 5,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 7
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 21,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 249",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1500,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Meri",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

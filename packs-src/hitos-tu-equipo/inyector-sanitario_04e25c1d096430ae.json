@@ -1,0 +1,23 @@
+{
+  "_id": "04e25c1d096430ae",
+  "_key": "!items!04e25c1d096430ae",
+  "name": "Inyector sanitario",
+  "type": "item",
+  "img": "systems/hitos/assets/icons/item.svg",
+  "system": {
+    "fuente": "Trauma Unit, pág. 26",
+    "description": "<p>Elimina aspectos negativos de heridas o venenos; uso cada seis horas (Aguante 15 si se repite).</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2600,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

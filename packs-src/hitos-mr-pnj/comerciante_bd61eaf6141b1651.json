@@ -1,0 +1,134 @@
+{
+  "_id": "bd61eaf6141b1651",
+  "_key": "!actors!bd61eaf6141b1651",
+  "name": "Comerciante",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Bien alimentado"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Lento"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Prepotente"
+      },
+      "int": {
+        "value": 6,
+        "concept": "Analista"
+      }
+    },
+    "habilidades": {
+      "interaccion": {
+        "value": 6,
+        "concept": "Salir ganando con los tratos"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Vive bien"
+      },
+      "combate": {
+        "value": 3,
+        "concept": "Lacayos que le defiendan"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Valorar mercancías"
+      },
+      "subterfugio": {
+        "value": 6,
+        "concept": "Camelarse a la gente"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Rutas de comercio"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Enriquecerse a tu costa"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 330",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "entereza": {
+      "value": 8
+    },
+    "estabilidadMental": {
+      "value": 0,
+      "max": 24
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4900,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Comerciante",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

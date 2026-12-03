@@ -1,0 +1,29 @@
+{
+  "_id": "1609404cd5088df9",
+  "_key": "!items!1609404cd5088df9",
+  "name": "El relato de Bartolomeo Corsi",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/background.svg",
+  "system": {
+    "categoria": "tomo",
+    "valor": 6,
+    "dificultad": "11",
+    "componentes": "Ninguna; Ninguno",
+    "aspectos": "Escrito en italiano antiguo; Escrito desde una perspectiva puramente cristiana; En los detalles se revelan grandes secretos de la Gran Raza; Solo existe una copia",
+    "atributo": "int",
+    "fuente": "Cultos Innombrables, pág. 214",
+    "description": "<p>Manuscrito del siglo XII de un monje cuya mente fue llevada al cuerpo de un miembro de la Gran Raza de Yith.</p><ul><li><b>Complejidad:</b> 11</li><li><b>Ocultismo:</b> 6</li><li><b>Habilidades arcanas:</b> Ninguna</li><li><b>Poderes superiores:</b> Ninguno</li></ul><p><b>Uso del tomo:</b> consultarlo exige horas de lectura y una prueba de Intelecto + Ocultismo (u otra habilidad adecuada) a una dificultad igual a su Complejidad; con éxito puede usarse su valor de Ocultismo en lugar del propio (con crítico, el máximo). Estudiar una habilidad arcana requiere Complejidad × puntuación horas y la misma prueba; después puede ejecutarse teniendo el tomo delante. Cada lectura o estudio hace perder m de Estabilidad mental. Los poderes superiores se realizan siguiendo sus instrucciones.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 3500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

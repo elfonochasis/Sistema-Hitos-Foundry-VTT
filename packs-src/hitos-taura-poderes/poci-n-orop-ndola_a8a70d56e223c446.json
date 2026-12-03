@@ -1,0 +1,28 @@
+{
+  "_id": "a8a70d56e223c446",
+  "_key": "!items!a8a70d56e223c446",
+  "name": "Poción: Oropéndola",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "alquimia",
+    "componentes": "2 vitriolo, 2 éter",
+    "duracion": "Larga",
+    "coste": "Toxicidad 2",
+    "atributo": "int",
+    "fuente": "Taura, pág. 101",
+    "description": "<p>Inmune a los venenos.</p><ul><li><b>Componentes:</b> 2 vitriolo, 2 éter</li><li><b>Duración:</b> Larga</li><li><b>Toxicidad:</b> 2</li></ul><p><i>Elaborar la poción requiere los componentes indicados. Cada dosis tiene el valor de Toxicidad señalado, que se acumula en quien la bebe según las reglas de alquimia del manual.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

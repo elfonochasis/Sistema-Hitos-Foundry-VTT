@@ -1,0 +1,26 @@
+{
+  "_id": "0cc285d797de1bb2",
+  "_key": "!items!0cc285d797de1bb2",
+  "name": "Escuela: Esgrima común",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "estilo",
+    "atributo": "ref",
+    "tiradaRequerida": false,
+    "fuente": "Taura, pág. 77",
+    "description": "<p>Reúne las tradiciones anteriores a la destreza verdadera: tanteo, cambios de ataque en un mismo golpe, juego de pies e intuición. Los diestros verdaderos la llaman despectivamente «esgrima vulgar».</p><ul><li><b>País:</b> Valniriah, el Mar Interior y el sur de Këllon</li><li><b>Arma predilecta:</b> Espada ropera</li><li><b>Ventaja:</b> Cada vez que superes la Defensa del rival puedes rebajar un nivel el daño de tu ropera para hacerle una pregunta sobre su forma de luchar (naturaleza, característica, escuela, Defensa…) y colocarle un aspecto acorde («Impetuoso», «Cauteloso», «Defensa baja»…).</li></ul><p><b>Tretas:</b> con el arma predilecta de la escuela, declara una o varias tretas antes de tirar (3d10, dado C + Reflejos + Disciplina, Ímpetu o Cautela contra la Defensa rival). Si aciertas, obtienes los beneficios de todas; si fallas, sufres todos sus perjuicios. La suma de Maestría de las tretas no puede superar la mitad de tus Reflejos; las de Maestría 4 o 5 cuestan además un punto dramático. Las tretas básicas se conocen por pertenecer a la escuela; las avanzadas hay que aprenderlas de un maestro y se registran como talento pagando un punto de Drama.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

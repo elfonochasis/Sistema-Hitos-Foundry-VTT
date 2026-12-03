@@ -1,0 +1,176 @@
+{
+  "_id": "dc4097193c5ba928",
+  "_key": "!actors!dc4097193c5ba928",
+  "name": "Reptiliano soñador",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/horror.svg",
+  "system": {
+    "concepto": "Reptiliano soñador",
+    "atributos": {
+      "for": {
+        "value": 5,
+        "concept": "Adaptable"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Sutil"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Lo mueve el rencor"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Primitivo"
+      }
+    },
+    "habilidades": {
+      "interaccion": {
+        "value": 4,
+        "concept": "Inspirar terror"
+      },
+      "percepcion": {
+        "value": 7,
+        "concept": "Visión en la oscuridad"
+      },
+      "subterfugio": {
+        "value": 7,
+        "concept": "Arrastrarse en silencio"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Saber de las serpientes"
+      },
+      "ffisica": {
+        "value": 8,
+        "concept": "Vida en la jungla"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Gran guerrero"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Urdir plan"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 1,
+    "defensa": {
+      "normal": 17,
+      "des": 14
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "Escupir veneno +9 (0 y veneno: dificultad 15, m/mM)",
+    "terror": "Estupor (media, 1/m).",
+    "fuente": "Cultos Innombrables, pág. 143",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "2017ca90f85418fa",
+      "_key": "!actors.items!dc4097193c5ba928.2017ca90f85418fa",
+      "name": "Escupir veneno",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "distancia",
+        "damage": "0",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 143",
+        "description": "<p>Ataque del perfil: +9 (0 y veneno: dificultad 15, m/mM).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    },
+    {
+      "_id": "b0afce44ea197e5b",
+      "_key": "!actors.items!dc4097193c5ba928.b0afce44ea197e5b",
+      "name": "Protección natural",
+      "type": "armor",
+      "img": "systems/hitos/assets/icons/armor.svg",
+      "system": {
+        "rd": 1,
+        "equipped": true,
+        "fuente": "Cultos Innombrables, pág. 143"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 1400,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Reptiliano soñador",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/horror.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#8fb04a",
+        "background": "#0e0d0a"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

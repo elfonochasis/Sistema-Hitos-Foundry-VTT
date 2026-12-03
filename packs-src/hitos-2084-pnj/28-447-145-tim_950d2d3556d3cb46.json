@@ -1,0 +1,160 @@
+{
+  "_id": "950d2d3556d3cb46",
+  "_key": "!actors!950d2d3556d3cb46",
+  "name": "28 447 145 «tim»",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Operario entusiasta",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Infatigable"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Raudo y veloz"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Impulsivo"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Ingenuo"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Matar alimañanas"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Oído fino"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Estudiar la burocracia"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Cuerpo en forma"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "No siempre dice la verdad"
+      },
+      "interaccion": {
+        "value": 6,
+        "concept": "Contagiar entusiasmo y caer bien"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "Manejo de vehículo"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Operario de limpieza",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 13,
+      "des": 11
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "Sin armas +8 (m+2)",
+    "terror": "",
+    "fuente": "2084, pág. 188",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "770b64c741412504",
+      "_key": "!actors.items!950d2d3556d3cb46.770b64c741412504",
+      "name": "Sin armas",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "m",
+        "aspectos": "",
+        "fuente": "2084, pág. 188",
+        "description": "<p>Ataque del perfil: +8 (m+2).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 1500,
+  "flags": {
+    "hitos": {
+      "game": "2084"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "28 447 145 «tim»",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#2a6ebb",
+        "background": "#e6e9ec"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

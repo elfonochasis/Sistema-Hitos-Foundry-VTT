@@ -1,0 +1,82 @@
+{
+ "be579ce94697acbc": {
+  "fields": {
+   "system.description": "<p>A small alien species with an adorable look and a biology very different from humans.</p><h3>Racial traits</h3><ul><li><b>Friendly appearance:</b> naturally inspires sympathy; works as an aspect in conciliatory social rolls.</li><li><b>Small:</b> their small size lets them slip through gaps, but stops them from handling large objects and weapons comfortably.</li><li><b>Different biology:</b> medicines, food or substances meant for humans may disagree with them; the GM may impose −2 for a scene.</li></ul><h3>Creation adjustments</h3><p>Their Reflexes maximum rises by 1 and their Strength maximum drops by 3. They start with 1 extra Drama point.</p><p><i>Racial traits work as aspects: they are activated to reroll or improve a roll when the situation makes them relevant, and the GM can activate flaws against the character (granting Drama).</i></p>",
+   "system.rasgos": "Friendly appearance, Small, Different biology",
+   "system.caracteristica": "Scores according to power level (see table)",
+   "system.rasgoComun": "Friendly appearance",
+   "system.fuente": "Hitos: Guía Genérica, p. 65"
+  }
+ },
+ "214c4ca89b00d054": {
+  "name": "Elf",
+  "fields": {
+   "system.description": "<p>An ancient, long-lived and proud people, with keen senses and great cultural refinement.</p><h3>Racial traits</h3><ul><li><b>Sight:</b> makes out details clearly even in very dim light, as long as there is some light source.</li><li><b>Longevity:</b> lives for several centuries and barely shows the passage of time.</li><li><b>Arrogance (flaw):</b> tends to look down on short-lived races; the GM can use it as an aspect against them in social dealings.</li></ul><h3>Creation adjustments</h3><p>Gets 2 extra attribute points, but their attribute maximum drops by 1; their skill maximum rises by 2. Starts with 1 fewer Drama point.</p><p><i>Racial traits work as aspects: they are activated to reroll or improve a roll when the situation makes them relevant, and the GM can activate flaws against the character (granting Drama).</i></p>",
+   "system.rasgos": "Sight, Longevity",
+   "system.taras": "Arrogance",
+   "system.caracteristica": "Scores according to power level (see table)",
+   "system.rasgoComun": "Sight",
+   "system.fuente": "Hitos: Guía Genérica, p. 58"
+  }
+ },
+ "898851b32c082dd2": {
+  "name": "Dwarf",
+  "fields": {
+   "system.description": "<p>Sturdy folk of the mountains and mines, stubborn, skilled craftspeople with long memories for slights.</p><h3>Racial traits</h3><ul><li><b>Underground orientation:</b> never gets lost underground and can judge depth, direction and slope without instruments.</li><li><b>Longevity:</b> can live to around four hundred years.</li><li><b>Clumsy sailors (flaw):</b> they have a hard time on the water; sailing, swimming or fighting on a ship can be activated as an aspect against them.</li></ul><h3>Creation adjustments</h3><p>Gets 1 extra attribute point and 2 skill points. Starts with 1 fewer Drama point.</p><p><i>Racial traits work as aspects: they are activated to reroll or improve a roll when the situation makes them relevant, and the GM can activate flaws against the character (granting Drama).</i></p>",
+   "system.rasgos": "Underground orientation, Longevity",
+   "system.taras": "Clumsy sailors",
+   "system.caracteristica": "Scores according to power level (see table)",
+   "system.rasgoComun": "Underground orientation",
+   "system.fuente": "Hitos: Guía Genérica, p. 61"
+  }
+ },
+ "ef1c301085a2a223": {
+  "name": "Human",
+  "fields": {
+   "system.description": "<p>The baseline species: versatile, ambitious and found in any setting. Gets no special traits or score adjustments, so it distributes its creation points freely according to the game's power level.</p><p><i>Racial traits work as aspects: they are activated to reroll or improve a roll when the situation makes them relevant, and the GM can activate flaws against the character (granting Drama).</i></p>",
+   "system.caracteristica": "Scores according to power level (see table)",
+   "system.fuente": "Hitos: Guía Genérica, p. 58"
+  }
+ },
+ "cbc13928e3e7395e": {
+  "name": "Limacoid",
+  "fields": {
+   "system.description": "<p>Highly intelligent space slugs that move and speak thanks to technology.</p><h3>Racial traits</h3><ul><li><b>Space slug:</b> their slimy appearance unsettles many species; it can be activated against them in social dealings.</li><li><b>Technological affinity:</b> uses a prosthetic harness to handle objects and a voice adapter to communicate; adds +3 to technological tests made with prostheses or robots.</li></ul><h3>Creation adjustments</h3><p>Their Intellect maximum rises by 3 and their Reflexes maximum drops by 4. Gets 2 extra points in a technology-related skill.</p><p><i>Racial traits work as aspects: they are activated to reroll or improve a roll when the situation makes them relevant, and the GM can activate flaws against the character (granting Drama).</i></p>",
+   "system.rasgos": "Space slug, Technological affinity",
+   "system.caracteristica": "Scores according to power level (see table)",
+   "system.rasgoComun": "Space slug",
+   "system.fuente": "Hitos: Guía Genérica, p. 65"
+  }
+ },
+ "6772447283a8f5eb": {
+  "name": "Halfling",
+  "fields": {
+   "system.description": "<p>Small, homely folk who are surprisingly slippery when the situation calls for it.</p><h3>Racial traits</h3><ul><li><b>Stealth:</b> going unnoticed is second nature; adds +2 to opposed rolls to hide or move unheard.</li><li><b>Hunger (flaw):</b> needs to eat often and plentifully; going without food is a perfect aspect against them.</li></ul><h3>Creation adjustments</h3><p>Has 2 fewer attribute points, but starts with 1 extra Drama point.</p><p><i>Racial traits work as aspects: they are activated to reroll or improve a roll when the situation makes them relevant, and the GM can activate flaws against the character (granting Drama).</i></p>",
+   "system.rasgos": "Stealth",
+   "system.taras": "Hunger",
+   "system.caracteristica": "Scores according to power level (see table)",
+   "system.rasgoComun": "Stealth",
+   "system.fuente": "Hitos: Guía Genérica, p. 62"
+  }
+ },
+ "f47ad2d62f452c39": {
+  "name": "Minotaur",
+  "fields": {
+   "system.description": "<p>Humanoids with the head and strength of a bull, more sensitive and empathetic than their looks suggest.</p><h3>Racial traits</h3><ul><li><b>Exceptional physique:</b> their bulk can be activated as an aspect in tests of strength, carrying or charging.</li><li><b>Empathy:</b> easily senses other people's moods; used as an aspect to read or calm others.</li><li><b>Threatening presence:</b> their size imposes, for better or worse.</li></ul><h3>Creation adjustments</h3><p>Their Strength maximum rises by 2 and their Reflexes maximum drops by 1.</p><p><i>Racial traits work as aspects: they are activated to reroll or improve a roll when the situation makes them relevant, and the GM can activate flaws against the character (granting Drama).</i></p>",
+   "system.rasgos": "Exceptional physique, Empathy, Threatening presence",
+   "system.caracteristica": "Scores according to power level (see table)",
+   "system.rasgoComun": "Exceptional physique",
+   "system.fuente": "Hitos: Guía Genérica, p. 64"
+  }
+ },
+ "082a85f0079e393b": {
+  "name": "Orc",
+  "fields": {
+   "system.description": "<p>Warriors hardened by a brutal life, feared for their presence and stamina.</p><h3>Racial traits</h3><ul><li><b>Night vision:</b> sees in the dark without any light.</li><li><b>Iron constitution:</b> withstands disease, poison, hunger and fatigue better than most; can be activated as an aspect to resist them.</li><li><b>Threatening presence:</b> their mere presence intimidates; a useful aspect to impose themselves, though it complicates friendly dealings.</li></ul><h3>Creation adjustments</h3><p>Does not modify creation scores.</p><p><i>Racial traits work as aspects: they are activated to reroll or improve a roll when the situation makes them relevant, and the GM can activate flaws against the character (granting Drama).</i></p>",
+   "system.rasgos": "Night vision, Iron constitution, Threatening presence",
+   "system.caracteristica": "Scores according to power level (see table)",
+   "system.rasgoComun": "Night vision",
+   "system.fuente": "Hitos: Guía Genérica, p. 63"
+  }
+ }
+}

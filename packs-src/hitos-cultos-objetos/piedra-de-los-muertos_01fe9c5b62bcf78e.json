@@ -1,0 +1,27 @@
+{
+  "_id": "01fe9c5b62bcf78e",
+  "_key": "!items!01fe9c5b62bcf78e",
+  "name": "Piedra de los Muertos",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 4,
+    "componentes": "Interrogar a los muertos 4",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 208",
+    "description": "<p>Piedra plana, ovalada y afilada, quizá extraterrestre. Se clava en el cráneo de un cadáver hasta el cerebro mientras el usuario sujeta el otro extremo, cortándose la mano, y pronuncia las palabras mágicas para interrogar al muerto.</p><p><b>Habilidad arcana:</b> Interrogar a los muertos 4.</p><p>El objeto usa su propia puntuación en la habilidad arcana indicada; quien lo emplea tira su Voluntad + esa puntuación y sufre las pérdidas de Estabilidad mental habituales.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

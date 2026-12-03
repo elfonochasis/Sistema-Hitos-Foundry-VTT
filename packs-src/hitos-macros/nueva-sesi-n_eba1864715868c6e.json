@@ -1,0 +1,20 @@
+{
+  "_id": "eba1864715868c6e",
+  "_key": "!macros!eba1864715868c6e",
+  "name": "Nueva sesión",
+  "type": "script",
+  "img": "icons/svg/regen.svg",
+  "command": "game.hitos.newSession();",
+  "scope": "global",
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

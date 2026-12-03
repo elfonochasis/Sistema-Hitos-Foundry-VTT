@@ -1,0 +1,29 @@
+{
+  "_id": "b23cb0a7c93eb868",
+  "_key": "!items!b23cb0a7c93eb868",
+  "name": "Pupila cibernética",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Ojo",
+    "beneficio": "Visión infrarroja o térmica",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "",
+    "fuente": "Trauma Unit, pág. 13",
+    "description": "<p>Ojo artificial con filtros intercambiables; el comprador elige al instalarlo si ve en infrarrojo o en espectro térmico.</p><ul><li><b>Tipo:</b> Ciberimplante</li><li><b>Zona:</b> Ojo</li><li><b>Beneficio:</b> Visión infrarroja o térmica</li></ul><p><b>Transhumanismo:</b> cada ciberimplante suma su valor a la puntuación de Transhumanismo del personaje (los que causan daño suman un punto extra). Cuanto más alta, más cerca estará de sufrir ciberneurosis. El coste se paga en Drama como en las reglas generales de implantes.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

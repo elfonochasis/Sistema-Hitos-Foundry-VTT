@@ -1,0 +1,26 @@
+{
+  "_id": "8cd80803597af096",
+  "_key": "!items!8cd80803597af096",
+  "name": "Granada de mano",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "C+M",
+    "aspectos": "Explosivo",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 117",
+    "description": "<p>Explosivo improvisado o recuperado. Quien esté en el centro de la explosión sufre el daño total (C+M); quien tenga cobertura o consiga alejarse a tiempo recibe solo el daño parcial (M).</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

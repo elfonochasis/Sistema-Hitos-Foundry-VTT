@@ -1,0 +1,26 @@
+{
+  "_id": "d010dd6c3a0e451c",
+  "_key": "!items!d010dd6c3a0e451c",
+  "name": "Casco de motorista o yelmo",
+  "type": "armor",
+  "img": "systems/hitos/assets/icons/armor.svg",
+  "system": {
+    "rd": 2,
+    "equipped": false,
+    "aspectos": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 115",
+    "description": "<p>Protección para la cabeza.</p><p><b>RD:</b> 2.</p><p><i>La Resistencia al Daño (RD) se resta de cada impacto recibido mientras la protección está equipada.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

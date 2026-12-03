@@ -1,0 +1,20 @@
+{
+  "_id": "b3df1f9ef73cfa68",
+  "_key": "!macros!b3df1f9ef73cfa68",
+  "name": "Ayuda de Hitos",
+  "type": "script",
+  "img": "icons/svg/aura.svg",
+  "command": "game.hitos.showWelcome({ force: true });",
+  "scope": "global",
+  "folder": null,
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

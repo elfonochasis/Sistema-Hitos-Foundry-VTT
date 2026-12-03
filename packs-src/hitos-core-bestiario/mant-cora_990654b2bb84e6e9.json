@@ -1,0 +1,119 @@
+{
+  "_id": "990654b2bb84e6e9",
+  "_key": "!actors!990654b2bb84e6e9",
+  "name": "Mantícora",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/criatura.svg",
+  "system": {
+    "concepto": "Bestia mitológica",
+    "atributos": {
+      "for": {
+        "value": 5,
+        "concept": "Poderosa"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Feral"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Hambrienta"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Instintos felinos"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Picotazo venenoso"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Olfatear rastros humanos"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Amenazante"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Perezosa"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Emboscada entre los árboles"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 13,
+      "des": 11
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 182",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 700,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Mantícora",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/criatura.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#0f6b74",
+        "background": "#1d2a33"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

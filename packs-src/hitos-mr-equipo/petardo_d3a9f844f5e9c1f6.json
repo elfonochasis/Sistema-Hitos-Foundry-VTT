@@ -1,0 +1,26 @@
+{
+  "_id": "d3a9f844f5e9c1f6",
+  "_key": "!items!d3a9f844f5e9c1f6",
+  "name": "Petardo",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "C",
+    "aspectos": "Explosivo",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 117",
+    "description": "<p>Explosivo improvisado o recuperado. Quien esté en el centro de la explosión sufre el daño total (C); quien tenga cobertura o consiga alejarse a tiempo recibe solo el daño parcial (m).</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1200,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

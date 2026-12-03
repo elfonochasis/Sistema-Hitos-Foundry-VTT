@@ -1,0 +1,30 @@
+{
+  "_id": "3f925fa3b66aae51",
+  "_key": "!items!3f925fa3b66aae51",
+  "name": "Manotada",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "categoria": "treta",
+    "escuela": "Esgrima común",
+    "maestria": 2,
+    "beneficio": "Generas el aspecto «Hoja desviada».",
+    "perjuicio": "Sufres 1 punto de Fatiga.",
+    "danioNivel": 0,
+    "atributo": "ref",
+    "fuente": "Taura, pág. 82",
+    "description": "<p>Con la zurda protegida desvías el primer tercio de su hoja y entras al hueco.</p><ul><li><b>Escuela:</b> Esgrima común</li><li><b>Beneficio al tener éxito:</b> Generas el aspecto «Hoja desviada».</li><li><b>Perjuicio al fracasar:</b> Sufres 1 punto de Fatiga.</li></ul><p><i>Declara las tretas antes de tirar con el arma predilecta de tu escuela (las generales valen para cualquier arma). La suma de Maestría no puede pasar de la mitad de tus Reflejos; las de Maestría 4 o 5 cuestan un punto dramático. Con éxito obtienes todos los beneficios; si fallas, todos los perjuicios. Los aspectos creados duran lo razonable (un turno para una finta, hasta recoger el arma para un desarme…).</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

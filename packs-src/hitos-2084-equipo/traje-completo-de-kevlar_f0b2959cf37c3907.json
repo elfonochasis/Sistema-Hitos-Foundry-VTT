@@ -1,0 +1,26 @@
+{
+  "_id": "f0b2959cf37c3907",
+  "_key": "!items!f0b2959cf37c3907",
+  "name": "Traje completo de kevlar",
+  "type": "armor",
+  "img": "systems/hitos/assets/icons/armor.svg",
+  "system": {
+    "rd": 10,
+    "equipped": false,
+    "aspectos": "Pesada; Incómoda",
+    "fuente": "2084, pág. 59",
+    "description": "<p>Protección integral de uso militar o policial; pesada e incómoda.</p><p><b>RD:</b> 10 · aspectos «Pesada» e «Incómoda».</p><p><i>La Resistencia al Daño (RD) se resta de cada impacto recibido mientras la protección está equipada.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

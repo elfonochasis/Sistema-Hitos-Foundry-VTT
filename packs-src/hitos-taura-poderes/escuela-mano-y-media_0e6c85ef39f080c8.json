@@ -1,0 +1,26 @@
+{
+  "_id": "0e6c85ef39f080c8",
+  "_key": "!items!0e6c85ef39f080c8",
+  "name": "Escuela: Mano y media",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "estilo",
+    "atributo": "ref",
+    "tiradaRequerida": false,
+    "fuente": "Taura, pág. 77",
+    "description": "<p>Estilo antiguo que conservan la República de Dársul y la orden templaria porque es el arma del Paladín de la Luz. Golpes directos y fuertes para desarmar, derribar o buscar huecos en la armadura, empuñando incluso desde la hoja.</p><ul><li><b>País:</b> Dársul y cualquier país salvo los orientales</li><li><b>Arma predilecta:</b> Espada de mano y media o bastarda</li><li><b>Ventaja:</b> Dominas todos los usos de la bastarda sin penalización: a una o dos manos, por la hoja como un martillo golpeando con la cruz (daño A, L o P) o con una mano en la hoja para desarmar y buscar huecos, activando el aspecto «Arma versátil».</li></ul><p><b>Tretas:</b> con el arma predilecta de la escuela, declara una o varias tretas antes de tirar (3d10, dado C + Reflejos + Disciplina, Ímpetu o Cautela contra la Defensa rival). Si aciertas, obtienes los beneficios de todas; si fallas, sufres todos sus perjuicios. La suma de Maestría de las tretas no puede superar la mitad de tus Reflejos; las de Maestría 4 o 5 cuestan además un punto dramático. Las tretas básicas se conocen por pertenecer a la escuela; las avanzadas hay que aprenderlas de un maestro y se registran como talento pagando un punto de Drama.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "cd82bd5f045dd860",
+  "_key": "!items!cd82bd5f045dd860",
+  "name": "Lámpara Negra",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 8,
+    "componentes": "Círculo de humo de ocultación 8",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 207",
+    "description": "<p>Lámpara de aceite del siglo XIX que, encendida con las palabras adecuadas, emite un humo azulado en forma de cilindro (unos dos metros de radio y altura, ajustable) que oculta lo que rodea a los servidores de Nyarlathotep y, a veces, a otras criaturas de los Mitos.</p><p><b>Habilidad arcana:</b> Círculo de humo de ocultación 8.</p><p>El objeto usa su propia puntuación en la habilidad arcana indicada; quien lo emplea tira su Voluntad + esa puntuación y sufre las pérdidas de Estabilidad mental habituales.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1700,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

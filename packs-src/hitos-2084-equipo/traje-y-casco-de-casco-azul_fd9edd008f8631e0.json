@@ -1,0 +1,25 @@
+{
+  "_id": "fd9edd008f8631e0",
+  "_key": "!items!fd9edd008f8631e0",
+  "name": "Traje y casco de casco azul",
+  "type": "armor",
+  "img": "systems/hitos/assets/icons/armor.svg",
+  "system": {
+    "rd": 8,
+    "aspectos": "Intimidante; Pareces uno de ellos; Modulador de voz",
+    "fuente": "2084, pág. 119",
+    "description": "<p>El traje completo con su casco (funcionan mejor juntos que por separado).</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1700,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

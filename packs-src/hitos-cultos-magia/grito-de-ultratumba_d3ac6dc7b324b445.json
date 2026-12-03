@@ -1,0 +1,27 @@
+{
+  "_id": "d3ac6dc7b324b445",
+  "_key": "!items!d3ac6dc7b324b445",
+  "name": "Grito de ultratumba",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "arcana",
+    "atributo": "vol",
+    "dificultad": "10 / 15 / 20 (uso menor / intermedio / mayor)",
+    "coste": "m / C / M de Estabilidad mental",
+    "fuente": "Cultos Innombrables, pág. 190",
+    "description": "<p>Gritos inhumanos que pueden paralizar, aterrorizar o dejar inconsciente a personas y animales. También permiten una comunicación básica con algunas criaturas de los Mitos, y con ello invocarlas o ahuyentarlas.</p><p><b>Uso:</b> prueba de Voluntad + la habilidad arcana. Uso menor: dificultad 10, quien la usa pierde m de Estabilidad mental (1 si activa un aspecto) y los testigos sufren Desasosiego (10, 0/1). Uso intermedio: dificultad 15, pierde C (2 con aspecto); testigos con Estupor (12, 1/m). Uso mayor: dificultad 20, pierde M (3 con aspecto; activar un aspecto da 1 punto de Degeneración en vez de gastar Drama); testigos con Miedo (15, m/M). Si el objetivo se resiste, suma su Voluntad a la dificultad. La Degeneración resta de toda pérdida de Estabilidad mental.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1200,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

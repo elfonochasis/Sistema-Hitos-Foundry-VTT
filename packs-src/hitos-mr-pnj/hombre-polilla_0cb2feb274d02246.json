@@ -1,0 +1,123 @@
+{
+  "_id": "0cb2feb274d02246",
+  "_key": "!actors!0cb2feb274d02246",
+  "name": "Hombre polilla",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Silueta oscura"
+      },
+      "ref": {
+        "value": 7,
+        "concept": "Atento"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Enigmático"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Presencia inteligente"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 3,
+        "concept": "Vuelo rasante"
+      },
+      "percepcion": {
+        "value": 8,
+        "concept": "Ver más allá"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Arrojar al suelo con el vuelo"
+      },
+      "subterfugio": {
+        "value": 6,
+        "concept": "Mantenerse inmóvil"
+      },
+      "interaccion": {
+        "value": 1,
+        "concept": "Mente no humana"
+      },
+      "cultura": {
+        "value": 2,
+        "concept": "Tiempo y espacio"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 17,
+      "des": 15
+    },
+    "iniciativa": 9,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 342",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 6600,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Hombre polilla",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

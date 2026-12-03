@@ -1,0 +1,28 @@
+{
+  "_id": "536b86b3c1e30a3d",
+  "_key": "!items!536b86b3c1e30a3d",
+  "name": "Hilvanar",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "glifo",
+    "atributo": "vol",
+    "damage": "",
+    "coste": "1 punto de cobertura",
+    "fuente": "Unrealms, pág. 60",
+    "alertaAIT": false,
+    "description": "<p>Pliega el Entramado para ocultar algo o a alguien unos segundos (prueba de Voluntad).</p><p><i>Lanzar un glifo es una prueba de la habilidad arcana correspondiente y consume puntos de cobertura; un glifo mal ocultado puede alertar a la AIT.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

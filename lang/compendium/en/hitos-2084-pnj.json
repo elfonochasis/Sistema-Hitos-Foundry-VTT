@@ -1,0 +1,277 @@
+{
+ "a45d6e9bf82ea9ed": {
+  "fields": {
+   "system.concepto": "Clandestine priest",
+   "system.fuente": "2084, p. 142"
+  },
+  "items": {
+   "f466abd95715e676": {
+    "name": "Unarmed",
+    "system.description": "<p>Stat block attack: +4 (m+1).</p>"
+   }
+  }
+ },
+ "b506ae10d0407936": {
+  "fields": {
+   "system.concepto": "City 22 delegate",
+   "system.fuente": "2084, p. 180"
+  },
+  "items": {
+   "859865c9c4ffb692": {
+    "name": "Unarmed",
+    "system.description": "<p>Stat block attack: +3 (m).</p>"
+   },
+   "69eed3f7f61e7007": {
+    "name": "Pistol",
+    "system.description": "<p>Stat block attack: +3 (mM).</p>"
+   }
+  }
+ },
+ "96a2bd1401cbc62a": {
+  "fields": {
+   "system.concepto": "Star broadcaster",
+   "system.fuente": "2084, p. 183"
+  },
+  "items": {
+   "2d13698c1548f557": {
+    "name": "Unarmed",
+    "system.description": "<p>Stat block attack: +3 (m).</p>"
+   }
+  }
+ },
+ "b8ead780ea38497a": {
+  "fields": {
+   "system.concepto": "Undercover anticitizen",
+   "system.fuente": "2084, p. 143"
+  },
+  "items": {
+   "e648341b33b46ed7": {
+    "name": "Unarmed",
+    "system.description": "<p>Stat block attack: +7 (m+1).</p>"
+   }
+  }
+ },
+ "12bfaeda84b1b074": {
+  "fields": {
+   "system.concepto": "Clandestine barkeeper",
+   "system.fuente": "2084, p. 182"
+  },
+  "items": {
+   "16608ff9b7a0979a": {
+    "name": "Unarmed",
+    "system.description": "<p>Stat block attack: +6 (m+1).</p>"
+   },
+   "d5099fe485dda209": {
+    "name": "Pistol",
+    "system.description": "<p>Stat block attack: +6 (mM).</p>"
+   }
+  }
+ },
+ "cbb17c193fe61494": {
+  "fields": {
+   "system.concepto": "Pack mule",
+   "system.fuente": "2084, p. 189"
+  },
+  "items": {
+   "7845b5b79329d683": {
+    "name": "Unarmed",
+    "system.description": "<p>Stat block attack: +11 (m+3).</p>"
+   }
+  }
+ },
+ "fd75b38ff443a720": {
+  "fields": {
+   "system.concepto": "Proud of her heritage",
+   "system.fuente": "2084, p. 190"
+  },
+  "items": {
+   "8968ec1ac5fbf211": {
+    "name": "Unarmed",
+    "system.description": "<p>Stat block attack: +7 (m+2).</p>"
+   }
+  }
+ },
+ "caf80702f5c9cdb0": {
+  "fields": {
+   "system.concepto": "Calling to heal",
+   "system.fuente": "2084, p. 189"
+  },
+  "items": {
+   "5a940ae8327d083a": {
+    "name": "Unarmed",
+    "system.description": "<p>Stat block attack: +8 (m+2).</p>"
+   }
+  }
+ },
+ "950d2d3556d3cb46": {
+  "fields": {
+   "system.concepto": "Enthusiastic operative",
+   "system.fuente": "2084, p. 188"
+  },
+  "items": {
+   "770b64c741412504": {
+    "name": "Unarmed",
+    "system.description": "<p>Stat block attack: +8 (m+2).</p>"
+   }
+  }
+ },
+ "b35938768b9e47d2": {
+  "fields": {
+   "system.concepto": "Free spirit",
+   "system.fuente": "2084, p. 190"
+  },
+  "items": {
+   "ff14f3b8e84e9153": {
+    "name": "Unarmed",
+    "system.description": "<p>Stat block attack: +7 (m+1).</p>"
+   }
+  }
+ },
+ "2de03d5deb93075b": {
+  "fields": {
+   "system.concepto": "Efficient archivist",
+   "system.fuente": "2084, p. 188"
+  },
+  "items": {
+   "cd4eb2364b73a6f8": {
+    "name": "Unarmed",
+    "system.description": "<p>Stat block attack: +5 (m+1).</p>"
+   }
+  }
+ },
+ "337fb7c298047f15": {
+  "fields": {
+   "system.fuente": "2084, p. 187"
+  },
+  "items": {
+   "ae11c9266f325836": {
+    "name": "Unarmed",
+    "system.description": "<p>Stat block attack: +6 (m+1).</p>"
+   }
+  }
+ },
+ "c3c59d82d6f36bf5": {
+  "name": "Blue Helmet, Soldier",
+  "fields": {
+   "system.fuente": "2084, p. 187"
+  },
+  "items": {
+   "a928cd514d1bcfbe": {
+    "name": "Baton",
+    "system.description": "<p>Stat block attack: +8 (C+2 plus Endurance roll 12 to avoid being stunned).</p>"
+   },
+   "03fc3b1318b3d864": {
+    "name": "Pistol",
+    "system.description": "<p>Stat block attack: +8 (mM+1).</p>"
+   }
+  }
+ },
+ "be0ba584a7f62950": {
+  "name": "Giant Cockroach",
+  "fields": {
+   "system.fuente": "2084, p. 146"
+  },
+  "items": {
+   "a3f3863df2f1c6b7": {
+    "name": "Bite",
+    "system.description": "<p>Stat block attack: +9 (m+1).</p>"
+   },
+   "cf64bde351ed688b": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "40195c90d830fa45": {
+  "name": "Wild Feline",
+  "fields": {
+   "system.fuente": "2084, p. 148"
+  },
+  "items": {
+   "36be3a993a7b3f50": {
+    "name": "Claw swipe",
+    "system.description": "<p>Stat block attack: +11 (C+2).</p>"
+   }
+  }
+ },
+ "109dac0ca28333d1": {
+  "name": "Smart Motorbike",
+  "fields": {
+   "system.fuente": "2084, p. 124"
+  },
+  "items": {
+   "2ddfe7f9d9b11c51": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "de89eecf19faf58f": {
+  "name": "Pigeon",
+  "fields": {
+   "system.fuente": "2084, p. 147"
+  },
+  "items": {
+   "68ae5b9976d02afa": {
+    "name": "Peck",
+    "system.description": "<p>Stat block attack: +4 (m).</p>"
+   }
+  }
+ },
+ "ddbe13737274997e": {
+  "name": "Feral Dog",
+  "fields": {
+   "system.fuente": "2084, p. 148"
+  },
+  "items": {
+   "2fa4756864e74ab5": {
+    "name": "Bite",
+    "system.description": "<p>Stat block attack: +9 (C+2).</p>"
+   },
+   "b95a465793324ed7": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "fde1eb2af030f5f5": {
+  "name": "FISH",
+  "fields": {
+   "system.fuente": "2084, p. 149"
+  },
+  "items": {
+   "4b69d1d06200d524": {
+    "name": "Bite",
+    "system.description": "<p>Stat block attack: +6 (C).</p>"
+   },
+   "2f24f99e98b1a503": {
+    "name": "Pack attack",
+    "system.description": "<p>Stat block attack: +10 (C).</p>"
+   },
+   "8d24f50fd8630d8b": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "c1598f42f0241c1d": {
+  "name": "Bird of prey",
+  "fields": {
+   "system.fuente": "2084, p. 149"
+  },
+  "items": {
+   "509059ca3850ab21": {
+    "name": "Peck",
+    "system.description": "<p>Stat block attack: +10 (C+2).</p>"
+   }
+  }
+ },
+ "e1de388ea054994c": {
+  "name": "Rat",
+  "fields": {
+   "system.fuente": "2084, p. 147"
+  },
+  "items": {
+   "a01f713b3e4e1645": {
+    "name": "Bite",
+    "system.description": "<p>Stat block attack: +8 (m+1).</p>"
+   }
+  }
+ }
+}

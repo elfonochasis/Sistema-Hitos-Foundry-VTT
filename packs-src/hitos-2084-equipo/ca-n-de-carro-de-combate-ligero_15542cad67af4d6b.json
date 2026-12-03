@@ -1,0 +1,26 @@
+{
+  "_id": "15542cad67af4d6b",
+  "_key": "!items!15542cad67af4d6b",
+  "name": "Cañón de carro de combate ligero",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "mCM+1d",
+    "aspectos": "Contra vehículos",
+    "fuente": "2084, pág. 59",
+    "description": "<p>Armamento de vehículo, pensado para enfrentarse a otros vehículos.</p><p><b>Daño:</b> mCM+1d. <b>Aspectos:</b> Contra vehículos.</p><p><i>Daño en notación Hitos: m (dado menor), C (central) y M (mayor) de la tirada de ataque, combinables (mM, CM, mCM). «+1d», «+2d»… añaden dados extra. Se suma la bonificación al daño del atacante y la RD del blanco lo reduce.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

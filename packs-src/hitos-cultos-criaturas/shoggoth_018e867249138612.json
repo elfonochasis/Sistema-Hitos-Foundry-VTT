@@ -1,0 +1,176 @@
+{
+  "_id": "018e867249138612",
+  "_key": "!actors!018e867249138612",
+  "name": "Shoggoth",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/horror.svg",
+  "system": {
+    "concepto": "Monstruosidad que ha roto sus cadenas",
+    "atributos": {
+      "for": {
+        "value": 29,
+        "concept": "Gigantesco"
+      },
+      "ref": {
+        "value": 1,
+        "concept": "1   Lento"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Indomable"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Inteligencia primaria"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 8,
+        "concept": "Levantar peso"
+      },
+      "combate": {
+        "value": 4,
+        "concept": "Aplastar"
+      },
+      "percepcion": {
+        "value": 7,
+        "concept": "Buscar comida"
+      },
+      "subterfugio": {
+        "value": 1,
+        "concept": "Pasar inadvertido"
+      },
+      "interaccion": {
+        "value": 6,
+        "concept": "Persecución implacable"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Imitar voz"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "Alterar su tamaño y forma"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 30
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 90,
+      "consolidated": 0
+    },
+    "rd": 8,
+    "defensa": {
+      "normal": 14,
+      "des": 11
+    },
+    "iniciativa": 2,
+    "danio": {
+      "cuerpo": 8,
+      "distancia": 0
+    },
+    "ataques": "Aplastamiento +5 (mCM+8)",
+    "terror": "Pánico (difícil, C/CM).",
+    "fuente": "Cultos Innombrables, pág. 155",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "589ff25ed91cdc53",
+      "_key": "!actors.items!018e867249138612.589ff25ed91cdc53",
+      "name": "Aplastamiento",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "mCM",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 155",
+        "description": "<p>Ataque del perfil: +5 (mCM+8).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    },
+    {
+      "_id": "9cc34f5f24a863da",
+      "_key": "!actors.items!018e867249138612.9cc34f5f24a863da",
+      "name": "Protección natural",
+      "type": "armor",
+      "img": "systems/hitos/assets/icons/armor.svg",
+      "system": {
+        "rd": 8,
+        "equipped": true,
+        "fuente": "Cultos Innombrables, pág. 155"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 2400,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Shoggoth",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/horror.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#8fb04a",
+        "background": "#0e0d0a"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

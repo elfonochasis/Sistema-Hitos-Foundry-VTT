@@ -1,0 +1,111 @@
+{
+  "_id": "a3ddf0aa5bc51290",
+  "_key": "!actors!a3ddf0aa5bc51290",
+  "name": "Dron de vigilancia",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/robot.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 5,
+        "concept": "Ligero"
+      },
+      "ref": {
+        "value": 12,
+        "concept": "Rápido"
+      },
+      "vol": {
+        "value": 0,
+        "concept": ""
+      },
+      "int": {
+        "value": 1,
+        "concept": "Seguir protocolos"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 10,
+        "concept": "Vuelo"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Ametralladora circular"
+      },
+      "percepcion": {
+        "value": 8,
+        "concept": "Localizar intrusos"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 22,
+      "des": 20
+    },
+    "iniciativa": 12,
+    "danio": {
+      "cuerpo": 4,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 116",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1400,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Dron de vigilancia",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/robot.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#00e5ff",
+        "background": "#0d1117"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+<header class="hitos-header hitos-header--item">
+  <div class="hitos-header__portrait">
+    <img src="{{item.img}}" alt="{{item.name}}" data-action="editImage" data-edit="img"/>
+  </div>
+  <div class="hitos-header__main">
+    <div class="hitos-header__game">{{typeLabel}}</div>
+    <input class="hitos-header__name" name="name" type="text" value="{{item.name}}" placeholder="{{localize 'Hitos.Nombre'}}"/>
+    <div class="hitos-header__fields">
+      <label class="hitos-field"><span>{{localize "Hitos.Precio"}}</span><input type="text" name="system.price" value="{{system.price}}"/></label>
+      <label class="hitos-field"><span>{{localize "Hitos.Fuente"}}</span><input type="text" name="system.fuente" value="{{system.fuente}}" placeholder="{{localize 'Hitos.FuenteEjemplo'}}"/></label>
+    </div>
+  </div>
+</header>

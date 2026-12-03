@@ -1,0 +1,27 @@
+{
+  "_id": "c93852877d62b115",
+  "_key": "!items!c93852877d62b115",
+  "name": "Arco o ballesta",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "C",
+    "tipoDanio": "P",
+    "fortaleza": "2-3",
+    "fuente": "Taura, pág. 66",
+    "description": "<p>Daño C de tipo penetrante; requiere Fortaleza 2-3 para manejarla con soltura. El nivel de daño puede variar según la calidad del arma (m, C o M). Recargar un arma de fuego requiere un turno.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "_id": "b961df498dc6ec1e",
+  "_key": "!items!b961df498dc6ec1e",
+  "name": "Tímpano de grafeno",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Oído",
+    "tipo": "implante",
+    "beneficio": "Oye frecuencias imperceptibles",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "",
+    "fuente": "Hitos: Guía Genérica, pág. 84",
+    "description": "<p>Membrana sintética capaz de sintonizar frecuencias que el oído humano no percibe (ultrasonidos, infrasonidos, emisiones de radio débiles).</p><ul><li><b>Tipo:</b> Ciberimplante</li><li><b>Zona:</b> Oído</li><li><b>Beneficio:</b> Oye frecuencias imperceptibles</li></ul><p><b>Adquisición:</b> los ciberimplantes y mutaciones se pagan con Drama. Cada punto invertido equivale a 2 puntos de característica, 4 de habilidad, una capacidad nueva (que se anota como aspecto) o a mejorar una categoría de daño / ganar 2 de RD. Según la ambientación, el director puede dar una reserva de Drama propia para estas mejoras. La bonificación numérica de un modelo concreto puede variar entre +1 y +4.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

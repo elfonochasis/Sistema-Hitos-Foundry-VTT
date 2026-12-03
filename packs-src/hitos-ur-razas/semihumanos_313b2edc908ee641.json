@@ -1,0 +1,29 @@
+{
+  "_id": "313b2edc908ee641",
+  "_key": "!items!313b2edc908ee641",
+  "name": "Semihumanos",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "Cualquiera",
+    "rasgoComun": "Herencia no humana",
+    "rasgos": "Dedos ágiles, Maniobra de combate adicional, Perseverante, Visión en la penumbra",
+    "taras": "Una de su herencia no humana o Vida complicada",
+    "ejemplos": "Acomplejado, Autodidacta, Desconfiado, Nómada, Paria",
+    "fuente": "Unrealms, pág. 30",
+    "description": "<p>Hijos de un progenitor humano y otro irreal. Pueden enorgullecerse de su sangre o renegar de ella; la OMNI y la AIT los tratan como irreales a todos los efectos.</p><ul><li><b>Característica irreal:</b> Cualquiera (2 puntos extra en creación, máximo 12).</li><li><b>Rasgo racial común:</b> Herencia no humana — Hereda un rasgo racial de la raza de su progenitor irreal.</li></ul><h3>Rasgos raciales (elige uno al crear; el resto se gana con la experiencia)</h3><ul><li><b>Dedos ágiles:</b> Aspecto positivo en las pruebas de destreza manual.</li><li><b>Maniobra de combate adicional:</b> Recibe 4 puntos extra en una habilidad de Combate.</li><li><b>Perseverante:</b> +1 acumulativo por cada reintento de una prueba fallida (máximo la mitad de su Voluntad).</li><li><b>Visión en la penumbra:</b> Ve con claridad con la mínima luz, pero nada en oscuridad total.</li></ul><h3>Tara racial (una)</h3><ul><li><b>Una de su herencia no humana:</b> Hereda una tara de la raza de su progenitor irreal.</li><li><b>Vida complicada:</b> Recibe una segunda complicación que no le da Drama al activarse.</li></ul><p><b>Aspectos típicos:</b> Acomplejado, Autodidacta, Desconfiado, Nómada, Paria.</p><p><i>Los rasgos marcados con «requiere Drama» se activan gastando un punto dramático o agotando el aspecto. Cuando una tara da un aspecto negativo, se usa el dado m en las tiradas afectadas (o C si a la vez se activa un aspecto positivo).</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1200,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

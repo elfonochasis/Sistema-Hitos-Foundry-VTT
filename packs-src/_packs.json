@@ -1,0 +1,198 @@
+[
+  {
+    "name": "hitos-guia",
+    "label": "Hitos · Guía del sistema",
+    "type": "JournalEntry",
+    "game": "comun",
+    "count": 1
+  },
+  {
+    "name": "hitos-macros",
+    "label": "Hitos · Macros",
+    "type": "Macro",
+    "game": "comun",
+    "count": 8
+  },
+  {
+    "name": "hitos-core-equipo",
+    "label": "Hitos · Equipo",
+    "type": "Item",
+    "game": "core",
+    "count": 16
+  },
+  {
+    "name": "hitos-core-implantes",
+    "label": "Hitos · Implantes y mutaciones",
+    "type": "Item",
+    "game": "core",
+    "count": 26
+  },
+  {
+    "name": "hitos-core-razas",
+    "label": "Hitos · Razas",
+    "type": "Item",
+    "game": "core",
+    "count": 8
+  },
+  {
+    "name": "hitos-core-bestiario",
+    "label": "Hitos · Bestiario y PNJ de ambientaciones",
+    "type": "Actor",
+    "game": "core",
+    "count": 25
+  },
+  {
+    "name": "hitos-core-arquetipos",
+    "label": "Hitos · Personajes arquetípicos",
+    "type": "Actor",
+    "game": "core",
+    "count": 45
+  },
+  {
+    "name": "hitos-cultos-equipo",
+    "label": "Cultos · Armas y protecciones",
+    "type": "Item",
+    "game": "cultos",
+    "count": 16
+  },
+  {
+    "name": "hitos-cultos-magia",
+    "label": "Cultos · Habilidades arcanas y poderes superiores",
+    "type": "Item",
+    "game": "cultos",
+    "count": 60
+  },
+  {
+    "name": "hitos-cultos-objetos",
+    "label": "Cultos · Objetos con poderes y tomos",
+    "type": "Item",
+    "game": "cultos",
+    "count": 59
+  },
+  {
+    "name": "hitos-cultos-criaturas",
+    "label": "Cultos · Criaturas de los Mitos",
+    "type": "Actor",
+    "game": "cultos",
+    "count": 26
+  },
+  {
+    "name": "hitos-cultos-pnj",
+    "label": "Cultos · PNJ de las aventuras",
+    "type": "Actor",
+    "game": "cultos",
+    "count": 5
+  },
+  {
+    "name": "hitos-2084-equipo",
+    "label": "2084 · Equipo",
+    "type": "Item",
+    "game": "2084",
+    "count": 30
+  },
+  {
+    "name": "hitos-2084-pnj",
+    "label": "2084 · Ciudadanos, anticiudadanos y fauna",
+    "type": "Actor",
+    "game": "2084",
+    "count": 21
+  },
+  {
+    "name": "hitos-mr-equipo",
+    "label": "Mundo roto · Armas y protecciones",
+    "type": "Item",
+    "game": "mundoroto",
+    "count": 17
+  },
+  {
+    "name": "hitos-mr-implantes",
+    "label": "Mundo roto · Implantes",
+    "type": "Item",
+    "game": "mundoroto",
+    "count": 7
+  },
+  {
+    "name": "hitos-mr-despertados",
+    "label": "Mundo roto · Dones de los Despertados",
+    "type": "Item",
+    "game": "mundoroto",
+    "count": 18
+  },
+  {
+    "name": "hitos-mr-pnj",
+    "label": "Mundo roto · Arquetipos, bestias y PNJ",
+    "type": "Actor",
+    "game": "mundoroto",
+    "count": 78
+  },
+  {
+    "name": "hitos-tu-equipo",
+    "label": "Trauma Unit · Equipo",
+    "type": "Item",
+    "game": "traumaunit",
+    "count": 30
+  },
+  {
+    "name": "hitos-tu-ciberimplantes",
+    "label": "Trauma Unit · Ciberimplantes",
+    "type": "Item",
+    "game": "traumaunit",
+    "count": 27
+  },
+  {
+    "name": "hitos-tu-pnj",
+    "label": "Trauma Unit · Personajes y antagonistas",
+    "type": "Actor",
+    "game": "traumaunit",
+    "count": 64
+  },
+  {
+    "name": "hitos-ur-equipo",
+    "label": "Unrealms · Armas y protecciones",
+    "type": "Item",
+    "game": "unrealms",
+    "count": 16
+  },
+  {
+    "name": "hitos-ur-razas",
+    "label": "Unrealms · Razas irreales",
+    "type": "Item",
+    "game": "unrealms",
+    "count": 16
+  },
+  {
+    "name": "hitos-ur-magia",
+    "label": "Unrealms · Glifos oficiales",
+    "type": "Item",
+    "game": "unrealms",
+    "count": 18
+  },
+  {
+    "name": "hitos-taura-razas",
+    "label": "Taura · Razas y linajes",
+    "type": "Item",
+    "game": "taura",
+    "count": 13
+  },
+  {
+    "name": "hitos-taura-armamento",
+    "label": "Taura · Armamento y armaduras",
+    "type": "Item",
+    "game": "taura",
+    "count": 17
+  },
+  {
+    "name": "hitos-taura-poderes",
+    "label": "Taura · Alquimia y estilos de lucha",
+    "type": "Item",
+    "game": "taura",
+    "count": 20
+  },
+  {
+    "name": "hitos-taura-tretas",
+    "label": "Taura · Tretas de esgrima",
+    "type": "Item",
+    "game": "taura",
+    "count": 47
+  }
+]

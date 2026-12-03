@@ -1,0 +1,134 @@
+{
+  "_id": "3582755dc0b8b6ae",
+  "_key": "!actors!3582755dc0b8b6ae",
+  "name": "Huesos rotos",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Brujo con un oscuro propósito",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Huesos débiles"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Siempre vigilante"
+      },
+      "vol": {
+        "value": 7,
+        "concept": "Un propósito bien definido"
+      },
+      "int": {
+        "value": 7,
+        "concept": "Maquiavélico"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 3,
+        "concept": "Lanza de huesos"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Ver las señales"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Pequeñas costras óseas por todo el cuerpo"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Intercambiar favores que le beneficien"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Agitar las maracas de manera dramática mientras reza"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Famoso hombre sabio"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Mundo muerto"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Brujo oscuro",
+        "categoria": "otra",
+        "valor": 7,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 12,
+      "des": 10
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 296",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3200,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Huesos rotos",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

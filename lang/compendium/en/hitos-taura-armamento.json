@@ -1,0 +1,121 @@
+{
+ "c93852877d62b115": {
+  "name": "Bow or crossbow",
+  "fields": {
+   "system.description": "<p>C piercing damage; requires Strength 2-3 to wield comfortably. The damage level may vary with the weapon's quality (m, C or M). Reloading a firearm takes a turn.</p>",
+   "system.fuente": "Taura, p. 66"
+  }
+ },
+ "c1c124e8dd8052f3": {
+  "name": "Large firearm",
+  "fields": {
+   "system.description": "<p>mCM piercing damage; requires Strength 5 to wield comfortably. The damage level may vary with the weapon's quality (m, C or M). Reloading a firearm takes a turn.</p>",
+   "system.fuente": "Taura, p. 66"
+  }
+ },
+ "62e4240419a94c66": {
+  "name": "Medium firearm",
+  "fields": {
+   "system.description": "<p>CM piercing damage; requires Strength 4 to wield comfortably. The damage level may vary with the weapon's quality (m, C or M). Reloading a firearm takes a turn.</p>",
+   "system.fuente": "Taura, p. 66"
+  }
+ },
+ "78d50d9ce7a9a862": {
+  "name": "Small firearm",
+  "fields": {
+   "system.description": "<p>mM piercing damage; requires Strength 2-3 to wield comfortably. The damage level may vary with the weapon's quality (m, C or M). Reloading a firearm takes a turn.</p>",
+   "system.fuente": "Taura, p. 66"
+  }
+ },
+ "a3c9d7b1466e1423": {
+  "name": "Plate armour",
+  "fields": {
+   "system.description": "<p>Armour Protection (AP) is added to Endurance and subtracts half from Defense; against other damage types it counts half.</p>",
+   "system.fuente": "Taura, p. 66"
+  }
+ },
+ "4bd3e2b29a4642e9": {
+  "name": "Unarmed attack or cudgel",
+  "fields": {
+   "system.description": "<p>m crushing damage; requires Strength 1-2 to wield comfortably. The damage level may vary with the weapon's quality (m, C or M).</p>",
+   "system.fuente": "Taura, p. 66"
+  }
+ },
+ "b1e4d9e8459097c0": {
+  "name": "Embossed shield",
+  "fields": {
+   "system.description": "<p>A shield strapped to the free arm: adds +2 to Defense while carried and requires Strength 4 to handle comfortably.</p>",
+   "system.fuente": "Taura, p. 66"
+  }
+ },
+ "6a046785b7e4c968": {
+  "name": "Sword",
+  "fields": {
+   "system.description": "<p>M slashing damage; requires Strength 2-5 to wield comfortably. The damage level may vary with the weapon's quality (m, C or M).</p>",
+   "system.fuente": "Taura, p. 66"
+  }
+ },
+ "3bbbfa0eccfad0a1": {
+  "name": "Axe or halberd",
+  "fields": {
+   "system.description": "<p>M slashing damage; requires Strength 3-5 to wield comfortably. The damage level may vary with the weapon's quality (m, C or M).</p>",
+   "system.fuente": "Taura, p. 66"
+  }
+ },
+ "d5100992f39205cf": {
+  "name": "Dagger or spear",
+  "fields": {
+   "system.description": "<p>C slashing damage; requires Strength 1-3 to wield comfortably. The damage level may vary with the weapon's quality (m, C or M).</p>",
+   "system.fuente": "Taura, p. 66"
+  }
+ },
+ "dc38cbe86d1e4e26": {
+  "name": "Buckler",
+  "fields": {
+   "system.description": "<p>A shield strapped to the free arm: adds +1 to Defense while carried and requires Strength 3 to handle comfortably.</p>",
+   "system.fuente": "Taura, p. 66"
+  }
+ },
+ "0426230f6f5ba900": {
+  "name": "Padded clothing",
+  "fields": {
+   "system.description": "<p>Armour Protection (AP) is added to Endurance and subtracts half from Defense; against other damage types it counts half.</p>",
+   "system.fuente": "Taura, p. 66"
+  }
+ },
+ "36ff65ff5503d995": {
+  "name": "Daourush surface suit (light)",
+  "fields": {
+   "system.description": "<p>Armour Protection (AP) is added to Endurance and subtracts half from Defense; against other damage types it counts half.</p>",
+   "system.fuente": "Taura, p. 66"
+  }
+ },
+ "5097d91d87e30a5f": {
+  "name": "Daourush surface suit (reinforced)",
+  "fields": {
+   "system.description": "<p>Armour Protection (AP) is added to Endurance and subtracts half from Defense; against other damage types it counts half.</p>",
+   "system.fuente": "Taura, p. 66"
+  }
+ },
+ "8e46b5c4a97254b4": {
+  "name": "Arquebusier uniform",
+  "fields": {
+   "system.description": "<p>Armour Protection (AP) is added to Endurance and subtracts half from Defense; against other damage types it counts half.</p>",
+   "system.fuente": "Taura, p. 66"
+  }
+ },
+ "d69d5a20c92ca96a": {
+  "name": "Officer uniform",
+  "fields": {
+   "system.description": "<p>Armour Protection (AP) is added to Endurance and subtracts half from Defense; against other damage types it counts half.</p>",
+   "system.fuente": "Taura, p. 66"
+  }
+ },
+ "c934c07a91e46c63": {
+  "name": "Soldier uniform",
+  "fields": {
+   "system.description": "<p>Armour Protection (AP) is added to Endurance and subtracts half from Defense; against other damage types it counts half.</p>",
+   "system.fuente": "Taura, p. 66"
+  }
+ }
+}

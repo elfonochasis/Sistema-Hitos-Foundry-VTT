@@ -1,0 +1,27 @@
+{
+  "_id": "a3c9d7b1466e1423",
+  "_key": "!items!a3c9d7b1466e1423",
+  "name": "Armadura de placas",
+  "type": "armor",
+  "img": "systems/hitos/assets/icons/armor.svg",
+  "system": {
+    "rd": 6,
+    "defensa": 0,
+    "fortaleza": "7",
+    "tipo": "L",
+    "fuente": "Taura, pág. 66",
+    "description": "<p>La Protección de Armadura (PA) se suma al Aguante y resta la mitad a la Defensa; contra otros tipos de daño cuenta la mitad.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1200,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

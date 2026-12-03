@@ -1,0 +1,28 @@
+{
+  "_id": "f23f75ea3347e54a",
+  "_key": "!items!f23f75ea3347e54a",
+  "name": "Cremallera",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "glifo",
+    "atributo": "vol",
+    "damage": "",
+    "coste": "1 punto de cobertura",
+    "fuente": "Unrealms, pág. 60",
+    "alertaAIT": true,
+    "description": "<p>Evita unos segundos el efecto visual de la cobertura; alerta a la AIT.</p><p><i>Lanzar un glifo es una prueba de la habilidad arcana correspondiente y consume puntos de cobertura; un glifo mal ocultado puede alertar a la AIT.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

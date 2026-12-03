@@ -1,0 +1,169 @@
+{
+  "_id": "3394387f42c3fd79",
+  "_key": "!actors!3394387f42c3fd79",
+  "name": "Shantak",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/horror.svg",
+  "system": {
+    "concepto": "Rapaz servidora de Nyarlathotep",
+    "atributos": {
+      "for": {
+        "value": 13,
+        "concept": "Grande como un elefante"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "3   Montura perfecta"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Teme a los ángeles descarnados de la noche"
+      },
+      "int": {
+        "value": 1,
+        "concept": "Servil"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 8,
+        "concept": "Volar largas distancias"
+      },
+      "combate": {
+        "value": 4,
+        "concept": "Mordisco"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Sentidos primarios"
+      },
+      "subterfugio": {
+        "value": 1,
+        "concept": "Pasar desapercibido"
+      },
+      "interaccion": {
+        "value": 7,
+        "concept": "Orientarse en las estrellas"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 14
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 42,
+      "consolidated": 0
+    },
+    "rd": 8,
+    "defensa": {
+      "normal": 16,
+      "des": 13
+    },
+    "iniciativa": 3,
+    "danio": {
+      "cuerpo": 4,
+      "distancia": 0
+    },
+    "ataques": "Mordisco +7 (M+4)",
+    "terror": "Estupor (media, 1/m).",
+    "fuente": "Cultos Innombrables, pág. 153",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Orientarse en las estrellas:</b> Siempre sabe llevar a su amo al destino que desea, sin indicaciones, y sobrevive en el vacío.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 153.</i></p>"
+  },
+  "items": [
+    {
+      "_id": "bd093da196dd727f",
+      "_key": "!actors.items!3394387f42c3fd79.bd093da196dd727f",
+      "name": "Mordisco",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "M",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 153",
+        "description": "<p>Ataque del perfil: +7 (M+4).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    },
+    {
+      "_id": "d69a91027b887862",
+      "_key": "!actors.items!3394387f42c3fd79.d69a91027b887862",
+      "name": "Protección natural",
+      "type": "armor",
+      "img": "systems/hitos/assets/icons/armor.svg",
+      "system": {
+        "rd": 8,
+        "equipped": true,
+        "fuente": "Cultos Innombrables, pág. 153"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 2300,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Shantak",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/horror.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#8fb04a",
+        "background": "#0e0d0a"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

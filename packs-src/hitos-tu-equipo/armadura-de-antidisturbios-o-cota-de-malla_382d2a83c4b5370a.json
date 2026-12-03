@@ -1,0 +1,26 @@
+{
+  "_id": "382d2a83c4b5370a",
+  "_key": "!items!382d2a83c4b5370a",
+  "name": "Armadura de antidisturbios o cota de malla",
+  "type": "armor",
+  "img": "systems/hitos/assets/icons/armor.svg",
+  "system": {
+    "rd": 4,
+    "equipped": false,
+    "aspectos": "",
+    "fuente": "Trauma Unit, pág. 22",
+    "description": "<p>Protección corporal pensada para el cuerpo a cuerpo.</p><p><b>RD:</b> 4.</p><p><i>La Resistencia al Daño (RD) se resta de cada impacto recibido mientras la protección está equipada.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1200,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

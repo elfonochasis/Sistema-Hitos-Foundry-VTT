@@ -1,0 +1,28 @@
+{
+  "_id": "cbc13928e3e7395e",
+  "_key": "!items!cbc13928e3e7395e",
+  "name": "Limacoideo",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "rasgoComun": "Babosa espacial",
+    "rasgos": "Babosa espacial, Afinidad tecnológica",
+    "taras": "",
+    "caracteristica": "Puntuaciones según el nivel de poder (ver tabla)",
+    "fuente": "Hitos: Guía Genérica, pág. 65",
+    "description": "<p>Babosas espaciales de gran intelecto que se mueven y hablan gracias a la tecnología.</p><h3>Rasgos raciales</h3><ul><li><b>Babosa espacial:</b> su aspecto viscoso resulta inquietante para muchas especies; puede activarse en contra en el trato social.</li><li><b>Afinidad tecnológica:</b> usa un arnés protésico para manipular objetos y un adaptador de voz para comunicarse; suma +3 a las pruebas tecnológicas realizadas con prótesis o robots.</li></ul><h3>Ajustes de creación</h3><p>Su máximo de Intelecto sube en 3 y su máximo de Reflejos baja en 4. Recibe 2 puntos adicionales en una habilidad relacionada con la tecnología.</p><p><i>Los rasgos raciales funcionan como aspectos: se activan para repetir o mejorar una tirada cuando la situación los hace relevantes, y el director puede activar las taras en contra (concediendo Drama).</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

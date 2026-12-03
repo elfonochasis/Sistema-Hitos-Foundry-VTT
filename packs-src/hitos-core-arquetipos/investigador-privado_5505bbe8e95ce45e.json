@@ -1,0 +1,127 @@
+{
+  "_id": "5505bbe8e95ce45e",
+  "_key": "!actors!5505bbe8e95ce45e",
+  "name": "Investigador privado",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Buen gancho de izquierda"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Corre deprisa"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Tipo con agallas"
+      },
+      "int": {
+        "value": 5,
+        "concept": "Puro instintos"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 5,
+        "concept": "Reducir sospechoso"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Inspirar confianza"
+      },
+      "cultura": {
+        "value": 2,
+        "concept": "Cosas que nadie debería saber"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Licencia de detective"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Se mantiene en forma"
+      },
+      "subterfugio": {
+        "value": 6,
+        "concept": "Descubrir pruebas"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "Colarse en el escenario"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 14,
+      "des": 12
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 242",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2300,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Investigador privado",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#0f6b74",
+        "background": "#1d2a33"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

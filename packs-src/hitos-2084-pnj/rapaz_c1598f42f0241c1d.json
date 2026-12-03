@@ -1,0 +1,149 @@
+{
+  "_id": "c1598f42f0241c1d",
+  "_key": "!actors!c1598f42f0241c1d",
+  "name": "Rapaz",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 2,
+        "concept": "Si te agarra no te suelta"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "Alas poderosas"
+      },
+      "vol": {
+        "value": 2,
+        "concept": "Ataca a todo lo que se pueda comer"
+      },
+      "int": {
+        "value": 1,
+        "concept": "Astucia rapaz"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 8,
+        "concept": "Defender a sus crías"
+      },
+      "percepcion": {
+        "value": 9,
+        "concept": "Ver en la distancia"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Volar en silencio"
+      },
+      "ffisica": {
+        "value": 7,
+        "concept": "Aletear"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Picotazos y garrazos"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Buscar carroña"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 3
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 9,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 19,
+      "des": 17
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 0
+    },
+    "ataques": "Picotazo +10 (C+2)",
+    "terror": "",
+    "fuente": "2084, pág. 149",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "509059ca3850ab21",
+      "_key": "!actors.items!c1598f42f0241c1d.509059ca3850ab21",
+      "name": "Picotazo",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "C",
+        "aspectos": "",
+        "fuente": "2084, pág. 149",
+        "description": "<p>Ataque del perfil: +10 (C+2).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 800,
+  "flags": {
+    "hitos": {
+      "game": "2084"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Rapaz",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#2a6ebb",
+        "background": "#e6e9ec"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

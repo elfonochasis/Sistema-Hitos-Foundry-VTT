@@ -1,0 +1,27 @@
+{
+  "_id": "70b8b241025c300a",
+  "_key": "!items!70b8b241025c300a",
+  "name": "Horrenda estatuilla de deidad marina",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 6,
+    "componentes": "Marca de Innsmouth 6",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 206",
+    "description": "<p>Estatuilla de piedra verdosa desconocida que representa a Cthulhu, incautada a un culto en Nueva Orleans en 1907 y llevada después a un museo. Otorga a su poseedor los dones del pueblo de Dagon.</p><p><b>Habilidad arcana:</b> Marca de Innsmouth 6.</p><p>El objeto usa su propia puntuación en la habilidad arcana indicada; quien lo emplea tira su Voluntad + esa puntuación y sufre las pérdidas de Estabilidad mental habituales.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

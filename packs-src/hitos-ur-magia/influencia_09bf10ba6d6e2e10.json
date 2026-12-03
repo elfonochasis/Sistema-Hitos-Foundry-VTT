@@ -1,0 +1,28 @@
+{
+  "_id": "09bf10ba6d6e2e10",
+  "_key": "!items!09bf10ba6d6e2e10",
+  "name": "Influencia",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "glifo",
+    "atributo": "vol",
+    "damage": "",
+    "coste": "1 punto de cobertura",
+    "fuente": "Unrealms, pág. 60",
+    "alertaAIT": false,
+    "description": "<p>Infunde una emoción breve (amistad, miedo, confianza…) que el sujeto olvida después.</p><p><i>Lanzar un glifo es una prueba de la habilidad arcana correspondiente y consume puntos de cobertura; un glifo mal ocultado puede alertar a la AIT.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1200,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "_id": "d6b4cb6619160ae2",
+  "_key": "!actors!d6b4cb6619160ae2",
+  "name": "Replicante",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Humano artificial Mark 6",
+    "atributos": {
+      "for": {
+        "value": 5,
+        "concept": "Diseño inteligente"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Reacciones mecánicas"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Irascible"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Reflexivo"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 5,
+        "concept": "Transportar herramientas pesadas"
+      },
+      "combate": {
+        "value": 3,
+        "concept": "Estrangular con las manos desnudas"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Siempre despierto"
+      },
+      "subterfugio": {
+        "value": 1,
+        "concept": "Le cuesta pasar el test de Turing"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Habilidades sociales rígidas"
+      },
+      "cultura": {
+        "value": 2,
+        "concept": "Rutas espaciales"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "Minería en gravedad cero"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 15,
+      "des": 13
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 183",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 900,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Replicante",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#0f6b74",
+        "background": "#1d2a33"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "_id": "41f60a16e4ae3313",
+  "_key": "!items!41f60a16e4ae3313",
+  "name": "Spray reflector",
+  "type": "item",
+  "img": "systems/hitos/assets/icons/item.svg",
+  "system": {
+    "fuente": "Trauma Unit, pág. 26",
+    "description": "<p>Las cámaras solo captan un destello.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2800,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

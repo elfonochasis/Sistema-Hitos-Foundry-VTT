@@ -1,0 +1,16 @@
+<section class="tab hitos-tab {{tab.cssClass}}" data-group="primary" data-tab="stats">
+  <section class="hitos-panel">
+    <h3 class="hitos-panel__title">{{localize "Hitos.Atributos"}}</h3>
+    <div class="hitos-attributes">
+      {{#each attributes}}
+      <div class="hitos-attribute {{#if spent}}spent{{/if}}">
+        <a class="hitos-attribute__label rollable" data-action="rollAttribute" data-key="{{key}}">{{label}}</a>
+        <input class="hitos-attribute__value" type="number" name="system.atributos.{{key}}.value" value="{{value}}"/>
+        <input class="hitos-aspect {{#if spent}}spent{{/if}}" type="text" name="system.atributos.{{key}}.concept" value="{{concept}}"
+          placeholder="{{localize 'Hitos.Rasgo'}}" data-spent-path="system.atributos.{{key}}.spent"/>
+      </div>
+      {{/each}}
+    </div>
+  </section>
+  {{> "hitos.hitos-block"}}
+</section>

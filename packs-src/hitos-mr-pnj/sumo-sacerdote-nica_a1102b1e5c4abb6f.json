@@ -1,0 +1,140 @@
+{
+  "_id": "a1102b1e5c4abb6f",
+  "_key": "!actors!a1102b1e5c4abb6f",
+  "name": "Sumo sacerdote Nica",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Hombre en posesión de su verdad",
+    "atributos": {
+      "for": {
+        "value": 2,
+        "concept": "Pequeño"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Lento"
+      },
+      "vol": {
+        "value": 7,
+        "concept": "Apasionado"
+      },
+      "int": {
+        "value": 6,
+        "concept": "Ambicioso"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 3,
+        "concept": "Vigilar su rebaño"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Ocultar sus intenciones"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "Implantar órdenes divinas"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Se conserva bien"
+      },
+      "combate": {
+        "value": 2,
+        "concept": "Báculo sacerdotal"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Voz templada"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "La Senda del Agua"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Sermones apasionados",
+        "categoria": "otra",
+        "valor": 5,
+        "spent": false
+      },
+      {
+        "nombre": "Subyugar mentes",
+        "categoria": "otra",
+        "valor": 5,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 8,
+      "des": 6
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 229",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 800,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Sumo sacerdote Nica",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

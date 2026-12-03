@@ -1,0 +1,29 @@
+{
+  "_id": "d187451db591f222",
+  "_key": "!items!d187451db591f222",
+  "name": "Necronomicón (Al Azif, original árabe)",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/background.svg",
+  "system": {
+    "categoria": "tomo",
+    "valor": 18,
+    "dificultad": "16",
+    "componentes": "A criterio del director (máximo 10; hasta tres con máximo 15); A criterio del director",
+    "aspectos": "Probablemente es el último que existe; Escrito en árabe antiguo; Solo un verdadero iniciado puede tratar de entenderlo; Algunos de sus fragmentos son locura en estado puro; Todo lo que algún hombre ha llegado a saber sobre los primigenios está en sus páginas; Es mucho más que cuero, papel y tinta; Quien lea sus páginas está condenado a la locura y a una muerte horrible",
+    "atributo": "int",
+    "fuente": "Cultos Innombrables, pág. 217",
+    "description": "<p>El más infame volumen de conocimientos arcanos, escrito por Abdul Alhazred en el siglo VIII como Kitab al-Azif.</p><ul><li><b>Complejidad:</b> 16</li><li><b>Ocultismo:</b> 18</li><li><b>Habilidades arcanas:</b> A criterio del director (máximo 10; hasta tres con máximo 15)</li><li><b>Poderes superiores:</b> A criterio del director</li></ul><p><b>Uso del tomo:</b> consultarlo exige horas de lectura y una prueba de Intelecto + Ocultismo (u otra habilidad adecuada) a una dificultad igual a su Complejidad; con éxito puede usarse su valor de Ocultismo en lugar del propio (con crítico, el máximo). Estudiar una habilidad arcana requiere Complejidad × puntuación horas y la misma prueba; después puede ejecutarse teniendo el tomo delante. Cada lectura o estudio hace perder m de Estabilidad mental. Los poderes superiores se realizan siguiendo sus instrucciones.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 4500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

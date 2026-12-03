@@ -1,0 +1,161 @@
+{
+  "_id": "593b192701d20a71",
+  "_key": "!actors!593b192701d20a71",
+  "name": "Bestia Lunar",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/horror.svg",
+  "system": {
+    "concepto": "Esclavista interplanetario",
+    "atributos": {
+      "for": {
+        "value": 5,
+        "concept": "Mutable y resbaladiza"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "3   Pasos cortos"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Sádica"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Más evolucionada"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Lanza"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Dar órdenes"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Olisquear"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Ocultarse"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Sabiduría lunar"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Adaptación a la gravedad lunar"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "Torturar"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Cuerpo lunar",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 13,
+      "des": 10
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "Lanza +7 (M+2)",
+    "terror": "Miedo (media, m/M).",
+    "fuente": "Cultos Innombrables, pág. 130",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Cuerpo lunar:</b> Con una prueba fácil cambia de tamaño: transfiere entre Fortaleza y Reflejos (en cualquier sentido) tantos puntos como el dado menor.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 130.</i></p>"
+  },
+  "items": [
+    {
+      "_id": "5eb71c36ea0b4905",
+      "_key": "!actors.items!593b192701d20a71.5eb71c36ea0b4905",
+      "name": "Lanza",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "M",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 130",
+        "description": "<p>Ataque del perfil: +7 (M+2).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 300,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Bestia Lunar",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/horror.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#8fb04a",
+        "background": "#0e0d0a"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

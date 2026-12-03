@@ -1,0 +1,27 @@
+{
+  "_id": "dd8019bedd8319db",
+  "_key": "!items!dd8019bedd8319db",
+  "name": "Cadena Onírica (reproducible)",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 0,
+    "componentes": "Encadenar los sueños (según la versión)",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 204",
+    "description": "<p>Aparato eléctrico con cables que se colocan en la cabeza de dos personas. Mientras están conectados, si uno viaja a las Tierras del Sueño el otro va con él y no pueden separarse allí.</p><p><b>Habilidad arcana:</b> Encadenar los sueños (según la versión).</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

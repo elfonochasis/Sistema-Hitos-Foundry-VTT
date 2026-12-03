@@ -1,0 +1,146 @@
+{
+  "_id": "a2bc660eeaa60722",
+  "_key": "!actors!a2bc660eeaa60722",
+  "name": "Rigal",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Anciana tecnochamana con un gran secreto",
+    "atributos": {
+      "for": {
+        "value": 2,
+        "concept": "Demasiado mayor"
+      },
+      "ref": {
+        "value": 1,
+        "concept": "Huesos secos"
+      },
+      "vol": {
+        "value": 7,
+        "concept": "Ancianita agradable"
+      },
+      "int": {
+        "value": 6,
+        "concept": "Experiencia vital"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 2,
+        "concept": "Ojos viejos"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Ocultar secretos"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Trato con niños"
+      },
+      "ffisica": {
+        "value": 1,
+        "concept": "Figura encorvada"
+      },
+      "combate": {
+        "value": 1,
+        "concept": "Bastón nudoso"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Lugareños y sus problemas"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Remedios caseros"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Funcionamiento del molino",
+        "categoria": "otra",
+        "valor": 7,
+        "spent": false
+      },
+      {
+        "nombre": "Comprender mecanismos",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      },
+      {
+        "nombre": "Reparaciones temporales",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 7,
+      "des": 5
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 0,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 248",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1400,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Rigal",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

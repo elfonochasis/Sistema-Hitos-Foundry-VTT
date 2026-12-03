@@ -1,0 +1,27 @@
+{
+  "_id": "eaa1820f259c9519",
+  "_key": "!items!eaa1820f259c9519",
+  "name": "Cáliz de Shub-Niggurath",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 6,
+    "componentes": "Caricia de Shub-Niggurath 6",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 204",
+    "description": "<p>Cáliz alienígena de piedra roja y negra con tallas tentaculares. La sangre humana vertida en él se convierte en un icor negro que, ingerido o aplicado, cura heridas en minutos y puede regenerar un miembro amputado en días. Solo funciona una vez al día y el icor se descompone al salir del cáliz.</p><p><b>Habilidad arcana:</b> Caricia de Shub-Niggurath 6.</p><p>El objeto usa su propia puntuación en la habilidad arcana indicada; quien lo emplea tira su Voluntad + esa puntuación y sufre las pérdidas de Estabilidad mental habituales.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

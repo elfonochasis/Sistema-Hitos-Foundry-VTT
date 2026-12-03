@@ -1,0 +1,27 @@
+{
+  "_id": "0426230f6f5ba900",
+  "_key": "!items!0426230f6f5ba900",
+  "name": "Ropas acolchadas",
+  "type": "armor",
+  "img": "systems/hitos/assets/icons/armor.svg",
+  "system": {
+    "rd": 2,
+    "defensa": 0,
+    "fortaleza": "2",
+    "tipo": "A",
+    "fuente": "Taura, pág. 66",
+    "description": "<p>La Protección de Armadura (PA) se suma al Aguante y resta la mitad a la Defensa; contra otros tipos de daño cuenta la mitad.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

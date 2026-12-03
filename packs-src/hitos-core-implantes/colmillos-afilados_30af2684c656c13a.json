@@ -1,0 +1,30 @@
+{
+  "_id": "30af2684c656c13a",
+  "_key": "!items!30af2684c656c13a",
+  "name": "Colmillos afilados",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Mandíbula",
+    "tipo": "mutacion",
+    "beneficio": "Mordiscos de daño C",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "C",
+    "fuente": "Hitos: Guía Genérica, pág. 84",
+    "description": "<p>Colmillos crecidos y afilados que permiten morder con daño C.</p><ul><li><b>Tipo:</b> Mutación</li><li><b>Zona:</b> Mandíbula</li><li><b>Beneficio:</b> Mordiscos de daño C</li></ul><p><b>Adquisición:</b> los ciberimplantes y mutaciones se pagan con Drama. Cada punto invertido equivale a 2 puntos de característica, 4 de habilidad, una capacidad nueva (que se anota como aspecto) o a mejorar una categoría de daño / ganar 2 de RD. Según la ambientación, el director puede dar una reserva de Drama propia para estas mejoras. La bonificación numérica de un modelo concreto puede variar entre +1 y +4.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

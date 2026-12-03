@@ -1,0 +1,59 @@
+{
+  "_id": "ecbaa433fdf895b4",
+  "_key": "!items!ecbaa433fdf895b4",
+  "name": "Sertes",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "+1 Intelecto",
+    "rasgos": "Aspecto: Aspecto monstruoso. Talentos: Mordisco ponzoñoso; Sexto sentido. Armas: Garras (m, L); Cola (m, A)",
+    "taras": "",
+    "ejemplos": "Época: Presente",
+    "fuente": "Taura, pág. 35",
+    "description": "<p>Criaturas de aspecto monstruoso con garras, cola y mordisco venenoso. Perciben los campos eléctricos de los seres vivos, un sexto sentido difícil de engañar.</p><ul><li><b>Bonificación de característica:</b> +1 Intelecto</li><li><b>Rasgos:</b> Aspecto: Aspecto monstruoso. Talentos: Mordisco ponzoñoso; Sexto sentido. Armas: Garras (m, L); Cola (m, A)</li><li><b>Época jugable:</b> Presente</li></ul><p><i>Los aspectos raciales indican entre paréntesis las características a las que pueden asociarse. Cuantos más rasgos raciales tiene una raza, menos margen deja para personalizar al personaje.</i></p>"
+  },
+  "effects": [
+    {
+      "_id": "528a06b2561a0125",
+      "_key": "!items.effects!ecbaa433fdf895b4.528a06b2561a0125",
+      "name": "+1 Intelecto",
+      "img": "systems/hitos/assets/icons/race.svg",
+      "changes": [
+        {
+          "key": "system.atributos.int.value",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "description": "",
+      "origin": null,
+      "statuses": [],
+      "flags": {},
+      "tint": "#ffffff",
+      "type": "base",
+      "system": {},
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "flags": {},
+  "folder": null,
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

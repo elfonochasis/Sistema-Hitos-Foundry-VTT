@@ -1,0 +1,26 @@
+{
+  "_id": "9e4cb04c56962a6d",
+  "_key": "!items!9e4cb04c56962a6d",
+  "name": "Escuela: Espadín",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "estilo",
+    "atributo": "ref",
+    "tiradaRequerida": false,
+    "fuente": "Taura, pág. 77",
+    "description": "<p>Arma de nobles por lo cómoda de llevar y de mercenarios por lo eficaz. Sin tradición cerrada, la enseña cualquiera que cobre; juega a distancia corta con movimientos rápidos antes y después de cada estocada.</p><ul><li><b>País:</b> Cualquier país salvo los orientales</li><li><b>Arma predilecta:</b> Espadín</li><li><b>Ventaja:</b> Cuando un ataque rival no supera tu Defensa, le colocas el aspecto «Contraataque mortal», que puedes activar en el acto (una vez por turno) gastando un punto dramático para contraatacar.</li></ul><p><b>Tretas:</b> con el arma predilecta de la escuela, declara una o varias tretas antes de tirar (3d10, dado C + Reflejos + Disciplina, Ímpetu o Cautela contra la Defensa rival). Si aciertas, obtienes los beneficios de todas; si fallas, sufres todos sus perjuicios. La suma de Maestría de las tretas no puede superar la mitad de tus Reflejos; las de Maestría 4 o 5 cuestan además un punto dramático. Las tretas básicas se conocen por pertenecer a la escuela; las avanzadas hay que aprenderlas de un maestro y se registran como talento pagando un punto de Drama.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

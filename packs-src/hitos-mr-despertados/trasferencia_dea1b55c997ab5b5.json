@@ -1,0 +1,31 @@
+{
+  "_id": "dea1b55c997ab5b5",
+  "_key": "!items!dea1b55c997ab5b5",
+  "name": "Trasferencia",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "tecnochamanismo",
+    "dificultad": "18 (tres tiradas)",
+    "atributo": "vol",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 177",
+    "exitos": {
+      "value": 0,
+      "max": 3
+    },
+    "coste": "1 punto dramático",
+    "description": "<p>Traslada el espíritu-máquina de un aparato a otro, conservando su «personalidad» y sus peculiaridades.</p><ul><li><b>Dificultad:</b> 18 (tres éxitos)</li><li><b>Duración del ritual:</b> 3 días</li></ul><p><b>Activación:</b> la tirada es Voluntad + la habilidad de Memoria Ancestral adecuada. Los pequeños usos (fuerces) cuestan un punto dramático y dejan al tecnochamán con el aspecto «Agotado». Los rituales cuestan un punto dramático, exigen el tiempo indicado y al terminar dejan el aspecto «Exhausto». Si un ritual se usa para dañar, el daño básico es m y cada +2 a la dificultad lo sube una categoría.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_id": "0fe5d6f773cd37c3",
+  "_key": "!items!0fe5d6f773cd37c3",
+  "name": "Occidental (Lnoinur)",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "linaje",
+    "rasgos": "Buena orientación; Superviviente; Ojos de gato",
+    "fuente": "Taura, pág. 37",
+    "description": "<p>Gente de las tierras de poniente: se orientan con facilidad, sobreviven en cualquier parte y ven de noche como los gatos.</p><p><b>Aspectos de linaje:</b> Buena orientación; Superviviente; Ojos de gato.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

@@ -1,0 +1,10 @@
+<div class="hitos-card hitos-card--item hitos-theme-{{theme}}">
+  <header class="hitos-card__head">
+    <img src="{{item.img}}" alt="" width="36" height="36"/>
+    <h3>{{item.name}}</h3>
+    {{#if summary}}<span class="hitos-card__sub">{{summary}}</span>{{/if}}
+  </header>
+  {{#if item.system.aspectos}}<p class="hitos-card__aspects"><b>{{localize "Hitos.AspectosImplicitos"}}:</b> {{item.system.aspectos}}</p>{{/if}}
+  <div class="hitos-card__desc">{{{description}}}</div>
+  {{#if item.system.fuente}}<p class="hitos-card__source">{{item.system.fuente}}</p>{{/if}}
+</div>

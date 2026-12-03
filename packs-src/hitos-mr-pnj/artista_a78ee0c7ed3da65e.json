@@ -1,0 +1,134 @@
+{
+  "_id": "a78ee0c7ed3da65e",
+  "_key": "!actors!a78ee0c7ed3da65e",
+  "name": "Artista",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Practica todos los días"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "Coordinado"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Excéntrico"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Creativo"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 3,
+        "concept": "Armas de filo"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Buscar sitios para actuar"
+      },
+      "ffisica": {
+        "value": 6,
+        "concept": "Juego de manos"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Pequeños hurtos o estafas"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Atraer público"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Música"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Mostrar al mundo su don"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 17,
+      "des": 15
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 328",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "entereza": {
+      "value": 5
+    },
+    "estabilidadMental": {
+      "value": 0,
+      "max": 15
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4500,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Artista",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

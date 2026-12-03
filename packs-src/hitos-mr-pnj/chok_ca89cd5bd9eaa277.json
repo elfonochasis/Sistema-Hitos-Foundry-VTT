@@ -1,0 +1,140 @@
+{
+  "_id": "ca89cd5bd9eaa277",
+  "_key": "!actors!ca89cd5bd9eaa277",
+  "name": "Chok",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "El Que Los Vio Primero",
+    "atributos": {
+      "for": {
+        "value": 7,
+        "concept": "Salud de hierro"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Manos hábiles"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Todo por la Familia"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Aprende haciendo"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 5,
+        "concept": "Matar de un golpe"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Exagerar sus historias"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Huir de los depredadores"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Encontrar cosas útiles"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Ganar con los trueques"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Hacerse entender"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "Contar historias alrededor del fuego"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "El exterior",
+        "categoria": "otra",
+        "valor": 2,
+        "spent": false
+      },
+      {
+        "nombre": "Cazador",
+        "categoria": "otra",
+        "valor": 5,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 9
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 27,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 15,
+      "des": 13
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 3,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 270",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2300,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Chok",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

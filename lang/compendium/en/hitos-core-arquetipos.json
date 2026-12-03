@@ -1,0 +1,270 @@
+{
+ "d6b117b3545d5610": {
+  "name": "Successful lawyer",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 232"
+  }
+ },
+ "ee8ddf66214ccfb5": {
+  "name": "Aboriginal",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 232"
+  }
+ },
+ "1678b74bfac5c8a4": {
+  "name": "Police officer",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 232"
+  }
+ },
+ "773657ea5ea1ebaa": {
+  "name": "Police officer",
+  "fields": {
+   "system.concepto": "patrol officer",
+   "system.fuente": "Hitos: Guía Genérica, p. 233"
+  }
+ },
+ "ea61c143612c6d76": {
+  "name": "Cheerleader",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 233"
+  }
+ },
+ "ff365dc7e7d49fa1": {
+  "name": "Antiquarian",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 233"
+  }
+ },
+ "0e47c0b375658abd": {
+  "name": "Bohemian artist",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 234"
+  }
+ },
+ "8c048f108a142ef8": {
+  "name": "Librarian",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 234"
+  }
+ },
+ "3984912378a42329": {
+  "name": "Firefighter",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 234"
+  }
+ },
+ "ad645e9c322eac56": {
+  "name": "Knight",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 235"
+  }
+ },
+ "d67a30ea176e3e74": {
+  "name": "Asylum orderly",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 235"
+  }
+ },
+ "fd74397f76039895": {
+  "name": "Celebrity",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 235"
+  }
+ },
+ "2e8b1387a5d9a72b": {
+  "name": "Shaman",
+  "fields": {
+   "system.concepto": "Aboriginal",
+   "system.fuente": "Hitos: Guía Genérica, p. 236"
+  }
+ },
+ "9334934eaad06195": {
+  "name": "Scientist",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 237"
+  }
+ },
+ "83d6cbc9b8b135c5": {
+  "name": "Escaped convict",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 237"
+  }
+ },
+ "6f08848728f17367": {
+  "name": "Cultist",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 237"
+  }
+ },
+ "249d64b9ba11acc1": {
+  "name": "Liquor store clerk",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 238"
+  }
+ },
+ "a50a30e793df180b": {
+  "name": "Nurse",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 238"
+  }
+ },
+ "a07c70018afe88d2": {
+  "name": "Gravedigger",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 238"
+  }
+ },
+ "027da396933a3ce2": {
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 239"
+  }
+ },
+ "ea181209ef370cfb": {
+  "name": "Occult geek",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 242"
+  }
+ },
+ "10cf2508ba092979": {
+  "name": "Clan warrior",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 241"
+  }
+ },
+ "5505bbe8e95ce45e": {
+  "name": "Private investigator",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 242"
+  }
+ },
+ "b6c5899dd11826e2": {
+  "name": "Political leader",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 243"
+  }
+ },
+ "dfedc3abf326ca1c": {
+  "name": "Legionnaire",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 242"
+  }
+ },
+ "4b92aadf1171b1a6": {
+  "name": "Seductive doctor",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 243"
+  }
+ },
+ "2e9177a52992a83b": {
+  "name": "Mechanic",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 243"
+  }
+ },
+ "62b968b36c0d020c": {
+  "name": "Merchant",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 244"
+  }
+ },
+ "de80f54f85cc620c": {
+  "name": "Biker",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 244"
+  }
+ },
+ "1ad8cc8ee6d1d03a": {
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 244"
+  }
+ },
+ "a4a67936ffe04614": {
+  "name": "Office worker",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 245"
+  }
+ },
+ "50ea46791eae7379": {
+  "name": "Standard 2084 operative",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 245"
+  }
+ },
+ "e886b657dc111b51": {
+  "name": "Clown",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 245"
+  }
+ },
+ "8197fdf2e6126538": {
+  "name": "Journalist",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 246"
+  }
+ },
+ "7fcea52e41da5af0": {
+  "name": "Commercial pilot",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 246"
+  }
+ },
+ "96b75bb90a763f3c": {
+  "name": "Street prostitute",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 246"
+  }
+ },
+ "0c3f39685cf018e3": {
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 247"
+  }
+ },
+ "20761311935b9561": {
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 247"
+  }
+ },
+ "ecb4896dbce9f4b9": {
+  "name": "Priest",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 247"
+  }
+ },
+ "9a22978a0a8dfffd": {
+  "name": "Cybernetic servant",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 248"
+  }
+ },
+ "21a08d0e95b70229": {
+  "name": "Mafia hitman",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 248"
+  }
+ },
+ "3d5de7478234c3cc": {
+  "name": "Soldier",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 248"
+  }
+ },
+ "1b8b7cab821321be": {
+  "name": "Superspy",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 249"
+  }
+ },
+ "0c7115ea310580dd": {
+  "name": "Vagrant",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 249"
+  }
+ },
+ "d819ce43b8fa3485": {
+  "name": "Psychopathic neighbour",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 249"
+  }
+ }
+}

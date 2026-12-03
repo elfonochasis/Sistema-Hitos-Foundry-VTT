@@ -1,0 +1,26 @@
+{
+  "_id": "3aa9b602254fc537",
+  "_key": "!items!3aa9b602254fc537",
+  "name": "Escuela: Sable",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "estilo",
+    "atributo": "ref",
+    "tiradaRequerida": false,
+    "fuente": "Taura, pág. 77",
+    "description": "<p>Arma reciente nacida en Fjord, mezcla de las espadas rectas de occidente y las curvas de oriente. Cortes amplios y estocadas fluidas, cómoda a pie y a caballo; marinos y piratas la han extendido por todas las costas.</p><ul><li><b>País:</b> Fjord y cualquier país occidental</li><li><b>Arma predilecta:</b> Sable</li><li><b>Ventaja:</b> Puedes repetir gratis una tirada de ataque a cambio de rebajar en un nivel el daño del sable.</li></ul><p><b>Tretas:</b> con el arma predilecta de la escuela, declara una o varias tretas antes de tirar (3d10, dado C + Reflejos + Disciplina, Ímpetu o Cautela contra la Defensa rival). Si aciertas, obtienes los beneficios de todas; si fallas, sufres todos sus perjuicios. La suma de Maestría de las tretas no puede superar la mitad de tus Reflejos; las de Maestría 4 o 5 cuestan además un punto dramático. Las tretas básicas se conocen por pertenecer a la escuela; las avanzadas hay que aprenderlas de un maestro y se registran como talento pagando un punto de Drama.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1600,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

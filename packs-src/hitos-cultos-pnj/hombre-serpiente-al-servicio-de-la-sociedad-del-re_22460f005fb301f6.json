@@ -1,0 +1,209 @@
+{
+  "_id": "22460f005fb301f6",
+  "_key": "!actors!22460f005fb301f6",
+  "name": "Hombre serpiente al servicio de la Sociedad del Re",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/animal.svg",
+  "system": {
+    "concepto": "Hombre serpiente al servicio de la Sociedad del Re-",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Gomoso"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "4   Rápido y silencioso"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Carente de empatía"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Astuto"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 3,
+        "concept": "Agilidad reptil"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Engañar"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Visión en la oscuridad"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Saber de los Mitos"
+      },
+      "combate": {
+        "value": 3,
+        "concept": "Escupir veneno"
+      },
+      "interaccion": {
+        "value": 6,
+        "concept": "Culebrear en silencio"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "Tecnología"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Ofuscación de Yig",
+        "categoria": "otra",
+        "valor": 6,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 2,
+    "defensa": {
+      "normal": 12,
+      "des": 9
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "Pistola +7 (mM), Escupir veneno +7 (0 y veneno: dificultad 15, m/mM)",
+    "terror": "Estupor (media, 1/m).",
+    "fuente": "Cultos Innombrables, pág. 260",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Ofuscación de Yig:</b> Su forma humana es una máscara que puede quitarse o cambiar por otra; imita a la perfección voz, gestos y costumbres humanas.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 260.</i></p>"
+  },
+  "items": [
+    {
+      "_id": "17a0100dca9f0d0a",
+      "_key": "!actors.items!22460f005fb301f6.17a0100dca9f0d0a",
+      "name": "Pistola",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "distancia",
+        "damage": "mM",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 260",
+        "description": "<p>Ataque del perfil: +7 (mM).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    },
+    {
+      "_id": "487f2daaa2fda8eb",
+      "_key": "!actors.items!22460f005fb301f6.487f2daaa2fda8eb",
+      "name": "Escupir veneno",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "distancia",
+        "damage": "0",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 260",
+        "description": "<p>Ataque del perfil: +7 (0 y veneno: dificultad 15, m/mM).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    },
+    {
+      "_id": "8d2af1b1756359e3",
+      "_key": "!actors.items!22460f005fb301f6.8d2af1b1756359e3",
+      "name": "Protección natural",
+      "type": "armor",
+      "img": "systems/hitos/assets/icons/armor.svg",
+      "system": {
+        "rd": 2,
+        "equipped": true,
+        "fuente": "Cultos Innombrables, pág. 260"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 200,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Hombre serpiente al servicio de la Sociedad del Re",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/animal.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#8fb04a",
+        "background": "#0e0d0a"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

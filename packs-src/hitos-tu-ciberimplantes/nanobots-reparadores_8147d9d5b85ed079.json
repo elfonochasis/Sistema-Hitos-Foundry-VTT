@@ -1,0 +1,60 @@
+{
+  "_id": "8147d9d5b85ed079",
+  "_key": "!items!8147d9d5b85ed079",
+  "name": "Nanobots reparadores",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Riñones e hígado",
+    "beneficio": "+2 a las pruebas de Aguante",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "",
+    "fuente": "Trauma Unit, pág. 13",
+    "description": "<p>Enjambre microscópico que filtra la sangre y repara tejidos: +2 a las pruebas de Aguante.</p><ul><li><b>Tipo:</b> Ciberimplante</li><li><b>Zona:</b> Riñones e hígado</li><li><b>Beneficio:</b> +2 a las pruebas de Aguante</li></ul><p><b>Transhumanismo:</b> cada ciberimplante suma su valor a la puntuación de Transhumanismo del personaje (los que causan daño suman un punto extra). Cuanto más alta, más cerca estará de sufrir ciberneurosis. El coste se paga en Drama como en las reglas generales de implantes.</p>"
+  },
+  "effects": [
+    {
+      "_id": "71c81540482f392e",
+      "_key": "!items.effects!8147d9d5b85ed079.71c81540482f392e",
+      "name": "Nanobots reparadores",
+      "img": "systems/hitos/assets/icons/implant.svg",
+      "changes": [
+        {
+          "key": "system.bonos.aguante",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "description": "",
+      "origin": null,
+      "statuses": [],
+      "flags": {},
+      "tint": "#ffffff",
+      "type": "base",
+      "system": {},
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "flags": {},
+  "folder": null,
+  "sort": 1600,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

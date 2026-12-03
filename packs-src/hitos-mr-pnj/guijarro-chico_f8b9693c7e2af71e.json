@@ -1,0 +1,134 @@
+{
+  "_id": "f8b9693c7e2af71e",
+  "_key": "!actors!f8b9693c7e2af71e",
+  "name": "Guijarro Chico",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Conductor soñador",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Brazos fuertes"
+      },
+      "ref": {
+        "value": 7,
+        "concept": "Atento"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "De trato afable"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Soñador"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 6,
+        "concept": "Pasar horas atento al camino"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Nervudo"
+      },
+      "combate": {
+        "value": 4,
+        "concept": "Autoduelo"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Dormir con los ojos abiertos"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Hablar de sus sueños"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Mantenimiento de la Gran Van"
+      },
+      "profesion": {
+        "value": 2,
+        "concept": "El amor"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Conductor",
+        "categoria": "otra",
+        "valor": 6,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 17,
+      "des": 15
+    },
+    "iniciativa": 8,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 314",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3800,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Guijarro Chico",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

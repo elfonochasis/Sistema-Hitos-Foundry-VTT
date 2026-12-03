@@ -1,0 +1,27 @@
+{
+  "_id": "5d0477d011009e9e",
+  "_key": "!items!5d0477d011009e9e",
+  "name": "Materializador de Ulthar",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 5,
+    "componentes": "Materializar objetos del «otro lado» 5",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 208",
+    "description": "<p>Caja de madera tallada de 40×40×30 cm. Si alguien duerme en contacto con ella y entra en las Tierras del Sueño, la caja y su contenido le acompañan; funciona también a la inversa para traer objetos de allí, siempre que quepan y la caja pueda cerrarse.</p><p><b>Habilidad arcana:</b> Materializar objetos del «otro lado» 5.</p><p>El objeto usa su propia puntuación en la habilidad arcana indicada; quien lo emplea tira su Voluntad + esa puntuación y sufre las pérdidas de Estabilidad mental habituales.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

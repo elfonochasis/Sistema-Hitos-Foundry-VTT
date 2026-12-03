@@ -1,0 +1,28 @@
+{
+  "_id": "6772447283a8f5eb",
+  "_key": "!items!6772447283a8f5eb",
+  "name": "Mediano",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "rasgoComun": "Sigilo",
+    "rasgos": "Sigilo",
+    "taras": "Hambre",
+    "caracteristica": "Puntuaciones según el nivel de poder (ver tabla)",
+    "fuente": "Hitos: Guía Genérica, pág. 62",
+    "description": "<p>Gente menuda, hogareña y sorprendentemente escurridiza cuando la situación lo pide.</p><h3>Rasgos raciales</h3><ul><li><b>Sigilo:</b> pasar desapercibido es su segunda naturaleza; suma +2 en las tiradas enfrentadas para ocultarse o moverse sin ser oído.</li><li><b>Hambre (tara):</b> necesita comer con frecuencia y en abundancia; pasar sin comida es un aspecto en contra perfecto.</li></ul><h3>Ajustes de creación</h3><p>Tiene 2 puntos menos de característica, pero empieza con 1 punto de Drama adicional.</p><p><i>Los rasgos raciales funcionan como aspectos: se activan para repetir o mejorar una tirada cuando la situación los hace relevantes, y el director puede activar las taras en contra (concediendo Drama).</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

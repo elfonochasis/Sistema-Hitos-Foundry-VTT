@@ -1,0 +1,168 @@
+{
+  "_id": "aa1a3e1e6dc582fd",
+  "_key": "!actors!aa1a3e1e6dc582fd",
+  "name": "Pingüino Gigante Albino",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/horror.svg",
+  "system": {
+    "concepto": "Pingüino mutado por los Mitos",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Grandote"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "2   Andares ridículos"
+      },
+      "vol": {
+        "value": 1,
+        "concept": "Asustadizo"
+      },
+      "int": {
+        "value": 1,
+        "concept": "Estúpido"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 7,
+        "concept": "Nadar"
+      },
+      "combate": {
+        "value": 3,
+        "concept": "Picotazo"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Aspecto simpático"
+      },
+      "percepcion": {
+        "value": 7,
+        "concept": "Sentir al shoggoth"
+      },
+      "subterfugio": {
+        "value": 6,
+        "concept": "Camuflarse en la nieve"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 2,
+    "defensa": {
+      "normal": 14,
+      "des": 11
+    },
+    "iniciativa": 2,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "Picotazo +5 (C+1)",
+    "terror": "No provoca pérdida de estabilidad, aunque puede resultar francamente desconcertante para un biólogo.",
+    "fuente": "Cultos Innombrables, pág. 148",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "2c77553618926510",
+      "_key": "!actors.items!aa1a3e1e6dc582fd.2c77553618926510",
+      "name": "Picotazo",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "C",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 148",
+        "description": "<p>Ataque del perfil: +5 (C+1).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    },
+    {
+      "_id": "2d1560dca3e2cfca",
+      "_key": "!actors.items!aa1a3e1e6dc582fd.2d1560dca3e2cfca",
+      "name": "Protección natural",
+      "type": "armor",
+      "img": "systems/hitos/assets/icons/armor.svg",
+      "system": {
+        "rd": 2,
+        "equipped": true,
+        "fuente": "Cultos Innombrables, pág. 148"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 1900,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Pingüino Gigante Albino",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/horror.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#8fb04a",
+        "background": "#0e0d0a"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

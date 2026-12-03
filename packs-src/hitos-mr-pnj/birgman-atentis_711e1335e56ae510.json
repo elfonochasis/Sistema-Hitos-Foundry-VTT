@@ -1,0 +1,146 @@
+{
+  "_id": "711e1335e56ae510",
+  "_key": "!actors!711e1335e56ae510",
+  "name": "Birgman Atentis",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Líder de los recolectores",
+    "atributos": {
+      "for": {
+        "value": 6,
+        "concept": "Cuerpo trabajado"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Flexible"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "Apariencia imponente"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Poco ambicioso"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Golpe de garfio"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Detectar grietas y aberturas en el metal"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Esconder pequeños objetos"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Liderazgo"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Desenvolverse en el agua"
+      },
+      "cultura": {
+        "value": 2,
+        "concept": "Quedarse la mejor parte"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "Vehículos marítimos"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Pilotar",
+        "categoria": "otra",
+        "valor": 5,
+        "spent": false
+      },
+      {
+        "nombre": "Buscar recursos",
+        "categoria": "percepcion",
+        "valor": 4,
+        "spent": false
+      },
+      {
+        "nombre": "Mantenimiento de equipo",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 9
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 27,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 14,
+      "des": 12
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 255",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1700,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Birgman Atentis",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

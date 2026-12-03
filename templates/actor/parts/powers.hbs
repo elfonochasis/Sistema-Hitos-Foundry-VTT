@@ -1,0 +1,19 @@
+<section class="tab hitos-tab {{tab.cssClass}}" data-group="primary" data-tab="powers">
+  {{#if editable}}
+  <div class="hitos-create-row">
+    {{#each items.powerCategories}}
+    <a class="hitos-button" data-action="itemCreate" data-type="poder" data-categoria="{{key}}"><i class="fa-solid fa-plus"></i> {{label}}</a>
+    {{/each}}
+  </div>
+  {{/if}}
+  {{#each items.powerGroups}}
+  <section class="hitos-panel">
+    <h3 class="hitos-panel__title">{{label}}</h3>
+    <ol class="hitos-list">
+      {{#each items}}{{> "hitos.item-row" this rollable=true}}{{/each}}
+    </ol>
+  </section>
+  {{else}}
+  <p class="hitos-empty hitos-empty--big">{{localize "Hitos.SinPoderes"}}</p>
+  {{/each}}
+</section>

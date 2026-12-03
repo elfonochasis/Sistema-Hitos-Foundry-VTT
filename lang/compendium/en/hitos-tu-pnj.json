@@ -1,0 +1,348 @@
+{
+ "dae8364d01504200": {
+  "name": "DCDP agent",
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 261"
+  }
+ },
+ "c7221dd8705597ae": {
+  "name": "DPD agent",
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 261"
+  }
+ },
+ "d1f711e756c06013": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 14"
+  }
+ },
+ "0d38149e37ccfd58": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 146"
+  }
+ },
+ "48c79e056813aba2": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 65"
+  }
+ },
+ "8e0077f48a4bbd0d": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 84"
+  }
+ },
+ "864ee7f5c26024d1": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 177"
+  }
+ },
+ "bf8b732aff01c745": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 274"
+  }
+ },
+ "1a59c0e6142410dc": {
+  "name": "Scavenger",
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 266"
+  }
+ },
+ "5b3bdff6cfc16d3e": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 133"
+  }
+ },
+ "e677b184ed0fadcc": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 124"
+  }
+ },
+ "df89940e1cf767cf": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 266"
+  }
+ },
+ "a0adc453483f7278": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 174"
+  }
+ },
+ "f98d1b83566b0609": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 175"
+  }
+ },
+ "16dba0e375d76da6": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 118"
+  }
+ },
+ "636c2b4e97404f37": {
+  "name": "Scalper",
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 267"
+  }
+ },
+ "c7f43913cb843db4": {
+  "name": "Various Databases",
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 139"
+  }
+ },
+ "b2618ceceb416c30": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 278"
+  }
+ },
+ "a3ddf0aa5bc51290": {
+  "name": "Surveillance drone",
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 116"
+  }
+ },
+ "260d5c2e8a9c43cc": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 104"
+  }
+ },
+ "ff9caf910b1619e3": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 176"
+  }
+ },
+ "44ee5d001d13f572": {
+  "name": "Mechanical stevedore",
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 137"
+  }
+ },
+ "4b12b19f8a79b00f": {
+  "name": "Feasibles",
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 274"
+  }
+ },
+ "719528e866fdda78": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 103"
+  }
+ },
+ "24c7f123152fd8a9": {
+  "name": "George «Strongarm»",
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 264"
+  }
+ },
+ "ed2eb8e49b3bacdb": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 112"
+  }
+ },
+ "30b7818498621cf0": {
+  "name": "Wasteland raider",
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 272"
+  }
+ },
+ "aee2d4034a0fe583": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 120"
+  }
+ },
+ "dc78fe46678917f8": {
+  "name": "Inquisitor of the flesh",
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 268"
+  }
+ },
+ "5913be55ebb8c2ac": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 269"
+  }
+ },
+ "7a100c45501717ca": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 142"
+  }
+ },
+ "c34e783734c7242b": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 144"
+  }
+ },
+ "ca982f2025de0ff6": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 153"
+  }
+ },
+ "89a7b75455bfda10": {
+  "name": "Kowalski the Knife",
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 271"
+  }
+ },
+ "7008154db5a9d3a9": {
+  "name": "Black legionnaire",
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 265"
+  }
+ },
+ "d080a72f02624c18": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 149"
+  }
+ },
+ "e9501c23922a0409": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 66"
+  }
+ },
+ "75683bd7dde6c455": {
+  "name": "Lunatic",
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 265"
+  }
+ },
+ "7947bf8e616eb9f6": {
+  "name": "Chaldean mobster",
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 269"
+  }
+ },
+ "d354cdb4b16c9a62": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 97"
+  }
+ },
+ "b3642f560fc57558": {
+  "name": "Mantis thug",
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 277"
+  }
+ },
+ "9fd1962601395394": {
+  "name": "Vernicelli thug",
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 268"
+  }
+ },
+ "f9c946a0523b8ad5": {
+  "name": "Naginata mercenary",
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 267"
+  }
+ },
+ "62f840e5d8650d74": {
+  "name": "Member of the Purple Gang",
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 270"
+  }
+ },
+ "f04fbfe976883b59": {
+  "name": "Common biker",
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 263"
+  }
+ },
+ "1deb01b6ef26b163": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 275"
+  }
+ },
+ "2c09ff9163fac27f": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 78"
+  }
+ },
+ "cf1c6e106076f542": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 15"
+  }
+ },
+ "ea8b25303de1d58f": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 70"
+  }
+ },
+ "733d90813f9fb1da": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 275"
+  }
+ },
+ "b136a7ef085e100a": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 152"
+  }
+ },
+ "d53dc2f386dc9c52": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 114"
+  }
+ },
+ "1f160a2f81863c8b": {
+  "name": "Cheap security",
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 273"
+  }
+ },
+ "4be699b515597c6c": {
+  "name": "Expensive security",
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 273"
+  }
+ },
+ "ea6d8ee888d23b31": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 96"
+  }
+ },
+ "533994f6aa216cce": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 135"
+  }
+ },
+ "82c83a285a48ac7a": {
+  "name": "Titan",
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 276"
+  }
+ },
+ "421ca618bf164837": {
+  "name": "Trauma Unit",
+  "fields": {
+   "system.especial": "<h3>Special abilities</h3><ul><li><b>Driver:</b> Driver variant: +2 Reflexes (+2 Defense and Initiative) and +4 to the driving skill.</li><li><b>Security:</b> Security variant: +2 Strength (+2 Endurance), +4 to a combat skill (+2 Defense) and +4 Paramilitary.</li></ul><p><i>Source: Trauma Unit, p. 277.</i></p>",
+   "system.fuente": "Trauma Unit, p. 277"
+  }
+ },
+ "def467c3968c9cd5": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 148"
+  }
+ },
+ "87218b4a99c0548b": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 76"
+  }
+ },
+ "fdf8138148523a12": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 140"
+  }
+ },
+ "6e8bd550f4b30fde": {
+  "name": "Junkies",
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 276"
+  }
+ },
+ "f2e2cd842007eef4": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 126"
+  }
+ },
+ "097368989e6c55ef": {
+  "fields": {
+   "system.fuente": "Trauma Unit, p. 279"
+  }
+ }
+}

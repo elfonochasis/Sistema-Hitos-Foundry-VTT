@@ -1,0 +1,134 @@
+{
+  "_id": "d7cd2169ef575698",
+  "_key": "!actors!d7cd2169ef575698",
+  "name": "Pequeños terremotos",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "(Puedes usar la misma ficha para ambos)",
+    "atributos": {
+      "for": {
+        "value": 2,
+        "concept": "Secos como espigas"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "Imparables"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Les impulsa las ganas de diversión"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Planear trastadas"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 3,
+        "concept": "Defender la caravana"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Esconderse"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "No parar en todo el día y caer rendidos de noche"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Encontrar el momento justo"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "«Nosotros no hemos sido»"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Jugar con otros niños"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "Bromas «inocentes»"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Ser niños",
+        "categoria": "otra",
+        "valor": 7,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 15,
+      "des": 13
+    },
+    "iniciativa": 8,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 284",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2800,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Pequeños terremotos",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

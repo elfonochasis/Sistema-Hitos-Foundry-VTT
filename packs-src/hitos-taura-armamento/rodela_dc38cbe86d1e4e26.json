@@ -1,0 +1,27 @@
+{
+  "_id": "dc38cbe86d1e4e26",
+  "_key": "!items!dc38cbe86d1e4e26",
+  "name": "Rodela",
+  "type": "armor",
+  "img": "systems/hitos/assets/icons/armor.svg",
+  "system": {
+    "rd": 0,
+    "defensa": 1,
+    "fortaleza": "3",
+    "tipo": "",
+    "fuente": "Taura, pág. 66",
+    "description": "<p>Escudo que se embraza en el brazo libre: suma +1 a la Defensa mientras se lleva y requiere Fortaleza 3 para manejarlo con soltura.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

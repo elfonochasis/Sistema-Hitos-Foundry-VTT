@@ -1,0 +1,161 @@
+{
+  "_id": "7424bf074ae70046",
+  "_key": "!actors!7424bf074ae70046",
+  "name": "Iniciado en los sacrificios al Ídolo Rojo",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Iniciado en los sacrificios al Ídolo Rojo",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Acostumbrados a la violencia"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "3   Reacciona primero, piensa después"
+      },
+      "vol": {
+        "value": 2,
+        "concept": "Fáciles de provocar"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Hacemos lo que nos ordenan"
+      }
+    },
+    "habilidades": {},
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 8
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "Navaja +6 (C+1), Pistola +6 (mM)",
+    "terror": "",
+    "fuente": "Cultos Innombrables, pág. 265",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "entereza": {
+      "value": 3
+    },
+    "estabilidadMental": {
+      "value": 0,
+      "max": 9,
+      "degeneracion": {
+        "value": 1,
+        "description": "Excesivo gusto por la violencia"
+      }
+    },
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Don Rojo:</b> El poder del Ídolo Rojo potencia el cuerpo o destruye al tocar. Ofensivo: uso menor a dificultad 9 + Voluntad de la víctima (daño M); intermedio a 14 + Voluntad (CM a uno o C a hasta diez); superior a 19 + Voluntad (mCM a uno o M a hasta diez). Potenciador: un uso menor (dificultad 7–11) da un aspecto temporal de capacidad física aumentada durante una escena.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 265.</i></p>"
+  },
+  "items": [
+    {
+      "_id": "bc5844cb7e818015",
+      "_key": "!actors.items!7424bf074ae70046.bc5844cb7e818015",
+      "name": "Navaja",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "C",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 265",
+        "description": "<p>Ataque del perfil: +6 (C+1).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    },
+    {
+      "_id": "d68f6c28b77ae9d6",
+      "_key": "!actors.items!7424bf074ae70046.d68f6c28b77ae9d6",
+      "name": "Pistola",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "distancia",
+        "damage": "mM",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 265",
+        "description": "<p>Ataque del perfil: +6 (mM).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 300,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Iniciado en los sacrificios al Ídolo Rojo",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#8fb04a",
+        "background": "#0e0d0a"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

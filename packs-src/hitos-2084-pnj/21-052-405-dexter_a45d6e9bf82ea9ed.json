@@ -1,0 +1,180 @@
+{
+  "_id": "a45d6e9bf82ea9ed",
+  "_key": "!actors!a45d6e9bf82ea9ed",
+  "name": "21 052 405 «Dexter»",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Sacerdote clandestino",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "La fe le da fuerza"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Horas en la ventanilla"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "Abnegado"
+      },
+      "int": {
+        "value": 4,
+        "concept": "El Señor tiene un plan para todo"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 3,
+        "concept": "Mirar por el rabillo del ojo"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Retórica"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Sagradas escrituras"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Ora et labora"
+      },
+      "combate": {
+        "value": 1,
+        "concept": "Poner la otra mejilla"
+      },
+      "subterfugio": {
+        "value": 6,
+        "concept": "Líder de congregación"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "Burocracia"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Administrativo en alimentación",
+        "categoria": "otra",
+        "valor": 6,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 12,
+      "des": 10
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "Sin armas +4 (m+1)",
+    "terror": "",
+    "fuente": "2084, pág. 142",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "hito1": {
+      "value": "Su fe es profunda y verdadera",
+      "spent": false
+    },
+    "hito2": {
+      "value": "Memorizó la Biblia para no tener que llevar una copia física",
+      "spent": false
+    },
+    "hito3": {
+      "value": "Juró ante Dios que no dejará que vuelva a morir nadie por sus acciones u omisiones",
+      "spent": false
+    },
+    "hito4": {
+      "value": "Ha organizado un grupo de fieles a los que da misa de forma ilegal",
+      "spent": false
+    },
+    "complicacion": {
+      "value": "Su actividad religiosa atenta contra los preceptos de la ONU",
+      "spent": false
+    }
+  },
+  "items": [
+    {
+      "_id": "f466abd95715e676",
+      "_key": "!actors.items!a45d6e9bf82ea9ed.f466abd95715e676",
+      "name": "Sin armas",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "m",
+        "aspectos": "",
+        "fuente": "2084, pág. 142",
+        "description": "<p>Ataque del perfil: +4 (m+1).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 100,
+  "flags": {
+    "hitos": {
+      "game": "2084"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "21 052 405 «Dexter»",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#2a6ebb",
+        "background": "#e6e9ec"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

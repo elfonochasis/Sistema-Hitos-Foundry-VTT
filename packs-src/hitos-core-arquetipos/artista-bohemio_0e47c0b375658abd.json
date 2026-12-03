@@ -1,0 +1,127 @@
+{
+  "_id": "0e47c0b375658abd",
+  "_key": "!actors!0e47c0b375658abd",
+  "name": "Artista bohemio",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 2,
+        "concept": "Consumido por los excesos"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Su rodilla no se ha recuperado"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Se cree especial"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Virtuoso"
+      }
+    },
+    "habilidades": {
+      "cultura": {
+        "value": 2,
+        "concept": "Contar una historia rocambolesca"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Cargar con su maletín"
+      },
+      "combate": {
+        "value": 3,
+        "concept": "Pendenciero"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Fijarse en los pequeños detalles"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Pedir unas monedas"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Historia de la música"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "Solo de jazz"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 234",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 600,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Artista bohemio",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#0f6b74",
+        "background": "#1d2a33"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

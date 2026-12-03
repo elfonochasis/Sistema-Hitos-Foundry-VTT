@@ -1,0 +1,20 @@
+{
+  "_id": "c99515fa19947c73",
+  "_key": "!macros!c99515fa19947c73",
+  "name": "Forzar aspecto",
+  "type": "script",
+  "img": "icons/svg/upgrade.svg",
+  "command": "const actor = canvas.tokens.controlled[0]?.actor ?? game.user.targets.first()?.actor;\nif (actor) game.hitos.Drama.forceAspect(actor);\nelse ui.notifications.warn(\"Selecciona el token de un personaje.\");",
+  "scope": "global",
+  "folder": null,
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

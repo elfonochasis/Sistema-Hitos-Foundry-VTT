@@ -1,0 +1,127 @@
+{
+  "_id": "733d90813f9fb1da",
+  "_key": "!actors!733d90813f9fb1da",
+  "name": "Ronin",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Resistente"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "El camino del sable"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "Integro"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Directo al grano"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 5,
+        "concept": "Correr por los tejados"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Ojos en la noche"
+      },
+      "combate": {
+        "value": 8,
+        "concept": "Arsenal samurái"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Bajos fondos"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Ayudar a los necesitados"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Corporación Naginata"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "Guardaespaldas"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 19,
+      "des": 17
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 2
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 275",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 5700,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Ronin",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#00e5ff",
+        "background": "#0d1117"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

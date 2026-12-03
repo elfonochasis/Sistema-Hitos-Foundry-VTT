@@ -1,0 +1,67 @@
+{
+  "_id": "9ac0b416c9d41aa7",
+  "_key": "!items!9ac0b416c9d41aa7",
+  "name": "Tentáculos",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Brazo",
+    "tipo": "mutacion",
+    "beneficio": "+2 a Forma física y Combate; acción extra con un punto dramático",
+    "coste": 2,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "",
+    "fuente": "Hitos: Guía Genérica, pág. 84",
+    "description": "<p>Extremidades extra, fuertes y prensiles: +2 a Forma física y a Combate, y una acción adicional gastando un punto dramático.</p><ul><li><b>Tipo:</b> Mutación</li><li><b>Zona:</b> Brazo</li><li><b>Beneficio:</b> +2 a Forma física y Combate; acción extra con un punto dramático</li></ul><p><b>Adquisición:</b> los ciberimplantes y mutaciones se pagan con Drama. Cada punto invertido equivale a 2 puntos de característica, 4 de habilidad, una capacidad nueva (que se anota como aspecto) o a mejorar una categoría de daño / ganar 2 de RD. Según la ambientación, el director puede dar una reserva de Drama propia para estas mejoras. La bonificación numérica de un modelo concreto puede variar entre +1 y +4.</p>"
+  },
+  "effects": [
+    {
+      "_id": "5ba67ef7527e3a13",
+      "_key": "!items.effects!9ac0b416c9d41aa7.5ba67ef7527e3a13",
+      "name": "Tentáculos",
+      "img": "systems/hitos/assets/icons/implant.svg",
+      "changes": [
+        {
+          "key": "system.habilidades.ffisica.value",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.habilidades.combate.value",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "description": "",
+      "origin": null,
+      "statuses": [],
+      "flags": {},
+      "tint": "#ffffff",
+      "type": "base",
+      "system": {},
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "flags": {},
+  "folder": null,
+  "sort": 1900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

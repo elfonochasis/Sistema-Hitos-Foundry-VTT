@@ -1,0 +1,27 @@
+{
+  "_id": "d796a71f965ad3e2",
+  "_key": "!items!d796a71f965ad3e2",
+  "name": "Amuleto de protección (reproducible)",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 0,
+    "componentes": "Salvaguarda contra lo arcano (según versión y calidad)",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 203",
+    "description": "<p>Medallón de bronce de unos quince centímetros grabado con signos alrededor de un símbolo protector central. Escudo frente a poderes arcanos agresivos y criaturas de los Mitos. Complicación: ninguna protección es infalible.</p><p><b>Habilidad arcana:</b> Salvaguarda contra lo arcano (según versión y calidad).</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

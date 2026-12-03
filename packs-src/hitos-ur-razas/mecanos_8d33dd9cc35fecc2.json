@@ -1,0 +1,29 @@
+{
+  "_id": "8d33dd9cc35fecc2",
+  "_key": "!items!8d33dd9cc35fecc2",
+  "name": "Mecanos",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "Intelecto",
+    "rasgoComun": "Autonomía",
+    "rasgos": "Afinidad con la arcanotecnología, Armadura natural (cuerpo mecánico), Difícil de matar, Memoria eidética, Miembros adicionales, Robusto",
+    "taras": "Carácter difícil o Los animales lo odian",
+    "ejemplos": "Fiable, Insensible, Lógico, Previsible, Seguro de sí mismo",
+    "fuente": "Unrealms, pág. 28",
+    "description": "<p>Constructos de arcanotecnología dotados de vida y libre albedrío. Lógicos y pragmáticos, pueden tener siglos de antigüedad y se «reproducen» construyendo una versión mejorada de sí mismos.</p><ul><li><b>Característica irreal:</b> Intelecto (2 puntos extra en creación, máximo 12).</li><li><b>Rasgo racial común:</b> Autonomía — No necesita comer, beber, dormir ni respirar, no se cansa, no enferma y no puede ser envenenado.</li></ul><h3>Rasgos raciales (elige uno al crear; el resto se gana con la experiencia)</h3><ul><li><b>Afinidad con la arcanotecnología:</b> La Voluntad cuenta doble al calcular los puntos de cobertura.</li><li><b>Armadura natural (cuerpo mecánico):</b> Escamas, pelaje, quitina o piel endurecida: +2 a la RD salvo que se indique otra cosa.</li><li><b>Difícil de matar:</b> No sufre penalización por estar herido; solo al quedar incapacitado.</li><li><b>Memoria eidética:</b> Recuerda con exactitud todo lo que ha visto, oído o leído.</li><li><b>Miembros adicionales:</b> Más brazos o piernas: lleva más cosas, actúa más rápido o hace cosas a la vez (como recargar gratis); se pacta con el director.</li><li><b>Robusto:</b> Nunca sufre daño masivo.</li></ul><h3>Tara racial (una)</h3><ul><li><b>Carácter difícil:</b> Su forma de ser resulta ofensiva: aspecto negativo en todas sus interacciones.</li><li><b>Los animales lo odian:</b> Los animales se alteran a su lado y pueden atacarle si está a menos de 5 m.</li></ul><p><b>Aspectos típicos:</b> Fiable, Insensible, Lógico, Previsible, Seguro de sí mismo.</p><p><i>Los rasgos marcados con «requiere Drama» se activan gastando un punto dramático o agotando el aspecto. Cuando una tara da un aspecto negativo, se usa el dado m en las tiradas afectadas (o C si a la vez se activa un aspecto positivo).</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "c6e3d9a1630fc364",
+  "_key": "!items!c6e3d9a1630fc364",
+  "name": "Arma de fuego grande (lanzacohetes, ametralladora, granadas)",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "m+C+M",
+    "aspectos": "Daño en área",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 115",
+    "description": "<p>Armamento pesado o explosivo que puede afectar a una zona.</p><p><b>Daño:</b> m+C+M. <b>Aspectos:</b> Daño en área.</p><p><i>Daño en notación Hitos: m (dado menor), C (central) y M (mayor) de la tirada de ataque, combinables (mM, CM, mCM). «+1d», «+2d»… añaden dados extra. Se suma la bonificación al daño del atacante y la RD del blanco lo reduce.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

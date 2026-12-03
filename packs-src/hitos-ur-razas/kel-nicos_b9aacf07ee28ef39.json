@@ -1,0 +1,60 @@
+{
+  "_id": "b9aacf07ee28ef39",
+  "_key": "!items!b9aacf07ee28ef39",
+  "name": "Kelónicos",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "Fortaleza o Reflejos",
+    "rasgoComun": "Armadura natural (escamas)",
+    "rasgos": "Alas planeadoras, Ataque elemental (aliento), Camuflaje, Cola, Cuernos, Sangre venenosa",
+    "taras": "Moralidad excesiva o Necesidad solar",
+    "ejemplos": "Altruista, De confianza, Directo, Honorable, Orgulloso",
+    "fuente": "Unrealms, pág. 27",
+    "description": "<p>Reptilianos cubiertos de escamas, a veces con alas o cola, de origen mediterráneo. Orgullosos y de moral firme, abundan en las fuerzas del orden; rápidos de día y torpes de noche.</p><ul><li><b>Característica irreal:</b> Fortaleza o Reflejos (2 puntos extra en creación, máximo 12).</li><li><b>Rasgo racial común:</b> Armadura natural (escamas) — Escamas, pelaje, quitina o piel endurecida: +2 a la RD salvo que se indique otra cosa.</li></ul><h3>Rasgos raciales (elige uno al crear; el resto se gana con la experiencia)</h3><ul><li><b>Alas planeadoras:</b> Alas de cuero o plumas para planear desde lo alto sin daño por caída; planeando, salta el triple de lo normal.</li><li><b>Ataque elemental (aliento):</b> (Requiere Drama o agotar el aspecto.) Aliento o mirada de un elemento elegido al crear el personaje, en un área de 3 m: los afectados hacen Reflejos + Forma física a 16; si lo superan sufren m, si no, M.</li><li><b>Camuflaje:</b> (Requiere Drama o agotar el aspecto.) Toma el color y la textura del entorno: sus pruebas de sigilo se benefician como si hubiera gastado un punto dramático durante tantos asaltos como su Voluntad.</li><li><b>Cola:</b> Cola prensil (sujeta pero no manipula) que también sirve de arma natural de daño C.</li><li><b>Cuernos:</b> Arma natural de daño C.</li><li><b>Sangre venenosa:</b> Su sangre es nociva: tras sufrir una herida puede causar daño m con un ataque exitoso.</li></ul><h3>Tara racial (una)</h3><ul><li><b>Moralidad excesiva:</b> Aspecto negativo en pruebas de Subterfugio o acciones inmorales o ilegales.</li><li><b>Necesidad solar:</b> Aspecto negativo cuando se aleja de la luz del sol.</li></ul><p><b>Aspectos típicos:</b> Altruista, De confianza, Directo, Honorable, Orgulloso.</p><p><i>Los rasgos marcados con «requiere Drama» se activan gastando un punto dramático o agotando el aspecto. Cuando una tara da un aspecto negativo, se usa el dado m en las tiradas afectadas (o C si a la vez se activa un aspecto positivo).</i></p>"
+  },
+  "effects": [
+    {
+      "_id": "fa88cac016cc349f",
+      "_key": "!items.effects!b9aacf07ee28ef39.fa88cac016cc349f",
+      "name": "Armadura natural (escamas)",
+      "img": "systems/hitos/assets/icons/race.svg",
+      "changes": [
+        {
+          "key": "system.bonos.rd",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "description": "",
+      "origin": null,
+      "statuses": [],
+      "flags": {},
+      "tint": "#ffffff",
+      "type": "base",
+      "system": {},
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "flags": {},
+  "folder": null,
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

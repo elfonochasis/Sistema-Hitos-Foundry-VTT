@@ -1,0 +1,29 @@
+{
+  "_id": "38deb3f6841ff2a1",
+  "_key": "!items!38deb3f6841ff2a1",
+  "name": "Sombríos",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "Reflejos o Voluntad",
+    "rasgoComun": "Devorar",
+    "rasgos": "Arma natural (fauces), Arma natural (garras), Inmortal, No deja huella, Ocultarse en las sombras, Visión en la oscuridad",
+    "taras": "Criatura de la noche o Sustancia exterminadora",
+    "ejemplos": "Encantador, Hambre incontenible, Intimidante, Nocturno, Seguro de sí mismo",
+    "fuente": "Unrealms, pág. 31",
+    "description": "<p>Depredadores nocturnos de tez pálida que inspiraron a vampiros y gules. Carismáticos e intimidantes a partes iguales, muchos triunfaron como estrellas del rock.</p><ul><li><b>Característica irreal:</b> Reflejos o Voluntad (2 puntos extra en creación, máximo 12).</li><li><b>Rasgo racial común:</b> Devorar — Comiendo un cadáver o bebiendo su sangre durante al menos un minuto, recupera Resistencia como si activara un aspecto (M en lugar de C si está herido; C en lugar de m si está incapacitado).</li></ul><h3>Rasgos raciales (elige uno al crear; el resto se gana con la experiencia)</h3><ul><li><b>Arma natural (fauces):</b> Cuernos, garras, fauces, aguijón o similar: ataca como con un arma ligera cuerpo a cuerpo (daño C salvo indicación).</li><li><b>Arma natural (garras):</b> Cuernos, garras, fauces, aguijón o similar: ataca como con un arma ligera cuerpo a cuerpo (daño C salvo indicación).</li><li><b>Inmortal:</b> No envejece ni muere por causas naturales.</li><li><b>No deja huella:</b> No deja rastro ni hace ruido al moverse: aspecto positivo en las pruebas de sigilo.</li><li><b>Ocultarse en las sombras:</b> (Requiere Drama o agotar el aspecto.) Se funde con la oscuridad: aspecto positivo en penumbra durante tantos asaltos como su Voluntad.</li><li><b>Visión en la oscuridad:</b> Ve perfectamente en oscuridad total, en blanco y negro.</li></ul><h3>Tara racial (una)</h3><ul><li><b>Criatura de la noche:</b> Aspecto negativo a plena luz del día.</li><li><b>Sustancia exterminadora:</b> Una sustancia (plata, hierro frío, sal…) le da un aspecto negativo y le causa daño doble.</li></ul><p><b>Aspectos típicos:</b> Encantador, Hambre incontenible, Intimidante, Nocturno, Seguro de sí mismo.</p><p><i>Los rasgos marcados con «requiere Drama» se activan gastando un punto dramático o agotando el aspecto. Cuando una tara da un aspecto negativo, se usa el dado m en las tiradas afectadas (o C si a la vez se activa un aspecto positivo).</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

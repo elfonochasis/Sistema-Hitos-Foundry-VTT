@@ -1,0 +1,27 @@
+{
+  "_id": "1ffe2b309f8e20e0",
+  "_key": "!items!1ffe2b309f8e20e0",
+  "name": "Don de Hastur",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "arcana",
+    "atributo": "vol",
+    "dificultad": "10 / 15 / 20 (uso menor / intermedio / mayor)",
+    "coste": "m / C / M de Estabilidad mental",
+    "fuente": "Cultos Innombrables, pág. 190",
+    "description": "<p>El favor de Hastur permite invocar, comunicarse y controlar byakhees. Un byakhee invocado sirve al personaje y no lo ataca, pero puede volverse contra él si se le obliga a actuar en contra de los fines de Hastur, su verdadero señor.</p><p><b>Uso:</b> prueba de Voluntad + la habilidad arcana. Uso menor: dificultad 10, quien la usa pierde m de Estabilidad mental (1 si activa un aspecto) y los testigos sufren Desasosiego (10, 0/1). Uso intermedio: dificultad 15, pierde C (2 con aspecto); testigos con Estupor (12, 1/m). Uso mayor: dificultad 20, pierde M (3 con aspecto; activar un aspecto da 1 punto de Degeneración en vez de gastar Drama); testigos con Miedo (15, m/M). Si el objetivo se resiste, suma su Voluntad a la dificultad. La Degeneración resta de toda pérdida de Estabilidad mental.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

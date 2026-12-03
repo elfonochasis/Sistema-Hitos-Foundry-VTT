@@ -1,0 +1,150 @@
+{
+  "_id": "793bdc24a9c3209d",
+  "_key": "!actors!793bdc24a9c3209d",
+  "name": "Sacerdote de las bestias lunares",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/horror.svg",
+  "system": {
+    "concepto": "Sacerdote de las bestias lunares",
+    "atributos": {
+      "for": {
+        "value": 2,
+        "concept": "Débil"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "3   Preciso"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Disciplinado"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Astuto"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 2,
+        "concept": "Eludir golpe"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Comerciar"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Escudriñar"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Conocimiento de Leng"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Llamar bestia lunar"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Maldición de Leng"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 10,
+      "des": 7
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "Sin armas +5 (m+1)",
+    "terror": "Desasosiego (fácil, 0/1).",
+    "fuente": "Cultos Innombrables, pág. 141",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Llamar bestia lunar:</b> Convoca a las bestias lunares, se comunica con ellas y las mantiene a raya para que no le ataquen, aunque no puede darles órdenes.</li><li><b>Maldición de Leng:</b> Magia que deforma el cuerpo de la víctima con llagas y laceraciones (las bestias lunares son inmunes); también permite forjar dagas de Leng y realizar invocaciones peligrosas, incluida la de las arañas de Leng.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 141.</i></p>"
+  },
+  "items": [
+    {
+      "_id": "2396c1a2ea35572e",
+      "_key": "!actors.items!793bdc24a9c3209d.2396c1a2ea35572e",
+      "name": "Sin armas",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "m",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 141",
+        "description": "<p>Ataque del perfil: +5 (m+1).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 1100,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Sacerdote de las bestias lunares",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/horror.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#8fb04a",
+        "background": "#0e0d0a"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

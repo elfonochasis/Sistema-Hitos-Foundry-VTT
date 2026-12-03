@@ -1,0 +1,28 @@
+{
+  "_id": "4e0ee5c3d788b9c3",
+  "_key": "!items!4e0ee5c3d788b9c3",
+  "name": "Poción: Lobo",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "alquimia",
+    "componentes": "1 rebis, 2 quebrith",
+    "duracion": "Larga",
+    "coste": "Toxicidad 1",
+    "atributo": "int",
+    "fuente": "Taura, pág. 101",
+    "description": "<p>Sentidos aumentados.</p><ul><li><b>Componentes:</b> 1 rebis, 2 quebrith</li><li><b>Duración:</b> Larga</li><li><b>Toxicidad:</b> 1</li></ul><p><i>Elaborar la poción requiere los componentes indicados. Cada dosis tiene el valor de Toxicidad señalado, que se acumula en quien la bebe según las reglas de alquimia del manual.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "3098ce4b99bd76a5",
+  "_key": "!items!3098ce4b99bd76a5",
+  "name": "Casco de motorista o yelmo",
+  "type": "armor",
+  "img": "systems/hitos/assets/icons/armor.svg",
+  "system": {
+    "rd": 2,
+    "equipped": false,
+    "aspectos": "",
+    "fuente": "Trauma Unit, pág. 22",
+    "description": "<p>Protección para la cabeza.</p><p><b>RD:</b> 2.</p><p><i>La Resistencia al Daño (RD) se resta de cada impacto recibido mientras la protección está equipada.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

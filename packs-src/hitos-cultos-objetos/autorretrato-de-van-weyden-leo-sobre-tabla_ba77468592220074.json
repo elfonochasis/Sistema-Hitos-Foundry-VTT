@@ -1,0 +1,29 @@
+{
+  "_id": "ba77468592220074",
+  "_key": "!items!ba77468592220074",
+  "name": "Autorretrato de Van Weyden (óleo sobre tabla)",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/background.svg",
+  "system": {
+    "categoria": "tomo",
+    "valor": 8,
+    "dificultad": "19",
+    "componentes": "Enviar pesadillas 3, Leer las estrellas 4, Ojos del abismo 3, Tentáculos de súcubo 3, Viaje onírico 8; Crear amuleto de protección, Forjar Aguja Mágica, Forjar daga de Leng, Puerta Onírica",
+    "aspectos": "Es una pieza del plan de Van Weyden para lograr la inmortalidad; Mirarlo durante mucho tiempo altera la percepción y produce inquietud",
+    "atributo": "int",
+    "fuente": "Cultos Innombrables, pág. 212",
+    "description": "<p>La obra más esquiva de Van Weyden, perdida desde la Segunda Guerra Mundial. Se dice que parte de su alma vive en la pintura y que, con los hechizos correctos, comparte todo su conocimiento.</p><ul><li><b>Complejidad:</b> 19</li><li><b>Ocultismo:</b> 8</li><li><b>Habilidades arcanas:</b> Enviar pesadillas 3, Leer las estrellas 4, Ojos del abismo 3, Tentáculos de súcubo 3, Viaje onírico 8</li><li><b>Poderes superiores:</b> @UUID[Compendium.hitos.hitos-cultos-magia.Item.953ddc278d00bdd2]{Crear amuleto de protección}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.833be322dafbcd35]{Forjar Aguja Mágica}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.e7553b20fca5a8f0]{Forjar daga de Leng}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.56c9d65eba4d2482]{Puerta Onírica}</li></ul><p><b>Uso del tomo:</b> consultarlo exige horas de lectura y una prueba de Intelecto + Ocultismo (u otra habilidad adecuada) a una dificultad igual a su Complejidad; con éxito puede usarse su valor de Ocultismo en lugar del propio (con crítico, el máximo). Estudiar una habilidad arcana requiere Complejidad × puntuación horas y la misma prueba; después puede ejecutarse teniendo el tomo delante. Cada lectura o estudio hace perder m de Estabilidad mental. Los poderes superiores se realizan siguiendo sus instrucciones.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2800,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

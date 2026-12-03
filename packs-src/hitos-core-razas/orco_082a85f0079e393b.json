@@ -1,0 +1,28 @@
+{
+  "_id": "082a85f0079e393b",
+  "_key": "!items!082a85f0079e393b",
+  "name": "Orco",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "rasgoComun": "Visión nocturna",
+    "rasgos": "Visión nocturna, Constitución de hierro, Presencia amenazante",
+    "taras": "",
+    "caracteristica": "Puntuaciones según el nivel de poder (ver tabla)",
+    "fuente": "Hitos: Guía Genérica, pág. 63",
+    "description": "<p>Guerreros endurecidos por una vida brutal, temidos por su presencia y su resistencia.</p><h3>Rasgos raciales</h3><ul><li><b>Visión nocturna:</b> ve en la oscuridad sin necesidad de luz.</li><li><b>Constitución de hierro:</b> soporta enfermedades, venenos, hambre y fatiga mejor que la mayoría; puede activarse como aspecto para resistirlos.</li><li><b>Presencia amenazante:</b> su sola presencia intimida; aspecto útil para imponerse, aunque complica el trato amable.</li></ul><h3>Ajustes de creación</h3><p>No modifica las puntuaciones de creación.</p><p><i>Los rasgos raciales funcionan como aspectos: se activan para repetir o mejorar una tirada cuando la situación los hace relevantes, y el director puede activar las taras en contra (concediendo Drama).</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

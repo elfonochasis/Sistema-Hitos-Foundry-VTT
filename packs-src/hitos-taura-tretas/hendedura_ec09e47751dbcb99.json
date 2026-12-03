@@ -1,0 +1,30 @@
+{
+  "_id": "ec09e47751dbcb99",
+  "_key": "!items!ec09e47751dbcb99",
+  "name": "Hendedura",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "categoria": "treta",
+    "escuela": "Mano y media",
+    "maestria": 1,
+    "beneficio": "Si el primer ataque hiere, enfrentas la misma tirada contra otro rival cercano.",
+    "perjuicio": "Te defiendes desprevenido un turno completo.",
+    "danioNivel": 0,
+    "atributo": "ref",
+    "fuente": "Taura, pág. 82",
+    "description": "<p>Encadenas un tajo descendente y otro circular contra enemigos adyacentes.</p><ul><li><b>Escuela:</b> Mano y media</li><li><b>Beneficio al tener éxito:</b> Si el primer ataque hiere, enfrentas la misma tirada contra otro rival cercano.</li><li><b>Perjuicio al fracasar:</b> Te defiendes desprevenido un turno completo.</li></ul><p><i>Declara las tretas antes de tirar con el arma predilecta de tu escuela (las generales valen para cualquier arma). La suma de Maestría no puede pasar de la mitad de tus Reflejos; las de Maestría 4 o 5 cuestan un punto dramático. Con éxito obtienes todos los beneficios; si fallas, todos los perjuicios. Los aspectos creados duran lo razonable (un turno para una finta, hasta recoger el arma para un desarme…).</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 3200,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

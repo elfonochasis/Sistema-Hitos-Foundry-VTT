@@ -1,0 +1,27 @@
+{
+  "_id": "2eb263bd97159a65",
+  "_key": "!items!2eb263bd97159a65",
+  "name": "Daga de Leng (reproducible)",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 0,
+    "componentes": "Herir lo inmaterial (1-10 según su calidad)",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 205",
+    "description": "<p>Daga pesada de metal negro, fría y grabada con símbolos abominables. Hace daño M; si se ataca usando su habilidad arcana en lugar de la habilidad de combate, la víctima pierde además esa misma cantidad de Estabilidad mental, pues hiere el espíritu.</p><p><b>Habilidad arcana:</b> Herir lo inmaterial (1-10 según su calidad).</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

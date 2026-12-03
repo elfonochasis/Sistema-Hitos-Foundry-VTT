@@ -1,0 +1,26 @@
+{
+  "_id": "a085eeb19365778d",
+  "_key": "!items!a085eeb19365778d",
+  "name": "Pistola reglamentaria",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "mM",
+    "aspectos": "Deja su huella en las balas; Munición limitada; Se puede esconder",
+    "fuente": "2084, pág. 119",
+    "description": "<p>El arma corta de dotación de los cascos azules. Cada bala queda registrada a nombre de su portador, así que usarla deja rastro, y la munición se entrega con cuentagotas.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

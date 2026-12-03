@@ -1,0 +1,27 @@
+{
+  "_id": "3bbbfa0eccfad0a1",
+  "_key": "!items!3bbbfa0eccfad0a1",
+  "name": "Hacha o alabarda",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "cuerpo",
+    "damage": "M",
+    "tipoDanio": "L",
+    "fortaleza": "3-5",
+    "fuente": "Taura, pág. 66",
+    "description": "<p>Daño M de tipo lacerante; requiere Fortaleza 3-5 para manejarla con soltura. El nivel de daño puede variar según la calidad del arma (m, C o M).</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

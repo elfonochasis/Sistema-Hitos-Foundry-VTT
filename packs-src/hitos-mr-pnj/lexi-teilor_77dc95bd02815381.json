@@ -1,0 +1,164 @@
+{
+  "_id": "77dc95bd02815381",
+  "_key": "!actors!77dc95bd02815381",
+  "name": "Lexi Teilor",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "La sentada que camina",
+    "atributos": {
+      "for": {
+        "value": 2,
+        "concept": "Marcada"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Siempre tensa"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Profundos traumas"
+      },
+      "int": {
+        "value": 6,
+        "concept": "Facilidad para el aprendizaje"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 3,
+        "concept": "Parar golpes"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Detectar gente"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Esconderse"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Trato con animales"
+      },
+      "cultura": {
+        "value": 1,
+        "concept": "Cultura nómada"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Elástica"
+      },
+      "profesion": {
+        "value": 2,
+        "concept": "Horribles cicatrices"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Anatomía",
+        "categoria": "otra",
+        "valor": 2,
+        "spent": false
+      },
+      {
+        "nombre": "Credo tecno",
+        "categoria": "otra",
+        "valor": 1,
+        "spent": false
+      },
+      {
+        "nombre": "Mecánica",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      },
+      {
+        "nombre": "Conducir",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      },
+      {
+        "nombre": "Cuidar ganado",
+        "categoria": "otra",
+        "valor": 2,
+        "spent": false
+      },
+      {
+        "nombre": "Ver ambos mundos a la vez",
+        "categoria": "percepcion",
+        "valor": 3,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 12,
+      "des": 10
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 244",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1300,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Lexi Teilor",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

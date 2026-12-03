@@ -1,0 +1,14 @@
+<section class="hitos-panel hitos-panel--estados">
+  <h3 class="hitos-panel__title">{{localize "Hitos.Estados.Titulo"}}
+    {{#if editable}}<a class="hitos-panel__add" data-action="estadoAdd" title="{{localize 'Hitos.Anadir'}}"><i class="fa-solid fa-plus"></i></a>{{/if}}</h3>
+  <ul class="hitos-list hitos-estados">
+    {{#each estados}}
+    <li class="hitos-talent {{#if spent}}spent{{/if}}">
+      <input class="hitos-aspect {{#if spent}}spent{{/if}}" type="text" name="system.estados.{{index}}.nombre" value="{{nombre}}" placeholder="{{localize 'Hitos.Estados.Ejemplo'}}" data-spent-path="system.estados.{{index}}.spent"/>
+      <a data-action="estadoDelete" data-index="{{index}}" title="{{localize 'Hitos.Borrar'}}"><i class="fa-solid fa-trash"></i></a>
+    </li>
+    {{else}}
+    <li class="hitos-empty">{{localize "Hitos.Estados.Ninguno"}}</li>
+    {{/each}}
+  </ul>
+</section>

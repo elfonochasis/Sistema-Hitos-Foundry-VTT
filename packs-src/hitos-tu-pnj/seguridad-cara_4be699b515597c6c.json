@@ -1,0 +1,127 @@
+{
+  "_id": "4be699b515597c6c",
+  "_key": "!actors!4be699b515597c6c",
+  "name": "Seguridad cara",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 8,
+        "concept": "Gorila"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Diestro"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Sin miedo"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Simple"
+      }
+    },
+    "habilidades": {
+      "interaccion": {
+        "value": 6,
+        "concept": "Intimidar"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Musculitos"
+      },
+      "combate": {
+        "value": 8,
+        "concept": "Dar palizas"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Registrar"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Actividades ilegales"
+      },
+      "cultura": {
+        "value": 2,
+        "concept": "Deportes"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Sincronizarse con sus compañeros"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 10
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 30,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 17,
+      "des": 15
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 4,
+      "distancia": 2
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 273",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 5300,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Seguridad cara",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#00e5ff",
+        "background": "#0d1117"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

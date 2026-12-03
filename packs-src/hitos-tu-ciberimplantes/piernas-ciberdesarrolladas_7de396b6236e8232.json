@@ -1,0 +1,60 @@
+{
+  "_id": "7de396b6236e8232",
+  "_key": "!items!7de396b6236e8232",
+  "name": "Piernas ciberdesarrolladas",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Pierna",
+    "beneficio": "+4 a Forma física",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "",
+    "fuente": "Trauma Unit, pág. 13",
+    "description": "<p>Piernas reforzadas con fibras y actuadores: +4 a Forma física.</p><ul><li><b>Tipo:</b> Ciberimplante</li><li><b>Zona:</b> Pierna</li><li><b>Beneficio:</b> +4 a Forma física</li></ul><p><b>Transhumanismo:</b> cada ciberimplante suma su valor a la puntuación de Transhumanismo del personaje (los que causan daño suman un punto extra). Cuanto más alta, más cerca estará de sufrir ciberneurosis. El coste se paga en Drama como en las reglas generales de implantes.</p>"
+  },
+  "effects": [
+    {
+      "_id": "65f37537765afd52",
+      "_key": "!items.effects!7de396b6236e8232.65f37537765afd52",
+      "name": "Piernas ciberdesarrolladas",
+      "img": "systems/hitos/assets/icons/implant.svg",
+      "changes": [
+        {
+          "key": "system.habilidades.ffisica.value",
+          "mode": 2,
+          "value": "4",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "description": "",
+      "origin": null,
+      "statuses": [],
+      "flags": {},
+      "tint": "#ffffff",
+      "type": "base",
+      "system": {},
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "flags": {},
+  "folder": null,
+  "sort": 2300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

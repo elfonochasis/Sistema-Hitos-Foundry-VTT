@@ -1,0 +1,28 @@
+{
+  "_id": "71115323fde8c506",
+  "_key": "!items!71115323fde8c506",
+  "name": "Poción: Lágrimas de esposa",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "alquimia",
+    "componentes": "1 rebis, 1 éter, 1 quebrith",
+    "duracion": "Instantáneo",
+    "coste": "Toxicidad 1",
+    "atributo": "int",
+    "fuente": "Taura, pág. 101",
+    "description": "<p>Elimina la embriaguez y la resaca.</p><ul><li><b>Componentes:</b> 1 rebis, 1 éter, 1 quebrith</li><li><b>Duración:</b> Instantáneo</li><li><b>Toxicidad:</b> 1</li></ul><p><i>Elaborar la poción requiere los componentes indicados. Cada dosis tiene el valor de Toxicidad señalado, que se acumula en quien la bebe según las reglas de alquimia del manual.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

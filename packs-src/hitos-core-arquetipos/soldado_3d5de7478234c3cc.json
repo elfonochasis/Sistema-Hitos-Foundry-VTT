@@ -1,0 +1,127 @@
+{
+  "_id": "3d5de7478234c3cc",
+  "_key": "!actors!3d5de7478234c3cc",
+  "name": "Soldado",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Bien entrenado"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Movimientos marciales"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Leal"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Su trabajo no es pensar"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 4,
+        "concept": "Campo de entrenamiento"
+      },
+      "combate": {
+        "value": 4,
+        "concept": "Adiestrado para el combate"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Sentidos de batalla"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Camuflaje"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "Charla de cantina"
+      },
+      "cultura": {
+        "value": 2,
+        "concept": "Interrogar prisioneros"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Manejo de vehículo"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 12,
+      "des": 10
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 248",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4100,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Soldado",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#0f6b74",
+        "background": "#1d2a33"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

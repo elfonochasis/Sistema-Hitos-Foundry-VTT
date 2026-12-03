@@ -1,0 +1,127 @@
+{
+  "_id": "aee2d4034a0fe583",
+  "_key": "!actors!aee2d4034a0fe583",
+  "name": "Inga Bjorn",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Muy grande"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Sabe moverse"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "Persistente"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Siempre encuentra la manera"
+      }
+    },
+    "habilidades": {
+      "subterfugio": {
+        "value": 5,
+        "concept": "Difícil sorprenderla"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Moverse en la red"
+      },
+      "combate": {
+        "value": 6,
+        "concept": "Trabajo duro"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Dejar KO"
+      },
+      "interaccion": {
+        "value": 7,
+        "concept": "Nadie sospecha nunca de mí"
+      },
+      "cultura": {
+        "value": 2,
+        "concept": "Introvertida"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Mantenimiento de edificios"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 7
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 21,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 16,
+      "des": 14
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 120",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1600,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Inga Bjorn",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#00e5ff",
+        "background": "#0d1117"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

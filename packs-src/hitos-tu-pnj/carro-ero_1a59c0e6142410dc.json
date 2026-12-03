@@ -1,0 +1,127 @@
+{
+  "_id": "1a59c0e6142410dc",
+  "_key": "!actors!1a59c0e6142410dc",
+  "name": "Carroñero",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Violento"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "Letal"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Rebelde"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Improvisador"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 6,
+        "concept": "Tiroteo de viernes noche"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Vista desde el límite"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Estilo sobre sustancia"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Rompe las reglas"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "La actitud lo es todo"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Cuentos de la calle"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Bioimplantación cibernética"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 17,
+      "des": 15
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 266",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4100,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Carroñero",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#00e5ff",
+        "background": "#0d1117"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

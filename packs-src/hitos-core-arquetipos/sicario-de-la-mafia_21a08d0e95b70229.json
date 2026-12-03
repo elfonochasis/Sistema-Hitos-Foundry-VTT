@@ -1,0 +1,127 @@
+{
+  "_id": "21a08d0e95b70229",
+  "_key": "!actors!21a08d0e95b70229",
+  "name": "Sicario de la mafia",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 5,
+        "concept": "Armario"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Algo torpe"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Feo"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Los hay más listos"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 3,
+        "concept": "Vigilar almacén"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Escapar de la policía"
+      },
+      "combate": {
+        "value": 4,
+        "concept": "Tirar de gatillo"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Pegar palizas"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Extorsionar"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Forzar cerraduras"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Coche robado"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 3,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 248",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4000,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Sicario de la mafia",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#0f6b74",
+        "background": "#1d2a33"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "_id": "c58408993d917063",
+  "_key": "!actors!c58408993d917063",
+  "name": "Jamed",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Pequeño explorador en desgracia",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Resistente para su edad"
+      },
+      "ref": {
+        "value": 7,
+        "concept": "Huesos de goma"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Intrépido"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Traumatizado por algo desconocido"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 2,
+        "concept": "Lluvia de patadas y puñetazos"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Buscar cosas en la oscuridad"
+      },
+      "ffisica": {
+        "value": 6,
+        "concept": "Arrastrarse por sitios estrechos"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Quedarse con baratijas"
+      },
+      "interaccion": {
+        "value": 4,
+        "concept": "Solo es capaz de decir «elpieptu»"
+      },
+      "cultura": {
+        "value": 7,
+        "concept": "El interior de los barcos"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Pequeño explorador de barcos"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 18,
+      "des": 16
+    },
+    "iniciativa": 8,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 309",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3700,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Jamed",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

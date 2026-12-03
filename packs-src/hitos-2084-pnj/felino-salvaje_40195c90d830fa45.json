@@ -1,0 +1,145 @@
+{
+  "_id": "40195c90d830fa45",
+  "_key": "!actors!40195c90d830fa45",
+  "name": "Felino Salvaje",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 2,
+        "concept": "Garras como cuchillas"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Movimientos elegantes"
+      },
+      "vol": {
+        "value": 2,
+        "concept": "Paciente"
+      },
+      "int": {
+        "value": 1,
+        "concept": "Letales en grupo"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 6,
+        "concept": "Saltar"
+      },
+      "combate": {
+        "value": 6,
+        "concept": "Mordiscos y zarpazos"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Ver en la oscuridad"
+      },
+      "subterfugio": {
+        "value": 6,
+        "concept": "Una sombra en la noche"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Rugido feroz"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 3
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 9,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 16,
+      "des": 14
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 0
+    },
+    "ataques": "Zarpazo +11 (C+2)",
+    "terror": "",
+    "fuente": "2084, pág. 148",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "36be3a993a7b3f50",
+      "_key": "!actors.items!40195c90d830fa45.36be3a993a7b3f50",
+      "name": "Zarpazo",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "C",
+        "aspectos": "",
+        "fuente": "2084, pág. 148",
+        "description": "<p>Ataque del perfil: +11 (C+2).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 700,
+  "flags": {
+    "hitos": {
+      "game": "2084"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Felino Salvaje",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#2a6ebb",
+        "background": "#e6e9ec"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

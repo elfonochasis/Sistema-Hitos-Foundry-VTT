@@ -1,0 +1,226 @@
+{
+ "0071230d74f46fcf": {
+  "name": "Light melee weapon",
+  "fields": {
+   "system.description": "<p>Small, easily concealed weapons: knives, switchblades, knuckledusters or a taser.</p><p><b>Damage:</b> C. <b>Aspects:</b> Knives, knuckledusters, taser.</p><p><i>Damage in Hitos notation: m (low die), C (central) and M (high die) of the attack roll, which can be combined (mM, CM, mCM). «+1d», «+2d»… add extra dice. The attacker's damage bonus is added and the target's DR reduces it.</i></p>",
+   "system.aspectos": "Knives, knuckledusters, taser",
+   "system.fuente": "Trauma Unit, p. 22"
+  }
+ },
+ "48b314bd6009dc0b": {
+  "name": "Melee weapon",
+  "fields": {
+   "system.description": "<p>Swords, axes, bats, clubs and weapons of a similar size.</p><p><b>Damage:</b> M. <b>Aspects:</b> Swords, axes, bats, clubs.</p><p><i>Damage in Hitos notation: m (low die), C (central) and M (high die) of the attack roll, which can be combined (mM, CM, mCM). «+1d», «+2d»… add extra dice. The attacker's damage bonus is added and the target's DR reduces it.</i></p>",
+   "system.aspectos": "Swords, axes, bats, clubs",
+   "system.fuente": "Trauma Unit, p. 22"
+  }
+ },
+ "356a3036d7026010": {
+  "name": "Large firearm (rocket launcher, machine gun, grenades)",
+  "fields": {
+   "system.description": "<p>Heavy or explosive weaponry that can affect an area.</p><p><b>Damage:</b> mCM. <b>Aspects:</b> Area damage.</p><p><i>Damage in Hitos notation: m (low die), C (central) and M (high die) of the attack roll, which can be combined (mM, CM, mCM). «+1d», «+2d»… add extra dice. The attacker's damage bonus is added and the target's DR reduces it.</i></p>",
+   "system.aspectos": "Area damage",
+   "system.fuente": "Trauma Unit, p. 22"
+  }
+ },
+ "6d2578ddc4cf17de": {
+  "name": "Medium firearm (rifle, submachine gun, shotgun)",
+  "fields": {
+   "system.description": "<p>Long arms and submachine guns: powerful and loud.</p><p><b>Damage:</b> CM. <b>Aspects:</b> Loud.</p><p><i>Damage in Hitos notation: m (low die), C (central) and M (high die) of the attack roll, which can be combined (mM, CM, mCM). «+1d», «+2d»… add extra dice. The attacker's damage bonus is added and the target's DR reduces it.</i></p>",
+   "system.aspectos": "Loud",
+   "system.fuente": "Trauma Unit, p. 22"
+  }
+ },
+ "849cde5bdd1dc580": {
+  "name": "Small firearm (pistol)",
+  "fields": {
+   "system.description": "<p>Pistols and revolvers: easy to hide.</p><p><b>Damage:</b> mM. <b>Aspects:</b> Can be concealed.</p><p><i>Damage in Hitos notation: m (low die), C (central) and M (high die) of the attack roll, which can be combined (mM, CM, mCM). «+1d», «+2d»… add extra dice. The attacker's damage bonus is added and the target's DR reduces it.</i></p>",
+   "system.aspectos": "Can be concealed",
+   "system.fuente": "Trauma Unit, p. 22"
+  }
+ },
+ "ac932e275a9b4f2e": {
+  "name": "Polymer weapon",
+  "fields": {
+   "system.description": "<p>Traditional ballistic armour only offers a third of its DR (rounding down). Adjust the damage to the weapon's size.</p>",
+   "system.aspectos": "Pierces ballistic armour",
+   "system.fuente": "Trauma Unit, p. 25"
+  }
+ },
+ "382d2a83c4b5370a": {
+  "name": "Riot armour or chainmail",
+  "fields": {
+   "system.description": "<p>Body protection designed for close combat.</p><p><b>DR:</b> 4.</p><p><i>Damage Resistance (DR) is subtracted from every hit taken while the protection is equipped.</i></p>",
+   "system.fuente": "Trauma Unit, p. 22"
+  }
+ },
+ "e32247f068fcc609": {
+  "name": "Polymer armour",
+  "fields": {
+   "system.description": "<p>DR 8; against firearms that are not polymer, only a third.</p>",
+   "system.aspectos": "Light",
+   "system.fuente": "Trauma Unit, p. 26"
+  }
+ },
+ "17bbf6e25a4f4f20": {
+  "name": "Retractable harpoon",
+  "fields": {
+   "system.description": "<p>A harpoon launcher with a 15-metre retractable cable that can hoist up to 150 kg: useful for climbing, crossing gaps or dragging objects.</p>",
+   "system.fuente": "Trauma Unit, p. 26"
+  }
+ },
+ "c43f0d5d4e226d2a": {
+  "name": "Small animal or swarm attack",
+  "fields": {
+   "system.description": "<p>Stings, scratches or bites from tiny creatures. Only deals 1 point, but in numbers it can be lethal.</p><p><b>Damage:</b> 1. <b>Aspects:</b> Harmless unless in numbers.</p><p><i>Damage in Hitos notation: m (low die), C (central) and M (high die) of the attack roll, which can be combined (mM, CM, mCM). «+1d», «+2d»… add extra dice. The attacker's damage bonus is added and the target's DR reduces it.</i></p>",
+   "system.aspectos": "Harmless unless in numbers",
+   "system.fuente": "Trauma Unit, p. 22"
+  }
+ },
+ "6718212301315e6a": {
+  "name": "Unarmed attack",
+  "fields": {
+   "system.description": "<p>Punches, kicks, headbutts or grapples.</p><p><b>Damage:</b> m. <b>Aspects:</b> Fists; Kicks.</p><p><i>Damage in Hitos notation: m (low die), C (central) and M (high die) of the attack roll, which can be combined (mM, CM, mCM). «+1d», «+2d»… add extra dice. The attacker's damage bonus is added and the target's DR reduces it.</i></p>",
+   "system.aspectos": "Fists; Kicks",
+   "system.fuente": "Trauma Unit, p. 22"
+  }
+ },
+ "52358cb7ba5b37c4": {
+  "name": "DNA bomb",
+  "fields": {
+   "system.description": "<p>Nanodrones that collect and match DNA within a 3 m radius.</p>",
+   "system.fuente": "Trauma Unit, p. 26"
+  }
+ },
+ "8f9ce97ea62cda4e": {
+  "name": "Vacuum bomb",
+  "fields": {
+   "system.description": "<p>Puts out fires within 3 m; Endurance at difficulty 15 to avoid passing out.</p>",
+   "system.fuente": "Trauma Unit, p. 26"
+  }
+ },
+ "9ac7d4b39dea2174": {
+  "name": "Scanner bomb",
+  "fields": {
+   "system.description": "<p>Scans a 15 m radius and sends images to the citychip for a minute.</p>",
+   "system.fuente": "Trauma Unit, p. 26"
+  }
+ },
+ "21ca182b3cd3c9dd": {
+  "name": "Light tank cannon",
+  "fields": {
+   "system.description": "<p>Vehicle weaponry, meant to fight other vehicles.</p><p><b>Damage:</b> mCM+1d. <b>Aspects:</b> Against vehicles.</p><p><i>Damage in Hitos notation: m (low die), C (central) and M (high die) of the attack roll, which can be combined (mM, CM, mCM). «+1d», «+2d»… add extra dice. The attacker's damage bonus is added and the target's DR reduces it.</i></p>",
+   "system.aspectos": "Against vehicles",
+   "system.fuente": "Trauma Unit, p. 22"
+  }
+ },
+ "b241e50fc7f2013f": {
+  "name": "Heavy cannon",
+  "fields": {
+   "system.description": "<p>Large-calibre artillery against armour and fortifications.</p><p><b>Damage:</b> mCM+2d. <b>Aspects:</b> Against vehicles.</p><p><i>Damage in Hitos notation: m (low die), C (central) and M (high die) of the attack roll, which can be combined (mM, CM, mCM). «+1d», «+2d»… add extra dice. The attacker's damage bonus is added and the target's DR reduces it.</i></p>",
+   "system.aspectos": "Against vehicles",
+   "system.fuente": "Trauma Unit, p. 22"
+  }
+ },
+ "3098ce4b99bd76a5": {
+  "name": "Motorcycle helmet or great helm",
+  "fields": {
+   "system.description": "<p>Head protection.</p><p><b>DR:</b> 2.</p><p><i>Damage Resistance (DR) is subtracted from every hit taken while the protection is equipped.</i></p>",
+   "system.fuente": "Trauma Unit, p. 22"
+  }
+ },
+ "8bcde57970d917fa": {
+  "name": "Bulletproof vest or full medieval armour",
+  "fields": {
+   "system.description": "<p>Heavy protection: very effective, but it hampers movement.</p><p><b>DR:</b> 8 · aspects «Heavy» and «Cumbersome».</p><p><i>Damage Resistance (DR) is subtracted from every hit taken while the protection is equipped.</i></p>",
+   "system.aspectos": "Heavy; Cumbersome",
+   "system.fuente": "Trauma Unit, p. 22"
+  }
+ },
+ "1c506f45667d5aea": {
+  "name": "Kevlar vest or mail shirt",
+  "fields": {
+   "system.description": "<p>Light torso protection, effective against impacts and cuts.</p><p><b>DR:</b> 6.</p><p><i>Damage Resistance (DR) is subtracted from every hit taken while the protection is equipped.</i></p>",
+   "system.fuente": "Trauma Unit, p. 22"
+  }
+ },
+ "b9c843a448e91d69": {
+  "name": "Thick jacket or leather coat",
+  "fields": {
+   "system.description": "<p>Sturdy clothing that softens blows and scratches.</p><p><b>DR:</b> 1.</p><p><i>Damage Resistance (DR) is subtracted from every hit taken while the protection is equipped.</i></p>",
+   "system.fuente": "Trauma Unit, p. 22"
+  }
+ },
+ "b4d029eb06335633": {
+  "name": "Neural link drone",
+  "fields": {
+   "system.description": "<p>Records and lights up; range 20 m. It can cause cyberpsychosis.</p>",
+   "system.fuente": "Trauma Unit, p. 26"
+  }
+ },
+ "6a7966691826032f": {
+  "name": "EMP grenade",
+  "fields": {
+   "system.description": "<p>Permanently damages cyberimplants and electronic devices.</p>",
+   "system.fuente": "Trauma Unit, p. 26"
+  }
+ },
+ "69ddeced1127f2a1": {
+  "name": "Sonic grenade",
+  "fields": {
+   "system.description": "<p>Endurance at difficulty 15 or stunned for M turns; fumble: mCM damage.</p>",
+   "system.fuente": "Trauma Unit, p. 26"
+  }
+ },
+ "a9c22031bed93d70": {
+  "name": "Sound inhibitor",
+  "fields": {
+   "system.description": "<p>Perception at difficulty 25 to hear anything within 1.5 m.</p>",
+   "system.fuente": "Trauma Unit, p. 26"
+  }
+ },
+ "04e25c1d096430ae": {
+  "name": "Medical injector",
+  "fields": {
+   "system.description": "<p>Removes negative aspects from wounds or poisons; one use every six hours (Endurance 15 if repeated).</p>",
+   "system.fuente": "Trauma Unit, p. 26"
+  }
+ },
+ "f59c772afbae7489": {
+  "name": "Special ammunition",
+  "fields": {
+   "system.description": "<p>Tracer, armour-piercing, explosive (mCM) or electromagnetic.</p>",
+   "system.fuente": "Trauma Unit, p. 26"
+  }
+ },
+ "41496a46fd208761": {
+  "name": "Howitzer shell or missile",
+  "fields": {
+   "system.description": "<p>Artillery shells or missiles with area damage.</p><p><b>Damage:</b> mCM+3d. <b>Aspects:</b> Area damage.</p><p><i>Damage in Hitos notation: m (low die), C (central) and M (high die) of the attack roll, which can be combined (mM, CM, mCM). «+1d», «+2d»… add extra dice. The attacker's damage bonus is added and the target's DR reduces it.</i></p>",
+   "system.aspectos": "Area damage",
+   "system.fuente": "Trauma Unit, p. 22"
+  }
+ },
+ "8c3271a790d25a2a": {
+  "name": "Coagulant spray",
+  "fields": {
+   "system.description": "<p>Closes wounds in a few rounds.</p>",
+   "system.fuente": "Trauma Unit, p. 26"
+  }
+ },
+ "41f60a16e4ae3313": {
+  "name": "Reflective spray",
+  "fields": {
+   "system.description": "<p>Cameras only pick up a flash.</p>",
+   "system.fuente": "Trauma Unit, p. 26"
+  }
+ },
+ "a9a08ab830a32b86": {
+  "name": "Full kevlar suit",
+  "fields": {
+   "system.description": "<p>Full-body military or police protection; heavy and cumbersome.</p><p><b>DR:</b> 10 · aspects «Heavy» and «Cumbersome».</p><p><i>Damage Resistance (DR) is subtracted from every hit taken while the protection is equipped.</i></p>",
+   "system.aspectos": "Heavy; Cumbersome",
+   "system.fuente": "Trauma Unit, p. 22"
+  }
+ }
+}

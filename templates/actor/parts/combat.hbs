@@ -1,0 +1,165 @@
+<section class="tab hitos-tab {{tab.cssClass}}" data-group="primary" data-tab="combat">
+  <div class="hitos-columns">
+    <section class="hitos-panel">
+      <h3 class="hitos-panel__title">{{localize "Hitos.Estado"}}</h3>
+      <div class="hitos-stat-line">
+        <a class="rollable" data-action="rollStat" data-key="aguante">{{localize "Hitos.Aguante"}}</a>
+        {{#if system.manual}}<input type="number" name="system.aguante.value" value="{{system.aguante.value}}"/>{{else}}<b class="hitos-big">{{system.aguante.value}}</b>{{/if}}
+      </div>
+
+      {{#if taura}}
+        {{#each counters}}{{#if (hitosEq kind "boxes")}}
+        <div class="hitos-counter-boxes" title="{{hint}}">
+          <div class="hitos-counter-boxes__head">
+            <span>{{label}}</span>
+            <span class="hitos-pair"><b>{{value}}</b> / <input type="number" name="{{path}}.max" value="{{max}}"/></span>
+          </div>
+          <div class="hitos-boxes">
+            {{#each boxes}}<a class="hitos-box {{#if filled}}filled{{/if}}" data-action="counterBox" data-path="{{../path}}" data-index="{{index}}"></a>{{/each}}
+          </div>
+          <p class="hitos-hint">{{hint}}</p>
+        </div>
+        {{/if}}{{/each}}
+        {{#if toxicidad}}
+        <div class="hitos-stat-line hitos-toxicity {{#if toxicidad.intoxicado}}warning{{/if}}" title="{{localize 'Hitos.Taura.ToxicidadHint'}}">
+          <span><i class="fa-solid fa-flask"></i> {{localize "Hitos.Taura.Toxicidad"}}</span>
+          <span class="hitos-pair"><input type="number" name="system.taura.toxicidad.value" value="{{toxicidad.value}}"/> / {{toxicidad.max}}</span>
+          {{#if toxicidad.intoxicado}}<span class="hitos-warning"><i class="fa-solid fa-skull-crossbones"></i> {{localize "Hitos.Taura.Intoxicado"}}</span>{{/if}}
+        </div>
+        {{/if}}
+        <div class="hitos-status"><span>{{localize "Hitos.Estado"}}:</span> <b>{{system.resistencia.status}}</b>
+          {{#if system.taura.penalizacionFisica}}<span class="hitos-mod">{{hitosSigned system.taura.penalizacionFisica}} {{localize "Hitos.Taura.Fisicas"}}</span>{{/if}}
+          {{#if system.taura.penalizacionSocial}}<span class="hitos-mod">{{hitosSigned system.taura.penalizacionSocial}} {{localize "Hitos.Taura.Sociales"}}</span>{{/if}}
+        </div>
+      {{else}}
+        {{#with tracks.resistencia}}
+        <div class="hitos-track" data-track="{{path}}">
+          <div class="hitos-track__head">
+            <span>{{localize "Hitos.Resistencia"}}</span>
+            <span class="hitos-track__nums" title="{{localize 'Hitos.Track.Hint'}}">
+              <input type="number" name="system.resistencia.value" value="{{value}}" title="{{localize 'Hitos.Actual'}}"/>
+              <small>/ {{max}}</small>
+              {{#if ../system.manual}}<input type="number" name="system.resistencia.max" value="{{max}}" title="{{localize 'Hitos.Maximo'}}"/>{{/if}}
+            </span>
+            <span class="hitos-track__step">
+              <a data-action="trackStep" data-track="{{path}}" data-delta="-1"><i class="fa-solid fa-minus"></i></a>
+              <a data-action="trackStep" data-track="{{path}}" data-delta="1"><i class="fa-solid fa-plus"></i></a>
+            </span>
+          </div>
+          <div class="hitos-track__rows">
+            {{#each rows}}
+            <div class="hitos-track__row">
+              {{#each this}}<a class="hitos-box {{state}}" data-action="trackBox" data-track="{{../../path}}" data-index="{{index}}"></a>{{/each}}
+            </div>
+            {{/each}}
+          </div>
+          <div class="hitos-status">
+            <b>{{status}}</b>{{#if mod}} <span class="hitos-mod">{{hitosSigned mod}}</span>{{/if}}
+            <span class="hitos-track__cons">{{localize "Hitos.Consolidado"}}: <input type="number" name="system.resistencia.consolidated" value="{{consolidated}}"/></span>
+          </div>
+        </div>
+        {{/with}}
+        {{#if mental}}
+        <div class="hitos-stat-line">
+          <a class="rollable" data-action="rollStat" data-key="entereza">{{localize "Hitos.Entereza"}}</a>
+          {{#if system.manual}}<input type="number" name="system.entereza.value" value="{{system.entereza.value}}"/>{{else}}<b class="hitos-big">{{system.entereza.value}}</b>{{/if}}
+        </div>
+        {{#with tracks.estabilidadMental}}
+        <div class="hitos-track hitos-track--mental" data-track="{{path}}">
+          <div class="hitos-track__head">
+            <span>{{localize "Hitos.EstabilidadMental"}}</span>
+            <span class="hitos-track__nums">
+              <input type="number" name="system.estabilidadMental.value" value="{{value}}"/>
+              <small>/ {{max}}</small>
+              {{#if ../system.manual}}<input type="number" name="system.estabilidadMental.max" value="{{max}}"/>{{/if}}
+            </span>
+            <span class="hitos-track__step">
+              <a data-action="trackStep" data-track="{{path}}" data-delta="-1"><i class="fa-solid fa-minus"></i></a>
+              <a data-action="trackStep" data-track="{{path}}" data-delta="1"><i class="fa-solid fa-plus"></i></a>
+            </span>
+          </div>
+          <div class="hitos-track__rows">
+            {{#each rows}}
+            <div class="hitos-track__row">
+              {{#each this}}<a class="hitos-box {{state}}" data-action="trackBox" data-track="{{../../path}}" data-index="{{index}}"></a>{{/each}}
+            </div>
+            {{/each}}
+          </div>
+          <div class="hitos-status">
+            <b>{{status}}</b>{{#if mod}} <span class="hitos-mod">{{hitosSigned mod}}</span>{{/if}}
+            <span class="hitos-track__cons">{{localize "Hitos.Consolidado"}}: <input type="number" name="system.estabilidadMental.consolidated" value="{{consolidated}}"/></span>
+          </div>
+        </div>
+        {{/with}}
+        {{/if}}
+        <p class="hitos-hint">{{localize "Hitos.Track.Hint"}}</p>
+      {{/if}}
+    </section>
+
+    <section class="hitos-panel">
+      <h3 class="hitos-panel__title">{{localize "Hitos.Combate"}}</h3>
+      <div class="hitos-combat-grid">
+        <div class="hitos-combat-stat">
+          <a class="rollable" data-action="rollInitiative"><i class="fa-solid fa-bolt"></i> {{localize "Hitos.Iniciativa"}}</a>
+          {{#if system.manual}}<input type="number" name="system.iniciativa" value="{{system.iniciativa}}"/>{{else}}<b>{{system.iniciativa}}</b>{{/if}}
+        </div>
+        <div class="hitos-combat-stat">
+          <span>{{localize "Hitos.Defensa"}}</span>
+          {{#if system.manual}}<input type="number" name="system.defensa.normal" value="{{system.defensa.normal}}"/>{{else}}<b>{{system.defensa.normal}}</b>{{/if}}
+        </div>
+        <div class="hitos-combat-stat">
+          <span>{{localize "Hitos.Desprevenido"}}</span>
+          {{#if system.manual}}<input type="number" name="system.defensa.des" value="{{system.defensa.des}}"/>{{else}}<b>{{system.defensa.des}}</b>{{/if}}
+        </div>
+        <div class="hitos-combat-stat">
+          <span>{{#if taura}}{{localize "Hitos.PA"}}{{else}}{{localize "Hitos.RD"}}{{/if}}</span>
+          {{#if system.manual}}<input type="number" name="system.rd" value="{{system.rd}}"/>{{else}}<b>{{system.rd}}</b>{{/if}}
+        </div>
+        <div class="hitos-combat-stat">
+          <span>{{localize "Hitos.Danio.Cuerpo"}}</span>
+          {{#if system.manual}}<input type="number" name="system.danio.cuerpo" value="{{system.danio.cuerpo}}"/>{{else}}<b>{{hitosSigned system.danio.cuerpo}}</b>{{/if}}
+        </div>
+        <div class="hitos-combat-stat">
+          <span>{{localize "Hitos.Danio.Distancia"}}</span>
+          {{#if system.manual}}<input type="number" name="system.danio.distancia" value="{{system.danio.distancia}}"/>{{else}}<b>{{hitosSigned system.danio.distancia}}</b>{{/if}}
+        </div>
+        {{#if taura}}
+        <div class="hitos-combat-stat">
+          <span>{{localize "Hitos.Danio.Sobrenatural"}}</span>
+          <b>{{hitosSigned system.danio.sobrenatural}}</b>
+        </div>
+        {{/if}}
+      </div>
+
+      <h4 class="hitos-subtitle">{{localize "Hitos.Secuelas"}}</h4>
+      <textarea name="system.secuelas.value" rows="3">{{system.secuelas.value}}</textarea>
+      {{#if mental}}
+      <h4 class="hitos-subtitle">{{localize "Hitos.Trastornos"}}</h4>
+      <textarea name="system.transtornos.value" rows="2">{{system.transtornos.value}}</textarea>
+      {{/if}}
+      {{#if degeneracion}}
+      <h4 class="hitos-subtitle">{{localize "Hitos.Degeneracion.Titulo"}}
+        <input class="hitos-inline-num" type="number" name="system.estabilidadMental.degeneracion.value" value="{{system.estabilidadMental.degeneracion.value}}"/>
+      </h4>
+      <textarea name="system.estabilidadMental.degeneracion.description" rows="2">{{system.estabilidadMental.degeneracion.description}}</textarea>
+      {{/if}}
+    </section>
+  </div>
+
+  <div class="hitos-columns">
+    <section class="hitos-panel">
+      <h3 class="hitos-panel__title">{{localize "Hitos.Armas"}}
+        {{#if editable}}<a class="hitos-panel__add" data-action="itemCreate" data-type="weapon"><i class="fa-solid fa-plus"></i></a>{{/if}}</h3>
+      <ol class="hitos-list">
+        {{#each items.weapon}}{{> "hitos.item-row" this rollable=true}}{{else}}<li class="hitos-empty">{{localize "Hitos.ArrastraAqui"}}</li>{{/each}}
+      </ol>
+    </section>
+    <section class="hitos-panel">
+      <h3 class="hitos-panel__title">{{localize "Hitos.Armaduras"}}
+        {{#if editable}}<a class="hitos-panel__add" data-action="itemCreate" data-type="armor"><i class="fa-solid fa-plus"></i></a>{{/if}}</h3>
+      <ol class="hitos-list">
+        {{#each items.armor}}{{> "hitos.item-row" this equip=true}}{{else}}<li class="hitos-empty">{{localize "Hitos.ArrastraAqui"}}</li>{{/each}}
+      </ol>
+    </section>
+  </div>
+</section>

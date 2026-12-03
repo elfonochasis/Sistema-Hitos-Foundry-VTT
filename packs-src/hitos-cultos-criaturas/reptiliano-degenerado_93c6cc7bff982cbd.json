@@ -1,0 +1,209 @@
+{
+  "_id": "93c6cc7bff982cbd",
+  "_key": "!actors!93c6cc7bff982cbd",
+  "name": "Reptiliano degenerado",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/horror.svg",
+  "system": {
+    "concepto": "Reptiliano degenerado",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Gomoso"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "4   Rápido y silencioso"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Carente de empatía"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Astuto"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 3,
+        "concept": "Agilidad reptil"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Engañar"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Visión en la oscuridad"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Saber de los Mitos"
+      },
+      "combate": {
+        "value": 3,
+        "concept": "Escupir veneno"
+      },
+      "interaccion": {
+        "value": 6,
+        "concept": "Culebrear en silencio"
+      },
+      "profesion": {
+        "value": 5,
+        "concept": "Tecnología"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Ofuscación de Yig",
+        "categoria": "otra",
+        "valor": 6,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 2,
+    "defensa": {
+      "normal": 12,
+      "des": 9
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "Pistola +7 (mM), Escupir veneno +7 (0 y veneno: dificultad 15, m/mM)",
+    "terror": "Estupor (media, 1/m).",
+    "fuente": "Cultos Innombrables, pág. 142",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Ofuscación de Yig:</b> Su forma humana es una máscara que puede quitarse o cambiar por otra; imita a la perfección voz, gestos y costumbres humanas.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 142.</i></p>"
+  },
+  "items": [
+    {
+      "_id": "4c3cfee98bb8ba9c",
+      "_key": "!actors.items!93c6cc7bff982cbd.4c3cfee98bb8ba9c",
+      "name": "Pistola",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "distancia",
+        "damage": "mM",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 142",
+        "description": "<p>Ataque del perfil: +7 (mM).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    },
+    {
+      "_id": "888500aa33bf4dfa",
+      "_key": "!actors.items!93c6cc7bff982cbd.888500aa33bf4dfa",
+      "name": "Escupir veneno",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "distancia",
+        "damage": "0",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 142",
+        "description": "<p>Ataque del perfil: +7 (0 y veneno: dificultad 15, m/mM).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    },
+    {
+      "_id": "adec65341df4d255",
+      "_key": "!actors.items!93c6cc7bff982cbd.adec65341df4d255",
+      "name": "Protección natural",
+      "type": "armor",
+      "img": "systems/hitos/assets/icons/armor.svg",
+      "system": {
+        "rd": 2,
+        "equipped": true,
+        "fuente": "Cultos Innombrables, pág. 142"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 1300,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Reptiliano degenerado",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/horror.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#8fb04a",
+        "background": "#0e0d0a"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

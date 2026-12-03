@@ -1,0 +1,495 @@
+{
+ "10b4723729d875d5": {
+  "fields": {
+   "system.concepto": "Foreign technoshaman and guild master",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 256"
+  }
+ },
+ "0baacf3cd0dee719": {
+  "fields": {
+   "system.concepto": "Outstanding autowarrior",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 318"
+  }
+ },
+ "6f23a41da7e83b48": {
+  "name": "Anker of the East",
+  "fields": {
+   "system.concepto": "Weary old Magistrate",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 228"
+  }
+ },
+ "40a7774b6404f402": {
+  "name": "Spider",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 336"
+  }
+ },
+ "e49a9509c3fa2cf7": {
+  "name": "Artisan",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 328"
+  }
+ },
+ "a78ee0c7ed3da65e": {
+  "name": "Artist",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 328"
+  }
+ },
+ "8a45724517bdf53d": {
+  "name": "Adventurer",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 329"
+  }
+ },
+ "559a4d8b071a3338": {
+  "name": "Broken",
+  "fields": {
+   "system.concepto": "Incomprehensible mad old woman",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 290"
+  }
+ },
+ "b446cca7b8af806b": {
+  "name": "Berenise of the Lake",
+  "fields": {
+   "system.concepto": "Priest devoted to the people",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 227"
+  }
+ },
+ "f751819b10b04bf4": {
+  "name": "Librarian",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 329"
+  }
+ },
+ "15f98a3a8b62d1a6": {
+  "fields": {
+   "system.concepto": "Trucker at a crossroads",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 265"
+  }
+ },
+ "711e1335e56ae510": {
+  "fields": {
+   "system.concepto": "Leader of the gatherers",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 255"
+  }
+ },
+ "2be27e01ba50fe7c": {
+  "fields": {
+   "system.concepto": "Budding driver",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 256"
+  }
+ },
+ "9495e18dae5a7778": {
+  "name": "Camel",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 336"
+  }
+ },
+ "ca42b091276ad152": {
+  "name": "Hound",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 337"
+  }
+ },
+ "aec83e2a993cd399": {
+  "name": "Purple Crab",
+  "fields": {
+   "system.especial": "<h3>Special abilities</h3><ul><li><b>Damage reduction:</b> Its shell gives it DR 1.</li></ul><p><i>Source: Postapocalyptica: Mundo roto, p. 337.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 337"
+  }
+ },
+ "d3f3b472a8675fdf": {
+  "name": "Captain Al",
+  "fields": {
+   "system.concepto": "Respectable slaver",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 219"
+  }
+ },
+ "ae1c911374a04c71": {
+  "name": "Hunter",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 329"
+  }
+ },
+ "ca89cd5bd9eaa277": {
+  "fields": {
+   "system.concepto": "The One Who Saw Them First",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 270"
+  }
+ },
+ "3da8c3a7be43e5a3": {
+  "name": "Bloodsucker",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 338"
+  }
+ },
+ "bd61eaf6141b1651": {
+  "name": "Trader",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 330"
+  }
+ },
+ "0cbed744ddd59e3c": {
+  "name": "Plains runner",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 338"
+  }
+ },
+ "3eb490b2411f68e6": {
+  "name": "Swamp devourer",
+  "fields": {
+   "system.especial": "<h3>Special abilities</h3><ul><li><b>Damage resistance:</b> Its scales give it DR 2.</li></ul><p><i>Source: Postapocalyptica: Mundo roto, p. 339.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 339"
+  }
+ },
+ "88a9263c93725427": {
+  "fields": {
+   "system.concepto": "Ambitious artist",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 228"
+  }
+ },
+ "a705e019aeb77187": {
+  "name": "Sand Fountain",
+  "fields": {
+   "system.concepto": "Sand shadow",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 315"
+  }
+ },
+ "8cf722bdd8a10341": {
+  "name": "Great Father",
+  "fields": {
+   "system.concepto": "Master pillar",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 314"
+  }
+ },
+ "03afc9e1270068b9": {
+  "name": "Farmer",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 332"
+  }
+ },
+ "bed06f1904adeaab": {
+  "name": "Guardian",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 332"
+  }
+ },
+ "f8b9693c7e2af71e": {
+  "name": "Little Pebble",
+  "fields": {
+   "system.concepto": "Dreaming driver",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 314"
+  }
+ },
+ "f4216d9105b63467": {
+  "name": "Wasteland worm",
+  "fields": {
+   "system.especial": "<h3>Special abilities</h3><ul><li><b>Damage resistance:</b> Its soft body absorbs impacts (DR 1). It slips into the body of whoever touches it: detecting it in time requires Intellect + Perception at 20. In two days it can dominate the victim (unless they beat a roll at 14) or it multiplies until it kills them in five days.</li></ul><p><i>Source: Postapocalyptica: Mundo roto, p. 341.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 341"
+  }
+ },
+ "0cb2feb274d02246": {
+  "name": "Moth man",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 342"
+  }
+ },
+ "3582755dc0b8b6ae": {
+  "name": "Broken bones",
+  "fields": {
+   "system.concepto": "Warlock with a dark purpose",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 296"
+  }
+ },
+ "053f9a82a65f9216": {
+  "name": "Relentless profit seekers",
+  "fields": {
+   "system.concepto": "(You can use the same sheet for both twins)",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 263"
+  }
+ },
+ "c58408993d917063": {
+  "fields": {
+   "system.concepto": "Little explorer down on his luck",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 309"
+  }
+ },
+ "72594190c621b912": {
+  "fields": {
+   "system.concepto": "Machine-like mechawoman",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 231"
+  }
+ },
+ "3a7d6f962a996ef0": {
+  "fields": {
+   "system.concepto": "Trader in need",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 364"
+  }
+ },
+ "e4035706b07223e9": {
+  "name": "Lain «smart guy»",
+  "fields": {
+   "system.concepto": "Shameless opportunist",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 319"
+  }
+ },
+ "69a21117303bd27b": {
+  "name": "Lion",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 342"
+  }
+ },
+ "07fb42da8395b502": {
+  "fields": {
+   "system.concepto": "A true free woman of Promontorio",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 302"
+  }
+ },
+ "77dc95bd02815381": {
+  "fields": {
+   "system.concepto": "The sitting woman who walks",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 244"
+  }
+ },
+ "cceca761a2628298": {
+  "fields": {
+   "system.especial": "<h3>Special abilities</h3><ul><li><b>Damage resistance:</b> Its barely tangible body gives it DR 4. A spirit bound to a natural place; if its physical form is destroyed, it returns to the spirit plane for a while.</li></ul><p><i>Source: Postapocalyptica: Mundo roto, p. 343.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 343"
+  }
+ },
+ "b1ff24b4bb813a1f": {
+  "name": "Lutrine",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 343"
+  }
+ },
+ "ede88b001ec5fbff": {
+  "fields": {
+   "system.concepto": "Obsessed librarian",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 308"
+  }
+ },
+ "83151bd577757b4c": {
+  "fields": {
+   "system.concepto": "Demented outlaw leader",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 275"
+  }
+ },
+ "fc0f85d8bdd16124": {
+  "fields": {
+   "system.concepto": "Spoiled technoshaman",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 219"
+  }
+ },
+ "07dea1e5057535e0": {
+  "name": "Messenger",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 332"
+  }
+ },
+ "10d50e74f27e0fe2": {
+  "fields": {
+   "system.concepto": "Tireless innkeeper",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 249"
+  }
+ },
+ "5ca9f0b5cd3cee36": {
+  "fields": {
+   "system.concepto": "A savage civilised against her will",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 367"
+  }
+ },
+ "59a26ccf76a27a18": {
+  "name": "Mitra Stone",
+  "fields": {
+   "system.concepto": "Huntress with a great destiny",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 226"
+  }
+ },
+ "15649b90bceadfbc": {
+  "name": "Monkey",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 344"
+  }
+ },
+ "da15072cb8f7ea3f": {
+  "name": "Dweller",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 345"
+  }
+ },
+ "9d67d640e3a75ae3": {
+  "name": "Mutie",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 346"
+  }
+ },
+ "7406b2eb9a791a1e": {
+  "name": "Nomad",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 333"
+  }
+ },
+ "8c82581a0e9b8069": {
+  "fields": {
+   "system.concepto": "Worried watchman",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 265"
+  }
+ },
+ "d2ba89a0e7a47270": {
+  "fields": {
+   "system.concepto": "Passionate in her last moments",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 270"
+  }
+ },
+ "7b0d420d914ef011": {
+  "name": "Eightfingers",
+  "fields": {
+   "system.concepto": "Scarred master trainer",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 291"
+  }
+ },
+ "33c2b64cd8b2535a": {
+  "name": "Bear",
+  "fields": {
+   "system.especial": "<h3>Special abilities</h3><ul><li><b>Damage resistance:</b> Its thick hide gives it DR 1.</li></ul><p><i>Source: Postapocalyptica: Mundo roto, p. 347.</i></p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 347"
+  }
+ },
+ "d7cd2169ef575698": {
+  "name": "Little earthquakes",
+  "fields": {
+   "system.concepto": "(You can use the same sheet for both)",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 284"
+  }
+ },
+ "c957cbb2e9cdc3a5": {
+  "name": "Firestone",
+  "fields": {
+   "system.concepto": "Retired legendary autoduellist",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 320"
+  }
+ },
+ "697af011bdc73669": {
+  "name": "What is inside the tunnel?",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 290"
+  }
+ },
+ "6bcc9bf68d1d6f69": {
+  "name": "Ratite",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 347"
+  }
+ },
+ "2c9571be802aa4c4": {
+  "name": "Gatherer",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 333"
+  }
+ },
+ "a2bc660eeaa60722": {
+  "fields": {
+   "system.concepto": "Old technoshaman with a great secret",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 248"
+  }
+ },
+ "3a8b5678bfc0f37c": {
+  "fields": {
+   "system.concepto": "The Foretold Girl",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 297"
+  }
+ },
+ "7e35fac3d1aef6ee": {
+  "name": "Priest",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 334"
+  }
+ },
+ "d69a570e428613b8": {
+  "name": "Healer",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 334"
+  }
+ },
+ "22850f2fea595892": {
+  "fields": {
+   "system.concepto": "Heir guardian",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 220"
+  }
+ },
+ "5d29ca2d66848e5a": {
+  "fields": {
+   "system.concepto": "The Voice on the Road",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 243"
+  }
+ },
+ "a1102b1e5c4abb6f": {
+  "name": "High priest Nica",
+  "fields": {
+   "system.concepto": "Man in possession of his truth",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 229"
+  }
+ },
+ "f4b50ea6a1db1e2c": {
+  "name": "Rusty Furrow",
+  "fields": {
+   "system.concepto": "Owner of El Nicho",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 220"
+  }
+ },
+ "55795a84608ec48d": {
+  "name": "Technoshaman",
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 335"
+  }
+ },
+ "91f6fb4cd46f0dca": {
+  "fields": {
+   "system.concepto": "Veteran breeder",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 271"
+  }
+ },
+ "9beffc2c28074828": {
+  "fields": {
+   "system.concepto": "Preacher librarian",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 254"
+  }
+ },
+ "797d4f097648792c": {
+  "fields": {
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 348"
+  },
+  "items": {
+   "3a2343a8daefd1e9": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "815ee684ee38245f": {
+  "name": "Valarico the Old",
+  "fields": {
+   "system.concepto": "Weary governor on the brink of disaster",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 303"
+  }
+ },
+ "cf5ab1bffd15ff4a": {
+  "fields": {
+   "system.concepto": "Explorer marked by the strange",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 283"
+  }
+ },
+ "4ccc9be1a93272e5": {
+  "fields": {
+   "system.concepto": "Frustrated technoshaman",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 238"
+  }
+ },
+ "1ae814c51303b029": {
+  "fields": {
+   "system.concepto": "Lucky librarian",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 239"
+  }
+ }
+}

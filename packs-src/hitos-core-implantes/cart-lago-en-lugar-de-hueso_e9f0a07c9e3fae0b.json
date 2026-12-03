@@ -1,0 +1,30 @@
+{
+  "_id": "e9f0a07c9e3fae0b",
+  "_key": "!items!e9f0a07c9e3fae0b",
+  "name": "Cartílago en lugar de hueso",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Columna",
+    "tipo": "mutacion",
+    "beneficio": "Flexibilidad extrema (aspecto)",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "",
+    "fuente": "Hitos: Guía Genérica, pág. 84",
+    "description": "<p>Un esqueleto flexible que permite contorsionarse y pasar por huecos imposibles; se activa como aspecto.</p><ul><li><b>Tipo:</b> Mutación</li><li><b>Zona:</b> Columna</li><li><b>Beneficio:</b> Flexibilidad extrema (aspecto)</li></ul><p><b>Adquisición:</b> los ciberimplantes y mutaciones se pagan con Drama. Cada punto invertido equivale a 2 puntos de característica, 4 de habilidad, una capacidad nueva (que se anota como aspecto) o a mejorar una categoría de daño / ganar 2 de RD. Según la ambientación, el director puede dar una reserva de Drama propia para estas mejoras. La bonificación numérica de un modelo concreto puede variar entre +1 y +4.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

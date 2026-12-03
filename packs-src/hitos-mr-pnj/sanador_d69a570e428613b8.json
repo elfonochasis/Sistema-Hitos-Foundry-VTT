@@ -1,0 +1,134 @@
+{
+  "_id": "d69a570e428613b8",
+  "_key": "!actors!d69a570e428613b8",
+  "name": "Sanador",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Resistente a la enfermedad"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Equilibrado"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Acostumbrado a ver heridas"
+      },
+      "int": {
+        "value": 6,
+        "concept": "Empático"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 4,
+        "concept": "Recorre el campo a diario"
+      },
+      "combate": {
+        "value": 3,
+        "concept": "No le gusta causar daño"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Localizar plantas útiles"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Restarle importancia a una herida"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Tranquilizar al paciente"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Plantas de su entorno y sus propiedades"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Uso de plantas medicinales"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 12,
+      "des": 10
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 334",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "entereza": {
+      "value": 7
+    },
+    "estabilidadMental": {
+      "value": 0,
+      "max": 21
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 5600,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Sanador",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "_id": "7f59f5f3c517ced3",
+  "_key": "!macros!7f59f5f3c517ced3",
+  "name": "Buscador de compendios",
+  "type": "script",
+  "img": "icons/svg/eye.svg",
+  "command": "game.hitos.openBrowser();",
+  "scope": "global",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

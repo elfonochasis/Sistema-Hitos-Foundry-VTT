@@ -1,0 +1,134 @@
+{
+  "_id": "20761311935b9561",
+  "_key": "!actors!20761311935b9561",
+  "name": "Redneck",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Demasiadas cervezas"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Gatillo fácil"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Irascible"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Lleno de prejuicios"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 4,
+        "concept": "Granjero"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Su fiel escopeta"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Encontrar intrusos en sus tierras"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Amigo de sus amigos"
+      },
+      "interaccion": {
+        "value": 1,
+        "concept": "Analfabeto funcional"
+      },
+      "cultura": {
+        "value": 1,
+        "concept": "Misa dominical"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "Su vieja ranchera"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Cazar",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 13,
+      "des": 11
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 247",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3700,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Redneck",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#0f6b74",
+        "background": "#1d2a33"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

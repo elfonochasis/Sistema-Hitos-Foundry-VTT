@@ -1,0 +1,80 @@
+<div class="hitos-roll-dialog">
+  {{#if showAttribute}}
+  <div class="form-group">
+    <label>{{localize "Hitos.Roll.Atributo"}}</label>
+    <select name="atributo">
+      {{#each attrs}}<option value="{{key}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
+    </select>
+  </div>
+  {{/if}}
+  {{#if showNature}}
+  <div class="form-group">
+    <label>{{localize "Hitos.Naturaleza.Titulo"}}</label>
+    <select name="naturaleza">
+      <option value="">{{localize "Hitos.Naturaleza.ninguna"}}</option>
+      {{#each natures}}<option value="{{key}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
+    </select>
+  </div>
+  {{/if}}
+  {{{extraHtml}}}
+  <div class="form-group">
+    <label>{{localize "Hitos.Dificultad"}}</label>
+    <div class="form-fields">
+      <select name="dificultad">
+        <option value="">—</option>
+        {{#each difficulties}}<option value="{{value}}" {{#if (hitosEq value (hitosString ../difficulty))}}selected{{/if}}>{{label}}</option>{{/each}}
+      </select>
+      <input type="number" name="dificultadLibre" value="{{#unless knownDifficulty}}{{difficulty}}{{/unless}}" placeholder="#" title="{{localize 'Hitos.Roll.DificultadLibre'}}"/>
+    </div>
+  </div>
+  <div class="form-group">
+    <label>{{localize "Hitos.Roll.Mod"}}</label>
+    <input type="number" name="modificador" value="0"/>
+  </div>
+  <fieldset class="hitos-roll-dialog__aspect">
+    <legend>{{localize "Hitos.Aspecto.Previo"}}</legend>
+    <label><input type="radio" name="aspecto" value="" checked/> {{localize "Hitos.Aspecto.Ninguno"}}</label>
+    <label title="{{localize 'Hitos.Aspecto.PositivoHint'}}"><input type="radio" name="aspecto" value="positive"/> {{localize "Hitos.Aspecto.Positivo"}}</label>
+    <label title="{{localize 'Hitos.Aspecto.NegativoHint'}}"><input type="radio" name="aspecto" value="negative"/> {{localize "Hitos.Aspecto.Negativo"}}</label>
+    <label class="hitos-roll-dialog__spend"><input type="checkbox" name="gastar" checked/> {{localize "Hitos.Aspecto.Gastar"}} ({{drama}})</label>
+  </fieldset>
+  {{#if tretas}}
+  <fieldset class="hitos-roll-dialog__tretas">
+    <legend>{{localize "Hitos.Treta.Titulo"}} · {{localize "Hitos.Treta.Maestria"}} {{maestria}}</legend>
+    {{#each tretas}}
+    <label class="hitos-treta-option" title="{{localize 'Hitos.Treta.Beneficio'}}: {{beneficio}} — {{localize 'Hitos.Treta.Perjuicio'}}: {{perjuicio}}">
+      <input type="checkbox" name="treta" value="{{id}}"/> <b>{{name}}</b> <span class="hitos-badge">{{maestria}}</span>
+    </label>
+    {{/each}}
+    <p class="hitos-hint">{{localize "Hitos.Treta.Ayuda"}}</p>
+  </fieldset>
+  {{/if}}
+  {{#if showUnaware}}
+  <div class="form-group">
+    <label>{{localize "Hitos.Roll.ObjetivoDesprevenido"}}</label>
+    <input type="checkbox" name="desprevenido"/>
+  </div>
+  {{/if}}
+  {{#if taura}}
+  <div class="form-group">
+    <label>{{localize "Hitos.Roll.AccionFisica"}}</label>
+    <input type="checkbox" name="fisica" {{#if physical}}checked{{/if}}/>
+  </div>
+  <div class="form-group">
+    <label>{{localize "Hitos.Roll.AccionSocial"}}</label>
+    <input type="checkbox" name="social" {{#if social}}checked{{/if}}/>
+  </div>
+  {{else}}
+  <div class="form-group">
+    <label>{{localize "Hitos.Roll.AplicarHeridas"}} ({{hitosSigned penalty}})</label>
+    <input type="checkbox" name="penalizar" checked/>
+  </div>
+  {{/if}}
+  <div class="form-group">
+    <label>{{localize "Hitos.Roll.Visibilidad"}}</label>
+    <select name="rollMode">
+      {{#each rollModes}}<option value="{{key}}" {{#if (hitosEq key ../rollMode)}}selected{{/if}}>{{label}}</option>{{/each}}
+    </select>
+  </div>
+  <p class="hitos-hint">{{localize "Hitos.Roll.Ayuda"}} {{localize "Hitos.Roll.Atajos"}}</p>
+</div>

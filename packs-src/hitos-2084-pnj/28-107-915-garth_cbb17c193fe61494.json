@@ -1,0 +1,173 @@
+{
+  "_id": "cbb17c193fe61494",
+  "_key": "!actors!cbb17c193fe61494",
+  "name": "28 107 915 «garth»",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Mula de carga",
+    "atributos": {
+      "for": {
+        "value": 7,
+        "concept": "Mole de músculos"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Dedos como plátanos"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "¿Quién dijo cansancio?"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Lento"
+      }
+    },
+    "habilidades": {
+      "interaccion": {
+        "value": 7,
+        "concept": "Intimidar"
+      },
+      "ffisica": {
+        "value": 8,
+        "concept": "Desescombrar a lo bruto"
+      },
+      "combate": {
+        "value": 7,
+        "concept": "Estrangular"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Enterarse de algo"
+      },
+      "subterfugio": {
+        "value": 2,
+        "concept": "Miente fatal"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Aprobó el teórico con dificultad"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Operario de limpieza"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 8
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 24,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 17,
+      "des": 15
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 3,
+      "distancia": 1
+    },
+    "ataques": "Sin armas +11 (m+3)",
+    "terror": "",
+    "fuente": "2084, pág. 189",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "hito1": {
+      "value": "Sacó unas notas espectaculares en las pruebas físicas",
+      "spent": false
+    },
+    "hito2": {
+      "value": "Las pruebas de conocimiento le impidieron acceder a casco azul",
+      "spent": false
+    },
+    "hito3": {
+      "value": "Se cayó de un quinto piso y solo se hizo un esguince de hombro",
+      "spent": false
+    },
+    "hito4": {
+      "value": "Evita enfadarse desde que una vez montó en cólera y derribó una puerta de un puñetazo",
+      "spent": false
+    },
+    "complicacion": {
+      "value": "Físicamente es difícil confundirlo con otra persona",
+      "spent": false
+    }
+  },
+  "items": [
+    {
+      "_id": "7845b5b79329d683",
+      "_key": "!actors.items!cbb17c193fe61494.7845b5b79329d683",
+      "name": "Sin armas",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "m",
+        "aspectos": "",
+        "fuente": "2084, pág. 189",
+        "description": "<p>Ataque del perfil: +11 (m+3).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 1800,
+  "flags": {
+    "hitos": {
+      "game": "2084"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "28 107 915 «garth»",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#2a6ebb",
+        "background": "#e6e9ec"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

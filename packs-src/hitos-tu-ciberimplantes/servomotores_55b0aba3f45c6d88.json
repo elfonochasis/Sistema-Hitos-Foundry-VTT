@@ -1,0 +1,60 @@
+{
+  "_id": "55b0aba3f45c6d88",
+  "_key": "!items!55b0aba3f45c6d88",
+  "name": "Servomotores",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Brazo",
+    "beneficio": "+2 a Reflejos",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 0,
+    "damage": "",
+    "fuente": "Trauma Unit, pág. 13",
+    "description": "<p>Motores en las articulaciones del brazo que aceleran cada movimiento: +2 a Reflejos.</p><ul><li><b>Tipo:</b> Ciberimplante</li><li><b>Zona:</b> Brazo</li><li><b>Beneficio:</b> +2 a Reflejos</li></ul><p><b>Transhumanismo:</b> cada ciberimplante suma su valor a la puntuación de Transhumanismo del personaje (los que causan daño suman un punto extra). Cuanto más alta, más cerca estará de sufrir ciberneurosis. El coste se paga en Drama como en las reglas generales de implantes.</p>"
+  },
+  "effects": [
+    {
+      "_id": "03b24fd540b12c2d",
+      "_key": "!items.effects!55b0aba3f45c6d88.03b24fd540b12c2d",
+      "name": "Servomotores",
+      "img": "systems/hitos/assets/icons/implant.svg",
+      "changes": [
+        {
+          "key": "system.atributos.ref.value",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "description": "",
+      "origin": null,
+      "statuses": [],
+      "flags": {},
+      "tint": "#ffffff",
+      "type": "base",
+      "system": {},
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "flags": {},
+  "folder": null,
+  "sort": 1800,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

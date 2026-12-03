@@ -1,0 +1,111 @@
+{
+  "_id": "7527e63ee93b1f26",
+  "_key": "!actors!7527e63ee93b1f26",
+  "name": "Perro grande",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/animal.svg",
+  "system": {
+    "concepto": "Animal doméstico",
+    "atributos": {
+      "for": {
+        "value": 7,
+        "concept": "Mandíbula fuerte"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "Despierto"
+      },
+      "vol": {
+        "value": 1,
+        "concept": "Leal"
+      },
+      "int": {
+        "value": 0,
+        "concept": ""
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Derribar y morder"
+      },
+      "percepcion": {
+        "value": 6,
+        "concept": "Rastrear con el olfato"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Traer"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 7
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 21,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 16,
+      "des": 14
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 182",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 800,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Perro grande",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/animal.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#0f6b74",
+        "background": "#1d2a33"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

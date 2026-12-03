@@ -1,0 +1,60 @@
+{
+  "_id": "d9fbbda9d718df23",
+  "_key": "!items!d9fbbda9d718df23",
+  "name": "Semipétreos",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "caracteristica": "Fortaleza",
+    "rasgoComun": "Armadura natural",
+    "rasgos": "Daño pasivo, Difícil de matar, Furia, Maniobra de combate adicional, Puños pétreos, Robusto",
+    "taras": "Beligerante o Enorme",
+    "ejemplos": "Cabeza de roca, Enorme, Inquietante, Intimidante, Simplón",
+    "fuente": "Unrealms, pág. 30",
+    "description": "<p>Ogros, troles, cíclopes y otros gigantes duros como la roca. Más astutos de lo que creen sus enemigos, lentos pero terriblemente fuertes; muchos trabajan como mercenarios o guardaespaldas.</p><ul><li><b>Característica irreal:</b> Fortaleza (2 puntos extra en creación, máximo 12).</li><li><b>Rasgo racial común:</b> Armadura natural — Escamas, pelaje, quitina o piel endurecida: +2 a la RD salvo que se indique otra cosa.</li></ul><h3>Rasgos raciales (elige uno al crear; el resto se gana con la experiencia)</h3><ul><li><b>Daño pasivo:</b> Espinas o dureza extrema: quien le ataque cuerpo a cuerpo hace una prueba media de Fortaleza o sufre daño m.</li><li><b>Difícil de matar:</b> No sufre penalización por estar herido; solo al quedar incapacitado.</li><li><b>Furia:</b> Lucha con una rabia sobrehumana: sin armas inflige daño C, como con un arma cuerpo a cuerpo.</li><li><b>Maniobra de combate adicional:</b> Recibe 4 puntos extra en una habilidad de Combate.</li><li><b>Puños pétreos:</b> Arma natural: sus puños golpean como un arma cuerpo a cuerpo.</li><li><b>Robusto:</b> Nunca sufre daño masivo.</li></ul><h3>Tara racial (una)</h3><ul><li><b>Beligerante:</b> Resuelve todo a golpes o a tiros; recibe un aspecto negativo cuando debe contenerse.</li><li><b>Enorme:</b> Aspecto negativo en lugares estrechos, entre multitudes o cuando debe moverse con cuidado.</li></ul><p><b>Aspectos típicos:</b> Cabeza de roca, Enorme, Inquietante, Intimidante, Simplón.</p><p><i>Los rasgos marcados con «requiere Drama» se activan gastando un punto dramático o agotando el aspecto. Cuando una tara da un aspecto negativo, se usa el dado m en las tiradas afectadas (o C si a la vez se activa un aspecto positivo).</i></p>"
+  },
+  "effects": [
+    {
+      "_id": "7f64490df5ac405f",
+      "_key": "!items.effects!d9fbbda9d718df23.7f64490df5ac405f",
+      "name": "Armadura natural",
+      "img": "systems/hitos/assets/icons/race.svg",
+      "changes": [
+        {
+          "key": "system.bonos.rd",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "description": "",
+      "origin": null,
+      "statuses": [],
+      "flags": {},
+      "tint": "#ffffff",
+      "type": "base",
+      "system": {},
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "flags": {},
+  "folder": null,
+  "sort": 1300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

@@ -1,0 +1,190 @@
+{
+ "53cbbcd5500f703f": {
+  "name": "Automaton",
+  "fields": {
+   "system.especial": "<h3>Special abilities</h3><ul><li><b>Metallic:</b> Made of tin, it weighs and endures more than its size suggests: DR 3.</li></ul><p><i>Source: Hitos: Guía Genérica, p. 178.</i></p>",
+   "system.concepto": "Automaton",
+   "system.fuente": "Hitos: Guía Genérica, p. 178"
+  }
+ },
+ "9004c1b8008cde26": {
+  "name": "Warlock",
+  "fields": {
+   "system.concepto": "Ambitious sorcerer",
+   "system.fuente": "Hitos: Guía Genérica, p. 216"
+  }
+ },
+ "100bb558f04b4847": {
+  "name": "Summoned demon",
+  "fields": {
+   "system.concepto": "Demonic entity from the Beyond",
+   "system.fuente": "Hitos: Guía Genérica, p. 178"
+  }
+ },
+ "24ddd371db0e97b0": {
+  "name": "Red dragon",
+  "fields": {
+   "system.concepto": "Mythological beast",
+   "system.fuente": "Hitos: Guía Genérica, p. 179"
+  }
+ },
+ "723f5c1d68a81208": {
+  "name": "The Bronze Duke (Alexey Sauce)",
+  "fields": {
+   "system.concepto": "Superpowered noble",
+   "system.fuente": "Hitos: Guía Genérica, p. 227"
+  }
+ },
+ "ce6b01d555dc488c": {
+  "name": "The Ogre of Blue Hill",
+  "fields": {
+   "system.concepto": "Rebel ringleader",
+   "system.fuente": "Hitos: Guía Genérica, p. 228"
+  }
+ },
+ "ee68f38844623a19": {
+  "name": "Skeleton",
+  "fields": {
+   "system.concepto": "Reanimated bones",
+   "system.fuente": "Hitos: Guía Genérica, p. 180"
+  }
+ },
+ "ce54dd20622669e7": {
+  "name": "Demon-man",
+  "fields": {
+   "system.concepto": "Human mutated by demonic powers",
+   "system.fuente": "Hitos: Guía Genérica, p. 180"
+  }
+ },
+ "61d12f7438edca10": {
+  "name": "Giant insect",
+  "fields": {
+   "system.concepto": "Mutant insect",
+   "system.fuente": "Hitos: Guía Genérica, p. 181"
+  }
+ },
+ "90abff9517702dcd": {
+  "name": "Lion",
+  "fields": {
+   "system.concepto": "King of the jungle",
+   "system.fuente": "Hitos: Guía Genérica, p. 181"
+  }
+ },
+ "2bee40e752241d6d": {
+  "name": "the jungle orcs",
+  "fields": {
+   "system.concepto": "Goblinoid savage",
+   "system.fuente": "Hitos: Guía Genérica, p. 228"
+  }
+ },
+ "990654b2bb84e6e9": {
+  "name": "Manticore",
+  "fields": {
+   "system.concepto": "Mythological beast",
+   "system.fuente": "Hitos: Guía Genérica, p. 182"
+  }
+ },
+ "ddcc23dc15caef41": {
+  "name": "Member of the Baki family",
+  "fields": {
+   "system.especial": "<h3>Special abilities</h3><ul><li><b>Magic points:</b> Has 10 magic points to power their spells of the Weave.</li><li><b>Ustible:</b> Their ustible (the focus of their magic) is the tattoos and scarifications that cover their skin.</li></ul><p><i>Source: Hitos: Guía Genérica, p. 224.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 224"
+  }
+ },
+ "1a87785c9ca9438d": {
+  "name": "Paranoid noble",
+  "fields": {
+   "system.fuente": "Hitos: Guía Genérica, p. 220"
+  }
+ },
+ "e76d8eb42744f790": {
+  "fields": {
+   "system.concepto": "Eastern demon",
+   "system.fuente": "Hitos: Guía Genérica, p. 185"
+  },
+  "items": {
+   "5cc3c9e2bd0aa9ba": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "7527e63ee93b1f26": {
+  "name": "Big dog",
+  "fields": {
+   "system.concepto": "Domestic animal",
+   "system.fuente": "Hitos: Guía Genérica, p. 182"
+  }
+ },
+ "1965aaf7374fbd04": {
+  "name": "Psychic mutate",
+  "fields": {
+   "system.especial": "<h3>Special abilities</h3><ul><li><b>Transformation:</b> Mutation skill with a value of 8 that lets them alter their body at will.</li></ul><p><i>Source: Hitos: Guía Genérica, p. 213.</i></p>",
+   "system.concepto": "Mutated colonist",
+   "system.fuente": "Hitos: Guía Genérica, p. 213"
+  }
+ },
+ "d5e318a276c83cbb": {
+  "fields": {
+   "system.concepto": "Psychic commando",
+   "system.fuente": "Hitos: Guía Genérica, p. 213"
+  },
+  "items": {
+   "bfd01b4777d0c642": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "d6b4cb6619160ae2": {
+  "name": "Replicant",
+  "fields": {
+   "system.concepto": "Mark 6 artificial human",
+   "system.fuente": "Hitos: Guía Genérica, p. 183"
+  }
+ },
+ "5087371017d08d8c": {
+  "name": "Protocol robot",
+  "fields": {
+   "system.concepto": "Robotic butler",
+   "system.fuente": "Hitos: Guía Genérica, p. 183"
+  }
+ },
+ "73e7b817b2672513": {
+  "name": "Guardian robot",
+  "fields": {
+   "system.concepto": "Combat android",
+   "system.fuente": "Hitos: Guía Genérica, p. 184"
+  },
+  "items": {
+   "2ccb5bf59b899456": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "b26040d75a1684c5": {
+  "name": "Great ape",
+  "fields": {
+   "system.concepto": "Large wild animal",
+   "system.fuente": "Hitos: Guía Genérica, p. 184"
+  }
+ },
+ "5ff289b6ca6ff4f5": {
+  "fields": {
+   "system.concepto": "Legendary beast",
+   "system.fuente": "Hitos: Guía Genérica, p. 185"
+  }
+ },
+ "cfe6c0703d317137": {
+  "name": "Classic zombie",
+  "fields": {
+   "system.concepto": "Rotting undead",
+   "system.fuente": "Hitos: Guía Genérica, p. 186"
+  }
+ },
+ "5fa8b000b9f77f2a": {
+  "name": "Infected zombie",
+  "fields": {
+   "system.concepto": "Citizen infected with the T virus",
+   "system.fuente": "Hitos: Guía Genérica, p. 186"
+  }
+ }
+}

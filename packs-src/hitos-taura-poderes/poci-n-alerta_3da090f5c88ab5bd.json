@@ -1,0 +1,28 @@
+{
+  "_id": "3da090f5c88ab5bd",
+  "_key": "!items!3da090f5c88ab5bd",
+  "name": "Poción: Alerta",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "alquimia",
+    "componentes": "2 vitriolo, 2 rebis",
+    "duracion": "Corta",
+    "coste": "Toxicidad 2",
+    "atributo": "int",
+    "fuente": "Taura, pág. 101",
+    "description": "<p>Reflejos aumentados.</p><ul><li><b>Componentes:</b> 2 vitriolo, 2 rebis</li><li><b>Duración:</b> Corta</li><li><b>Toxicidad:</b> 2</li></ul><p><i>Elaborar la poción requiere los componentes indicados. Cada dosis tiene el valor de Toxicidad señalado, que se acumula en quien la bebe según las reglas de alquimia del manual.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

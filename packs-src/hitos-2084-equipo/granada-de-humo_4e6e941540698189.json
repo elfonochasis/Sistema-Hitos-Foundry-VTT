@@ -1,0 +1,23 @@
+{
+  "_id": "4e6e941540698189",
+  "_key": "!items!4e6e941540698189",
+  "name": "Granada de humo",
+  "type": "item",
+  "img": "systems/hitos/assets/icons/item.svg",
+  "system": {
+    "fuente": "2084, pág. 120",
+    "description": "<p>Aguante a dificultad 10 (+1 por prueba adicional) o −2 a todas las acciones.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2700,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

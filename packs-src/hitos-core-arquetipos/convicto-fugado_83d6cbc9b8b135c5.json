@@ -1,0 +1,127 @@
+{
+  "_id": "83d6cbc9b8b135c5",
+  "_key": "!actors!83d6cbc9b8b135c5",
+  "name": "Convicto fugado",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Forjado en el gimnasio de la cárcel"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Gatillo fácil"
+      },
+      "vol": {
+        "value": 3,
+        "concept": "Culo duro"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Nunca pudo estudiar"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 4,
+        "concept": "Acojonar con la mirada"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Rey del patio"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Meterte una bala entre las cejas"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Escucha sirenas a un kilómetro"
+      },
+      "interaccion": {
+        "value": 6,
+        "concept": "Maestro en fugas"
+      },
+      "cultura": {
+        "value": 2,
+        "concept": "Ha estado en muchos juicios"
+      },
+      "profesion": {
+        "value": 2,
+        "concept": "Trabajos comunitarios"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 13,
+      "des": 11
+    },
+    "iniciativa": 4,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 237",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1500,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Convicto fugado",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#0f6b74",
+        "background": "#1d2a33"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

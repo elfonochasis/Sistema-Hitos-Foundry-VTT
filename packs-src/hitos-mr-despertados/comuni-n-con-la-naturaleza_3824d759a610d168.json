@@ -1,0 +1,25 @@
+{
+  "_id": "3824d759a610d168",
+  "_key": "!items!3824d759a610d168",
+  "name": "Comunión con la naturaleza",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "sanacion",
+    "atributo": "int",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 180",
+    "description": "<p>Los sanadores Despertados comulgan con la naturaleza para conocer y usar los recursos curativos de su entorno. Con Voluntad + la habilidad adecuada averiguan qué plantas, animales o minerales útiles hay en una zona; con Intelecto + habilidad preparan y aplican los remedios.</p><h3>Efectos habituales de los remedios</h3><ul><li>Curar C puntos de Resistencia.</li><li>Estabilizar a un moribundo (como una prueba de Aguante a dificultad 10).</li><li>Ignorar las penalizaciones por heridas durante una hora.</li><li>Recuperar m + C puntos de Resistencia gastando un punto dramático.</li><li>Preparar un talismán que concede +1 punto dramático temporal a su portador.</li></ul>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1700,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

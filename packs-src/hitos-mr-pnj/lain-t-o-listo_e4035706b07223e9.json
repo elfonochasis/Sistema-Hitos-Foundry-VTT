@@ -1,0 +1,127 @@
+{
+  "_id": "e4035706b07223e9",
+  "_key": "!actors!e4035706b07223e9",
+  "name": "Lain «tío listo»",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Oportunista aprovechado",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Paliducho"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Juego de manos"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Ambicioso"
+      },
+      "int": {
+        "value": 6,
+        "concept": "Avispado"
+      }
+    },
+    "habilidades": {
+      "percepcion": {
+        "value": 5,
+        "concept": "Buscar clientes"
+      },
+      "interaccion": {
+        "value": 7,
+        "concept": "Un nuevo tipo de comerciante"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Sufre de un leve reuma"
+      },
+      "combate": {
+        "value": 4,
+        "concept": "Trucos bajo la manga"
+      },
+      "subterfugio": {
+        "value": 5,
+        "concept": "Calar a la gente"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Siempre sabe lo que quieres"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Su sistema de apuestas"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 12,
+      "des": 10
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 319",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4200,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Lain «tío listo»",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

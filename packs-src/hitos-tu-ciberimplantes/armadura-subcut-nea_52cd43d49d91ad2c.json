@@ -1,0 +1,29 @@
+{
+  "_id": "52cd43d49d91ad2c",
+  "_key": "!items!52cd43d49d91ad2c",
+  "name": "Armadura subcutánea",
+  "type": "implante",
+  "img": "systems/hitos/assets/icons/implant.svg",
+  "system": {
+    "zona": "Piel",
+    "beneficio": "RD 2",
+    "coste": 1,
+    "transhumanismo": 1,
+    "rd": 2,
+    "damage": "",
+    "fuente": "Trauma Unit, pág. 13",
+    "description": "<p>Láminas bajo la piel que amortiguan cortes e impactos: RD 2.</p><ul><li><b>Tipo:</b> Ciberimplante</li><li><b>Zona:</b> Piel</li><li><b>Beneficio:</b> RD 2</li></ul><p><b>Transhumanismo:</b> cada ciberimplante suma su valor a la puntuación de Transhumanismo del personaje (los que causan daño suman un punto extra). Cuanto más alta, más cerca estará de sufrir ciberneurosis. El coste se paga en Drama como en las reglas generales de implantes.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2400,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

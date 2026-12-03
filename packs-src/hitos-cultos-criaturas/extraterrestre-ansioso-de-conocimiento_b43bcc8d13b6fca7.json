@@ -1,0 +1,179 @@
+{
+  "_id": "b43bcc8d13b6fca7",
+  "_key": "!actors!b43bcc8d13b6fca7",
+  "name": "Extraterrestre ansioso de conocimiento",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/horror.svg",
+  "system": {
+    "concepto": "Extraterrestre ansioso de conocimiento",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "La fuerza de un humano"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "4   Movimiento hipnótico"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Instinto de conservación"
+      },
+      "int": {
+        "value": 6,
+        "concept": "Mente evolucionada"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 3,
+        "concept": "Arma alienígena"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Negociar"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Intuir su entorno"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Vuelo espacial"
+      },
+      "subterfugio": {
+        "value": 4,
+        "concept": "Imitar humano"
+      },
+      "cultura": {
+        "value": 7,
+        "concept": "Tecnología avanzada"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "Yuggoth y sus secretos"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 12,
+      "des": 9
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "Pinza +7 (C+1), Arma alienígena +7 (CM)",
+    "terror": "Miedo (media, m/M).",
+    "fuente": "Cultos Innombrables, pág. 147",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Tecnología avanzada:</b> Su ciencia es indistinguible de la magia: con materiales, laboratorio y tiempo pueden reproducir el efecto de cualquier habilidad arcana que el director considere oportuna.</li><li><b>Vuelo espacial:</b> Viajan por el espacio a velocidades cercanas a la de la luz una vez fuera de la atmósfera.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 147.</i></p>"
+  },
+  "items": [
+    {
+      "_id": "9f3ae03cf4106830",
+      "_key": "!actors.items!b43bcc8d13b6fca7.9f3ae03cf4106830",
+      "name": "Pinza",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "cuerpo",
+        "damage": "C",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 147",
+        "description": "<p>Ataque del perfil: +7 (C+1).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    },
+    {
+      "_id": "6c144a538cd9fbff",
+      "_key": "!actors.items!b43bcc8d13b6fca7.6c144a538cd9fbff",
+      "name": "Arma alienígena",
+      "type": "weapon",
+      "img": "systems/hitos/assets/icons/weapon.svg",
+      "system": {
+        "kind": "distancia",
+        "damage": "CM",
+        "aspectos": "",
+        "fuente": "Cultos Innombrables, pág. 147",
+        "description": "<p>Ataque del perfil: +7 (CM).</p>"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 1800,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Extraterrestre ansioso de conocimiento",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/horror.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#8fb04a",
+        "background": "#0e0d0a"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

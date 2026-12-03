@@ -1,0 +1,158 @@
+{
+  "_id": "b446cca7b8af806b",
+  "_key": "!actors!b446cca7b8af806b",
+  "name": "Berenise del Lago",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Sacerdote entregado al pueblo",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Cuerpo recio"
+      },
+      "ref": {
+        "value": 3,
+        "concept": "Enérgico"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "Firme vocación"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Pensar a largo plazo"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 3,
+        "concept": "Trabajo físico"
+      },
+      "combate": {
+        "value": 1,
+        "concept": "Nunca ha tenido que pelear"
+      },
+      "subterfugio": {
+        "value": 2,
+        "concept": "Mentiras piadosas"
+      },
+      "interaccion": {
+        "value": 1,
+        "concept": "Convencer de la verdad"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Fijarse en los necesitados"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Empatizar"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Aconsejar al afligido"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Senda del Agua",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      },
+      {
+        "nombre": "Gentes de Nueva Presa",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      },
+      {
+        "nombre": "Dar sermones",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      },
+      {
+        "nombre": "Reparaciones generales",
+        "categoria": "otra",
+        "valor": 2,
+        "spent": false
+      },
+      {
+        "nombre": "Enaltecer los corazones",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 5,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 227",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 500,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Berenise del Lago",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "_id": "f47ad2d62f452c39",
+  "_key": "!items!f47ad2d62f452c39",
+  "name": "Minotauro",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "raza",
+    "rasgoComun": "Físico excepcional",
+    "rasgos": "Físico excepcional, Empatía, Presencia amenazante",
+    "taras": "",
+    "caracteristica": "Puntuaciones según el nivel de poder (ver tabla)",
+    "fuente": "Hitos: Guía Genérica, pág. 64",
+    "description": "<p>Humanoides con cabeza y fuerza de toro, más sensibles y empáticos de lo que su aspecto sugiere.</p><h3>Rasgos raciales</h3><ul><li><b>Físico excepcional:</b> su corpulencia puede activarse como aspecto en pruebas de fuerza, carga o embestida.</li><li><b>Empatía:</b> percibe con facilidad el estado de ánimo de los demás; se usa como aspecto para leer o calmar a otros.</li><li><b>Presencia amenazante:</b> su tamaño impone, para bien o para mal.</li></ul><h3>Ajustes de creación</h3><p>Su máximo de Fortaleza sube en 2 y su máximo de Reflejos baja en 1.</p><p><i>Los rasgos raciales funcionan como aspectos: se activan para repetir o mejorar una tirada cuando la situación los hace relevantes, y el director puede activar las taras en contra (concediendo Drama).</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

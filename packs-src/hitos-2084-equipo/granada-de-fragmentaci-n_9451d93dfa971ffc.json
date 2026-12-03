@@ -1,0 +1,25 @@
+{
+  "_id": "9451d93dfa971ffc",
+  "_key": "!items!9451d93dfa971ffc",
+  "name": "Granada de fragmentación",
+  "type": "weapon",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "kind": "distancia",
+    "damage": "mCM",
+    "fuente": "2084, pág. 120",
+    "description": "<p>Explosivo de mano que proyecta metralla: daño mCM a todos los que estén en la zona de la explosión.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2600,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

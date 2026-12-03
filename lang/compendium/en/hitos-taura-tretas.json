@@ -1,0 +1,388 @@
+{
+ "52a60ce3b4a07beb": {
+  "fields": {
+   "system.description": "<p>Marked thrusts or cuts to close the distance with a rival on guard.</p><ul><li><b>School:</b> Sabre</li><li><b>Benefit on success:</b> You create the aspect «Safe short distance».</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You create the aspect «Safe short distance».",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "1387678096233ef4": {
+  "name": "Grapple",
+  "fields": {
+   "system.description": "<p>Counterattack: after defending, you unbalance and knock down the opponent.</p><ul><li><b>School:</b> Smallsword</li><li><b>Benefit on success:</b> You knock down the opponent if you beat their Defense.</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>It does not seek to cause wounds to Health or hits to Fatigue.</i></p><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You knock down the opponent if you beat their Defense.",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "42cc98513e717d1f": {
+  "fields": {
+   "system.description": "<p>An opening trick to gain a tactical advantage; it deals no damage.</p><ul><li><b>School:</b> Destreza verdadera</li><li><b>Benefit on success:</b> You create the aspect «Controlled weapon».</li><li><b>Drawback on failure:</b> You suffer the aspect «Controlled weapon».</li></ul><p><i>It does not seek to cause wounds to Health or hits to Fatigue.</i></p><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You create the aspect «Controlled weapon».",
+   "system.perjuicio": "You suffer the aspect «Controlled weapon».",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "ec880055e7331854": {
+  "name": "Attack on the steel",
+  "fields": {
+   "system.description": "<p>You press your blade against the rival's and chain wrist, elbow and shoulder turns to gain position.</p><ul><li><b>School:</b> General</li><li><b>Benefit on success:</b> You create the aspect «Bound blades».</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>It does not seek to cause wounds to Health or hits to Fatigue.</i></p><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You create the aspect «Bound blades».",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 81"
+  }
+ },
+ "23ea330b201ffebd": {
+  "fields": {
+   "system.description": "<p>Quick steps, distance control and cuts to seize the initiative.</p><ul><li><b>School:</b> Mano y media</li><li><b>Benefit on success:</b> +5 to initiative next turn.</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "+5 to initiative next turn.",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "e9d00d80303639e9": {
+  "fields": {
+   "system.description": "<p>You deflect the rival's blade and lunge.</p><ul><li><b>School:</b> Destreza verdadera</li><li><b>Benefit on success:</b> Your weapon deals one more damage level.</li><li><b>Drawback on failure:</b> You suffer the aspect «Exposed».</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "Your weapon deals one more damage level.",
+   "system.perjuicio": "You suffer the aspect «Exposed».",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "d9d7763bc71092fc": {
+  "fields": {
+   "system.description": "<p>You deflect the rival's blade and lunge.</p><ul><li><b>School:</b> Esgrima común</li><li><b>Benefit on success:</b> Your weapon deals one more damage level.</li><li><b>Drawback on failure:</b> You suffer the aspect «Exposed».</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "Your weapon deals one more damage level.",
+   "system.perjuicio": "You suffer the aspect «Exposed».",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "4a84272140eb1cd0": {
+  "fields": {
+   "system.description": "<p>Counterattack: you deflect, take a diagonal step and answer with a semicircular cut.</p><ul><li><b>School:</b> Mano y media</li><li><b>Benefit on success:</b> Your weapon deals one more damage level.</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "Your weapon deals one more damage level.",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "c6724080f53e4d88": {
+  "fields": {
+   "system.description": "<p>Counterattack: you cancel their manoeuvre and answer with a cut or slash.</p><ul><li><b>School:</b> Sabre</li><li><b>Benefit on success:</b> +5 against disarm or atajo attempts; if they fail, the rival suffers 1 Fatigue point.</li><li><b>Drawback on failure:</b> You defend as unaware for a whole turn.</li></ul><p><i>It does not seek to cause wounds to Health or hits to Fatigue.</i></p><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "+5 against disarm or atajo attempts; if they fail, the rival suffers 1 Fatigue point.",
+   "system.perjuicio": "You defend as unaware for a whole turn.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "e363d649b015f081": {
+  "name": "Goring",
+  "fields": {
+   "system.description": "<p>You lower the sword like a bull's horn and thrust at the belly or femoral artery.</p><ul><li><b>School:</b> Esgrima común</li><li><b>Benefit on success:</b> You create the aspect «Bleeding wound».</li><li><b>Drawback on failure:</b> You suffer 1 Fatigue point.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You create the aspect «Bleeding wound».",
+   "system.perjuicio": "You suffer 1 Fatigue point.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "ef2ea0c339b5064f": {
+  "fields": {
+   "system.description": "<p>You let the point drop to your side and bring the edge up diagonally.</p><ul><li><b>School:</b> Sabre</li><li><b>Benefit on success:</b> You create the aspect «Bleeding wound».</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You create the aspect «Bleeding wound».",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "da66c60a66b7b4f7": {
+  "fields": {
+   "system.description": "<p>A quick, clean cut to the wrist.</p><ul><li><b>School:</b> Smallsword</li><li><b>Benefit on success:</b> One less damage level and you create «Wounded hand».</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "One less damage level and you create «Wounded hand».",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "f73c646c48a6a6a9": {
+  "fields": {
+   "system.description": "<p>A point cut and, with a turn of the wrist, a horizontal slash at those adjacent.</p><ul><li><b>School:</b> Sabre</li><li><b>Benefit on success:</b> If the first attack wounds, you set the same roll against another nearby rival.</li><li><b>Drawback on failure:</b> You defend as unaware for a whole turn.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "If the first attack wounds, you set the same roll against another nearby rival.",
+   "system.perjuicio": "You defend as unaware for a whole turn.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "f24fcc6fc9a01275": {
+  "name": "Total defense",
+  "fields": {
+   "system.description": "<p>You apply the Caution modifier and give up attacking or counterattacking to survive.</p><ul><li><b>School:</b> General</li><li><b>Benefit on success:</b> You ignore every hit you suffer that turn.</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>It does not seek to cause wounds to Health or hits to Fatigue.</i></p><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You ignore every hit you suffer that turn.",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 81"
+  }
+ },
+ "3702d5f039b5a038": {
+  "name": "Trip",
+  "fields": {
+   "system.description": "<p>You attack their Defense and, if you hit, compare the damage with their Reflexes to knock them to the ground.</p><ul><li><b>School:</b> General</li><li><b>Benefit on success:</b> You knock the opponent down.</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>It does not seek to cause wounds to Health or hits to Fatigue.</i></p><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You knock the opponent down.",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 81"
+  }
+ },
+ "897d4e235338909a": {
+  "name": "Advanced disarm",
+  "fields": {
+   "system.description": "<p>Counterattack: you catch their sword by the cup hilt and force them to drop it.</p><ul><li><b>School:</b> Smallsword</li><li><b>Benefit on success:</b> You disarm the opponent if you beat their Defense.</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>It does not seek to cause wounds to Health or hits to Fatigue.</i></p><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You disarm the opponent if you beat their Defense.",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "d2e1ac2e4d13358a": {
+  "fields": {
+   "system.description": "<p>Counterattack: you catch their sword by the cup hilt and force them to drop it.</p><ul><li><b>School:</b> Sabre</li><li><b>Benefit on success:</b> You disarm the opponent if you beat their Defense.</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>It does not seek to cause wounds to Health or hits to Fatigue.</i></p><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You disarm the opponent if you beat their Defense.",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "6da7832f970e5af5": {
+  "name": "Disarm",
+  "fields": {
+   "system.description": "<p>You attack their Defense and, if you hit, compare the damage with their Strength to snatch their weapon.</p><ul><li><b>School:</b> General</li><li><b>Benefit on success:</b> You disarm the opponent.</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>It does not seek to cause wounds to Health or hits to Fatigue.</i></p><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You disarm the opponent.",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 81"
+  }
+ },
+ "157225096e114742": {
+  "fields": {
+   "system.description": "<p>You control their sword from above, feint at the face and slip the blade between the ribs.</p><ul><li><b>School:</b> Esgrima común</li><li><b>Benefit on success:</b> You remove «Bound blades» and deal one more damage level.</li><li><b>Drawback on failure:</b> You suffer the aspect «Compromised defense».</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You remove «Bound blades» and deal one more damage level.",
+   "system.perjuicio": "You suffer the aspect «Compromised defense».",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "015ee780efe2a9d1": {
+  "fields": {
+   "system.description": "<p>You pass under their blade, thrust at the hip and finish at the chest.</p><ul><li><b>School:</b> Esgrima común</li><li><b>Benefit on success:</b> You create «Off balance» and deal 1 free Fatigue point.</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You create «Off balance» and deal 1 free Fatigue point.",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "3d960d5aff82a3f6": {
+  "fields": {
+   "system.description": "<p>An opening guard with the sword on the shoulder or behind the waist, ready for quick cuts.</p><ul><li><b>School:</b> Mano y media</li><li><b>Benefit on success:</b> If you use the Nature modifiers, you reduce the penalty by 1.</li><li><b>Drawback on failure:</b> You increase that penalty by 1.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "If you use the Nature modifiers, you reduce the penalty by 1.",
+   "system.perjuicio": "You increase that penalty by 1.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "c1ede86bfe822547": {
+  "fields": {
+   "system.description": "<p>Counterattack: after a successful defense, you deflect and press the opponent.</p><ul><li><b>School:</b> Esgrima común</li><li><b>Benefit on success:</b> You create the aspect «Pressed enemy».</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You create the aspect «Pressed enemy».",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "b61470d62afe6a3f": {
+  "fields": {
+   "system.description": "<p>From «Bound blades», you control their steel and step diagonally to the flank to thrust.</p><ul><li><b>School:</b> Destreza verdadera</li><li><b>Benefit on success:</b> You create «Exposed flank», and botonazo and línea de cruz cost 1 less Mastery.</li><li><b>Drawback on failure:</b> You defend as unaware against the first attack you receive.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You create «Exposed flank», and botonazo and línea de cruz cost 1 less Mastery.",
+   "system.perjuicio": "You defend as unaware against the first attack you receive.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "1195f395ff36b476": {
+  "fields": {
+   "system.description": "<p>You strike the face or belly and withdraw out of reach.</p><ul><li><b>School:</b> Esgrima común</li><li><b>Benefit on success:</b> One less damage level and you create «Out of reach».</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "One less damage level and you create «Out of reach».",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "35882fd4ef49226f": {
+  "fields": {
+   "system.description": "<p>A quick blow from the armpit to the opposite hip.</p><ul><li><b>School:</b> Sabre</li><li><b>Benefit on success:</b> Your weapon deals one more damage level.</li><li><b>Drawback on failure:</b> You suffer the aspect «Bare chest».</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "Your weapon deals one more damage level.",
+   "system.perjuicio": "You suffer the aspect «Bare chest».",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "7be2191476adfce9": {
+  "fields": {
+   "system.description": "<p>In poor light or with the weapon hidden behind the cloak, you advance and sweep with a thrust.</p><ul><li><b>School:</b> Smallsword</li><li><b>Benefit on success:</b> Your weapon deals one more damage level.</li><li><b>Drawback on failure:</b> You suffer the aspect «Deflected weapon».</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "Your weapon deals one more damage level.",
+   "system.perjuicio": "You suffer the aspect «Deflected weapon».",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "40363eb5866c9622": {
+  "name": "Feint",
+  "fields": {
+   "system.description": "<p>You deceive the rival with Intellect to drive the blade into a vulnerable spot.</p><ul><li><b>School:</b> General</li><li><b>Benefit on success:</b> Next turn the rival defends as unaware.</li><li><b>Drawback on failure:</b> Next turn, even if you beat their Endurance, your wounds only count as hits.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "Next turn the rival defends as unaware.",
+   "system.perjuicio": "Next turn, even if you beat their Endurance, your wounds only count as hits.",
+   "system.fuente": "Taura, p. 81"
+  }
+ },
+ "35b99e4855eeafed": {
+  "fields": {
+   "system.description": "<p>A well-executed defensive sequence that strengthens your guard.</p><ul><li><b>School:</b> Sabre</li><li><b>Benefit on success:</b> You create «Reinforced defense» and nobody can attack you as unaware next turn.</li><li><b>Drawback on failure:</b> You suffer the aspect «Compromised defense».</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You create «Reinforced defense» and nobody can attack you as unaware next turn.",
+   "system.perjuicio": "You suffer the aspect «Compromised defense».",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "ec09e47751dbcb99": {
+  "fields": {
+   "system.description": "<p>You chain a descending cut and a circular one against adjacent enemies.</p><ul><li><b>School:</b> Mano y media</li><li><b>Benefit on success:</b> If the first attack wounds, you set the same roll against another nearby rival.</li><li><b>Drawback on failure:</b> You defend as unaware for a whole turn.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "If the first attack wounds, you set the same roll against another nearby rival.",
+   "system.perjuicio": "You defend as unaware for a whole turn.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "b5d03b4a736ccdb7": {
+  "fields": {
+   "system.description": "<p>You snake along the rival's blade looking for the weak points in their armour.</p><ul><li><b>School:</b> Destreza verdadera</li><li><b>Benefit on success:</b> You cancel their AP against one damage type (L or P).</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You cancel their AP against one damage type (L or P).",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "82aa55c98f00d510": {
+  "fields": {
+   "system.description": "<p>You pivot behind them, pin their sword and threaten their chest, neck or face.</p><ul><li><b>School:</b> Mano y media</li><li><b>Benefit on success:</b> You create «Defeated»; if they resist, they suffer 1 extra wound or Fatigue point.</li><li><b>Drawback on failure:</b> You suffer 1 Fatigue point.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You create «Defeated»; if they resist, they suffer 1 extra wound or Fatigue point.",
+   "system.perjuicio": "You suffer 1 Fatigue point.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "3f925fa3b66aae51": {
+  "fields": {
+   "system.description": "<p>With your protected left hand you deflect the first third of their blade and step into the gap.</p><ul><li><b>School:</b> Esgrima común</li><li><b>Benefit on success:</b> You create the aspect «Deflected blade».</li><li><b>Drawback on failure:</b> You suffer 1 Fatigue point.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You create the aspect «Deflected blade».",
+   "system.perjuicio": "You suffer 1 Fatigue point.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "dc97bf1b85c0f66a": {
+  "fields": {
+   "system.description": "<p>A probing attack, quick and not very lethal.</p><ul><li><b>School:</b> Destreza verdadera</li><li><b>Benefit on success:</b> One less damage level, but the rival defends as unaware next round.</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "One less damage level, but the rival defends as unaware next round.",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "b8290551ec39acc1": {
+  "fields": {
+   "system.description": "<p>You pivot behind them, pin their sword and threaten their chest, neck or face.</p><ul><li><b>School:</b> Destreza verdadera</li><li><b>Benefit on success:</b> You create «Defeated»; if they resist, they suffer an extra wound or Fatigue point.</li><li><b>Drawback on failure:</b> You suffer 1 Fatigue point.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You create «Defeated»; if they resist, they suffer an extra wound or Fatigue point.",
+   "system.perjuicio": "You suffer 1 Fatigue point.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "56648093a24c690f": {
+  "fields": {
+   "system.description": "<p>Quick cuts to the forearms or ankles until they drop the weapon or cannot stand.</p><ul><li><b>School:</b> Sabre</li><li><b>Benefit on success:</b> You create the sequel «Severed tendon» and the aspect «Disarmed» or «Knocked down».</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You create the sequel «Severed tendon» and the aspect «Disarmed» or «Knocked down».",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "42ceb06a5145bfb3": {
+  "fields": {
+   "system.description": "<p>From «Bound blades» and against common fencers, you attack with Intellect to disarm.</p><ul><li><b>School:</b> Destreza verdadera</li><li><b>Benefit on success:</b> You disarm the opponent if you beat their Defense.</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>It does not seek to cause wounds to Health or hits to Fatigue.</i></p><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You disarm the opponent if you beat their Defense.",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "f5bbe132075e36cc": {
+  "fields": {
+   "system.description": "<p>You wound the rival's hand before sending the blade at their neck.</p><ul><li><b>School:</b> Destreza verdadera</li><li><b>Benefit on success:</b> You deal 1 free Fatigue point, whatever the damage.</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You deal 1 free Fatigue point, whatever the damage.",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "60bb3be529b764c7": {
+  "fields": {
+   "system.description": "<p>Counterattack: you deflect with the left hand and lunge to gain the advantage; it deals no damage.</p><ul><li><b>School:</b> Smallsword</li><li><b>Benefit on success:</b> You create «Deflected weapon» and one more damage level.</li><li><b>Drawback on failure:</b> You suffer 1 Fatigue point.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You create «Deflected weapon» and one more damage level.",
+   "system.perjuicio": "You suffer 1 Fatigue point.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "611ee0538518afa7": {
+  "fields": {
+   "system.description": "<p>Quick answers that change the rhythm of the fight.</p><ul><li><b>School:</b> Smallsword</li><li><b>Benefit on success:</b> +5 to initiative next turn.</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "+5 to initiative next turn.",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "469b6a12cf4c90a9": {
+  "name": "Circular slash",
+  "fields": {
+   "system.description": "<p>A sweep that reaches everyone around you.</p><ul><li><b>School:</b> General</li><li><b>Benefit on success:</b> It affects every enemy around you, with one less damage level.</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "It affects every enemy around you, with one less damage level.",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 81"
+  }
+ },
+ "c6618e307f1ac960": {
+  "name": "Probing",
+  "fields": {
+   "system.description": "<p>A studied sequence of steps and feints to read the opponent's technique; it is rolled with Intellect.</p><ul><li><b>School:</b> General</li><li><b>Benefit on success:</b> You ask a question about one of the rival's aspects, facts or scores and place an aspect on them.</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>It does not seek to cause wounds to Health or hits to Fatigue.</i></p><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You ask a question about one of the rival's aspects, facts or scores and place an aspect on them.",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 81"
+  }
+ },
+ "97a1eac534e7e571": {
+  "fields": {
+   "system.description": "<p>Counterattack: you control and guide the rival's steel with quick answers.</p><ul><li><b>School:</b> Smallsword</li><li><b>Benefit on success:</b> You create «Bound blades» and cancel the per-turn usage limit of the school advantage.</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You create «Bound blades» and cancel the per-turn usage limit of the school advantage.",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "62d903fca63c1260": {
+  "fields": {
+   "system.description": "<p>A chain of cuts and backhands that keeps several enemies at bay.</p><ul><li><b>School:</b> Mano y media</li><li><b>Benefit on success:</b> You do not defend as unaware next turn even if outnumbered.</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You do not defend as unaware next turn even if outnumbered.",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "17a707c7c8010b06": {
+  "fields": {
+   "system.description": "<p>Counterattack: you pivot on your foot to leave the line of threat; it deals no damage.</p><ul><li><b>School:</b> Smallsword</li><li><b>Benefit on success:</b> You create «Tactical advantage»; agarre and desarme cost 1 less Mastery.</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>It does not seek to cause wounds to Health or hits to Fatigue.</i></p><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You create «Tactical advantage»; agarre and desarme cost 1 less Mastery.",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "ea8df6d68171131b": {
+  "fields": {
+   "system.description": "<p>You snake along the rival's blade towards the weak points in their armour.</p><ul><li><b>School:</b> Mano y media</li><li><b>Benefit on success:</b> You cancel the armour's protection against one damage type (L or P).</li><li><b>Drawback on failure:</b> None.</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You cancel the armour's protection against one damage type (L or P).",
+   "system.perjuicio": "None.",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "4fea6b1a4db41543": {
+  "fields": {
+   "system.description": "<p>A full lunge along the low line, dropping to one knee.</p><ul><li><b>School:</b> Esgrima común</li><li><b>Benefit on success:</b> One more damage level, or two if you accept suffering 1 Fatigue point.</li><li><b>Drawback on failure:</b> You suffer the aspect «Vulnerable position».</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "One more damage level, or two if you accept suffering 1 Fatigue point.",
+   "system.perjuicio": "You suffer the aspect «Vulnerable position».",
+   "system.fuente": "Taura, p. 82"
+  }
+ },
+ "c5edd4d9e17b70b3": {
+  "fields": {
+   "system.description": "<p>A descending cut that angles your blade over theirs.</p><ul><li><b>School:</b> Mano y media</li><li><b>Benefit on success:</b> You create «Tactical advantage»; colpo di villano and widen cost 1 less Mastery.</li><li><b>Drawback on failure:</b> You suffer the aspect «Compromised defense».</li></ul><p><i>Declare tricks before rolling with your school's favoured weapon (general ones work with any weapon). Total Mastery cannot exceed half your Reflexes; Mastery 4 or 5 tricks cost a drama point. On a success you gain every benefit; on a failure, every drawback. The aspects created last for a reasonable time (one turn for a feint, until the weapon is picked up for a disarm…).</i></p>",
+   "system.beneficio": "You create «Tactical advantage»; colpo di villano and widen cost 1 less Mastery.",
+   "system.perjuicio": "You suffer the aspect «Compromised defense».",
+   "system.fuente": "Taura, p. 82"
+  }
+ }
+}

@@ -1,0 +1,127 @@
+{
+  "_id": "c7f43913cb843db4",
+  "_key": "!actors!c7f43913cb843db4",
+  "name": "Distintas Bases de Datos",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "10",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Mole humana"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Lento de movimientos"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Todo tiene un precio, el mío es alto"
+      },
+      "int": {
+        "value": 6,
+        "concept": "Astuto"
+      }
+    },
+    "habilidades": {
+      "interaccion": {
+        "value": 4,
+        "concept": "Intimidante"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "Levantador de pesas"
+      },
+      "combate": {
+        "value": 6,
+        "concept": "Puro músculo"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "No se le escapa una"
+      },
+      "subterfugio": {
+        "value": 2,
+        "concept": "Manos largas"
+      },
+      "cultura": {
+        "value": 6,
+        "concept": "Informática"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Administrador informático de seguridad"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 15,
+      "des": 13
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 139",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2200,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Distintas Bases de Datos",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#00e5ff",
+        "background": "#0d1117"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "_id": "42ceb06a5145bfb3",
+  "_key": "!items!42ceb06a5145bfb3",
+  "name": "Movimiento de regresión (Salvatore Fabris)",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "categoria": "treta",
+    "escuela": "Destreza verdadera",
+    "maestria": 3,
+    "beneficio": "Desarmas al oponente si superas su Defensa.",
+    "perjuicio": "Ninguno.",
+    "danioNivel": 0,
+    "atributo": "ref",
+    "fuente": "Taura, pág. 82",
+    "description": "<p>Desde «Espadas trabadas» y contra diestros comunes, atacas con Intelecto para desarmar.</p><ul><li><b>Escuela:</b> Destreza verdadera</li><li><b>Beneficio al tener éxito:</b> Desarmas al oponente si superas su Defensa.</li><li><b>Perjuicio al fracasar:</b> Ninguno.</li></ul><p><i>No busca causar heridas en la Salud ni impactos en la Fatiga.</i></p><p><i>Declara las tretas antes de tirar con el arma predilecta de tu escuela (las generales valen para cualquier arma). La suma de Maestría no puede pasar de la mitad de tus Reflejos; las de Maestría 4 o 5 cuestan un punto dramático. Con éxito obtienes todos los beneficios; si fallas, todos los perjuicios. Los aspectos creados duran lo razonable (un turno para una finta, hasta recoger el arma para un desarme…).</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

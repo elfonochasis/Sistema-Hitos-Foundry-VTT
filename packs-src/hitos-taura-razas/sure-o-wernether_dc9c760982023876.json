@@ -1,0 +1,25 @@
+{
+  "_id": "dc9c760982023876",
+  "_key": "!items!dc9c760982023876",
+  "name": "Sureño (Wernether)",
+  "type": "raza",
+  "img": "systems/hitos/assets/icons/race.svg",
+  "system": {
+    "tipo": "linaje",
+    "rasgos": "Soporta el calor; Peregrino del desierto; Estómago de acero",
+    "fuente": "Taura, pág. 37",
+    "description": "<p>Habitantes de los desiertos del sur: soportan el calor, conocen las rutas de arena y digieren casi cualquier cosa.</p><p><b>Aspectos de linaje:</b> Soporta el calor; Peregrino del desierto; Estómago de acero.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 1100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "_id": "109dac0ca28333d1",
+  "_key": "!actors!109dac0ca28333d1",
+  "name": "Motorizada Inteligente",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Pequeño pero robusto"
+      },
+      "ref": {
+        "value": 1,
+        "concept": "Movilidad limitada"
+      },
+      "vol": {
+        "value": 0,
+        "concept": ""
+      },
+      "int": {
+        "value": 1,
+        "concept": "Es una máquina"
+      }
+    },
+    "habilidades": {
+      "subterfugio": {
+        "value": 5,
+        "concept": "Pasar inadvertido"
+      },
+      "ffisica": {
+        "value": 2,
+        "concept": "Ir de un lado a otro"
+      },
+      "combate": {
+        "value": 12,
+        "concept": "Grabar a su alrededor"
+      },
+      "percepcion": {
+        "value": 10,
+        "concept": "Captar luz y sonido"
+      },
+      "interaccion": {
+        "value": 8,
+        "concept": "Enviar señales con precisión"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 4
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 12,
+      "consolidated": 0
+    },
+    "rd": 5,
+    "defensa": {
+      "normal": 18,
+      "des": 16
+    },
+    "iniciativa": 1,
+    "danio": {
+      "cuerpo": 0,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "2084, pág. 124",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "2ddfe7f9d9b11c51",
+      "_key": "!actors.items!109dac0ca28333d1.2ddfe7f9d9b11c51",
+      "name": "Protección natural",
+      "type": "armor",
+      "img": "systems/hitos/assets/icons/armor.svg",
+      "system": {
+        "rd": 5,
+        "equipped": true,
+        "fuente": "2084, pág. 124"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "hitos": {
+      "game": "2084"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Motorizada Inteligente",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#2a6ebb",
+        "background": "#e6e9ec"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

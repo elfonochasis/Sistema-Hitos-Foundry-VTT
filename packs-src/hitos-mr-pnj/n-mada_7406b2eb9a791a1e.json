@@ -1,0 +1,134 @@
+{
+  "_id": "7406b2eb9a791a1e",
+  "_key": "!actors!7406b2eb9a791a1e",
+  "name": "Nómada",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Criado a la intemperie"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Acostumbrado a los imprevistos"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Siempre avanzando"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Aprende mirando"
+      }
+    },
+    "habilidades": {
+      "subterfugio": {
+        "value": 4,
+        "concept": "Mentir"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Contar historias"
+      },
+      "ffisica": {
+        "value": 5,
+        "concept": "En buena forma"
+      },
+      "combate": {
+        "value": 5,
+        "concept": "Proteger lo suyo"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Encontrar viejas rutas"
+      },
+      "interaccion": {
+        "value": 6,
+        "concept": "El mundo exterior"
+      },
+      "profesion": {
+        "value": 6,
+        "concept": "Nómada"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 15,
+      "des": 13
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 333",
+    "drama": {
+      "value": 0,
+      "max": 0
+    },
+    "entereza": {
+      "value": 5
+    },
+    "estabilidadMental": {
+      "value": 0,
+      "max": 15
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 5300,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Nómada",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

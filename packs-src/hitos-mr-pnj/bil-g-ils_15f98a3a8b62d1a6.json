@@ -1,0 +1,146 @@
+{
+  "_id": "15f98a3a8b62d1a6",
+  "_key": "!actors!15f98a3a8b62d1a6",
+  "name": "Bil Güils",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "Camionero en una encrucijada",
+    "atributos": {
+      "for": {
+        "value": 6,
+        "concept": "Enorme"
+      },
+      "ref": {
+        "value": 2,
+        "concept": "Tranquilo"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "Rostro marcado"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Hombre sencillo"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 3,
+        "concept": "Disparar a lo loco"
+      },
+      "percepcion": {
+        "value": 3,
+        "concept": "Atento a la carretera"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Regatear combustible"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Historias de carretera"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "Rollizo"
+      },
+      "subterfugio": {
+        "value": 2,
+        "concept": "Pelea de navajas"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "Buscar lugares de descanso"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "«Charrar» con una cerveza en la mano",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      },
+      {
+        "nombre": "Conducir camión",
+        "categoria": "otra",
+        "valor": 6,
+        "spent": false
+      },
+      {
+        "nombre": "Mecánica básica",
+        "categoria": "otra",
+        "valor": 3,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 9
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 27,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 11,
+      "des": 9
+    },
+    "iniciativa": 3,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 265",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2200,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Bil Güils",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "_id": "ae6f7be27150b494",
+  "_key": "!items!ae6f7be27150b494",
+  "name": "Poción: Filtro de Hermes",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "alquimia",
+    "componentes": "2 rebis, 1 azogue, 1 cinabrio, 1 quebrith",
+    "duracion": "Larga",
+    "coste": "Toxicidad 4",
+    "atributo": "int",
+    "fuente": "Taura, pág. 101",
+    "description": "<p>Poderes sobrenaturales amplificados.</p><ul><li><b>Componentes:</b> 2 rebis, 1 azogue, 1 cinabrio, 1 quebrith</li><li><b>Duración:</b> Larga</li><li><b>Toxicidad:</b> 4</li></ul><p><i>Elaborar la poción requiere los componentes indicados. Cada dosis tiene el valor de Toxicidad señalado, que se acumula en quien la bebe según las reglas de alquimia del manual.</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "5c7934a0a789a841",
+  "_key": "!items!5c7934a0a789a841",
+  "name": "Trapezoedro Resplandeciente",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "objeto",
+    "valor": 8,
+    "componentes": "Contemplar lugares y tiempos lejanos 8",
+    "atributo": "vol",
+    "fuente": "Cultos Innombrables, pág. 209",
+    "description": "<p>Trapezoedro de cristal negro veteado de rojo con luz interior, traído a la Tierra quizá por Nyarlathotep. Mirarlo muestra lugares y tiempos alienígenas, aunque cuesta imponerle la voluntad. Complicaciones: tiende a mostrar imágenes aleatorias; atrae la atención de Aquel que Acecha en la Oscuridad, que puede manifestarse si el objeto queda a oscuras; mirarlo hipnotiza.</p><p><b>Habilidad arcana:</b> Contemplar lugares y tiempos lejanos 8.</p><p>El objeto usa su propia puntuación en la habilidad arcana indicada; quien lo emplea tira su Voluntad + esa puntuación y sufre las pérdidas de Estabilidad mental habituales.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2600,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

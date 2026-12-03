@@ -1,0 +1,127 @@
+{
+  "_id": "ea6d8ee888d23b31",
+  "_key": "!actors!ea6d8ee888d23b31",
+  "name": "Shihab Baru",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Recio"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "Discútelo con Sally"
+      },
+      "vol": {
+        "value": 5,
+        "concept": "Masculinamente serio"
+      },
+      "int": {
+        "value": 4,
+        "concept": "Negociador hábil"
+      }
+    },
+    "habilidades": {
+      "interaccion": {
+        "value": 5,
+        "concept": "Trato con criminales"
+      },
+      "ffisica": {
+        "value": 3,
+        "concept": "Aguantar el retroceso"
+      },
+      "combate": {
+        "value": 7,
+        "concept": "Hacer cantar a Sally"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Buena puntería"
+      },
+      "subterfugio": {
+        "value": 8,
+        "concept": "Conseguir buenos tratos"
+      },
+      "cultura": {
+        "value": 5,
+        "concept": "Enganchado a ExtremeTV"
+      },
+      "profesion": {
+        "value": 7,
+        "concept": "Armero"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 5
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 15,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 18,
+      "des": 16
+    },
+    "iniciativa": 8,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 96",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 800,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Shihab Baru",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#00e5ff",
+        "background": "#0d1117"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

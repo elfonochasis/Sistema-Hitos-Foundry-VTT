@@ -1,0 +1,123 @@
+{
+  "_id": "1ad8cc8ee6d1d03a",
+  "_key": "!actors!1ad8cc8ee6d1d03a",
+  "name": "Ninja",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 4,
+        "concept": "Brazo ejecutor"
+      },
+      "ref": {
+        "value": 6,
+        "concept": "Veloz como el rayo"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "No sabe trabajar en equipo"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Demasiado seguro de sí mismo"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 8,
+        "concept": "Agilidad felina"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Vigilar"
+      },
+      "subterfugio": {
+        "value": 9,
+        "concept": "Acechar en las sombras"
+      },
+      "combate": {
+        "value": 8,
+        "concept": "Asesino letal"
+      },
+      "interaccion": {
+        "value": 3,
+        "concept": "Parecer inofensivo"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Tratarse las heridas"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 19,
+      "des": 17
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 3,
+      "distancia": 2
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Hitos: Guía Genérica, pág. 244",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2900,
+  "flags": {
+    "hitos": {
+      "game": "core"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Ninja",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#0f6b74",
+        "background": "#1d2a33"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

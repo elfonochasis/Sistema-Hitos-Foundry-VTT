@@ -1,0 +1,152 @@
+{
+  "_id": "053f9a82a65f9216",
+  "_key": "!actors!053f9a82a65f9216",
+  "name": "Implacables buscadoras de beneficios",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "(Puedes usar la misma ficha para ambas gemelas)",
+    "atributos": {
+      "for": {
+        "value": 3,
+        "concept": "Problemas renales"
+      },
+      "ref": {
+        "value": 4,
+        "concept": "Coordinadas"
+      },
+      "vol": {
+        "value": 6,
+        "concept": "Exigencia de resultados"
+      },
+      "int": {
+        "value": 7,
+        "concept": "Mente matemática"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 3,
+        "concept": "Defenderse la una a la otra"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Mentir sobre los resultados"
+      },
+      "cultura": {
+        "value": 4,
+        "concept": "Estudios de beneficio"
+      },
+      "ffisica": {
+        "value": 4,
+        "concept": "No descansan nunca"
+      },
+      "percepcion": {
+        "value": 4,
+        "concept": "Controlar la producción"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "Ignorar tus problemas"
+      },
+      "profesion": {
+        "value": 2,
+        "concept": "Refinamiento del óleo"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Organización del trabajo",
+        "categoria": "otra",
+        "valor": 5,
+        "spent": false
+      },
+      {
+        "nombre": "Gestión de recursos",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      },
+      {
+        "nombre": "Maquinaria industrial",
+        "categoria": "otra",
+        "valor": 5,
+        "spent": false
+      },
+      {
+        "nombre": "Red de mentes",
+        "categoria": "otra",
+        "valor": 4,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 6
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 18,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 12,
+      "des": 10
+    },
+    "iniciativa": 7,
+    "danio": {
+      "cuerpo": 1,
+      "distancia": 0
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 263",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2000,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Implacables buscadoras de beneficios",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

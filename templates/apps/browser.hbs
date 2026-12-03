@@ -1,0 +1,22 @@
+<section class="hitos-browser__body">
+  <div class="hitos-browser__filters">
+    <input type="search" data-filter="text" value="{{filters.text}}" placeholder="{{localize 'Hitos.Browser.Buscar'}}" autocomplete="off"/>
+    <select data-filter="game">{{#each games}}<option value="{{value}}" {{#if (hitosEq value ../filters.game)}}selected{{/if}}>{{label}}</option>{{/each}}</select>
+    <select data-filter="doc">{{#each docs}}<option value="{{value}}" {{#if (hitosEq value ../filters.doc)}}selected{{/if}}>{{label}}</option>{{/each}}</select>
+    <select data-filter="type"><option value="">{{localize "Hitos.Browser.TodosTipos"}}</option>{{#each types}}<option value="{{value}}" {{#if (hitosEq value ../filters.type)}}selected{{/if}}>{{label}}</option>{{/each}}</select>
+    <select data-filter="category"><option value="">{{localize "Hitos.Browser.TodasCategorias"}}</option>{{#each categories}}<option value="{{value}}" {{#if (hitosEq value ../filters.category)}}selected{{/if}}>{{label}}</option>{{/each}}</select>
+  </div>
+  <p class="hitos-hint">{{count}} {{localize "Hitos.Browser.Resultados"}}{{#if truncated}} · {{localize "Hitos.Browser.Truncado"}}{{/if}} · {{localize "Hitos.Browser.Arrastra"}}</p>
+  <ol class="hitos-browser__list">
+    {{#each entries}}
+    <li class="hitos-browser__entry" data-uuid="{{uuid}}" data-doc="{{doc}}" draggable="true">
+      <img src="{{img}}" alt=""/>
+      <a data-action="open" class="hitos-browser__name">{{name}}</a>
+      <span class="hitos-browser__summary">{{summary}}</span>
+      <span class="hitos-browser__pack">{{pack}}</span>
+    </li>
+    {{else}}
+    <li class="hitos-empty">{{localize "Hitos.Browser.Nada"}}</li>
+    {{/each}}
+  </ol>
+</section>

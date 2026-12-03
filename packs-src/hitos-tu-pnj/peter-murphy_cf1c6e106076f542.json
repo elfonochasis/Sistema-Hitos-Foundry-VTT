@@ -1,0 +1,127 @@
+{
+  "_id": "cf1c6e106076f542",
+  "_key": "!actors!cf1c6e106076f542",
+  "name": "Peter Murphy",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 6,
+        "concept": "Duro como el hierro"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Respuestas automatizadas"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Huraño"
+      },
+      "int": {
+        "value": 3,
+        "concept": "Primario"
+      }
+    },
+    "habilidades": {
+      "ffisica": {
+        "value": 5,
+        "concept": "Entrenamiento militar"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Ojo de lince"
+      },
+      "combate": {
+        "value": 8,
+        "concept": "Fuego a discreción"
+      },
+      "subterfugio": {
+        "value": 2,
+        "concept": "Frío como una máquina"
+      },
+      "interaccion": {
+        "value": 2,
+        "concept": "Creído"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Lo que dice la tele"
+      },
+      "profesion": {
+        "value": 4,
+        "concept": "Explosivos"
+      }
+    },
+    "habilidadesExtra": [],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 8
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 24,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 18,
+      "des": 16
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 3,
+      "distancia": 2
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Trauma Unit, pág. 15",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 100,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "Peter Murphy",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#00e5ff",
+        "background": "#0d1117"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

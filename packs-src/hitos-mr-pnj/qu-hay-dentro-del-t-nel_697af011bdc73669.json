@@ -1,0 +1,134 @@
+{
+  "_id": "697af011bdc73669",
+  "_key": "!actors!697af011bdc73669",
+  "name": "¿Qué hay dentro del túnel?",
+  "type": "npc",
+  "img": "systems/hitos/assets/tokens/humano.svg",
+  "system": {
+    "concepto": "",
+    "atributos": {
+      "for": {
+        "value": 5,
+        "concept": "Gran capacidad pulmonar"
+      },
+      "ref": {
+        "value": 5,
+        "concept": "Asombrosamente sincronizado"
+      },
+      "vol": {
+        "value": 4,
+        "concept": "Crédulo"
+      },
+      "int": {
+        "value": 2,
+        "concept": "Acostumbrado a la rutina"
+      }
+    },
+    "habilidades": {
+      "combate": {
+        "value": 4,
+        "concept": "Liarse a puñetazos"
+      },
+      "interaccion": {
+        "value": 5,
+        "concept": "Sabe cómo seducir cuando quiere conseguir algo"
+      },
+      "ffisica": {
+        "value": 6,
+        "concept": "La vida sedentaria ha alterado su figura"
+      },
+      "percepcion": {
+        "value": 5,
+        "concept": "Fijarse en cosas valiosas"
+      },
+      "subterfugio": {
+        "value": 3,
+        "concept": "Alterar el mensaje sagrado a su conveniencia"
+      },
+      "cultura": {
+        "value": 3,
+        "concept": "Predicar las enseñanzas de El Manual"
+      },
+      "profesion": {
+        "value": 3,
+        "concept": "El Manual"
+      }
+    },
+    "habilidadesExtra": [
+      {
+        "nombre": "Cantar con poderosa voz",
+        "categoria": "otra",
+        "valor": 6,
+        "spent": false
+      }
+    ],
+    "manual": true,
+    "secuaz": false,
+    "aguante": {
+      "value": 7
+    },
+    "resistencia": {
+      "value": 0,
+      "max": 21,
+      "consolidated": 0
+    },
+    "rd": 0,
+    "defensa": {
+      "normal": 16,
+      "des": 14
+    },
+    "iniciativa": 6,
+    "danio": {
+      "cuerpo": 2,
+      "distancia": 1
+    },
+    "ataques": "",
+    "terror": "",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 290",
+    "drama": {
+      "value": 0,
+      "max": 0
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2900,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  },
+  "prototypeToken": {
+    "name": "¿Qué hay dentro del túnel?",
+    "actorLink": false,
+    "bar1": {
+      "attribute": "resistencia"
+    },
+    "displayBars": 20,
+    "disposition": -1,
+    "texture": {
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  }
+}

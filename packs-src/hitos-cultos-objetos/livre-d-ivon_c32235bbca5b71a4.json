@@ -1,0 +1,29 @@
+{
+  "_id": "c32235bbca5b71a4",
+  "_key": "!items!c32235bbca5b71a4",
+  "name": "Livre d’Ivon",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/background.svg",
+  "system": {
+    "categoria": "tomo",
+    "valor": 4,
+    "dificultad": "14",
+    "componentes": "Cuerpo informe 3, Ojos de gato 4; Ninguno",
+    "aspectos": "El texto es una interminable alabanza a Tsathoggua; Contiene muchos errores e inexactitudes; Escrito en francés medieval",
+    "atributo": "int",
+    "fuente": "Cultos Innombrables, pág. 212",
+    "description": "<p>Traducción medieval francesa del Libro de Eibon, con errores, pero con pasajes perdidos en la versión latina.</p><ul><li><b>Complejidad:</b> 14</li><li><b>Ocultismo:</b> 4</li><li><b>Habilidades arcanas:</b> Cuerpo informe 3, Ojos de gato 4</li><li><b>Poderes superiores:</b> Ninguno</li></ul><p><b>Uso del tomo:</b> consultarlo exige horas de lectura y una prueba de Intelecto + Ocultismo (u otra habilidad adecuada) a una dificultad igual a su Complejidad; con éxito puede usarse su valor de Ocultismo en lugar del propio (con crítico, el máximo). Estudiar una habilidad arcana requiere Complejidad × puntuación horas y la misma prueba; después puede ejecutarse teniendo el tomo delante. Cada lectura o estudio hace perder m de Estabilidad mental. Los poderes superiores se realizan siguiendo sus instrucciones.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 3900,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}
