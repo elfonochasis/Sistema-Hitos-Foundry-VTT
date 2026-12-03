@@ -3,7 +3,7 @@
   "_key": "!actors!b26040d75a1684c5",
   "name": "Simio grande",
   "type": "npc",
-  "img": "systems/hitos/assets/tokens/animal.svg",
+  "img": "systems/hitos/assets/tokens/bestia.svg",
   "system": {
     "concepto": "Gran animal salvaje",
     "atributos": {
@@ -97,7 +97,7 @@
     "displayBars": 20,
     "disposition": -1,
     "texture": {
-      "src": "systems/hitos/assets/tokens/animal.svg"
+      "src": "systems/hitos/assets/tokens/bestia.svg"
     },
     "ring": {
       "enabled": true,

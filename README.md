@@ -177,7 +177,7 @@ La **bonificación al daño** del atacante se suma sola y los **críticos** mult
 
 - Las barras de **Resistencia** y **Estabilidad mental** se dibujan invertidas (muestran lo que queda), **coloreadas** por estado y con **marcas** en los umbrales de herido e incapacitado.
 - **Estados automáticos** en el token: herido, incapacitado, moribundo, alterado, trastornado, enloquecido, intoxicado y, en vehículos, dañado, deteriorado y siniestro total.
-- **Anillos dinámicos** con los colores del juego para los actores nuevos y **siluetas** por tipo (humano, criatura, horror, robot, animal, vehículo) en los PNJ de los compendios.
+- **Anillos dinámicos** con los colores del juego para los actores nuevos y **siluetas** de [game-icons.net](https://game-icons.net/) por tipo (humano, criatura, bestia, horror, animal, robot, tecnología, vehículo) en los PNJ de los compendios.
 - **Iniciativa:** dado central de 3d10 + Iniciativa + penalizadores. Los empates se resuelven por Reflejos y luego a favor de los jugadores.
 - **Secuaces:** los PNJ marcados como secuaces de un mismo actor tiran una sola vez y comparten la iniciativa.
 
@@ -382,6 +382,7 @@ Para que un commit no publique versión, añade `[skip release]` al mensaje. Tam
 ## Créditos y licencias
 
 - Sistema Hitos de Manuel J. Sueiro, Jokin García y Pedro J. Ramos, publicado por Nosolorol como Open Content bajo la OGL. Los nombres de los juegos, sus ambientaciones y logotipos son propiedad de sus autores y de Nosolorol Ediciones. Este sistema no incluye el texto de los manuales: necesitarás tus libros para jugar.
+- Iconos de [game-icons.net](https://game-icons.net/) (Lorc, Delapouite y Skoll), bajo licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Detalle en `assets/LICENSE-game-icons.md`.
 - Fuentes incluidas: Oswald, IM Fell English, Black Ops One, Orbitron, Cinzel, Almendra y Playfair Display (SIL OFL 1.1) y Special Elite (Apache 2.0). Ver `assets/fonts`.
 - Consolidación de daño y listas de habilidades por ambientación de la versión 1: [statukuo](https://github.com/statukuo).
 

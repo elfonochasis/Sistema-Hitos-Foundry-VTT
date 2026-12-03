@@ -3,7 +3,7 @@
   "_key": "!actors!e76d8eb42744f790",
   "name": "Oni",
   "type": "npc",
-  "img": "systems/hitos/assets/tokens/criatura.svg",
+  "img": "systems/hitos/assets/tokens/bestia.svg",
   "system": {
     "concepto": "Demonio oriental",
     "atributos": {
@@ -133,7 +133,7 @@
     "displayBars": 20,
     "disposition": -1,
     "texture": {
-      "src": "systems/hitos/assets/tokens/criatura.svg"
+      "src": "systems/hitos/assets/tokens/bestia.svg"
     },
     "ring": {
       "enabled": true,

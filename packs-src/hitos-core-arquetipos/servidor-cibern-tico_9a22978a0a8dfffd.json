@@ -3,7 +3,7 @@
   "_key": "!actors!9a22978a0a8dfffd",
   "name": "Servidor cibernético",
   "type": "npc",
-  "img": "systems/hitos/assets/tokens/humano.svg",
+  "img": "systems/hitos/assets/tokens/tecnologia.svg",
   "system": {
     "concepto": "",
     "atributos": {
@@ -109,7 +109,7 @@
     "displayBars": 20,
     "disposition": -1,
     "texture": {
-      "src": "systems/hitos/assets/tokens/humano.svg"
+      "src": "systems/hitos/assets/tokens/tecnologia.svg"
     },
     "ring": {
       "enabled": true,

@@ -3,7 +3,7 @@
   "_key": "!actors!24ddd371db0e97b0",
   "name": "Dragón rojo",
   "type": "npc",
-  "img": "systems/hitos/assets/tokens/criatura.svg",
+  "img": "systems/hitos/assets/tokens/bestia.svg",
   "system": {
     "concepto": "Bestia mitológica",
     "atributos": {
@@ -109,7 +109,7 @@
     "displayBars": 20,
     "disposition": -1,
     "texture": {
-      "src": "systems/hitos/assets/tokens/criatura.svg"
+      "src": "systems/hitos/assets/tokens/bestia.svg"
     },
     "ring": {
       "enabled": true,

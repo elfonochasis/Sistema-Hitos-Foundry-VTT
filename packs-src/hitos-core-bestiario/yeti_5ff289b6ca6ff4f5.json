@@ -3,7 +3,7 @@
   "_key": "!actors!5ff289b6ca6ff4f5",
   "name": "Yeti",
   "type": "npc",
-  "img": "systems/hitos/assets/tokens/criatura.svg",
+  "img": "systems/hitos/assets/tokens/bestia.svg",
   "system": {
     "concepto": "Bestia legendaria",
     "atributos": {
@@ -101,7 +101,7 @@
     "displayBars": 20,
     "disposition": -1,
     "texture": {
-      "src": "systems/hitos/assets/tokens/criatura.svg"
+      "src": "systems/hitos/assets/tokens/bestia.svg"
     },
     "ring": {
       "enabled": true,

@@ -3,7 +3,7 @@
   "_key": "!actors!990654b2bb84e6e9",
   "name": "Mantícora",
   "type": "npc",
-  "img": "systems/hitos/assets/tokens/criatura.svg",
+  "img": "systems/hitos/assets/tokens/bestia.svg",
   "system": {
     "concepto": "Bestia mitológica",
     "atributos": {
@@ -101,7 +101,7 @@
     "displayBars": 20,
     "disposition": -1,
     "texture": {
-      "src": "systems/hitos/assets/tokens/criatura.svg"
+      "src": "systems/hitos/assets/tokens/bestia.svg"
     },
     "ring": {
       "enabled": true,
