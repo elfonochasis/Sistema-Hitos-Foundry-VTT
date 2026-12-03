@@ -1,0 +1,20 @@
+{
+  "_id": "d56cbc2073557384",
+  "_key": "!macros!d56cbc2073557384",
+  "name": "Exposición al terror",
+  "type": "script",
+  "img": "icons/svg/terror.svg",
+  "command": "const npc = canvas.tokens.controlled[0]?.actor ?? null;\ngame.hitos.Dice.promptTerror(npc);",
+  "scope": "global",
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

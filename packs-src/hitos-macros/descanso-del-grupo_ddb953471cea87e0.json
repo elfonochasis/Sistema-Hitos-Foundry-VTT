@@ -1,0 +1,20 @@
+{
+  "_id": "ddb953471cea87e0",
+  "_key": "!macros!ddb953471cea87e0",
+  "name": "Descanso del grupo",
+  "type": "script",
+  "img": "icons/svg/sleep.svg",
+  "command": "for (const a of game.actors.filter(a => a.type === \"character\")) await game.hitos.Drama.restActor(a);\nui.notifications.info(\"Aspectos recuperados.\");",
+  "scope": "global",
+  "folder": null,
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

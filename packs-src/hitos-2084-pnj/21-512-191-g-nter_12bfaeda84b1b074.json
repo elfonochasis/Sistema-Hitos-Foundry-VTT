@@ -3,7 +3,7 @@
   "_key": "!actors!12bfaeda84b1b074",
   "name": "21 512 191 «günter»",
   "type": "npc",
-  "img": "systems/hitos/assets/icons/npc.svg",
+  "img": "systems/hitos/assets/tokens/humano.svg",
   "system": {
     "concepto": "Tabernero clandestino",
     "atributos": {
@@ -133,7 +133,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.0.0"
+        "systemVersion": "2.1.0"
       }
     },
     {
@@ -158,7 +158,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.0.0"
+        "systemVersion": "2.1.0"
       }
     }
   ],
@@ -176,7 +176,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.0.0"
+    "systemVersion": "2.1.0"
   },
   "prototypeToken": {
     "name": "21 512 191 «günter»",
@@ -187,7 +187,19 @@
     "displayBars": 20,
     "disposition": -1,
     "texture": {
-      "src": "systems/hitos/assets/icons/npc.svg"
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#2a6ebb",
+        "background": "#e6e9ec"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
     }
   }
 }

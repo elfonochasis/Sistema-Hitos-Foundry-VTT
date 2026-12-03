@@ -3,7 +3,7 @@
   "_key": "!actors!7527e63ee93b1f26",
   "name": "Perro grande",
   "type": "npc",
-  "img": "systems/hitos/assets/icons/npc.svg",
+  "img": "systems/hitos/assets/tokens/animal.svg",
   "system": {
     "concepto": "Animal doméstico",
     "atributos": {
@@ -82,7 +82,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.0.0"
+    "systemVersion": "2.1.0"
   },
   "prototypeToken": {
     "name": "Perro grande",
@@ -93,7 +93,19 @@
     "displayBars": 20,
     "disposition": -1,
     "texture": {
-      "src": "systems/hitos/assets/icons/npc.svg"
+      "src": "systems/hitos/assets/tokens/animal.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#0f6b74",
+        "background": "#1d2a33"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
     }
   }
 }

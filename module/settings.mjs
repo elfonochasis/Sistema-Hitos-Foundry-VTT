@@ -53,6 +53,58 @@ export function registerSettings() {
     onChange: () => document.body.classList.toggle("hitos-chat-themed", game.settings.get("hitos", "themeChat"))
   });
 
+  game.settings.register("hitos", "autoStatus", {
+    name: "Hitos.Settings.AutoStatus.Name",
+    hint: "Hitos.Settings.AutoStatus.Hint",
+    scope: "world",
+    config: true,
+    type: Boolean,
+    default: true
+  });
+
+  game.settings.register("hitos", "tokenRings", {
+    name: "Hitos.Settings.TokenRings.Name",
+    hint: "Hitos.Settings.TokenRings.Hint",
+    scope: "world",
+    config: true,
+    type: Boolean,
+    default: true
+  });
+
+  game.settings.register("hitos", "groupMinions", {
+    name: "Hitos.Settings.GroupMinions.Name",
+    hint: "Hitos.Settings.GroupMinions.Hint",
+    scope: "world",
+    config: true,
+    type: Boolean,
+    default: true
+  });
+
+  game.settings.register("hitos", "movement", {
+    name: "Hitos.Settings.Movement.Name",
+    hint: "Hitos.Settings.Movement.Hint",
+    scope: "world",
+    config: true,
+    type: Number,
+    default: 10
+  });
+
+  game.settings.register("hitos", "showWelcome", {
+    name: "Hitos.Settings.Welcome.Name",
+    hint: "Hitos.Settings.Welcome.Hint",
+    scope: "client",
+    config: true,
+    type: Boolean,
+    default: true
+  });
+
+  game.settings.register("hitos", "welcomeSeen", {
+    scope: "client",
+    config: false,
+    type: String,
+    default: ""
+  });
+
   game.settings.register("hitos", "gameChosen", {
     scope: "world",
     config: false,

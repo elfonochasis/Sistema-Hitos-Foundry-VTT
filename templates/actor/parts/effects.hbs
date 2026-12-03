@@ -1,0 +1,20 @@
+<section class="hitos-panel hitos-panel--effects">
+  <h3 class="hitos-panel__title">{{localize "Hitos.Efecto.Titulo"}}
+    {{#if editable}}<a class="hitos-panel__add" data-action="effectCreate" title="{{localize 'Hitos.Anadir'}}"><i class="fa-solid fa-plus"></i></a>{{/if}}</h3>
+  <ol class="hitos-list">
+    {{#each effects}}
+    <li class="hitos-item hitos-effect {{#if disabled}}is-disabled{{/if}} {{#if suppressed}}is-suppressed{{/if}}" data-effect-uuid="{{uuid}}">
+      <img class="hitos-item__img" src="{{img}}" alt=""/>
+      <a class="hitos-item__name" data-action="effectEdit">{{name}}</a>
+      <span class="hitos-item__summary">{{changes}}{{#if source}} · <i>{{source}}</i>{{/if}}{{#if duration}} · {{duration}}{{/if}}</span>
+      <span class="hitos-item__controls">
+        <a data-action="effectToggle" title="{{localize 'Hitos.Efecto.Activar'}}"><i class="fa-solid {{#if disabled}}fa-toggle-off{{else}}fa-toggle-on{{/if}}"></i></a>
+        <a data-action="effectEdit" title="{{localize 'Hitos.Editar'}}"><i class="fa-solid fa-pen"></i></a>
+        {{#unless source}}<a data-action="effectDelete" title="{{localize 'Hitos.Borrar'}}"><i class="fa-solid fa-trash"></i></a>{{/unless}}
+      </span>
+    </li>
+    {{else}}
+    <li class="hitos-empty">{{localize "Hitos.Efecto.Ninguno"}}</li>
+    {{/each}}
+  </ol>
+</section>

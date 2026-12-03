@@ -10,6 +10,7 @@
     "damage": "",
     "coste": "1 punto de cobertura",
     "fuente": "Unrealms, pág. 60",
+    "alertaAIT": false,
     "description": "<p>Barrera invisible: +2 a la Defensa del blanco.</p><p><i>Lanzar un glifo es una prueba de la habilidad arcana correspondiente y consume puntos de cobertura; un glifo mal ocultado puede alertar a la AIT.</i></p>"
   },
   "effects": [],
@@ -22,6 +23,6 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.0.0"
+    "systemVersion": "2.1.0"
   }
 }

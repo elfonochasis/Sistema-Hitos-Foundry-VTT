@@ -1,4 +1,4 @@
-<li class="hitos-item draggable {{#if system.equipped}}equipped{{/if}}" data-item-id="{{id}}" draggable="true">
+<li class="hitos-item draggable {{#if treta}}is-treta{{/if}} {{#if system.equipped}}equipped{{/if}}" data-item-id="{{id}}" draggable="true">
   <img class="hitos-item__img" src="{{img}}" alt="" {{#if rollable}}data-action="rollItem"{{else}}data-action="itemEdit"{{/if}}/>
   <a class="hitos-item__name {{#if rollable}}rollable{{/if}}" {{#if rollable}}data-action="rollItem"{{else}}data-action="itemEdit"{{/if}}>{{name}}</a>
   <span class="hitos-item__summary">{{summary}}</span>
@@ -8,6 +8,8 @@
     <span class="hitos-item__qty">{{system.quantity}}</span>
     <a data-action="itemQuantity" data-delta="1" title="+1"><i class="fa-solid fa-plus"></i></a>
     {{/if}}
+    {{#if consumable}}<a data-action="itemConsume" title="{{localize 'Hitos.Pocion.Consumir'}}"><i class="fa-solid fa-flask"></i></a>{{/if}}
+    {{#if ritual}}<a data-action="ritualReset" title="{{localize 'Hitos.Ritual.Reiniciar'}}"><i class="fa-solid fa-arrow-rotate-left"></i></a>{{/if}}
     {{#if equip}}<a class="{{#if system.equipped}}active{{/if}}" data-action="itemToggle" title="{{localize 'Hitos.Equipar'}}"><i class="fa-solid fa-shield-halved"></i></a>{{/if}}
     <a data-action="itemPost" title="{{localize 'Hitos.MostrarChat'}}"><i class="fa-solid fa-comment"></i></a>
     <a data-action="itemEdit" title="{{localize 'Hitos.Editar'}}"><i class="fa-solid fa-pen"></i></a>

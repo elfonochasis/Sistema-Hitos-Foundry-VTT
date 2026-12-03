@@ -3,7 +3,7 @@
   "_key": "!actors!3a7d6f962a996ef0",
   "name": "Krant Delcamino",
   "type": "npc",
-  "img": "systems/hitos/assets/icons/npc.svg",
+  "img": "systems/hitos/assets/tokens/humano.svg",
   "system": {
     "concepto": "Comerciante necesitado",
     "atributos": {
@@ -112,7 +112,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.0.0"
+    "systemVersion": "2.1.0"
   },
   "prototypeToken": {
     "name": "Krant Delcamino",
@@ -123,7 +123,19 @@
     "displayBars": 20,
     "disposition": -1,
     "texture": {
-      "src": "systems/hitos/assets/icons/npc.svg"
+      "src": "systems/hitos/assets/tokens/humano.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#b5531c",
+        "background": "#2b1d12"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
     }
   }
 }

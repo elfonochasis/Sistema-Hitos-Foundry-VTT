@@ -39,6 +39,18 @@
       <label class="hitos-field"><span>{{localize "Hitos.ArmaDanio"}}</span><input type="text" name="system.damage" value="{{system.damage}}"/></label>
       <label class="hitos-field"><span>{{localize "Hitos.Degeneracion.Titulo"}}</span><input type="text" name="system.degeneracion" value="{{system.degeneracion}}"/></label>
       <label class="hitos-field hitos-span"><span>{{localize "Hitos.Componentes"}}</span><input type="text" name="system.componentes" value="{{system.componentes}}"/></label>
+      {{#if (hitosEq system.categoria "treta")}}
+      <label class="hitos-field"><span>{{localize "Hitos.Treta.Escuela"}}</span><input type="text" name="system.escuela" value="{{system.escuela}}"/></label>
+      <label class="hitos-field"><span>{{localize "Hitos.Treta.Maestria"}}</span><input type="number" name="system.maestria" value="{{system.maestria}}"/></label>
+      <label class="hitos-field"><span>{{localize "Hitos.Treta.NivelDanio"}}</span><input type="number" name="system.danioNivel" value="{{system.danioNivel}}"/></label>
+      <label class="hitos-field hitos-span"><span>{{localize "Hitos.Treta.Beneficio"}}</span><input type="text" name="system.beneficio" value="{{system.beneficio}}"/></label>
+      <label class="hitos-field hitos-span"><span>{{localize "Hitos.Treta.Perjuicio"}}</span><input type="text" name="system.perjuicio" value="{{system.perjuicio}}"/></label>
+      {{/if}}
+      <label class="hitos-field"><span>{{localize "Hitos.Ritual.Exitos"}}</span>
+        <span class="hitos-pair"><input type="number" name="system.exitos.value" value="{{system.exitos.value}}"/> / <input type="number" name="system.exitos.max" value="{{system.exitos.max}}"/></span></label>
+      {{#if (hitosEq system.categoria "glifo")}}
+      <label class="hitos-check"><input type="checkbox" name="system.alertaAIT" {{checked system.alertaAIT}}/> {{localize "Hitos.Glifo.AlertaSiempre"}}</label>
+      {{/if}}
     {{/if}}
     {{#if isImplant}}
       <label class="hitos-field"><span>{{localize "Hitos.Tipo"}}</span>
@@ -62,6 +74,23 @@
     {{/if}}
     <label class="hitos-field hitos-span"><span>{{localize "Hitos.AspectosImplicitos"}}</span><input type="text" name="system.aspectos" value="{{system.aspectos}}" placeholder="{{localize 'Hitos.AspectosEjemplo'}}"/></label>
   </div>
+  <section class="hitos-panel hitos-panel--effects">
+    <h3 class="hitos-panel__title">{{localize "Hitos.Efecto.Titulo"}}
+      {{#if editable}}<a class="hitos-panel__add" data-action="effectCreate" title="{{localize 'Hitos.Anadir'}}"><i class="fa-solid fa-plus"></i></a>{{/if}}</h3>
+    <ol class="hitos-list">
+      {{#each effects}}
+      <li class="hitos-item hitos-effect {{#if disabled}}is-disabled{{/if}}" data-effect-id="{{id}}">
+        <img class="hitos-item__img" src="{{img}}" alt=""/>
+        <a class="hitos-item__name" data-action="effectEdit">{{name}}</a>
+        <span class="hitos-item__summary">{{changes}}{{#unless transfer}} · {{localize "Hitos.Efecto.AlUsar"}}{{/unless}}</span>
+        <span class="hitos-item__controls">
+          <a data-action="effectEdit"><i class="fa-solid fa-pen"></i></a>
+          <a data-action="effectDelete"><i class="fa-solid fa-trash"></i></a>
+        </span>
+      </li>
+      {{else}}<li class="hitos-empty">{{localize "Hitos.Efecto.ItemHint"}}</li>{{/each}}
+    </ol>
+  </section>
   <section class="hitos-panel">
     <h3 class="hitos-panel__title">{{localize "Hitos.Descripcion"}}</h3>
     {{#if editable}}

@@ -9,8 +9,30 @@ export class HitosItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
     classes: ["hitos", "sheet", "item"],
     position: { width: 560, height: 560 },
     window: { resizable: true },
-    form: { submitOnChange: true }
+    form: { submitOnChange: true },
+    actions: {
+      effectCreate: HitosItemSheet.#onEffectCreate,
+      effectEdit: HitosItemSheet.#onEffectEdit,
+      effectDelete: HitosItemSheet.#onEffectDelete
+    }
   };
+
+  static async #onEffectCreate() {
+    const consumable = this.item.type === "poder" && this.item.system.categoria === "alquimia";
+    const [effect] = await this.item.createEmbeddedDocuments("ActiveEffect", [{
+      name: this.item.name, img: this.item.img, transfer: !consumable,
+      duration: consumable ? { rounds: 10 } : {}
+    }]);
+    effect?.sheet.render(true);
+  }
+
+  static #onEffectEdit(event, target) {
+    this.item.effects.get(target.closest("[data-effect-id]")?.dataset.effectId)?.sheet.render(true);
+  }
+
+  static async #onEffectDelete(event, target) {
+    await this.item.effects.get(target.closest("[data-effect-id]")?.dataset.effectId)?.delete();
+  }
 
   static PARTS = {
     header: { template: "systems/hitos/templates/item/header.hbs" },
@@ -52,6 +74,10 @@ export class HitosItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
       isImplant: item.type === "implante",
       isRace: item.type === "raza",
       isGear: item.type === "item",
+      effects: item.effects.map(e => ({
+        id: e.id, name: e.name, img: e.img, disabled: e.disabled, transfer: e.transfer,
+        changes: e.changes.map(c => `${c.key.replace(/^system\./, "")} ${c.value}`).join(", ")
+      })),
       enrichedDescription: await TextEditor.enrichHTML(item.system.description, { relativeTo: item, secrets: item.isOwner })
     });
     return context;

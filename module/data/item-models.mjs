@@ -65,7 +65,16 @@ export class HitosPowerData extends foundry.abstract.TypeDataModel {
       alcance: str(),
       damage: str(),              // daño, si es un poder ofensivo
       componentes: str(),         // pociones, tomos y objetos: componentes o poderes contenidos
-      tiradaRequerida: bool(true)
+      tiradaRequerida: bool(true),
+      // Tretas de esgrima (Taura)
+      escuela: str(),
+      maestria: num(0),
+      beneficio: str(),
+      perjuicio: str(),
+      danioNivel: num(0),         // niveles de daño que suma o resta la treta
+      // Rituales que exigen varios éxitos (Mundo roto)
+      exitos: new foundry.data.fields.SchemaField({ value: num(0), max: num(1) }),
+      alertaAIT: bool(false)      // Unrealms: el glifo alerta siempre a la AIT
     };
   }
 }

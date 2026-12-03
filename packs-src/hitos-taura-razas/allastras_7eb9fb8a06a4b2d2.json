@@ -13,7 +13,38 @@
     "fuente": "Taura, pág. 35",
     "description": "<p>Pueblo alado de vista aguda. Vuelan, tienen garras retráctiles (daño m, lacerante) y huesos huecos que se quiebran con facilidad ante el daño aplastante.</p><ul><li><b>Bonificación de característica:</b> +1 Fortaleza</li><li><b>Rasgos:</b> Aspecto: Ojos de águila. Talento: Alado. Arma: Garras retráctiles (m, lacerante)</li><li><b>Taras:</b> Secuela: Huesos huecos</li><li><b>Época jugable:</b> Presente</li></ul><p><i>Los aspectos raciales indican entre paréntesis las características a las que pueden asociarse. Cuantos más rasgos raciales tiene una raza, menos margen deja para personalizar al personaje.</i></p>"
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "8802303a8f4be8c0",
+      "_key": "!items.effects!7eb9fb8a06a4b2d2.8802303a8f4be8c0",
+      "name": "+1 Fortaleza",
+      "img": "systems/hitos/assets/icons/race.svg",
+      "changes": [
+        {
+          "key": "system.atributos.for.value",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "description": "",
+      "origin": null,
+      "statuses": [],
+      "flags": {},
+      "tint": "#ffffff",
+      "type": "base",
+      "system": {},
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
   "flags": {},
   "folder": null,
   "sort": 400,
@@ -23,6 +54,6 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.0.0"
+    "systemVersion": "2.1.0"
   }
 }

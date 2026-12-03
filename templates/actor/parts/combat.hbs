@@ -20,6 +20,13 @@
           <p class="hitos-hint">{{hint}}</p>
         </div>
         {{/if}}{{/each}}
+        {{#if toxicidad}}
+        <div class="hitos-stat-line hitos-toxicity {{#if toxicidad.intoxicado}}warning{{/if}}" title="{{localize 'Hitos.Taura.ToxicidadHint'}}">
+          <span><i class="fa-solid fa-flask"></i> {{localize "Hitos.Taura.Toxicidad"}}</span>
+          <span class="hitos-pair"><input type="number" name="system.taura.toxicidad.value" value="{{toxicidad.value}}"/> / {{toxicidad.max}}</span>
+          {{#if toxicidad.intoxicado}}<span class="hitos-warning"><i class="fa-solid fa-skull-crossbones"></i> {{localize "Hitos.Taura.Intoxicado"}}</span>{{/if}}
+        </div>
+        {{/if}}
         <div class="hitos-status"><span>{{localize "Hitos.Estado"}}:</span> <b>{{system.resistencia.status}}</b>
           {{#if system.taura.penalizacionFisica}}<span class="hitos-mod">{{hitosSigned system.taura.penalizacionFisica}} {{localize "Hitos.Taura.Fisicas"}}</span>{{/if}}
           {{#if system.taura.penalizacionSocial}}<span class="hitos-mod">{{hitosSigned system.taura.penalizacionSocial}} {{localize "Hitos.Taura.Sociales"}}</span>{{/if}}

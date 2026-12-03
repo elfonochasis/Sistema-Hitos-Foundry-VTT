@@ -1,4 +1,4 @@
-<div class="hitos-card hitos-theme-{{theme}} {{#if crit.critical}}is-critical{{/if}} {{#if crit.fumble}}is-fumble{{/if}}">
+<div class="hitos-card hitos-theme-{{theme}} {{#if crit.critical}}is-critical{{/if}} {{#if crit.fumble}}is-fumble{{/if}} {{#if (hitosEq success true)}}is-success{{/if}} {{#if (hitosEq success false)}}is-failure{{/if}}">
   <header class="hitos-card__head">
     <h3>{{title}}</h3>
     {{#if subtitle}}<span class="hitos-card__sub">{{subtitle}}</span>{{/if}}
@@ -16,30 +16,68 @@
   <div class="hitos-card__total">
     <span class="hitos-card__label">{{localize "Hitos.Roll.Resultado"}}</span>
     <span class="hitos-card__value">{{total}}</span>
+    {{#if (hitosDefined difficulty)}}
+    <span class="hitos-card__vs">{{localize "Hitos.Roll.Contra"}} {{difficulty}}</span>
+    {{/if}}
   </div>
   {{#if crit.critical}}<div class="hitos-card__banner crit">{{localize "Hitos.Roll.Critico"}}{{#if (hitosEq crit.level 3)}} ×3{{/if}}</div>{{/if}}
   {{#if crit.fumble}}<div class="hitos-card__banner fumble">{{localize "Hitos.Roll.Pifia"}}</div>{{/if}}
-  {{#if target}}
-  <div class="hitos-card__target {{#if target.hit}}hit{{else}}miss{{/if}}">
-    {{target.name}} · {{localize "Hitos.Defensa"}} {{target.defensa}} →
-    <b>{{#if target.hit}}{{localize "Hitos.Roll.Impacta"}}{{else}}{{localize "Hitos.Roll.Falla"}}{{/if}}</b>
+  {{#if opposed}}
+  <div class="hitos-card__outcome {{#if success}}success{{else}}failure{{/if}}">
+    {{opposed.name}} ({{opposed.total}}) →
+    <b>{{#if success}}{{localize "Hitos.Enfrentada.Gana"}}{{else}}{{localize "Hitos.Enfrentada.Pierde"}}{{/if}}</b>
   </div>
+  {{else}}{{#if (hitosDefined success)}}
+  <div class="hitos-card__outcome {{#if success}}success{{else}}failure{{/if}}">
+    <b>{{#if success}}{{localize "Hitos.Roll.Exito"}}{{else}}{{localize "Hitos.Roll.Fracaso"}}{{/if}}</b>
+    <span>({{localize "Hitos.Roll.Margen"}} {{hitosSigned margin}})</span>
+  </div>
+  {{/if}}{{/if}}
+  {{#if tretas.length}}
+  <ul class="hitos-card__tretas">
+    {{#each tretas}}
+    <li><b>{{name}}</b> ({{maestria}}): {{#if (hitosAnyHit ../targets ../success)}}{{beneficio}}{{else}}<span class="hitos-negative">{{perjuicio}}</span>{{/if}}</li>
+    {{/each}}
+  </ul>
+  {{/if}}
+  {{#if targets.length}}
+  <ul class="hitos-card__targets">
+    {{#each targets}}
+    <li class="hitos-card__target {{#if hit}}hit{{else}}miss{{/if}}">
+      <img src="{{img}}" alt=""/>
+      <span class="hitos-card__target-name">{{name}}{{#if vehicle}} <i class="fa-solid fa-car-side" title="{{localize 'TYPES.Actor.vehicle'}}"></i>{{/if}}</span>
+      <span>{{localize "Hitos.Defensa"}} {{defensa}}</span>
+      <b>{{#if hit}}{{localize "Hitos.Roll.Impacta"}}{{else}}{{localize "Hitos.Roll.Falla"}}{{/if}}</b>
+      {{#if hit}}{{#if ../damage}}
+      <a data-hitos-action="damage" data-index="{{@index}}" title="{{localize 'Hitos.Danio.Aplicar'}}"><i class="fa-solid fa-heart-crack"></i></a>
+      {{/if}}{{/if}}
+    </li>
+    {{/each}}
+  </ul>
   {{/if}}
   {{#if damage}}
   <div class="hitos-card__damage">
     <span class="hitos-card__label">{{localize "Hitos.Roll.Dano"}}</span>
     <span class="hitos-card__value">{{damage.total}}</span>
     <small>{{damage.formula}} = {{damage.parts}} {{#if damage.bonus}}{{hitosSigned damage.bonus}} (BD){{/if}}{{#if (hitosEq damage.multiplier 1)}}{{else}} ×{{damage.multiplier}}{{/if}}{{#if damage.tipo}} · {{damage.tipo}}{{/if}}</small>
+    {{#if vehicleDamage}}<small class="hitos-card__vehicle"><i class="fa-solid fa-car-side"></i> {{localize "Hitos.Vehiculo.DanioContra"}}: <b>{{vehicleDamage.total}}</b> ({{vehicleDamage.formula}})</small>{{/if}}
   </div>
   {{/if}}
+  {{#if notes.length}}<ul class="hitos-card__notes">{{#each notes}}<li>{{this}}</li>{{/each}}</ul>{{/if}}
+  {{#if aitAlert}}<div class="hitos-card__banner fumble"><i class="fa-solid fa-satellite-dish"></i> {{localize "Hitos.Glifo.AIT"}}</div>{{/if}}
   <details class="hitos-card__mods">
-    <summary>{{localize "Hitos.Roll.Modificador"}}: {{hitosSigned modTotal}}</summary>
-    <ul>{{#each mods}}<li><span>{{label}}</span><span>{{hitosSigned value}}</span></li>{{/each}}</ul>
+    <summary>{{localize "Hitos.Roll.Desglose"}}: {{#if aspect}}{{value}}{{else}}C {{value}}{{/if}} {{hitosSigned modTotal}} = {{total}}</summary>
+    <ul>
+      <li><span>{{#if (hitosEq aspect "positive")}}{{localize "Hitos.Aspecto.Positivo"}}{{else}}{{#if (hitosEq aspect "negative")}}{{localize "Hitos.Aspecto.Negativo"}}{{else}}{{localize "Hitos.Roll.DadoCentral"}}{{/if}}{{/if}}</span><span>{{value}}</span></li>
+      {{#each mods}}<li><span>{{label}}</span><span>{{hitosSigned value}}</span></li>{{/each}}
+    </ul>
   </details>
   <footer class="hitos-card__buttons">
     <button type="button" data-hitos-action="aspect"><i class="fa-solid fa-masks-theater"></i> {{localize "Hitos.Aspecto.Activar"}}</button>
+    {{#unless opposed}}<button type="button" data-hitos-action="oppose" title="{{localize 'Hitos.Enfrentada.Hint'}}"><i class="fa-solid fa-people-arrows"></i></button>{{/unless}}
     {{#if damage}}
-    <button type="button" data-hitos-action="damage"><i class="fa-solid fa-heart-crack"></i> {{localize "Hitos.Danio.Aplicar"}}</button>
+    <button type="button" data-hitos-action="damage" title="{{localize 'Hitos.Danio.AplicarHint'}}"><i class="fa-solid fa-heart-crack"></i> {{localize "Hitos.Danio.Aplicar"}}</button>
+    <button type="button" data-hitos-action="damage-half" title="{{localize 'Hitos.Danio.MitadHint'}}"><i class="fa-solid fa-circle-half-stroke"></i></button>
     <button type="button" data-hitos-action="damage-noarmor" title="{{localize 'Hitos.Danio.SinArmaduraHint'}}"><i class="fa-solid fa-shield-slash"></i></button>
     {{/if}}
   </footer>

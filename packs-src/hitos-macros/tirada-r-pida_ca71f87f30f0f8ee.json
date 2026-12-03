@@ -1,0 +1,20 @@
+{
+  "_id": "ca71f87f30f0f8ee",
+  "_key": "!macros!ca71f87f30f0f8ee",
+  "name": "Tirada rápida",
+  "type": "script",
+  "img": "icons/svg/d20-black.svg",
+  "command": "// Tira la característica y habilidad indicadas para el token seleccionado.\ngame.hitos.roll({ attribute: \"ref\", skill: \"percepcion\", difficulty: 15 });",
+  "scope": "global",
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

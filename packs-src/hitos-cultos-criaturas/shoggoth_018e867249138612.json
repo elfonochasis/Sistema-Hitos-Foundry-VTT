@@ -3,7 +3,7 @@
   "_key": "!actors!018e867249138612",
   "name": "Shoggoth",
   "type": "npc",
-  "img": "systems/hitos/assets/icons/npc.svg",
+  "img": "systems/hitos/assets/tokens/horror.svg",
   "system": {
     "concepto": "Monstruosidad que ha roto sus cadenas",
     "atributos": {
@@ -106,7 +106,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.0.0"
+        "systemVersion": "2.1.0"
       }
     },
     {
@@ -129,7 +129,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.0.0"
+        "systemVersion": "2.1.0"
       }
     }
   ],
@@ -147,7 +147,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.0.0"
+    "systemVersion": "2.1.0"
   },
   "prototypeToken": {
     "name": "Shoggoth",
@@ -158,7 +158,19 @@
     "displayBars": 20,
     "disposition": -1,
     "texture": {
-      "src": "systems/hitos/assets/icons/npc.svg"
+      "src": "systems/hitos/assets/tokens/horror.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#8fb04a",
+        "background": "#0e0d0a"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
     }
   }
 }

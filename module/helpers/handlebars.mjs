@@ -8,6 +8,13 @@ export function registerHandlebars() {
   H.registerHelper("hitosEq", (a, b) => a === b);
   H.registerHelper("hitosIncludes", (arr, v) => Array.isArray(arr) && arr.includes(v));
   H.registerHelper("hitosAdd", (a, b) => (Number(a) || 0) + (Number(b) || 0));
+  H.registerHelper("hitosDefined", v => v !== null && v !== undefined && v !== "");
+  H.registerHelper("hitosString", v => (v === null || v === undefined) ? "" : String(v));
+  H.registerHelper("hitosAnyHit", (targets, success) => success === true || (Array.isArray(targets) && targets.some(t => t.hit)));
+  H.registerHelper("hitosPercent", (value, max) => {
+    const m = Number(max) || 0;
+    return m ? Math.max(0, Math.min(100, Math.round(((Number(value) || 0) / m) * 100))) : 0;
+  });
   H.registerHelper("hitosStrip", html => String(html ?? "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim());
 
   // Ayudantes antiguos conservados por compatibilidad con plantillas de usuarios.
@@ -26,6 +33,8 @@ export function registerHandlebars() {
   return foundry.applications.handlebars.loadTemplates({
     "hitos.item-row": "systems/hitos/templates/actor/parts/item-row.hbs",
     "hitos.aspect": "systems/hitos/templates/actor/parts/aspect.hbs",
-    "hitos.hitos-block": "systems/hitos/templates/actor/parts/hitos-block.hbs"
+    "hitos.hitos-block": "systems/hitos/templates/actor/parts/hitos-block.hbs",
+    "hitos.effects": "systems/hitos/templates/actor/parts/effects.hbs",
+    "hitos.estados": "systems/hitos/templates/actor/parts/estados.hbs"
   });
 }

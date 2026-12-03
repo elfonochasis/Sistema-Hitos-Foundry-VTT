@@ -1,4 +1,7 @@
 <section class="tab hitos-tab {{tab.cssClass}}" data-group="primary" data-tab="items">
+  <div class="hitos-row hitos-money">
+    <label class="hitos-field"><span><i class="fa-solid fa-coins"></i> {{localize "Hitos.Dinero"}}</span><input type="number" name="system.dinero" value="{{system.dinero}}"/></label>
+  </div>
   <section class="hitos-panel">
     <h3 class="hitos-panel__title">{{localize "Hitos.Inventario"}}
       {{#if editable}}<a class="hitos-panel__add" data-action="itemCreate" data-type="item"><i class="fa-solid fa-plus"></i></a>{{/if}}</h3>
@@ -24,6 +27,7 @@
     </ol>
   </section>
   {{/if}}
+  {{> "hitos.effects"}}
   <section class="hitos-panel">
     <h3 class="hitos-panel__title">{{localize "Hitos.Extras"}}</h3>
     {{#if editable}}

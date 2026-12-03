@@ -1,0 +1,101 @@
+# Publica una versión del sistema cada vez que se crea una release en GitHub.
+#
+# 1. Toma la versión de la etiqueta (v2.1.0 → 2.1.0).
+# 2. Actualiza system.json: version, manifest y download.
+# 3. Compila los compendios desde packs-src y empaqueta hitos.zip.
+# 4. Sube system.json y hitos.zip a la release.
+# 5. Guarda el system.json actualizado en la rama principal.
+#
+# El manifest apunta a releases/latest/download/system.json, así que Foundry
+# siempre encuentra la última versión publicada sin tocar nada a mano.
+name: Publicar versión
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Etiqueta de una release ya creada (por ejemplo v2.1.0)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      TAG: ${{ github.event.release.tag_name || inputs.tag }}
+      REPO: ${{ github.repository }}
+      BRANCH: ${{ github.event.repository.default_branch }}
+    steps:
+      - name: Descargar el código de la etiqueta
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ env.TAG }}
+          fetch-depth: 0
+
+      - name: Calcular versión y URLs
+        id: meta
+        run: |
+          VERSION="${TAG#v}"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "manifest=https://github.com/$REPO/releases/latest/download/system.json" >> "$GITHUB_OUTPUT"
+          echo "download=https://github.com/$REPO/releases/download/$TAG/hitos.zip" >> "$GITHUB_OUTPUT"
+
+      - name: Actualizar system.json
+        run: |
+          jq --arg v "${{ steps.meta.outputs.version }}" \
+             --arg m "${{ steps.meta.outputs.manifest }}" \
+             --arg d "${{ steps.meta.outputs.download }}" \
+             --arg u "https://github.com/$REPO" \
+             '.version = $v | .manifest = $m | .download = $d | .url = $u' \
+             system.json > system.tmp && mv system.tmp system.json
+          jq --arg v "${{ steps.meta.outputs.version }}" '.version = $v' package.json > package.tmp && mv package.tmp package.json
+          cat system.json | jq '{version, manifest, download}'
+
+      - name: Preparar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Compilar compendios
+        run: |
+          npm install --no-audit --no-fund
+          npm run packs
+          find packs -name 'LOCK' -o -name 'LOG' -o -name 'LOG.old' | xargs rm -f
+
+      - name: Empaquetar hitos.zip
+        run: |
+          zip -r hitos.zip system.json README.md module templates css lang assets packs \
+            -x '*.DS_Store' 'packs/**/LOCK' 'packs/**/LOG*'
+          [ -f LICENSE ] && zip hitos.zip LICENSE || true
+          ls -lh hitos.zip
+
+      - name: Subir los archivos a la release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ env.TAG }}
+          files: |
+            system.json
+            hitos.zip
+          fail_on_unmatched_files: true
+
+      - name: Guardar el manifest en la rama principal
+        run: |
+          cp system.json /tmp/system.json
+          cp package.json /tmp/package.json
+          git fetch origin "$BRANCH"
+          git checkout -B "$BRANCH" "origin/$BRANCH"
+          cp /tmp/system.json system.json
+          cp /tmp/package.json package.json
+          if git diff --quiet -- system.json package.json; then
+            echo "El manifest ya estaba al día."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add system.json package.json
+          git commit -m "Manifest: versión ${{ steps.meta.outputs.version }} [skip ci]"
+          git push origin "HEAD:$BRANCH"

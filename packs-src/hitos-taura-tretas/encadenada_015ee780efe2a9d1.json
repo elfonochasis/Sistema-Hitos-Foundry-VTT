@@ -1,0 +1,30 @@
+{
+  "_id": "015ee780efe2a9d1",
+  "_key": "!items!015ee780efe2a9d1",
+  "name": "Encadenada",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "categoria": "treta",
+    "escuela": "Esgrima común",
+    "maestria": 3,
+    "beneficio": "Generas «Desequilibrado» y causas 1 punto de Fatiga gratis.",
+    "perjuicio": "Ninguno.",
+    "danioNivel": 0,
+    "atributo": "ref",
+    "fuente": "Taura, pág. 82",
+    "description": "<p>Pasas por debajo de su hoja, estocas a la cadera y rematas al pecho.</p><ul><li><b>Escuela:</b> Esgrima común</li><li><b>Beneficio al tener éxito:</b> Generas «Desequilibrado» y causas 1 punto de Fatiga gratis.</li><li><b>Perjuicio al fracasar:</b> Ninguno.</li></ul><p><i>Declara las tretas antes de tirar con el arma predilecta de tu escuela (las generales valen para cualquier arma). La suma de Maestría no puede pasar de la mitad de tus Reflejos; las de Maestría 4 o 5 cuestan un punto dramático. Con éxito obtienes todos los beneficios; si fallas, todos los perjuicios. Los aspectos creados duran lo razonable (un turno para una finta, hasta recoger el arma para un desarme…).</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 2100,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

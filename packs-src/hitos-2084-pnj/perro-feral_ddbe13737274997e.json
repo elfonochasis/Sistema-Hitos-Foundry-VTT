@@ -3,7 +3,7 @@
   "_key": "!actors!ddbe13737274997e",
   "name": "Perro Feral",
   "type": "npc",
-  "img": "systems/hitos/assets/icons/npc.svg",
+  "img": "systems/hitos/assets/tokens/animal.svg",
   "system": {
     "concepto": "",
     "atributos": {
@@ -98,7 +98,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.0.0"
+        "systemVersion": "2.1.0"
       }
     },
     {
@@ -121,7 +121,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.0.0"
+        "systemVersion": "2.1.0"
       }
     }
   ],
@@ -139,7 +139,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.0.0"
+    "systemVersion": "2.1.0"
   },
   "prototypeToken": {
     "name": "Perro Feral",
@@ -150,7 +150,19 @@
     "displayBars": 20,
     "disposition": -1,
     "texture": {
-      "src": "systems/hitos/assets/icons/npc.svg"
+      "src": "systems/hitos/assets/tokens/animal.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#2a6ebb",
+        "background": "#e6e9ec"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
     }
   }
 }

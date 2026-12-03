@@ -14,7 +14,38 @@
     "fuente": "Unrealms, pág. 26",
     "description": "<p>Seres de aspecto insectoide o arácnido, con quitina, miembros extra y a veces alas. Muy jerárquicos con los suyos y depredadores con los demás; sus movimientos bruscos ponen nervioso a cualquiera.</p><ul><li><b>Característica irreal:</b> Fortaleza o Reflejos (2 puntos extra en creación, máximo 12).</li><li><b>Rasgo racial común:</b> Armadura natural quitinosa — </li></ul><h3>Rasgos raciales (elige uno al crear; el resto se gana con la experiencia)</h3><ul><li><b>Alas planeadoras:</b> Alas de cuero o plumas para planear desde lo alto sin daño por caída; planeando, salta el triple de lo normal.</li><li><b>Arma natural (aguijón):</b> Cuernos, garras, fauces, aguijón o similar: ataca como con un arma ligera cuerpo a cuerpo (daño C salvo indicación).</li><li><b>Arma natural (miembros aserrados):</b> Cuernos, garras, fauces, aguijón o similar: ataca como con un arma ligera cuerpo a cuerpo (daño C salvo indicación).</li><li><b>Difícil de matar:</b> No sufre penalización por estar herido; solo al quedar incapacitado.</li><li><b>Miembros adicionales:</b> Más brazos o piernas: lleva más cosas, actúa más rápido o hace cosas a la vez (como recargar gratis); se pacta con el director.</li><li><b>Trepar cual arácnido:</b> Se adhiere a cualquier superficie y se desplaza por ella sin pruebas.</li><li><b>Visión 360°:</b> Campo visual completo: es casi imposible sorprenderle.</li></ul><h3>Tara racial (una)</h3><ul><li><b>Carácter difícil:</b> Su forma de ser resulta ofensiva: aspecto negativo en todas sus interacciones.</li><li><b>Sustancia exterminadora:</b> Una sustancia (plata, hierro frío, sal…) le da un aspecto negativo y le causa daño doble.</li></ul><p><b>Aspectos típicos:</b> Cazador, Gregario, Hiperactivo, Inquietante, Inquieto, Nervioso.</p><p><i>Los rasgos marcados con «requiere Drama» se activan gastando un punto dramático o agotando el aspecto. Cuando una tara da un aspecto negativo, se usa el dado m en las tiradas afectadas (o C si a la vez se activa un aspecto positivo).</i></p>"
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "f188bf67f87874e6",
+      "_key": "!items.effects!14886426aa4a62e6.f188bf67f87874e6",
+      "name": "Armadura natural quitinosa",
+      "img": "systems/hitos/assets/icons/race.svg",
+      "changes": [
+        {
+          "key": "system.bonos.rd",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "description": "",
+      "origin": null,
+      "statuses": [],
+      "flags": {},
+      "tint": "#ffffff",
+      "type": "base",
+      "system": {},
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
   "flags": {},
   "folder": null,
   "sort": 600,
@@ -24,6 +55,6 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.0.0"
+    "systemVersion": "2.1.0"
   }
 }

@@ -538,3 +538,120 @@ body.hitos-chat-themed .hitos-card__buttons button:hover { border-color: var(--h
   .hitos-attributes, .hitos-skills, .hitos-hitos-grid, .hitos-columns { grid-template-columns: 1fr; }
 }
 .application.hitos.sheet .window-content { container-type: inline-size; }
+
+/* ==========================================================================
+   2.1 — Tiradas, objetivos, efectos, buscador y mejoras visuales
+   ========================================================================== */
+
+/* Tarjeta de tirada */
+.hitos-card.is-critical { box-shadow: 0 0 0 2px #d4a017, 0 0 12px rgba(212, 160, 23, .55); }
+.hitos-card.is-fumble { box-shadow: 0 0 0 2px #8b1a1a, 0 0 12px rgba(139, 26, 26, .45); }
+.hitos-card.is-critical .hitos-die.max { animation: hitos-pulse 1.2s ease-in-out 2; }
+.hitos-card.is-fumble .hitos-die.min { animation: hitos-shake .4s ease-in-out 2; }
+@keyframes hitos-pulse { 50% { transform: scale(1.25); box-shadow: 0 0 10px gold; } }
+@keyframes hitos-shake { 25% { transform: translateX(-3px); } 75% { transform: translateX(3px); } }
+.hitos-card__vs { font-size: .8rem; opacity: .75; margin-left: .4rem; }
+.hitos-card__outcome { text-align: center; padding: .2rem .3rem; border-radius: 3px; margin: .2rem 0; font-size: .9rem; }
+.hitos-card__outcome.success { background: rgba(40, 140, 60, .2); }
+.hitos-card__outcome.failure { background: rgba(160, 40, 40, .18); }
+.hitos-card__outcome span { opacity: .75; font-size: .8rem; margin-left: .3rem; }
+.hitos-card__targets { list-style: none; margin: .25rem 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+.hitos-card__targets .hitos-card__target { display: grid; grid-template-columns: 22px 1fr auto auto auto; align-items: center; gap: .3rem; text-align: left; }
+.hitos-card__targets img { width: 22px; height: 22px; border: 0; border-radius: 50%; object-fit: cover; }
+.hitos-card__target-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hitos-card__vehicle { display: block; opacity: .85; }
+.hitos-card__notes { margin: .2rem 0; padding-left: 1rem; font-size: .82rem; }
+.hitos-card__note { font-size: .85rem; margin: .3rem .2rem; }
+.hitos-card__tretas { margin: .2rem 0; padding-left: 1rem; font-size: .82rem; }
+.hitos-card__buttons button { flex: 1 1 auto; min-width: 2rem; }
+.hitos-negative { color: #b22; }
+.hitos-inline-button { display: inline-flex; align-items: center; gap: .25rem; width: auto; height: auto; line-height: 1.4; padding: 0 .4rem; margin-left: .3rem; font-size: .8rem; }
+
+/* Diálogo de tirada */
+.hitos-roll-dialog fieldset { border: 1px solid var(--h-panel-border, #999); border-radius: 4px; padding: .3rem .5rem; margin: .4rem 0; }
+.hitos-roll-dialog legend { font-weight: 700; font-size: .85rem; padding: 0 .3rem; }
+.hitos-roll-dialog__aspect { display: flex; flex-wrap: wrap; gap: .2rem .8rem; }
+.hitos-roll-dialog__spend { flex-basis: 100%; opacity: .85; font-size: .85rem; }
+.hitos-roll-dialog__tretas { display: flex; flex-direction: column; gap: .15rem; max-height: 220px; overflow-y: auto; }
+.hitos-treta-option { display: flex; align-items: center; gap: .3rem; }
+.hitos-badge { display: inline-block; min-width: 1.2rem; text-align: center; border-radius: 8px; background: var(--h-accent, #0f6b74); color: #fff; font-size: .7rem; padding: 0 .3rem; }
+.hitos-roll-dialog .form-fields { display: flex; gap: .3rem; }
+.hitos-roll-dialog input[name=dificultadLibre] { max-width: 4rem; }
+
+/* Lista de jugadores */
+.hitos-player-drama { margin-left: auto; padding: 0 .35rem; font-size: .8rem; border-radius: 8px; background: rgba(0, 0, 0, .35); color: #f0d78c; white-space: nowrap; }
+
+/* Botones de directorio y ajustes */
+.hitos-directory-buttons, .hitos-settings-buttons { display: flex; flex-wrap: wrap; gap: 4px; margin: 4px 0; }
+.hitos-directory-buttons button, .hitos-settings-buttons button { flex: 1 1 auto; font-size: .8rem; line-height: 1.8; }
+
+/* Enlaces en línea */
+.hitos-inline-roll { display: inline-flex; align-items: center; gap: .2rem; padding: 0 .35rem; border: 1px solid var(--h-accent, #0f6b74); border-radius: 3px; background: color-mix(in srgb, var(--h-accent, #0f6b74) 12%, transparent); cursor: pointer; white-space: nowrap; }
+.hitos-inline-roll:hover { background: color-mix(in srgb, var(--h-accent, #0f6b74) 30%, transparent); }
+.hitos-broken-link { text-decoration: line-through dotted; opacity: .7; }
+
+/* Efectos y aspectos temporales */
+.hitos-effect.is-disabled, .hitos-effect.is-suppressed { opacity: .5; }
+.hitos-effect.is-suppressed .hitos-item__name { text-decoration: line-through; }
+.hitos-estados .hitos-talent { display: flex; gap: .3rem; align-items: center; }
+.hitos-money { margin-bottom: .4rem; }
+.hitos-item.is-treta .hitos-item__summary { font-style: italic; }
+
+/* Medidores */
+.hitos-meter { position: relative; width: 100%; height: 8px; border-radius: 4px; background: rgba(0, 0, 0, .25); overflow: hidden; margin-top: .2rem; }
+.hitos-meter__fill { height: 100%; background: linear-gradient(90deg, #2e9d5b, #e0c341); transition: width .3s ease; }
+.hitos-meter.warn .hitos-meter__fill { background: #e07b24; }
+.hitos-meter.danger .hitos-meter__fill { background: #c62828; animation: hitos-blink 1.2s infinite; }
+@keyframes hitos-blink { 50% { opacity: .55; } }
+.hitos-toxicity.warning, .hitos-counter--humanidad.warning { color: var(--h-damage, #b22); }
+
+/* Modo bloque de estadísticas */
+.hitos-statblock { padding: .5rem .8rem; display: flex; flex-direction: column; gap: .35rem; }
+.hitos-statblock__attrs { display: grid; grid-template-columns: repeat(4, 1fr); gap: .4rem; }
+.hitos-statblock__attr { display: grid; grid-template-columns: auto 3rem; gap: .2rem; align-items: center; background: var(--h-panel); border: 1px solid var(--h-panel-border); border-radius: var(--h-radius, 4px); padding: .2rem .3rem; }
+.hitos-statblock__attr a { font-family: var(--h-font-head); font-weight: 700; }
+.hitos-statblock__attr .hitos-aspect { grid-column: 1 / -1; font-size: .78rem; }
+.hitos-statblock__line { display: flex; flex-wrap: wrap; gap: .3rem 1rem; align-items: center; font-size: .9rem; border-bottom: 1px dashed var(--h-panel-border); padding-bottom: .2rem; }
+.hitos-statblock__line input { width: 3rem; display: inline-block; height: 1.5rem; }
+.hitos-statblock__status { font-weight: 700; color: var(--h-damage); }
+.hitos-statblock__skills { display: flex; flex-wrap: wrap; gap: .25rem; }
+.hitos-statblock__skill { border: 1px solid var(--h-panel-border); border-radius: 12px; padding: 0 .5rem; font-size: .85rem; background: var(--h-panel); }
+.hitos-statblock__hitos { margin: 0; padding-left: 1.1rem; }
+.hitos-statblock__hitos li.spent { text-decoration: line-through; opacity: .6; }
+.hitos-statblock__special { font-size: .88rem; }
+
+/* Buscador de compendios */
+.hitos-browser .window-content { padding: 0; }
+.hitos-browser__body { display: flex; flex-direction: column; height: 100%; padding: .5rem; gap: .3rem; }
+.hitos-browser__filters { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr; gap: .3rem; }
+.hitos-browser__list { flex: 1; overflow-y: auto; list-style: none; margin: 0; padding: 0; }
+.hitos-browser__entry { display: grid; grid-template-columns: 32px minmax(9rem, 1.2fr) 2fr minmax(6rem, 1fr); gap: .4rem; align-items: center; padding: 2px 4px; border-bottom: 1px solid rgba(0, 0, 0, .1); cursor: grab; }
+.hitos-browser__entry:hover { background: rgba(0, 0, 0, .06); }
+.hitos-browser__entry img { width: 32px; height: 32px; border: 0; object-fit: contain; }
+.hitos-browser__name { font-weight: 700; }
+.hitos-browser__summary, .hitos-browser__pack { font-size: .78rem; opacity: .75; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* Bienvenida */
+.hitos-welcome__hero { display: flex; gap: .8rem; align-items: center; padding: .6rem; border-radius: 6px; background: var(--h-head-bg); color: var(--h-head-ink); margin-bottom: .5rem; }
+.hitos-welcome__hero img { width: 72px; height: 72px; border: 0; }
+.hitos-welcome__hero h2 { margin: 0; border: 0; font-family: var(--h-font-head); color: inherit; }
+.hitos-welcome__hero p { margin: 0; opacity: .85; }
+.hitos-welcome__tips li { margin-bottom: .3rem; }
+.hitos-importer textarea { width: 100%; font-family: monospace; font-size: .8rem; }
+
+/* Pausa temática */
+body[class*="hitos-theme-"] #pause img { opacity: .9; animation-duration: 12s; }
+body.hitos-theme-core #pause img { content: url("../assets/themes/core.svg"); }
+body.hitos-theme-cultos #pause img { content: url("../assets/themes/cultos.svg"); }
+body.hitos-theme-lcdt #pause img { content: url("../assets/themes/lcdt.svg"); }
+body.hitos-theme-c2084 #pause img { content: url("../assets/themes/c2084.svg"); }
+body.hitos-theme-mundoroto #pause img { content: url("../assets/themes/mundoroto.svg"); }
+body.hitos-theme-traumaunit #pause img { content: url("../assets/themes/traumaunit.svg"); }
+body.hitos-theme-unrealms #pause img { content: url("../assets/themes/unrealms.svg"); }
+body.hitos-theme-taura #pause img { content: url("../assets/themes/taura.svg"); }
+body.hitos-theme-cultos #pause figcaption { font-family: "IM Fell English", serif; }
+body.hitos-theme-c2084 #pause figcaption { font-family: "Special Elite", monospace; }
+body.hitos-theme-traumaunit #pause figcaption { font-family: "Orbitron", sans-serif; }
+body.hitos-theme-taura #pause figcaption { font-family: "Almendra", serif; }
+body.hitos-theme-unrealms #pause figcaption { font-family: "Cinzel", serif; }
+body.hitos-theme-mundoroto #pause figcaption { font-family: "Black Ops One", sans-serif; }

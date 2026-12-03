@@ -12,7 +12,7 @@
     "aspectos": "En muchas partes hace referencia a términos que solo una percepción inhumana puede comprender; Sus revelaciones pueden ser enloquecedoras; Existen pistas sobre la ubicación de las ciudades de la Gran Raza; Los agentes de la Gran Raza vigilan a quienes leen estos manuscritos",
     "atributo": "int",
     "fuente": "Cultos Innombrables, pág. 217",
-    "description": "<p>Atribuidos a la Gran Raza de Yith; tratan sobre el espacio, el tiempo y los viajes a través de ellos. La versión conocida es una traducción griega llamada Pnakótica.</p><ul><li><b>Complejidad:</b> 18</li><li><b>Ocultismo:</b> 11</li><li><b>Habilidades arcanas:</b> Pasadizo de Yog-Sothoth 7, Leer las estrellas 6, Signo de Koth 5, Signo de Voor 5, Salvaguarda contra lo arcano 8</li><li><b>Poderes superiores:</b> Cambiar de recipiente, Crear cristal de Yog-Sothoth, Maldición horrenda</li></ul><p><b>Uso del tomo:</b> consultarlo exige horas de lectura y una prueba de Intelecto + Ocultismo (u otra habilidad adecuada) a una dificultad igual a su Complejidad; con éxito puede usarse su valor de Ocultismo en lugar del propio (con crítico, el máximo). Estudiar una habilidad arcana requiere Complejidad × puntuación horas y la misma prueba; después puede ejecutarse teniendo el tomo delante. Cada lectura o estudio hace perder m de Estabilidad mental. Los poderes superiores se realizan siguiendo sus instrucciones.</p>"
+    "description": "<p>Atribuidos a la Gran Raza de Yith; tratan sobre el espacio, el tiempo y los viajes a través de ellos. La versión conocida es una traducción griega llamada Pnakótica.</p><ul><li><b>Complejidad:</b> 18</li><li><b>Ocultismo:</b> 11</li><li><b>Habilidades arcanas:</b> Pasadizo de Yog-Sothoth 7, Leer las estrellas 6, Signo de Koth 5, Signo de Voor 5, Salvaguarda contra lo arcano 8</li><li><b>Poderes superiores:</b> @UUID[Compendium.hitos.hitos-cultos-magia.Item.26b43795329dadc1]{Cambiar de recipiente}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.c02abcaac6ea7b57]{Crear cristal de Yog-Sothoth}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.6363b87dfc4a0ee4]{Maldición horrenda}</li></ul><p><b>Uso del tomo:</b> consultarlo exige horas de lectura y una prueba de Intelecto + Ocultismo (u otra habilidad adecuada) a una dificultad igual a su Complejidad; con éxito puede usarse su valor de Ocultismo en lugar del propio (con crítico, el máximo). Estudiar una habilidad arcana requiere Complejidad × puntuación horas y la misma prueba; después puede ejecutarse teniendo el tomo delante. Cada lectura o estudio hace perder m de Estabilidad mental. Los poderes superiores se realizan siguiendo sus instrucciones.</p>"
   },
   "effects": [],
   "flags": {},
@@ -24,6 +24,6 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.0.0"
+    "systemVersion": "2.1.0"
   }
 }

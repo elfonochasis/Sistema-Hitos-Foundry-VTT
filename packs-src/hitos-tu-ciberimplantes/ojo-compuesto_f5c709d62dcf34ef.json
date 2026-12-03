@@ -14,7 +14,38 @@
     "fuente": "Trauma Unit, pág. 13",
     "description": "<p>Un ojo facetado, como el de los insectos, que capta el movimiento y los detalles desde casi cualquier ángulo.</p><ul><li><b>Tipo:</b> Ciberimplante</li><li><b>Zona:</b> Ojo</li><li><b>Beneficio:</b> +4 a Percepción</li></ul><p><b>Transhumanismo:</b> cada ciberimplante suma su valor a la puntuación de Transhumanismo del personaje (los que causan daño suman un punto extra). Cuanto más alta, más cerca estará de sufrir ciberneurosis. El coste se paga en Drama como en las reglas generales de implantes.</p>"
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "a65abf9359c9d314",
+      "_key": "!items.effects!f5c709d62dcf34ef.a65abf9359c9d314",
+      "name": "Ojo compuesto",
+      "img": "systems/hitos/assets/icons/implant.svg",
+      "changes": [
+        {
+          "key": "system.habilidades.percepcion.value",
+          "mode": 2,
+          "value": "4",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "description": "",
+      "origin": null,
+      "statuses": [],
+      "flags": {},
+      "tint": "#ffffff",
+      "type": "base",
+      "system": {},
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
   "flags": {},
   "folder": null,
   "sort": 400,
@@ -24,6 +55,6 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.0.0"
+    "systemVersion": "2.1.0"
   }
 }

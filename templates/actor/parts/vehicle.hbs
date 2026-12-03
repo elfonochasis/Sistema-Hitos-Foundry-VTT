@@ -21,6 +21,24 @@
       <label class="hitos-combat-stat"><span>{{localize "Hitos.Aguante"}}</span><input type="number" name="system.caracteristicas.aguante" value="{{system.caracteristicas.aguante}}"/></label>
       <label class="hitos-combat-stat"><span>{{localize "Hitos.Vehiculo.Integridad"}}</span><input type="number" name="system.caracteristicas.resistencais" value="{{system.caracteristicas.resistencais}}"/></label>
     </div>
+    {{#with tracks.resistencia}}
+    <div class="hitos-track" data-track="{{path}}">
+      <div class="hitos-track__head">
+        <span>{{localize "Hitos.Vehiculo.Integridad"}} · {{localize "Hitos.Aguante"}} {{../system.aguante}}</span>
+        <span class="hitos-track__nums"><input type="number" name="system.resistencia.value" value="{{value}}"/><small>/ {{max}}</small></span>
+        <span class="hitos-track__step">
+          <a data-action="trackStep" data-track="{{path}}" data-delta="-1"><i class="fa-solid fa-minus"></i></a>
+          <a data-action="trackStep" data-track="{{path}}" data-delta="1"><i class="fa-solid fa-plus"></i></a>
+        </span>
+      </div>
+      <div class="hitos-track__rows">
+        {{#each rows}}<div class="hitos-track__row">{{#each this}}<a class="hitos-box {{state}}" data-action="trackBox" data-track="{{../../path}}" data-index="{{index}}"></a>{{/each}}</div>{{/each}}
+      </div>
+      <div class="hitos-status"><b>{{status}}</b>{{#if mod}} <span class="hitos-mod">{{hitosSigned mod}}</span>{{/if}}
+        <a class="hitos-inline-button" data-action="rollStat" data-key="aguante"><i class="fa-solid fa-dice-d10"></i> {{localize "Hitos.Aguante"}}</a></div>
+      <p class="hitos-hint">{{localize "Hitos.Vehiculo.Hint"}}</p>
+    </div>
+    {{/with}}
     <label class="hitos-field hitos-field--wide"><span>{{localize "Hitos.Tripulantes"}}</span><input type="text" name="system.tripulantes" value="{{system.tripulantes}}"/></label>
     <label class="hitos-field hitos-field--wide"><span>{{localize "Hitos.Especial"}}</span><textarea name="system.especial" rows="3">{{system.especial}}</textarea></label>
   </section>

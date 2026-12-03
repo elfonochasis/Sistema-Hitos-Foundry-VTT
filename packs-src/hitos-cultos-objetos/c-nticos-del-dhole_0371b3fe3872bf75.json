@@ -12,7 +12,7 @@
     "aspectos": "Cantos de voces inhumanas; Sus ecos pueden llegar a Leng; Sus palabras no tienen sentido humano",
     "atributo": "int",
     "fuente": "Cultos Innombrables, pág. 212",
-    "description": "<p>Recopilación anónima de cantos de los habitantes de Leng; interpretarlos exige sonidos y tonos inhumanos.</p><ul><li><b>Complejidad:</b> 20</li><li><b>Ocultismo:</b> 2</li><li><b>Habilidades arcanas:</b> Grito de ultratumba 5, Melodía infernal 3, Llamada al infinito 4</li><li><b>Poderes superiores:</b> Llamar a Hastur, Forjar daga de Leng</li></ul><p><b>Uso del tomo:</b> consultarlo exige horas de lectura y una prueba de Intelecto + Ocultismo (u otra habilidad adecuada) a una dificultad igual a su Complejidad; con éxito puede usarse su valor de Ocultismo en lugar del propio (con crítico, el máximo). Estudiar una habilidad arcana requiere Complejidad × puntuación horas y la misma prueba; después puede ejecutarse teniendo el tomo delante. Cada lectura o estudio hace perder m de Estabilidad mental. Los poderes superiores se realizan siguiendo sus instrucciones.</p>"
+    "description": "<p>Recopilación anónima de cantos de los habitantes de Leng; interpretarlos exige sonidos y tonos inhumanos.</p><ul><li><b>Complejidad:</b> 20</li><li><b>Ocultismo:</b> 2</li><li><b>Habilidades arcanas:</b> Grito de ultratumba 5, Melodía infernal 3, Llamada al infinito 4</li><li><b>Poderes superiores:</b> @UUID[Compendium.hitos.hitos-cultos-magia.Item.ba53328fbca6d40b]{Llamar a Hastur}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.e7553b20fca5a8f0]{Forjar daga de Leng}</li></ul><p><b>Uso del tomo:</b> consultarlo exige horas de lectura y una prueba de Intelecto + Ocultismo (u otra habilidad adecuada) a una dificultad igual a su Complejidad; con éxito puede usarse su valor de Ocultismo en lugar del propio (con crítico, el máximo). Estudiar una habilidad arcana requiere Complejidad × puntuación horas y la misma prueba; después puede ejecutarse teniendo el tomo delante. Cada lectura o estudio hace perder m de Estabilidad mental. Los poderes superiores se realizan siguiendo sus instrucciones.</p>"
   },
   "effects": [],
   "flags": {},
@@ -24,6 +24,6 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.0.0"
+    "systemVersion": "2.1.0"
   }
 }

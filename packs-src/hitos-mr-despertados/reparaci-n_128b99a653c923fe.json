@@ -9,6 +9,11 @@
     "dificultad": "15 (tres tiradas)",
     "atributo": "vol",
     "fuente": "Postapocalyptica: Mundo roto, pág. 177",
+    "exitos": {
+      "value": 0,
+      "max": 3
+    },
+    "coste": "1 punto dramático",
     "description": "<p>Devuelve a la vida una máquina averiada. Necesita tres ayudantes que entonen el ritual; por cada uno que falte, la dificultad sube en 2.</p><ul><li><b>Dificultad:</b> 15 (tres éxitos)</li><li><b>Duración del ritual:</b> 70 min</li></ul><p><b>Activación:</b> la tirada es Voluntad + la habilidad de Memoria Ancestral adecuada. Los pequeños usos (fuerces) cuestan un punto dramático y dejan al tecnochamán con el aspecto «Agotado». Los rituales cuestan un punto dramático, exigen el tiempo indicado y al terminar dejan el aspecto «Exhausto». Si un ritual se usa para dañar, el daño básico es m y cada +2 a la dificultad lo sube una categoría.</p>"
   },
   "effects": [],
@@ -21,6 +26,6 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.0.0"
+    "systemVersion": "2.1.0"
   }
 }

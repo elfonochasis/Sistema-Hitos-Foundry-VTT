@@ -15,7 +15,38 @@
     "fuente": "Hitos: Guía Genérica, pág. 84",
     "description": "<p>Enjambre microscópico que filtra la sangre y repara tejidos: +2 a las pruebas de Aguante.</p><ul><li><b>Tipo:</b> Ciberimplante</li><li><b>Zona:</b> Riñones / hígado</li><li><b>Beneficio:</b> +2 a las tiradas de Aguante</li></ul><p><b>Adquisición:</b> los ciberimplantes y mutaciones se pagan con Drama. Cada punto invertido equivale a 2 puntos de característica, 4 de habilidad, una capacidad nueva (que se anota como aspecto) o a mejorar una categoría de daño / ganar 2 de RD. Según la ambientación, el director puede dar una reserva de Drama propia para estas mejoras. La bonificación numérica de un modelo concreto puede variar entre +1 y +4.</p>"
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "953bff23c93fb889",
+      "_key": "!items.effects!87885872c010bc7a.953bff23c93fb889",
+      "name": "Nanobots reparadores",
+      "img": "systems/hitos/assets/icons/implant.svg",
+      "changes": [
+        {
+          "key": "system.bonos.aguante",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "description": "",
+      "origin": null,
+      "statuses": [],
+      "flags": {},
+      "tint": "#ffffff",
+      "type": "base",
+      "system": {},
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
   "flags": {},
   "folder": null,
   "sort": 1600,
@@ -25,6 +56,6 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.0.0"
+    "systemVersion": "2.1.0"
   }
 }

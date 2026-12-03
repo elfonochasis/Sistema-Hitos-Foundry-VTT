@@ -13,7 +13,46 @@
     "fuente": "Taura, pág. 101",
     "description": "<p>+3 al ataque, −3 a la Defensa.</p><ul><li><b>Componentes:</b> 1 vitriolo, 1 rebis, 1 azogue</li><li><b>Duración:</b> Larga</li><li><b>Toxicidad:</b> 3</li></ul><p><i>Elaborar la poción requiere los componentes indicados. Cada dosis tiene el valor de Toxicidad señalado, que se acumula en quien la bebe según las reglas de alquimia del manual.</i></p>"
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "c15c9a3d8fb23801",
+      "_key": "!items.effects!3b3bfc905b8e2dd3.c15c9a3d8fb23801",
+      "name": "Torbellino",
+      "img": "systems/hitos/assets/icons/talent.svg",
+      "changes": [
+        {
+          "key": "system.bonos.ataque",
+          "mode": 2,
+          "value": "3",
+          "priority": null
+        },
+        {
+          "key": "system.bonos.defensa",
+          "mode": 2,
+          "value": "-3",
+          "priority": null
+        }
+      ],
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "seconds": 3600
+      },
+      "description": "",
+      "origin": null,
+      "statuses": [],
+      "flags": {},
+      "tint": "#ffffff",
+      "type": "base",
+      "system": {},
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
+      }
+    }
+  ],
   "flags": {},
   "folder": null,
   "sort": 900,
@@ -23,6 +62,6 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.0.0"
+    "systemVersion": "2.1.0"
   }
 }

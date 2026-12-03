@@ -1,6 +1,7 @@
 import { currentGame, currentGameId, skillLabel, skillVisible, mentalHealthEnabled, ALL_SKILLS } from "../config/games.mjs";
 import { toInt } from "../data/fields.mjs";
 import * as Dice from "../dice/dice.mjs";
+import { forceAspect, restActor } from "../drama.mjs";
 
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ActorSheetV2 } = foundry.applications.sheets;
@@ -36,7 +37,19 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       talentAdd: HitosActorSheet.#onTalentAdd,
       talentDelete: HitosActorSheet.#onTalentDelete,
       dramaStep: HitosActorSheet.#onDramaStep,
-      resetDrama: HitosActorSheet.#onResetDrama
+      resetDrama: HitosActorSheet.#onResetDrama,
+      forceAspect: HitosActorSheet.#onForceAspect,
+      rest: HitosActorSheet.#onRest,
+      terror: HitosActorSheet.#onTerror,
+      toggleStatblock: HitosActorSheet.#onToggleStatblock,
+      effectCreate: HitosActorSheet.#onEffectCreate,
+      effectEdit: HitosActorSheet.#onEffectEdit,
+      effectDelete: HitosActorSheet.#onEffectDelete,
+      effectToggle: HitosActorSheet.#onEffectToggle,
+      estadoAdd: HitosActorSheet.#onEstadoAdd,
+      estadoDelete: HitosActorSheet.#onEstadoDelete,
+      itemConsume: HitosActorSheet.#onItemConsume,
+      ritualReset: HitosActorSheet.#onRitualReset
     }
   };
 
@@ -61,8 +74,14 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     combat: { template: "systems/hitos/templates/actor/parts/combat.hbs", scrollable: [""] },
     powers: { template: "systems/hitos/templates/actor/parts/powers.hbs", scrollable: [""] },
     items: { template: "systems/hitos/templates/actor/parts/items.hbs", scrollable: [""] },
-    bio: { template: "systems/hitos/templates/actor/parts/bio.hbs", scrollable: [""] }
+    bio: { template: "systems/hitos/templates/actor/parts/bio.hbs", scrollable: [""] },
+    statblock: { template: "systems/hitos/templates/actor/parts/statblock.hbs", scrollable: [""] }
   };
+
+  /** ¿Se muestra el PNJ en modo bloque de estadísticas? */
+  get statblockMode() {
+    return this.actor.type === "npc" && !!this.actor.getFlag("hitos", "statblock");
+  }
 
   /** Juego activo. */
   get hitosGame() {
@@ -85,8 +104,28 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   /** @override */
   _configureRenderParts(options) {
     const parts = super._configureRenderParts(options);
+    if (this.statblockMode) {
+      for (const k of Object.keys(parts)) if (!["header", "statblock"].includes(k)) delete parts[k];
+      return parts;
+    }
+    delete parts.statblock;
     if (!this.showPowers) delete parts.powers;
     return parts;
+  }
+
+  /** Botones de la barra de título: descanso, forzar aspecto, terror y modo bloque. */
+  _getHeaderControls() {
+    const controls = super._getHeaderControls();
+    const type = this.actor.type;
+    if (["character", "npc"].includes(type) && this.isEditable) {
+      controls.unshift({ icon: "fa-solid fa-bed", label: "Hitos.Descanso.Boton", action: "rest" });
+    }
+    if (game.user.isGM && type === "character") controls.unshift({ icon: "fa-solid fa-hand-point-right", label: "Hitos.Forzar.Boton", action: "forceAspect" });
+    if (game.user.isGM && type === "npc") {
+      controls.unshift({ icon: "fa-solid fa-table-list", label: "Hitos.Statblock.Boton", action: "toggleStatblock" });
+      if (currentGame().mentalHealth || mentalHealthEnabled()) controls.unshift({ icon: "fa-solid fa-skull", label: "Hitos.Terror.Boton", action: "terror" });
+    }
+    return controls;
   }
 
   /** @override */
@@ -129,6 +168,14 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     context.items = this.#prepareItems();
     context.tracks = this.#prepareTracks();
     context.counters = this.#prepareCounters();
+    context.effects = this.#prepareEffects();
+    context.estados = (system.estados ?? []).map((e, i) => ({ ...e, index: i }));
+    context.statblock = this.statblockMode;
+    context.toxicidad = system.taura ? { value: system.taura.toxicidad?.value ?? 0, max: system.taura.toleranciaToxica ?? 0, intoxicado: system.taura.intoxicado } : null;
+    if (system.humanidad && g.counters.includes("humanidad")) {
+      const h = system.humanidad;
+      context.transMeter = { pct: Math.min(100, Math.round((Math.max(0, h.transhumanismo) / Math.max(1, h.value)) * 100)), danger: h.diferencia <= 0, warn: h.diferencia > 0 && h.diferencia <= 2 };
+    }
     context.skillCategories = Object.fromEntries(Object.entries(CONFIG.HITOS.skillCategories).map(([k, v]) => [k, game.i18n.localize(v)]));
     context.enriched = await this.#enrich();
     return context;
@@ -181,7 +228,12 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   #prepareItems() {
     const groups = { weapon: [], armor: [], item: [], poder: [], implante: [], raza: [] };
     const sorted = this.actor.items.contents.sort((a, b) => (a.sort || 0) - (b.sort || 0));
-    for (const item of sorted) (groups[item.type] ??= []).push({ id: item.id, name: item.name, img: item.img, system: item.system, summary: item.summary, uuid: item.uuid });
+    for (const item of sorted) (groups[item.type] ??= []).push({
+      id: item.id, name: item.name, img: item.img, system: item.system, summary: item.summary, uuid: item.uuid,
+      consumable: item.type === "poder" && item.system.categoria === "alquimia" && /toxicidad/i.test(item.system.coste),
+      ritual: item.type === "poder" && toInt(item.system.exitos?.max) > 1 && toInt(item.system.exitos?.value) > 0,
+      treta: item.type === "poder" && item.system.categoria === "treta"
+    });
     const powerGroups = {};
     for (const p of groups.poder) {
       const cat = p.system.categoria || "otro";
@@ -195,7 +247,8 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   /** Casillas de Resistencia y Estabilidad mental (sistema clásico). */
   #prepareTracks() {
     const s = this.actor.system;
-    if (!s.resistencia || this.hitosGame.engine === "taura") return {};
+    const vehicle = this.actor.type === "vehicle";
+    if (!s.resistencia || (this.hitosGame.engine === "taura" && !vehicle)) return {};
     const build = (path, per) => {
       const t = s[path];
       const max = toInt(t.max);
@@ -209,6 +262,7 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       }
       return { path, rows, value, max, consolidated: cons, status: t.status, mod: t.mod, remaining: Math.max(0, max - value) };
     };
+    if (vehicle) return { resistencia: build("resistencia", s.aguante) };
     return {
       resistencia: build("resistencia", s.aguante.value),
       estabilidadMental: mentalHealthEnabled() ? build("estabilidadMental", s.entereza.value) : null
@@ -233,6 +287,21 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       } else {
         out.push({ key, kind: "single", label: game.i18n.localize(`Hitos.Contador.${key}`), path: `system.${key}.value`, value: s[key]?.value ?? 0 });
       }
+    }
+    return out;
+  }
+
+  /** Efectos activos del actor y de sus objetos. */
+  #prepareEffects() {
+    const out = [];
+    for (const e of this.actor.allApplicableEffects?.() ?? this.actor.effects) {
+      if (e.statuses?.size && [...e.statuses].every(id => id.startsWith("hitos-"))) continue;
+      out.push({
+        id: e.id, uuid: e.uuid, name: e.name, img: e.img, disabled: e.disabled, suppressed: e.isSuppressed,
+        source: e.parent === this.actor ? "" : e.parent?.name ?? "",
+        duration: e.duration?.label ?? "",
+        changes: e.changes.map(c => `${c.key.replace(/^system\./, "")} ${c.mode === 2 ? (Number(c.value) >= 0 ? "+" : "") : "="}${c.value}`).join(", ")
+      });
     }
     return out;
   }
@@ -286,6 +355,25 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     if (data.type !== "Item") return;
     const item = await Item.implementation.fromDropData(data);
     if (!item || item.parent === this.actor) return;
+    return this._onDropItem(event, item);
+  }
+
+  /**
+   * Al soltar una raza o un linaje se sustituye el anterior y se anota en la cabecera.
+   * @override
+   */
+  async _onDropItem(event, item) {
+    if (!this.isEditable || item.parent === this.actor) return super._onDropItem?.(event, item);
+    if (item.type === "raza" && ["character", "npc"].includes(this.actor.type)) {
+      const tipo = item.system.tipo || "raza";
+      const old = this.actor.items.filter(i => i.type === "raza" && (i.system.tipo || "raza") === tipo).map(i => i.id);
+      if (old.length) await this.actor.deleteEmbeddedDocuments("Item", old);
+      await this.actor.update({ [`system.${tipo === "linaje" ? "linaje" : "raza"}`]: item.name });
+      const created = await this.actor.createEmbeddedDocuments("Item", [item.toObject()]);
+      ui.notifications.info(game.i18n.format("Hitos.Raza.Aplicada", { name: item.name, actor: this.actor.name }));
+      return created;
+    }
+    if (super._onDropItem) return super._onDropItem(event, item);
     return this.actor.createEmbeddedDocuments("Item", [item.toObject()]);
   }
 
@@ -302,6 +390,11 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       for (const [i, v] of Object.entries(sys.habilidadesExtra)) current[Number(i)] = { ...current[Number(i)], ...v };
       sys.habilidadesExtra = current;
     }
+    if (sys?.estados && !Array.isArray(sys.estados)) {
+      const current = foundry.utils.deepClone(this.actor.system._source.estados ?? []);
+      for (const [i, v] of Object.entries(sys.estados)) current[Number(i)] = { ...current[Number(i)], ...v };
+      sys.estados = current;
+    }
     if (sys?.talentos && !Array.isArray(sys.talentos)) {
       const current = [...(this.actor.system._source.talentos ?? [])];
       for (const [i, v] of Object.entries(sys.talentos)) current[Number(i)] = v;
@@ -315,19 +408,19 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   /* -------------------------------------------- */
 
   static #onRollAttribute(event, target) {
-    return Dice.rollStat(this.actor, target.dataset.key);
+    return Dice.rollStat(this.actor, target.dataset.key, { event });
   }
 
   static #onRollSkill(event, target) {
-    return Dice.rollCheck(this.actor, { skill: target.dataset.key });
+    return Dice.rollCheck(this.actor, { skill: target.dataset.key, event });
   }
 
   static #onRollExtra(event, target) {
-    return Dice.rollCheck(this.actor, { extra: Number(target.dataset.index) });
+    return Dice.rollCheck(this.actor, { extra: Number(target.dataset.index), event });
   }
 
   static #onRollStat(event, target) {
-    return Dice.rollStat(this.actor, target.dataset.key);
+    return Dice.rollStat(this.actor, target.dataset.key, { event });
   }
 
   static #onRollInitiative() {
@@ -337,8 +430,8 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   static #onRollItem(event, target) {
     const item = this.actor.items.get(target.closest("[data-item-id]")?.dataset.itemId);
     if (!item) return;
-    if (item.type === "weapon") return Dice.rollAttack(this.actor, item);
-    if (item.type === "poder") return Dice.rollPower(this.actor, item);
+    if (item.type === "weapon") return Dice.rollAttack(this.actor, item, { event });
+    if (item.type === "poder") return Dice.rollPower(this.actor, item, { event });
     return item.sheet.render(true);
   }
 
@@ -458,6 +551,71 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
 
   static #onResetDrama() {
     return this.actor.update({ "system.drama.value": toInt(this.actor.system.drama.max) });
+  }
+
+  static #onForceAspect() {
+    return forceAspect(this.actor);
+  }
+
+  static async #onRest() {
+    await restActor(this.actor);
+    ui.notifications.info(game.i18n.format("Hitos.Descanso.Hecho", { name: this.actor.name }));
+  }
+
+  static #onTerror() {
+    return Dice.promptTerror(this.actor);
+  }
+
+  static async #onToggleStatblock() {
+    await this.actor.setFlag("hitos", "statblock", !this.actor.getFlag("hitos", "statblock"));
+    return this.render({ force: true });
+  }
+
+  static async #onEffectCreate() {
+    const [effect] = await this.actor.createEmbeddedDocuments("ActiveEffect", [{
+      name: game.i18n.localize("Hitos.Efecto.Nuevo"), img: "icons/svg/aura.svg", origin: this.actor.uuid
+    }]);
+    effect?.sheet.render(true);
+  }
+
+  static async #effectFrom(target) {
+    return fromUuid(target.closest("[data-effect-uuid]")?.dataset.effectUuid);
+  }
+
+  static async #onEffectEdit(event, target) {
+    (await HitosActorSheet.#effectFrom(target))?.sheet.render(true);
+  }
+
+  static async #onEffectDelete(event, target) {
+    const effect = await HitosActorSheet.#effectFrom(target);
+    if (effect) await effect.delete();
+  }
+
+  static async #onEffectToggle(event, target) {
+    const effect = await HitosActorSheet.#effectFrom(target);
+    if (effect) await effect.update({ disabled: !effect.disabled });
+  }
+
+  static async #onEstadoAdd() {
+    const list = foundry.utils.deepClone(this.actor.system._source.estados ?? []);
+    list.push({ nombre: "", spent: false });
+    return this.actor.update({ "system.estados": list });
+  }
+
+  static async #onEstadoDelete(event, target) {
+    const list = foundry.utils.deepClone(this.actor.system._source.estados ?? []);
+    list.splice(Number(target.dataset.index), 1);
+    return this.actor.update({ "system.estados": list });
+  }
+
+  static #onItemConsume(event, target) {
+    const item = this.actor.items.get(target.closest("[data-item-id]")?.dataset.itemId);
+    if (item) return Dice.consumePotion(this.actor, item);
+  }
+
+  static #onRitualReset(event, target) {
+    const item = this.actor.items.get(target.closest("[data-item-id]")?.dataset.itemId);
+    if (item) return item.update({ "system.exitos.value": 0 });
   }
 }
 

@@ -7,11 +7,18 @@ import { GAMES, currentGame, currentGameId } from "./config/games.mjs";
 import { registerSettings } from "./settings.mjs";
 import { HitosCharacterData, HitosNpcData, HitosVehicleData, HitosOrganizationData } from "./data/actor-models.mjs";
 import { HitosItemData, HitosWeaponData, HitosArmorData, HitosPowerData, HitosImplantData, HitosRaceData } from "./data/item-models.mjs";
-import { HitosActor, HitosItem, defineTokenClass } from "./documents/documents.mjs";
+import { HitosActor, HitosItem, HitosActiveEffect, HitosCombat, defineTokenClass } from "./documents/documents.mjs";
 import { HitosActorSheet, HitosVehicleSheet, HitosOrganizationSheet } from "./sheets/actor-sheet.mjs";
 import { HitosItemSheet } from "./sheets/item-sheet.mjs";
 import { GameSelector } from "./apps/game-selector.mjs";
+import { HitosBrowser } from "./apps/browser.mjs";
+import { openImporter } from "./apps/importer.mjs";
+import { showWelcome } from "./apps/welcome.mjs";
 import * as Dice from "./dice/dice.mjs";
+import * as Drama from "./drama.mjs";
+import { registerSocket, onSocket, isResponsibleGM } from "./socket.mjs";
+import { registerEnrichers } from "./enrichers.mjs";
+import { registerIntegrations } from "./integrations.mjs";
 import { registerHandlebars } from "./helpers/handlebars.mjs";
 import { runMigrations } from "./migration.mjs";
 
@@ -21,7 +28,15 @@ Hooks.once("init", () => {
   CONFIG.HITOS = HITOS;
   CONFIG.hitos = HITOS; // compatibilidad con macros antiguas
 
-  game.hitos = { GAMES, Dice, GameSelector, currentGame, HitosActor, HitosItem };
+  game.hitos = {
+    GAMES, Dice, Drama, GameSelector, HitosBrowser, currentGame, HitosActor, HitosItem,
+    openBrowser: () => new HitosBrowser().render(true),
+    openImporter, showWelcome,
+    rollItemMacro: Dice.rollItemMacro,
+    roll: Dice.rollFromText,
+    terror: (level) => Dice.promptTerror(null, level),
+    newSession: Drama.newSession
+  };
 
   registerSettings();
   const g = currentGame();
@@ -29,6 +44,9 @@ Hooks.once("init", () => {
   // Documentos y modelos de datos
   CONFIG.Actor.documentClass = HitosActor;
   CONFIG.Item.documentClass = HitosItem;
+  CONFIG.ActiveEffect.documentClass = HitosActiveEffect;
+  CONFIG.ActiveEffect.legacyTransferral = false;
+  CONFIG.Combat.documentClass = HitosCombat;
   Object.assign(CONFIG.Actor.dataModels, {
     character: HitosCharacterData,
     npc: HitosNpcData,
@@ -45,12 +63,17 @@ Hooks.once("init", () => {
   });
   CONFIG.Token.objectClass = defineTokenClass();
 
+  // Estados automáticos de salud
+  for (const [key, s] of Object.entries(HITOS.statuses)) {
+    CONFIG.statusEffects.push({ id: `hitos-${key}`, name: s.name, img: s.img, hud: true });
+  }
+
   const bars = ["resistencia", "estabilidadMental", "drama", "taura.salud", "taura.fatiga", "taura.posicion", "taura.cordura", "cobertura"];
-  const values = ["ciudadania.value", "murmullo.value", "humanidad.value", "humanidad.transhumanismo", "defensa.normal", "iniciativa"];
+  const values = ["ciudadania.value", "murmullo.value", "humanidad.value", "humanidad.transhumanismo", "defensa.normal", "iniciativa", "taura.toxicidad.value", "dinero"];
   CONFIG.Actor.trackableAttributes = {
     character: { bar: bars, value: values },
     npc: { bar: bars, value: values },
-    vehicle: { bar: ["drama"], value: [] },
+    vehicle: { bar: ["resistencia", "drama"], value: [] },
     organization: { bar: ["drama"], value: [] }
   };
 
@@ -75,37 +98,75 @@ Hooks.once("init", () => {
   }
 
   registerHandlebars();
+  registerEnrichers();
+  registerIntegrations();
   document.body.classList.add(`hitos-theme-${g.theme}`, `hitos-game-${currentGameId()}`);
+});
+
+Hooks.once("setup", () => {
+  registerSocket();
+  Drama.registerDrama();
+  onSocket("applyDamage", msg => {
+    if (!isResponsibleGM()) return;
+    return Dice.applyDamageToUuids(msg.entries ?? [], { ignoreArmor: msg.ignoreArmor, tipo: msg.tipo, fromSocket: true });
+  });
 });
 
 Hooks.once("ready", async () => {
   document.body.classList.toggle("hitos-chat-themed", game.settings.get("hitos", "themeChat"));
   if (game.user.isGM) {
     await runMigrations();
-    if (!game.settings.get("hitos", "gameChosen")) new GameSelector().render(true);
+    if (!game.settings.get("hitos", "gameChosen")) return new GameSelector().render(true);
   }
+  showWelcome();
 });
 
 // Tarjetas de tirada en el chat
 Hooks.on("renderChatMessageHTML", (message, html) => Dice.onRenderChatMessage(message, html));
 
-// Botón del selector de juego en la pestaña de ajustes
-Hooks.on("renderSettings", (app, html) => {
-  if (!game.user.isGM) return;
-  const root = html instanceof HTMLElement ? html : html[0];
-  if (!root || root.querySelector(".hitos-settings-button")) return;
-  const section = root.querySelector("section.info, .info, #game-details") ?? root.querySelector("section");
-  if (!section) return;
-  const btn = document.createElement("button");
-  btn.type = "button";
-  btn.className = "hitos-settings-button";
-  btn.innerHTML = `<i class="fa-solid fa-book-open"></i> ${game.i18n.localize(currentGame().label)}`;
-  btn.addEventListener("click", () => new GameSelector().render(true));
-  section.after(btn);
+// Arrastrar objetos a la barra de macros
+Hooks.on("hotbarDrop", (bar, data, slot) => {
+  if (data.type !== "Item" || !data.uuid) return;
+  createItemMacro(data, slot);
+  return false;
 });
 
-// Los compendios de otros juegos se marcan para que el director los distinga.
+async function createItemMacro(data, slot) {
+  const item = await fromUuid(data.uuid);
+  if (!item) return;
+  const command = `game.hitos.rollItemMacro("${item.uuid}");`;
+  let macro = game.macros.find(m => m.name === item.name && m.command === command);
+  macro ??= await Macro.create({ name: item.name, type: "script", img: item.img, command, flags: { hitos: { itemMacro: true } } });
+  game.user.assignHotbarMacro(macro, slot);
+}
+
+// Botón del selector de juego y de la guía en la pestaña de ajustes
+Hooks.on("renderSettings", (app, html) => {
+  const root = html instanceof HTMLElement ? html : html[0];
+  if (!root || root.querySelector(".hitos-settings-buttons")) return;
+  const section = root.querySelector("section.info, .info, #game-details") ?? root.querySelector("section");
+  if (!section) return;
+  const box = document.createElement("div");
+  box.className = "hitos-settings-buttons";
+  const add = (icon, label, fn) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "hitos-settings-button";
+    btn.innerHTML = `<i class="${icon}"></i> ${label}`;
+    btn.addEventListener("click", fn);
+    box.append(btn);
+  };
+  if (game.user.isGM) add("fa-solid fa-book-open", game.i18n.localize(currentGame().label), () => new GameSelector().render(true));
+  add("fa-solid fa-circle-info", game.i18n.localize("Hitos.Bienvenida.Boton"), () => showWelcome({ force: true }));
+  section.after(box);
+});
+
+// Botones del directorio de actores: buscador, importador y nueva sesión.
+Hooks.on("renderActorDirectory", (app, html) => addDirectoryButtons(html, true));
+Hooks.on("renderItemDirectory", (app, html) => addDirectoryButtons(html, false));
 Hooks.on("renderCompendiumDirectory", (app, html) => {
+  addDirectoryButtons(html, false);
+  // Los compendios de otros juegos se marcan para que el director los distinga.
   const root = html instanceof HTMLElement ? html : html[0];
   const id = currentGameId();
   root?.querySelectorAll("[data-pack]").forEach(el => {
@@ -114,3 +175,25 @@ Hooks.on("renderCompendiumDirectory", (app, html) => {
     if (packGame && packGame !== id && packGame !== "comun") el.classList.add("hitos-pack-otherGame");
   });
 });
+
+function addDirectoryButtons(html, actors) {
+  const root = html instanceof HTMLElement ? html : html?.[0];
+  if (!root || root.querySelector(".hitos-directory-buttons")) return;
+  const header = root.querySelector(".directory-header .header-actions, .directory-header .action-buttons, .header-actions");
+  if (!header) return;
+  const box = document.createElement("div");
+  box.className = "hitos-directory-buttons";
+  const add = (icon, label, fn) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.innerHTML = `<i class="${icon}"></i> ${label}`;
+    btn.addEventListener("click", ev => { ev.preventDefault(); fn(); });
+    box.append(btn);
+  };
+  add("fa-solid fa-magnifying-glass", game.i18n.localize("Hitos.Browser.Boton"), () => new HitosBrowser().render(true));
+  if (actors && game.user.isGM) {
+    add("fa-solid fa-file-import", game.i18n.localize("Hitos.Importar.Boton"), openImporter);
+    add("fa-solid fa-rotate", game.i18n.localize("Hitos.Sesion.Boton"), Drama.newSession);
+  }
+  header.after(box);
+}

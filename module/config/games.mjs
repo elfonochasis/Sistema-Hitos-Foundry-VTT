@@ -152,7 +152,7 @@ export const GAMES = {
     drama: 4,
     counters: ["salud", "fatiga", "posicion", "cordura"],
     powers: "Hitos.Tab.Poderes",
-    powerCategories: ["psionica", "artemistica", "alquimia", "estilo"],
+    powerCategories: ["psionica", "artemistica", "alquimia", "estilo", "treta"],
     races: true,
     tokenBar: "taura.salud",
     theme: "taura",
@@ -179,6 +179,7 @@ export const POWER_CATEGORIES = {
   artemistica: "Hitos.Poder.artemistica",
   alquimia: "Hitos.Poder.alquimia",
   estilo: "Hitos.Poder.estilo",
+  treta: "Hitos.Poder.treta",
   otro: "Hitos.Poder.otro"
 };
 

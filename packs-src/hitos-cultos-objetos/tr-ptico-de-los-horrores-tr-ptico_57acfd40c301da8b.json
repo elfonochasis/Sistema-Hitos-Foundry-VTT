@@ -12,7 +12,7 @@
     "aspectos": "Es una pieza del plan de Van Weyden para lograr la inmortalidad; Mirarlo durante mucho tiempo altera la percepción y produce inquietud; Oculta los mayores secretos de Van Weyden",
     "atributo": "int",
     "fuente": "Cultos Innombrables, pág. 220",
-    "description": "<p>Considerado la obra cumbre de Van Weyden; dividió los paneles entre sus tres discípulos.</p><ul><li><b>Complejidad:</b> 21</li><li><b>Ocultismo:</b> 2/4/8</li><li><b>Habilidades arcanas:</b> Viaje onírico 3/5/8, Tentáculos de súcubo 1/3/6, Bebedor de auras 1/2/4 (según se tengan uno, dos o los tres paneles)</li><li><b>Poderes superiores:</b> Uno por panel: Puerta Onírica, Crear cristal de Yog-Sothoth, Cambiar de recipiente</li></ul><p><b>Uso del tomo:</b> consultarlo exige horas de lectura y una prueba de Intelecto + Ocultismo (u otra habilidad adecuada) a una dificultad igual a su Complejidad; con éxito puede usarse su valor de Ocultismo en lugar del propio (con crítico, el máximo). Estudiar una habilidad arcana requiere Complejidad × puntuación horas y la misma prueba; después puede ejecutarse teniendo el tomo delante. Cada lectura o estudio hace perder m de Estabilidad mental. Los poderes superiores se realizan siguiendo sus instrucciones.</p>"
+    "description": "<p>Considerado la obra cumbre de Van Weyden; dividió los paneles entre sus tres discípulos.</p><ul><li><b>Complejidad:</b> 21</li><li><b>Ocultismo:</b> 2/4/8</li><li><b>Habilidades arcanas:</b> Viaje onírico 3/5/8, Tentáculos de súcubo 1/3/6, Bebedor de auras 1/2/4 (según se tengan uno, dos o los tres paneles)</li><li><b>Poderes superiores:</b> Uno por panel: Puerta Onírica, @UUID[Compendium.hitos.hitos-cultos-magia.Item.c02abcaac6ea7b57]{Crear cristal de Yog-Sothoth}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.26b43795329dadc1]{Cambiar de recipiente}</li></ul><p><b>Uso del tomo:</b> consultarlo exige horas de lectura y una prueba de Intelecto + Ocultismo (u otra habilidad adecuada) a una dificultad igual a su Complejidad; con éxito puede usarse su valor de Ocultismo en lugar del propio (con crítico, el máximo). Estudiar una habilidad arcana requiere Complejidad × puntuación horas y la misma prueba; después puede ejecutarse teniendo el tomo delante. Cada lectura o estudio hace perder m de Estabilidad mental. Los poderes superiores se realizan siguiendo sus instrucciones.</p>"
   },
   "effects": [],
   "flags": {},
@@ -24,6 +24,6 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.0.0"
+    "systemVersion": "2.1.0"
   }
 }

@@ -7,6 +7,13 @@
     "count": 1
   },
   {
+    "name": "hitos-macros",
+    "label": "Hitos · Macros",
+    "type": "Macro",
+    "game": "comun",
+    "count": 8
+  },
+  {
     "name": "hitos-core-equipo",
     "label": "Hitos · Equipo",
     "type": "Item",
@@ -180,5 +187,12 @@
     "type": "Item",
     "game": "taura",
     "count": 20
+  },
+  {
+    "name": "hitos-taura-tretas",
+    "label": "Taura · Tretas de esgrima",
+    "type": "Item",
+    "game": "taura",
+    "count": 47
   }
 ]

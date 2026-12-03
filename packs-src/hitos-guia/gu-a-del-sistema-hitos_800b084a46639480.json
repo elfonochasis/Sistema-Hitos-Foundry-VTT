@@ -13,7 +13,7 @@
         "level": 1
       },
       "text": {
-        "content": "<h2>Elegir el juego</h2><p>En <b>Ajustes → Juego de Hitos</b> (o con el botón de la pestaña de ajustes) el director elige el juego. La hoja cambia de habilidades, contadores, reglas derivadas y colores, y el mundo se recarga. Los datos de los personajes se conservan.</p>\n<h2>Tiradas</h2><p>Haz clic en una característica, habilidad, arma o poder. Se tiran 3d10 y se usa el dado central (C) más los modificadores. En la tarjeta del chat puedes <b>activar un aspecto</b> (a favor o en contra) para repetir dados, y <b>aplicar daño</b> a los tokens seleccionados o al objetivo marcado.</p>\n<h2>Daño</h2><p>Las armas usan las letras de Hitos: <code>m</code> (dado menor), <code>C</code> (central) y <code>M</code> (mayor), combinables (<code>mM</code>, <code>CM</code>, <code>mCM+1d</code>…). La bonificación al daño se suma sola y los dobles o triples 10 multiplican el daño.</p>\n<h2>Aspectos usados</h2><p>Clic derecho sobre un hito, rasgo o habilidad para tacharlo como usado.</p>\n<h2>PNJ de los compendios</h2><p>Los PNJ importados tienen marcada la opción «puntuaciones derivadas a mano», así que conservan la Defensa, el Aguante y la Resistencia del libro. Cada uno indica libro y página para consultar su descripción y capacidades.</p>",
+        "content": "<h2>Elegir el juego</h2><p>En <b>Ajustes → Juego de Hitos</b> (o con el botón de la pestaña de ajustes) el director elige el juego. La hoja cambia de habilidades, contadores, reglas derivadas y colores, y el mundo se recarga. Los datos de los personajes se conservan.</p>\n<h2>Tiradas</h2><p>Haz clic en una característica, habilidad, arma o poder. Se tiran 3d10 y se usa el dado central (C) más los modificadores. En el diálogo eliges la dificultad por su nombre (Fácil 10, Media 15, Difícil 20, Muy difícil 25, Extremadamente difícil 30, Casi imposible 35) o un número exacto, un modificador, un aspecto previo (a favor: dado M o suma de iguales; en contra: dado m) y la visibilidad.</p>\n<p><b>Atajos:</b> Mayús + clic tira sin diálogo; Alt + clic tira con un aspecto a favor gastando un punto dramático.</p>\n<p>En la tarjeta del chat puedes <b>activar un aspecto</b> después de tirar (repites los dados que elijas), <b>enfrentar</b> la tirada con tu personaje y <b>aplicar daño</b>. Si marcas objetivos (tecla T) antes de atacar, la tarjeta compara con la Defensa de cada uno y muestra un botón de daño por objetivo. El daño a actores que no son tuyos lo aplica el director automáticamente.</p>\n<h2>Daño</h2><p>Las armas usan las letras de Hitos: <code>m</code> (dado menor), <code>C</code> (central) y <code>M</code> (mayor), combinables (<code>mM</code>, <code>CM</code>, <code>mCM+1d</code>…). La bonificación al daño se suma sola y los dobles o triples 10 multiplican el daño.</p>\n<h2>Aspectos usados</h2><p>Clic derecho sobre un hito, rasgo o habilidad para tacharlo como usado.</p>\n<h2>PNJ de los compendios</h2><p>Los PNJ importados tienen marcada la opción «puntuaciones derivadas a mano», así que conservan la Defensa, el Aguante y la Resistencia del libro. Cada uno indica libro y página para consultar su descripción y capacidades.</p>",
         "format": 1
       },
       "sort": 0,
@@ -24,7 +24,31 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.0.0"
+        "systemVersion": "2.1.0"
+      }
+    },
+    {
+      "_id": "1adb22be6e80e39b",
+      "_key": "!journal.pages!800b084a46639480.1adb22be6e80e39b",
+      "name": "Novedades de la versión 2.1",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<h2>Para jugadores</h2><ul>\n<li><b>Dificultad, éxito y margen</b> en cada tarjeta; críticos y pifias destacados.</li>\n<li><b>Tiradas enfrentadas:</b> el botón <i class=\"fa-solid fa-people-arrows\"></i> de una tarjeta te deja responder con tu personaje y compara resultados.</li>\n<li><b>Drama</b> visible junto a tu nombre en la lista de jugadores. «Descanso» (barra de la hoja) recupera los aspectos usados.</li>\n<li><b>Aspectos temporales</b> en la pestaña de estadísticas: los rituales completados añaden «Exhausto», y puedes anotar los que creen tus tretas.</li>\n<li><b>Efectos activos:</b> implantes, razas y pociones modifican tus puntuaciones solos. Los efectos de armas y armaduras solo cuentan si están equipadas.</li>\n<li><b>Barra de macros:</b> arrastra un arma o poder para crear una macro que lo tira.</li>\n<li><b>Razas:</b> al soltar una raza o un linaje sobre la hoja sustituye al anterior y se anota en la cabecera.</li>\n<li><b>Buscador de compendios</b> (botón «Buscar» en los directorios) con filtros por juego, tipo, categoría y texto.</li>\n</ul>\n<h2>Para el director</h2><ul>\n<li><b>Nueva sesión</b> (directorio de actores): todos los personajes recuperan Drama y aspectos.</li>\n<li><b>Forzar aspecto</b> (barra de la hoja de un personaje): el jugador recibe la propuesta y acepta (+1 Drama) o rechaza (−1).</li>\n<li><b>Exposición al terror</b> (botón de calavera en los PNJ): publica una tarjeta para que cada jugador tire Entereza contra el nivel (Desasosiego, Estupor, Miedo, Pánico u Horror) y pierda la Estabilidad correspondiente. Si la pérdida iguala la Entereza, se tira Entereza a 12.</li>\n<li><b>Daño masivo:</b> la tarjeta de daño ofrece la prueba de Aguante a 12; si falla, el personaje pierde toda la Resistencia restante.</li>\n<li><b>Modo bloque</b> para PNJ: una vista compacta como la de los libros.</li>\n<li><b>Importar PNJ</b> desde un bloque de texto con el formato de los manuales.</li>\n<li><b>Estados automáticos</b> en los tokens (herido, incapacitado, moribundo, alterado…) y barras coloreadas con marcas en los umbrales.</li>\n<li><b>Secuaces</b> de un mismo PNJ comparten iniciativa; los empates se resuelven por Reflejos.</li>\n</ul>\n<h2>Por juego</h2><ul>\n<li><b>Taura:</b> compendio de tretas; el diálogo de ataque las ofrece, controla la Maestría (mitad de Reflejos) y cobra el Drama de las de Maestría 4-5. Toxicidad de las pociones con botón «Consumir».</li>\n<li><b>Mundo roto:</b> los rituales de varios éxitos llevan la cuenta y al completarse añaden «Exhausto».</li>\n<li><b>Trauma Unit:</b> medidor de Transhumanismo frente a Humanidad y aviso de ciberneurosis.</li>\n<li><b>Unrealms:</b> los glifos gastan cobertura; sin cobertura (o con «Cremallera») se avisa al director de que la AIT ha detectado la anomalía.</li>\n<li><b>Vehículos:</b> Integridad con Aguante = Estructura + Tamaño, estados Dañado / Deteriorado / Siniestro total y daño reducido un nivel para las armas personales.</li>\n</ul>\n<h2>Enlaces en diarios</h2><p><code>@Tirada[ref+combate|15]{Esquivar}</code> crea un botón de tirada; <code>@Terror[miedo]</code> pide una exposición al terror; <code>@Hitos[Necronomicón]</code> enlaza el objeto o PNJ de los compendios con ese nombre.</p>\n<h2>Módulos compatibles</h2><p>Dice So Nice! (dados con los colores del juego), Token Action HUD Core, Drag Ruler e Item Piles.</p>",
+        "format": 1
+      },
+      "sort": 100,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "hitos",
+        "systemVersion": "2.1.0"
       }
     },
     {
@@ -40,7 +64,7 @@
         "content": "<h2>Común</h2><ul><li>Aguante = FOR + VOL/2. Resistencia = Aguante × 3.</li><li>Defensa = REF + (Forma física o Combate, la mayor) + 5. Desprevenido −2.</li><li>Iniciativa = REF + INT/2. BD cuerpo a cuerpo = (Combate + FOR)/4; a distancia = Combate/4.</li><li>Herido −2, Incapacitado −5.</li></ul>\n<h2>Cultos Innombrables</h2><p>Entereza = VOL + INT/2; Estabilidad mental = Entereza × 3. Degeneración. Ocultismo y habilidades arcanas. Desprevenido −3.</p>\n<h2>2084</h2><p>Puntos de ciudadanía en la hoja.</p>\n<h2>Postapocalyptica: Mundo roto</h2><p>Cultura y Profesión se llaman Conocimiento y Gremio. Salud mental y Murmullo.</p>\n<h2>Trauma Unit</h2><p>Humanidad = (VOL + INT)/2. El Transhumanismo suma el de los ciberimplantes; la hoja avisa cuando alcanza la Humanidad.</p>\n<h2>Unrealms</h2><p>Razas irreales como objetos, habilidad arcana y puntos de cobertura.</p>\n<h2>Taura</h2><p>Sin lista de habilidades: las pruebas suman el dado C, una característica y una naturaleza (Disciplina, Ímpetu o Cautela). Talentos como aspectos. Contadores de Salud, Fatiga, Posición y Cordura. La PA de la armadura se suma al Aguante y resta la mitad a la Defensa. BD físico = FOR/2, a distancia = REF/2, sobrenatural = Drama/2. Al aplicar daño, cada vez que supera el Aguante es una herida; si no lo supera, un nivel de Fatiga.</p>",
         "format": 1
       },
-      "sort": 100,
+      "sort": 200,
       "ownership": {
         "default": -1
       },
@@ -48,7 +72,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.0.0"
+        "systemVersion": "2.1.0"
       }
     }
   ],
@@ -61,6 +85,6 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.0.0"
+    "systemVersion": "2.1.0"
   }
 }

@@ -1,0 +1,30 @@
+{
+  "_id": "97a1eac534e7e571",
+  "_key": "!items!97a1eac534e7e571",
+  "name": "Tomas de hierro (Manuel A. de Brea)",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/weapon.svg",
+  "system": {
+    "categoria": "treta",
+    "escuela": "Espadín",
+    "maestria": 4,
+    "beneficio": "Generas «Espadas trabadas» y anulas el límite de usos por turno de la ventaja de escuela.",
+    "perjuicio": "Ninguno.",
+    "danioNivel": 0,
+    "atributo": "ref",
+    "fuente": "Taura, pág. 82",
+    "description": "<p>Contraataque: controlas y guías el acero rival con respuestas veloces.</p><ul><li><b>Escuela:</b> Espadín</li><li><b>Beneficio al tener éxito:</b> Generas «Espadas trabadas» y anulas el límite de usos por turno de la ventaja de escuela.</li><li><b>Perjuicio al fracasar:</b> Ninguno.</li></ul><p><i>Declara las tretas antes de tirar con el arma predilecta de tu escuela (las generales valen para cualquier arma). La suma de Maestría no puede pasar de la mitad de tus Reflejos; las de Maestría 4 o 5 cuestan un punto dramático. Con éxito obtienes todos los beneficios; si fallas, todos los perjuicios. Los aspectos creados duran lo razonable (un turno para una finta, hasta recoger el arma para un desarme…).</i></p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

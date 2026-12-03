@@ -3,7 +3,7 @@
   "_key": "!actors!793bdc24a9c3209d",
   "name": "Sacerdote de las bestias lunares",
   "type": "npc",
-  "img": "systems/hitos/assets/icons/npc.svg",
+  "img": "systems/hitos/assets/tokens/horror.svg",
   "system": {
     "concepto": "Sacerdote de las bestias lunares",
     "atributos": {
@@ -103,7 +103,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.0.0"
+        "systemVersion": "2.1.0"
       }
     }
   ],
@@ -121,7 +121,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.0.0"
+    "systemVersion": "2.1.0"
   },
   "prototypeToken": {
     "name": "Sacerdote de las bestias lunares",
@@ -132,7 +132,19 @@
     "displayBars": 20,
     "disposition": -1,
     "texture": {
-      "src": "systems/hitos/assets/icons/npc.svg"
+      "src": "systems/hitos/assets/tokens/horror.svg"
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#8fb04a",
+        "background": "#0e0d0a"
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
     }
   }
 }

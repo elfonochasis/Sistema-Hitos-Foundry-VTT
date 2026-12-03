@@ -2,7 +2,7 @@
   "id": "hitos",
   "title": "Hitos",
   "description": "Sistema Hitos de Nosolorol para Foundry VTT. Incluye un selector para jugar a Hitos: Guía Genérica, Cultos Innombrables, 2084, Postapocalíptica: Mundo roto, Trauma Unit, Unrealms, Taura y Las Corrientes del Tiempo, con hojas y compendios adaptados a cada juego.",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "compatibility": {
     "minimum": "13",
     "verified": "14"
@@ -536,6 +536,38 @@
           "game": "taura"
         }
       }
+    },
+    {
+      "name": "hitos-macros",
+      "label": "Hitos · Macros",
+      "path": "packs/hitos-macros",
+      "type": "Macro",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "comun"
+        }
+      }
+    },
+    {
+      "name": "hitos-taura-tretas",
+      "label": "Taura · Tretas de esgrima",
+      "path": "packs/hitos-taura-tretas",
+      "type": "Item",
+      "system": "hitos",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "hitos": {
+          "game": "taura"
+        }
+      }
     }
   ],
   "packFolders": [
@@ -549,7 +581,8 @@
           "sorting": "m",
           "color": "#444444",
           "packs": [
-            "hitos-guia"
+            "hitos-guia",
+            "hitos-macros"
           ]
         },
         {
@@ -623,7 +656,8 @@
           "packs": [
             "hitos-taura-razas",
             "hitos-taura-armamento",
-            "hitos-taura-poderes"
+            "hitos-taura-poderes",
+            "hitos-taura-tretas"
           ]
         }
       ],
@@ -652,7 +686,27 @@
     }
   },
   "url": "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT",
-  "manifest": "https://raw.githubusercontent.com/elfonochasis/Sistema-Hitos-Foundry-VTT/main/system.json",
-  "download": "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/archive/refs/tags/v2.0.0.zip",
-  "readme": "README.md"
+  "manifest": "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest/download/system.json",
+  "download": "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/download/v2.1.0/hitos.zip",
+  "readme": "README.md",
+  "socket": true,
+  "relationships": {
+    "recommends": [
+      {
+        "id": "dice-so-nice",
+        "type": "module",
+        "reason": "Dados 3D con los colores de cada juego de Hitos."
+      },
+      {
+        "id": "token-action-hud-core",
+        "type": "module",
+        "reason": "Tiradas de Hitos desde el HUD del token."
+      },
+      {
+        "id": "item-piles",
+        "type": "module",
+        "reason": "Comercio y botín con el dinero de Hitos."
+      }
+    ]
+  }
 }

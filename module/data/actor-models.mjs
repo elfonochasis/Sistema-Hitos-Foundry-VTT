@@ -77,8 +77,16 @@ export class HitosCharacterData extends foundry.abstract.TypeDataModel {
       ...hitosSchema(5),
       ...extraFieldsSchema(),
       complicacion: hito(),
+      // Aspectos temporales (efectos de tretas, rituales, pociones…)
+      estados: array(schema({ nombre: str(), spent: bool() })),
+      // Bonificaciones que pueden modificar los efectos activos
+      bonos: schema({
+        ataque: num(0), defensa: num(0), iniciativa: num(0), aguante: num(0), entereza: num(0),
+        rd: num(0), danioCuerpo: num(0), danioDistancia: num(0), resistencia: num(0)
+      }),
       raza: str(),
       linaje: str(),
+      dinero: num(0),
       atributos: schema({
         for: attribute("Hitos.FOR"),
         ref: attribute("Hitos.REF"),
@@ -119,7 +127,8 @@ export class HitosCharacterData extends foundry.abstract.TypeDataModel {
         salud: counter(4, 4),
         fatiga: counter(5, 5),
         posicion: counter(1, 1),
-        cordura: counter(5, 5)
+        cordura: counter(5, 5),
+        toxicidad: schema({ value: num(0) })
       }),
       // Contadores propios de otros juegos
       ciudadania: schema({ value: num(0) }),
@@ -197,18 +206,19 @@ export class HitosCharacterData extends foundry.abstract.TypeDataModel {
     const mental = mentalHealthEnabled();
     const { rd, shield } = this._armor();
 
+    const b = this.bonos;
     if (!manual) {
-      this.aguante.value = FOR + Math.floor(VOL / 2);
-      this.resistencia.max = this.aguante.value * 3;
-      this.entereza.value = VOL + Math.floor(INT / 2);
+      this.aguante.value = FOR + Math.floor(VOL / 2) + toInt(b.aguante);
+      this.resistencia.max = this.aguante.value * 3 + toInt(b.resistencia);
+      this.entereza.value = VOL + Math.floor(INT / 2) + toInt(b.entereza);
       this.estabilidadMental.max = mental ? this.entereza.value * 3 : 0;
-      this.iniciativa = REF + Math.floor(INT / 2);
+      this.iniciativa = REF + Math.floor(INT / 2) + toInt(b.iniciativa);
       const combate = this.bestSkill("combate");
-      this.danio.cuerpo = Math.floor((combate + FOR) / 4);
-      this.danio.distancia = Math.floor(combate / 4);
-      this.rd = rd;
+      this.danio.cuerpo = Math.floor((combate + FOR) / 4) + toInt(b.danioCuerpo);
+      this.danio.distancia = Math.floor(combate / 4) + toInt(b.danioDistancia);
+      this.rd = rd + toInt(b.rd);
     } else {
-      this.rd = Math.max(toInt(this.rd), rd);
+      this.rd = Math.max(toInt(this.rd), rd) + toInt(b.rd);
     }
 
     // Estado de salud física
@@ -236,7 +246,7 @@ export class HitosCharacterData extends foundry.abstract.TypeDataModel {
 
     if (!manual) {
       const defensaBase = this.bestSkill("ffisica") > this.bestSkill("combate") ? this.bestSkill("ffisica") : this.bestSkill("combate");
-      this.defensa.normal = REF + defensaBase + 5 + shield + this.woundPenalty;
+      this.defensa.normal = REF + defensaBase + 5 + shield + this.woundPenalty + toInt(b.defensa);
       this.defensa.des = this.defensa.normal + toInt(game.defenseUnaware);
     }
 
@@ -259,20 +269,25 @@ export class HitosCharacterData extends foundry.abstract.TypeDataModel {
     const fatigaPerdida = t.fatiga.max - t.fatiga.value;
     this.taura.penalizacionFisica = -(t.salud.max - t.salud.value);
     this.taura.penalizacionSocial = -(t.cordura.max - t.cordura.value);
+    const b = this.bonos;
     if (!this.isManual) {
-      this.aguante.value = FOR + Math.floor(VOL / 2) + rd - fatigaPerdida;
-      this.iniciativa = REF + Math.floor(INT / 2);
-      this.danio.cuerpo = Math.floor(FOR / 2);
-      this.danio.distancia = Math.floor(REF / 2);
+      this.aguante.value = FOR + Math.floor(VOL / 2) + rd - fatigaPerdida + toInt(b.aguante);
+      this.iniciativa = REF + Math.floor(INT / 2) + toInt(b.iniciativa);
+      this.danio.cuerpo = Math.floor(FOR / 2) + toInt(b.danioCuerpo);
+      this.danio.distancia = Math.floor(REF / 2) + toInt(b.danioDistancia);
       this.danio.sobrenatural = Math.floor(toInt(this.drama.max) / 2);
-      this.defensa.normal = REF + 5 - Math.floor(rd / 2) + shield;
+      this.defensa.normal = REF + 5 - Math.floor(rd / 2) + shield + toInt(b.defensa);
       this.defensa.des = this.defensa.normal - 2;
     }
-    this.rd = rd;
+    this.rd = rd + toInt(b.rd);
+    // Toxicidad: el Aguante (sin la PA) marca cuánta soporta el cuerpo.
+    this.taura.toleranciaToxica = Math.max(0, FOR + Math.floor(VOL / 2));
+    this.taura.intoxicado = toInt(t.toxicidad.value) > this.taura.toleranciaToxica;
     // Sin Resistencia clásica: el estado se describe con los niveles de Salud.
     const salud = t.salud.value;
     const key = salud >= t.salud.max ? "Hitos.Salud.Sano" : salud > 1 ? "Hitos.Salud.Herido" : salud === 1 ? "Hitos.Salud.Incapacitado" : "Hitos.Salud.Moribundo";
     this.resistencia.status = game_i18n(key);
+    this.resistencia.state = key.split(".").pop().toLowerCase();
     this.resistencia.mod = this.taura.penalizacionFisica;
     this.estabilidadMental.mod = 0;
   }
@@ -280,6 +295,7 @@ export class HitosCharacterData extends foundry.abstract.TypeDataModel {
   _setStatus(path, key, mod) {
     this[path].status = game_i18n(key);
     this[path].mod = mod;
+    this[path].state = key.split(".").pop().toLowerCase();
   }
 
   /** Penalizador total por heridas y estado mental (sistema clásico). */
@@ -330,6 +346,8 @@ export class HitosVehicleData extends foundry.abstract.TypeDataModel {
         blindaje: num(0), defensa: num(0), armamento: num(0), aguante: num(0),
         resistencais: num(0), integridad: num(0)
       }),
+      // Daño recibido (Integridad): Resistencia = Aguante × 3
+      resistencia: schema({ value: num(0), max: num(0), status: str(), mod: num(0) }),
       especial: str(),
       tripulantes: str()
     };
@@ -342,6 +360,23 @@ export class HitosVehicleData extends foundry.abstract.TypeDataModel {
       "caracteristicas.aguante", "caracteristicas.resistencais", "drama.value", "drama.max"
     ]);
     return super.migrateData(source);
+  }
+
+  /** Aguante = Estructura + Tamaño (salvo que se escriba a mano); Resistencia = Aguante × 3. */
+  prepareDerivedData() {
+    const c = this.caracteristicas;
+    const calc = toInt(this.atributos.est?.value) + toInt(this.atributos.tam?.value);
+    this.aguante = toInt(c.aguante) || calc;
+    this.resistencia.max = toInt(c.resistencais) || this.aguante * 3;
+    this.rd = toInt(c.blindaje);
+    this.defensa = { normal: toInt(c.defensa), des: toInt(c.defensa) - 2 };
+    const ag = Math.max(1, this.aguante);
+    const d = toInt(this.resistencia.value);
+    const [key, mod] = d < ag ? ["Hitos.Vehiculo.Intacto", 0] : d < 2 * ag ? ["Hitos.Vehiculo.Danado", -2]
+      : d < this.resistencia.max ? ["Hitos.Vehiculo.Deteriorado", -5] : ["Hitos.Vehiculo.Siniestro", -5];
+    this.resistencia.status = game_i18n(key);
+    this.resistencia.mod = mod;
+    this.resistencia.state = key.split(".").pop();
   }
 }
 

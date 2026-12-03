@@ -9,6 +9,11 @@
     "dificultad": "14",
     "atributo": "vol",
     "fuente": "Postapocalyptica: Mundo roto, pág. 177",
+    "exitos": {
+      "value": 0,
+      "max": 1
+    },
+    "coste": "1 punto dramático",
     "description": "<p>Alimenta una máquina con la energía vital de un ser vivo. Mientras dura el ritual, el aparato funciona consumiendo 1 punto de Resistencia del donante por turno. Si la tirada falla, el donante pierde C puntos de golpe; con una pifia, M.</p><ul><li><b>Dificultad:</b> 14</li><li><b>Duración del ritual:</b> 20–40 min</li></ul><p><b>Activación:</b> la tirada es Voluntad + la habilidad de Memoria Ancestral adecuada. Los pequeños usos (fuerces) cuestan un punto dramático y dejan al tecnochamán con el aspecto «Agotado». Los rituales cuestan un punto dramático, exigen el tiempo indicado y al terminar dejan el aspecto «Exhausto». Si un ritual se usa para dañar, el daño básico es m y cada +2 a la dificultad lo sube una categoría.</p>"
   },
   "effects": [],
@@ -21,6 +26,6 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.0.0"
+    "systemVersion": "2.1.0"
   }
 }

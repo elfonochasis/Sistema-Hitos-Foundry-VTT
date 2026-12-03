@@ -12,7 +12,7 @@
     "aspectos": "Escrito en latín; Es mucho más que cuero, papel y tinta; Contiene errores de traducción; La inmortalidad que prometen sus páginas tiene un precio",
     "atributo": "int",
     "fuente": "Cultos Innombrables, pág. 217",
-    "description": "<p>Fragmento sobre la inmortalidad y los modos de burlar o causar la muerte.</p><ul><li><b>Complejidad:</b> 17</li><li><b>Ocultismo:</b> 7</li><li><b>Habilidades arcanas:</b> Caricia de Shub-Niggurath 8, Toque de Azathoth 6</li><li><b>Poderes superiores:</b> Cambiar de recipiente, Maldición de la sangre, Semilla en la sangre</li></ul><p><b>Uso del tomo:</b> consultarlo exige horas de lectura y una prueba de Intelecto + Ocultismo (u otra habilidad adecuada) a una dificultad igual a su Complejidad; con éxito puede usarse su valor de Ocultismo en lugar del propio (con crítico, el máximo). Estudiar una habilidad arcana requiere Complejidad × puntuación horas y la misma prueba; después puede ejecutarse teniendo el tomo delante. Cada lectura o estudio hace perder m de Estabilidad mental. Los poderes superiores se realizan siguiendo sus instrucciones.</p>"
+    "description": "<p>Fragmento sobre la inmortalidad y los modos de burlar o causar la muerte.</p><ul><li><b>Complejidad:</b> 17</li><li><b>Ocultismo:</b> 7</li><li><b>Habilidades arcanas:</b> Caricia de Shub-Niggurath 8, Toque de Azathoth 6</li><li><b>Poderes superiores:</b> @UUID[Compendium.hitos.hitos-cultos-magia.Item.26b43795329dadc1]{Cambiar de recipiente}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.769eeb4776367cba]{Maldición de la sangre}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.dd492c377b16b56b]{Semilla en la sangre}</li></ul><p><b>Uso del tomo:</b> consultarlo exige horas de lectura y una prueba de Intelecto + Ocultismo (u otra habilidad adecuada) a una dificultad igual a su Complejidad; con éxito puede usarse su valor de Ocultismo en lugar del propio (con crítico, el máximo). Estudiar una habilidad arcana requiere Complejidad × puntuación horas y la misma prueba; después puede ejecutarse teniendo el tomo delante. Cada lectura o estudio hace perder m de Estabilidad mental. Los poderes superiores se realizan siguiendo sus instrucciones.</p>"
   },
   "effects": [],
   "flags": {},
@@ -24,6 +24,6 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.0.0"
+    "systemVersion": "2.1.0"
   }
 }

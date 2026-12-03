@@ -1,0 +1,20 @@
+{
+  "_id": "484388df00b60f76",
+  "_key": "!macros!484388df00b60f76",
+  "name": "Importar PNJ",
+  "type": "script",
+  "img": "icons/svg/book.svg",
+  "command": "game.hitos.openImporter();",
+  "scope": "global",
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.1.0"
+  }
+}

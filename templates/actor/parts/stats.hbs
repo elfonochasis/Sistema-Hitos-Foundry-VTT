@@ -1,5 +1,6 @@
 <section class="tab hitos-tab {{tab.cssClass}}" data-group="primary" data-tab="stats">
   {{> "hitos.hitos-block"}}
+  {{> "hitos.estados"}}
 
   <section class="hitos-panel">
     <h3 class="hitos-panel__title">{{localize "Hitos.Atributos"}}</h3>
@@ -108,6 +109,11 @@
         <div class="hitos-counter hitos-counter--humanidad {{#if warning}}warning{{/if}}">
           <span>{{localize "Hitos.Contador.humanidad"}} <b>{{humanidad}}</b></span>
           <span>{{localize "Hitos.Contador.transhumanismo"}} <b>{{transhumanismo}}</b></span>
+          {{#with ../transMeter}}
+          <div class="hitos-meter {{#if danger}}danger{{else}}{{#if warn}}warn{{/if}}{{/if}}" title="{{localize 'Hitos.Contador.transhumanismo'}} / {{localize 'Hitos.Contador.humanidad'}}">
+            <div class="hitos-meter__fill" style="width: {{pct}}%"></div>
+          </div>
+          {{/with}}
           <label>{{localize "Hitos.Ajuste"}} <input type="number" name="system.humanidad.ajuste" value="{{ajuste}}"/></label>
           {{#if warning}}<span class="hitos-warning"><i class="fa-solid fa-triangle-exclamation"></i> {{localize "Hitos.Ciberneurosis"}}</span>{{/if}}
         </div>

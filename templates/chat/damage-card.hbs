@@ -9,8 +9,12 @@
         {{#if heridas}}{{heridas}} {{localize "Hitos.Danio.Heridas"}}{{else}}{{#if fatiga}}1 {{localize "Hitos.Taura.Fatiga"}}{{else}}{{localize "Hitos.Danio.Nada"}}{{/if}}{{/if}}
         ({{localize "Hitos.Taura.Salud"}} {{salud}})
       {{else}}
-        {{damage}} − RD {{rd}} = <b>{{final}}</b> → {{after}}/{{max}} · {{status}}
-        {{#if massive}}<div class="hitos-warning"><i class="fa-solid fa-triangle-exclamation"></i> {{localize "Hitos.Danio.Masivo"}}</div>{{/if}}
+        {{damage}} − {{#if vehicle}}{{localize "Hitos.Vehiculo.Blindaje"}}{{else}}RD{{/if}} {{rd}} = <b>{{final}}</b> → {{after}}/{{max}} · {{status}}
+        {{#if massive}}
+        <div class="hitos-warning"><i class="fa-solid fa-triangle-exclamation"></i> {{localize "Hitos.Danio.Masivo"}}
+          <button type="button" class="hitos-inline-button" data-hitos-action="endure" data-kind="aguante" data-uuid="{{uuid}}"><i class="fa-solid fa-dice-d10"></i> {{localize "Hitos.Masivo.Tirar"}}</button>
+        </div>
+        {{/if}}
       {{/if}}
     </li>
     {{/each}}
