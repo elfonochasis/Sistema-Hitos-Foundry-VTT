@@ -95,7 +95,8 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Conductor:</b> Variante de conductor: +2 Reflejos (+2 Defensa e Iniciativa) y +4 a la habilidad de conducción.</li><li><b>Seguridad:</b> Variante de seguridad: +2 Fortaleza (+2 Aguante), +4 a una habilidad de combate (+2 Defensa) y +4 Paramilitar.</li></ul><p><i>Fuente: Trauma Unit, pág. 277.</i></p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Conductor:</b> Variante de conductor: +2 Reflejos (+2 Defensa e Iniciativa) y +4 a la habilidad de conducción.</li><li><b>Seguridad:</b> Variante de seguridad: +2 Fortaleza (+2 Aguante), +4 a una habilidad de combate (+2 Defensa) y +4 Paramilitar.</li></ul><p><i>Fuente: Trauma Unit, pág. 277.</i></p>",
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Capaz (Reflejos 5), Instruido (Intelecto 5), Entrenamiento semanal (Forma física 5), Defensa personal (Combate 5), No perder detalle (Percepción 5)</li><li><b>Punto débil:</b> Constante (Voluntad 4)</li><li><b>Papel sugerido:</b> Perseguidor, explorador o trabajador</li><li><b>En combate:</b> Iniciativa 7; Defensa 15; Aguante 6; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Trauma Unit, pág. 277.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -112,7 +113,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Unidad Trauma",

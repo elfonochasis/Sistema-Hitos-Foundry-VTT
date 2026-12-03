@@ -43,7 +43,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -56,6 +56,6 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   }
 }

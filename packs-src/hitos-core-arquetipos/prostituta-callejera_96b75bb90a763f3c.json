@@ -81,7 +81,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> La mala vida (Fortaleza 3), A veces hay que salir corriendo (Reflejos 3), Hola, guapo, ¿quieres pasar un buen rato? (Interacción 4), Encontrar al pardillo es fácil, si sabes cómo (Percepción 3), No sé de qué me habla, agente (Subterfugio 3)</li><li><b>Punto débil:</b> Su escuela fue la calle (Intelecto 2)</li><li><b>Papel sugerido:</b> Negociador, informante o líder</li><li><b>En combate:</b> Iniciativa 4; Defensa 10; Aguante 4; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Hitos: Guía Genérica, pág. 246.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -98,7 +99,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Prostituta callejera",

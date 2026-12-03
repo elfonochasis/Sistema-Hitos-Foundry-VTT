@@ -81,7 +81,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> No hay ordenador que no pueda hackear (Intelecto 9), Siempre consigue su objetivo (Voluntad 4), Esconder un rastro en la red (Subterfugio 7), Estafador informático (Profesión 7), Detectar trampas informáticas (Percepción 5)</li><li><b>Punto débil:</b> Lento (Reflejos 2)</li><li><b>Papel sugerido:</b> Espía, ladrón o infiltrado</li><li><b>En combate:</b> Iniciativa 6; Defensa 10; Aguante 5; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Trauma Unit, pág. 278.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -98,7 +99,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Doyl Kleidship",

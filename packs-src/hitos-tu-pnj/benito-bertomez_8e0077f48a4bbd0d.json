@@ -81,7 +81,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Siempre adelante (Voluntad 6), Hombre de recursos (Intelecto 6), Embaucar (Subterfugio 9), Pompas fúnebres (Profesión 7), Olfato para los negocios (Percepción 6)</li><li><b>Punto débil:</b> Aún sabe moverse (Reflejos 3)</li><li><b>Papel sugerido:</b> Espía, ladrón o infiltrado</li><li><b>En combate:</b> Iniciativa 6; Defensa 12; Aguante 6; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Trauma Unit, pág. 84.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -98,7 +99,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Benito Bertomez",

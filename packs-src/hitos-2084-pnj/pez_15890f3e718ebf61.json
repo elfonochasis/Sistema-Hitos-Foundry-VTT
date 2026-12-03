@@ -1,7 +1,7 @@
 {
-  "_id": "fde1eb2af030f5f5",
-  "_key": "!actors!fde1eb2af030f5f5",
-  "name": "PEZ",
+  "_id": "15890f3e718ebf61",
+  "_key": "!actors!15890f3e718ebf61",
+  "name": "Pez",
   "type": "npc",
   "img": "systems/hitos/assets/tokens/humano.svg",
   "system": {
@@ -73,12 +73,13 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Solo en el agua (Reflejos 5), Se espanta fácil (Voluntad 2), Nadar (Forma física 8), Sentidos de pez (Percepción 6), Ataque en banco (Interacción 5)</li><li><b>Punto débil:</b> Sin memoria (Intelecto 0)</li><li><b>Papel sugerido:</b> Perseguidor, explorador o trabajador</li><li><b>En combate:</b> Iniciativa 5; Defensa 18; Aguante 2; RD 1</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en 2084, pág. 149.</i></p>"
   },
   "items": [
     {
-      "_id": "4b69d1d06200d524",
-      "_key": "!actors.items!fde1eb2af030f5f5.4b69d1d06200d524",
+      "_id": "bf9969d28869eb7f",
+      "_key": "!actors.items!15890f3e718ebf61.bf9969d28869eb7f",
       "name": "Mordisco",
       "type": "weapon",
       "img": "systems/hitos/assets/icons/weapon.svg",
@@ -98,12 +99,12 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
-      "_id": "2f24f99e98b1a503",
-      "_key": "!actors.items!fde1eb2af030f5f5.2f24f99e98b1a503",
+      "_id": "a258a8a48fa8dde0",
+      "_key": "!actors.items!15890f3e718ebf61.a258a8a48fa8dde0",
       "name": "Ataque en grupo",
       "type": "weapon",
       "img": "systems/hitos/assets/icons/weapon.svg",
@@ -123,12 +124,12 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
-      "_id": "8d24f50fd8630d8b",
-      "_key": "!actors.items!fde1eb2af030f5f5.8d24f50fd8630d8b",
+      "_id": "a8251b76470023a0",
+      "_key": "!actors.items!15890f3e718ebf61.a8251b76470023a0",
       "name": "Protección natural",
       "type": "armor",
       "img": "systems/hitos/assets/icons/armor.svg",
@@ -146,7 +147,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -164,10 +165,10 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
-    "name": "PEZ",
+    "name": "Pez",
     "actorLink": false,
     "bar1": {
       "attribute": "resistencia"

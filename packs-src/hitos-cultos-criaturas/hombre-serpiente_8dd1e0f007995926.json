@@ -72,12 +72,13 @@
       "distancia": 0
     },
     "ataques": "Sin armas +5 (m+1)",
-    "terror": "Desasosiego (fácil, 0/1). casi completa eliminación de casi todos los herejes. Además, el propio Yig maldijo a los super",
+    "terror": "Desasosiego (fácil, 0/1).",
     "fuente": "Cultos Innombrables, pág. 141",
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Siervo de las bestias lunares</li><li><b>Puntos fuertes:</b> Inasequible al cansancio (Fortaleza 3), 3   Movimientos mecánicos (Reflejos 3), Servir a sus amos (Subterfugio 4), Vigilar (Percepción 3), Conocimiento de Leng (Cultura 3)</li><li><b>Punto débil:</b> Vive para servir (Voluntad 1)</li><li><b>Papel sugerido:</b> Espía, ladrón o infiltrado; Amenaza que provoca terror</li><li><b>En combate:</b> Iniciativa 4; Defensa 11; Aguante 3; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Cultos Innombrables, pág. 141.</i></p>"
   },
   "items": [
     {
@@ -102,7 +103,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -120,7 +121,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Hombre Serpiente",

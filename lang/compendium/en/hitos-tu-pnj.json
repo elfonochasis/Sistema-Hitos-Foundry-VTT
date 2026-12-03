@@ -2,347 +2,1108 @@
  "dae8364d01504200": {
   "name": "DCDP agent",
   "fields": {
-   "system.fuente": "Trauma Unit, p. 261"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Accurate (Reflexes 5), Forceful (Strength 4), Take down a threat (Interaction 7), Deploy (Fitness 5), Identify a suspect (Combat 5)</li><li><b>Weakness:</b> Perceptive (Intellect 3)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 6; Defence 17; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 261.</i></p>",
+   "system.fuente": "Trauma Unit, p. 261",
+   "system.atributos.for.concept": "Forceful",
+   "system.atributos.ref.concept": "Accurate",
+   "system.atributos.vol.concept": "Relentless",
+   "system.atributos.int.concept": "Perceptive",
+   "system.habilidades.interaccion.concept": "Take down a threat",
+   "system.habilidades.ffisica.concept": "Deploy",
+   "system.habilidades.combate.concept": "Identify a suspect",
+   "system.habilidades.percepcion.concept": "Thorough search",
+   "system.habilidades.subterfugio.concept": "Ask for papers",
+   "system.habilidades.cultura.concept": "Gangs beyond the Fence",
+   "system.habilidades.profesion.concept": "Follow orders"
   }
  },
  "c7221dd8705597ae": {
   "name": "DPD agent",
   "fields": {
-   "system.fuente": "Trauma Unit, p. 261"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Patient (Willpower 4), Square jaw (Strength 3), Attentive to detail (Perception 5), Fill in reports (Profession 5), Service weapon (Combat 4)</li><li><b>Weakness:</b> By the book (Intellect 3)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 4; Defence 12; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 261.</i></p>",
+   "system.fuente": "Trauma Unit, p. 261",
+   "system.atributos.for.concept": "Square jaw",
+   "system.atributos.ref.concept": "Take cover",
+   "system.atributos.vol.concept": "Patient",
+   "system.atributos.int.concept": "By the book",
+   "system.habilidades.combate.concept": "Service weapon",
+   "system.habilidades.percepcion.concept": "Attentive to detail",
+   "system.habilidades.ffisica.concept": "Flat feet",
+   "system.habilidades.subterfugio.concept": "Criminal modus operandi",
+   "system.habilidades.interaccion.concept": "Question witnesses",
+   "system.habilidades.cultura.concept": "Streets of Detroit",
+   "system.habilidades.profesion.concept": "Fill in reports"
   }
  },
  "d1f711e756c06013": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 14"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Perfect metabolism (Strength 5), Dynamic (Reflexes 5), Heightened senses (Perception 5), Well built (Fitness 5), Very strong for her size (Combat 5)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 7; Defence 15; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 14.</i></p>",
+   "system.fuente": "Trauma Unit, p. 14",
+   "system.atributos.for.concept": "Perfect metabolism",
+   "system.atributos.ref.concept": "Dynamic",
+   "system.atributos.vol.concept": "Indolent",
+   "system.atributos.int.concept": "Diligent",
+   "system.habilidades.percepcion.concept": "Heightened senses",
+   "system.habilidades.ffisica.concept": "Well built",
+   "system.habilidades.combate.concept": "Very strong for her size",
+   "system.habilidades.subterfugio.concept": "Barely makes a sound",
+   "system.habilidades.cultura.concept": "Very good memory",
+   "system.habilidades.profesion.concept": "Corporate employee"
   }
  },
  "0d38149e37ccfd58": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 146"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Where there's a will there's a way (Willpower 6), Coherent (Intellect 6), Ecology (Culture 8), Sustainable management (Profession 8), Anything for the good of nature (Subterfuge 5)</li><li><b>Weakness:</b> Lively (Reflexes 3)</li><li><b>Suggested role:</b> Source of information or adviser</li><li><b>In combat:</b> Initiative 6; Defence 12; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 146.</i></p>",
+   "system.fuente": "Trauma Unit, p. 146",
+   "system.atributos.for.concept": "Energy to spare",
+   "system.atributos.ref.concept": "Lively",
+   "system.atributos.vol.concept": "Where there's a will there's a way",
+   "system.atributos.int.concept": "Coherent",
+   "system.habilidades.percepcion.concept": "Sharp observer",
+   "system.habilidades.ffisica.concept": "Always rides her bike",
+   "system.habilidades.combate.concept": "Call security",
+   "system.habilidades.subterfugio.concept": "Anything for the good of nature",
+   "system.habilidades.interaccion.concept": "Put everyone in their place",
+   "system.habilidades.cultura.concept": "Ecology",
+   "system.habilidades.profesion.concept": "Sustainable management"
   }
  },
  "48c79e056813aba2": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 65"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Bound by his word (Willpower 7), Chatterbox (Intellect 7), Moneylender (Profession 9), Undervalue (Subterfuge 8), Beat about the bush (Interaction 7)</li><li><b>Weakness:</b> Getting on in years (Reflexes 3)</li><li><b>Suggested role:</b> Expert who provides a service</li><li><b>In combat:</b> Initiative 6; Defence 10; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 65.</i></p>",
+   "system.fuente": "Trauma Unit, p. 65",
+   "system.atributos.for.concept": "Heart problems",
+   "system.atributos.ref.concept": "Getting on in years",
+   "system.atributos.vol.concept": "Bound by his word",
+   "system.atributos.int.concept": "Chatterbox",
+   "system.habilidades.combate.concept": "Others hit for me",
+   "system.habilidades.percepcion.concept": "Bionic eye",
+   "system.habilidades.ffisica.concept": "Always takes the lift",
+   "system.habilidades.subterfugio.concept": "Undervalue",
+   "system.habilidades.interaccion.concept": "Beat about the bush",
+   "system.habilidades.cultura.concept": "Judaism",
+   "system.habilidades.profesion.concept": "Moneylender"
   }
  },
  "8e0077f48a4bbd0d": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 84"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Always forward (Willpower 6), Resourceful man (Intellect 6), Hoodwink (Subterfuge 9), Funeral services (Profession 7), Nose for business (Perception 6)</li><li><b>Weakness:</b> Still knows how to move (Reflexes 3)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 6; Defence 12; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 84.</i></p>",
+   "system.fuente": "Trauma Unit, p. 84",
+   "system.atributos.for.concept": "Gang past",
+   "system.atributos.ref.concept": "Still knows how to move",
+   "system.atributos.vol.concept": "Always forward",
+   "system.atributos.int.concept": "Resourceful man",
+   "system.habilidades.combate.concept": "Fire a few shots",
+   "system.habilidades.percepcion.concept": "Nose for business",
+   "system.habilidades.ffisica.concept": "Getting a paunch",
+   "system.habilidades.subterfugio.concept": "Hoodwink",
+   "system.habilidades.interaccion.concept": "Discretion above all",
+   "system.habilidades.cultura.concept": "Anatomy",
+   "system.habilidades.profesion.concept": "Funeral services"
   }
  },
  "864ee7f5c26024d1": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 177"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Perfect body (Strength 6), Nimble fingers (Reflexes 6), Cybertechnician (Profession 8), Never tires (Combat 7), Knock out (Perception 7)</li><li><b>Suggested role:</b> Expert who provides a service</li><li><b>In combat:</b> Initiative 9; Defence 18; Endurance 9; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 177.</i></p>",
+   "system.fuente": "Trauma Unit, p. 177",
+   "system.atributos.for.concept": "Perfect body",
+   "system.atributos.ref.concept": "Nimble fingers",
+   "system.atributos.vol.concept": "Doesn't believe in failure",
+   "system.atributos.int.concept": "Good memory",
+   "system.habilidades.ffisica.concept": "Nothing escapes his scrutiny",
+   "system.habilidades.combate.concept": "Never tires",
+   "system.habilidades.percepcion.concept": "Knock out",
+   "system.habilidades.subterfugio.concept": "Manipulate the truth",
+   "system.habilidades.interaccion.concept": "Politically correct",
+   "system.habilidades.cultura.concept": "A bit of everything",
+   "system.habilidades.profesion.concept": "Cybertechnician"
   }
  },
  "bf8b732aff01c745": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 274"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Enhanced muscles (Strength 5), As if carrying nothing (Reflexes 5), Heavy weapons (Combat 8), Bodybuilder (Fitness 7), Elite mercenary (Profession 6)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 7; Defence 18; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 274.</i></p>",
+   "system.fuente": "Trauma Unit, p. 274",
+   "system.atributos.for.concept": "Enhanced muscles",
+   "system.atributos.ref.concept": "As if carrying nothing",
+   "system.atributos.vol.concept": "They pay me for this",
+   "system.atributos.int.concept": "The best defence is a good offence",
+   "system.habilidades.combate.concept": "Heavy weapons",
+   "system.habilidades.ffisica.concept": "Bodybuilder",
+   "system.habilidades.percepcion.concept": "Proximity sensors",
+   "system.habilidades.subterfugio.concept": "Not very subtle",
+   "system.habilidades.interaccion.concept": "No empathy",
+   "system.habilidades.cultura.concept": "Weights and dumbbells",
+   "system.habilidades.profesion.concept": "Elite mercenary"
   }
  },
  "1a59c0e6142410dc": {
   "name": "Scavenger",
   "fields": {
-   "system.fuente": "Trauma Unit, p. 266"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Lethal (Reflexes 6), Violent (Strength 3), Cybernetic bio-implantation (Profession 7), Friday night shoot-out (Combat 6), View from the edge (Perception 4)</li><li><b>Weakness:</b> Improviser (Intellect 3)</li><li><b>Suggested role:</b> Expert who provides a service</li><li><b>In combat:</b> Initiative 7; Defence 17; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 266.</i></p>",
+   "system.fuente": "Trauma Unit, p. 266",
+   "system.atributos.for.concept": "Violent",
+   "system.atributos.ref.concept": "Lethal",
+   "system.atributos.vol.concept": "Rebel",
+   "system.atributos.int.concept": "Improviser",
+   "system.habilidades.combate.concept": "Friday night shoot-out",
+   "system.habilidades.percepcion.concept": "View from the edge",
+   "system.habilidades.ffisica.concept": "Style over substance",
+   "system.habilidades.subterfugio.concept": "Breaks the rules",
+   "system.habilidades.interaccion.concept": "Attitude is everything",
+   "system.habilidades.cultura.concept": "Street tales",
+   "system.habilidades.profesion.concept": "Cybernetic bio-implantation"
   }
  },
  "5b3bdff6cfc16d3e": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 133"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Ace of the skies (Reflexes 8), Hawk eyes (Intellect 6), Flying machines (Culture 9), Instinctive pilot (Profession 9), Aerial combat (Combat 8)</li><li><b>Weakness:</b> Robust build (Strength 3)</li><li><b>Suggested role:</b> Source of information or adviser</li><li><b>In combat:</b> Initiative 11; Defence 21; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 133.</i></p>",
+   "system.fuente": "Trauma Unit, p. 133",
+   "system.atributos.for.concept": "Robust build",
+   "system.atributos.ref.concept": "Ace of the skies",
+   "system.atributos.vol.concept": "Never gives up",
+   "system.atributos.int.concept": "Hawk eyes",
+   "system.habilidades.combate.concept": "Aerial combat",
+   "system.habilidades.ffisica.concept": "Muscles of steel",
+   "system.habilidades.percepcion.concept": "Better from above",
+   "system.habilidades.subterfugio.concept": "Always straightforward",
+   "system.habilidades.interaccion.concept": "Politically incorrect",
+   "system.habilidades.cultura.concept": "Flying machines",
+   "system.habilidades.profesion.concept": "Instinctive pilot"
   }
  },
  "e677b184ed0fadcc": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 124"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Obese (Strength 7), Twisted (Willpower 6), Deceive (Subterfuge 7), Haggle (Interaction 7), Appraise (Perception 7)</li><li><b>Weakness:</b> Clumsy (Reflexes 2)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 3; Defence 9; Endurance 10; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 124.</i></p>",
+   "system.fuente": "Trauma Unit, p. 124",
+   "system.atributos.for.concept": "Obese",
+   "system.atributos.ref.concept": "Clumsy",
+   "system.atributos.vol.concept": "Twisted",
+   "system.atributos.int.concept": "Good eye for estimates",
+   "system.habilidades.subterfugio.concept": "Deceive",
+   "system.habilidades.interaccion.concept": "Haggle",
+   "system.habilidades.ffisica.concept": "Eat doughnuts",
+   "system.habilidades.combate.concept": "Trusts his implants",
+   "system.habilidades.percepcion.concept": "Appraise",
+   "system.habilidades.cultura.concept": "Cyberimplants",
+   "system.habilidades.profesion.concept": "Technician"
   }
  },
  "df89940e1cf767cf": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 266"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> A whirlwind (Strength 4), Fierce (Reflexes 4), Self-defence (Combat 6), Vigilant (Perception 6), Stalk (Subterfuge 6)</li><li><b>Weakness:</b> Full of ideals (Intellect 3)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 5; Defence 15; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 266.</i></p>",
+   "system.fuente": "Trauma Unit, p. 266",
+   "system.atributos.for.concept": "A whirlwind",
+   "system.atributos.ref.concept": "Fierce",
+   "system.atributos.vol.concept": "Iron determination",
+   "system.atributos.int.concept": "Full of ideals",
+   "system.habilidades.combate.concept": "Self-defence",
+   "system.habilidades.percepcion.concept": "Vigilant",
+   "system.habilidades.subterfugio.concept": "Stalk",
+   "system.habilidades.interaccion.concept": "Intimidate",
+   "system.habilidades.ffisica.concept": "Strongman",
+   "system.habilidades.cultura.concept": "First aid",
+   "system.habilidades.profesion.concept": "Care for the underprivileged"
   }
  },
  "a0adc453483f7278": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 174"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> I am a leaf in the wind… (Reflexes 10), Strong build (Strength 4), Valkyrie pilot (Profession 9), Neural link with the valkyrie (Perception 7), Has been in the odd shoot-out (Combat 5)</li><li><b>Weakness:</b> There's always a way (Intellect 4)</li><li><b>Suggested role:</b> Expert who provides a service</li><li><b>In combat:</b> Initiative 12; Defence 20; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 174.</i></p>",
+   "system.fuente": "Trauma Unit, p. 174",
+   "system.atributos.for.concept": "Strong build",
+   "system.atributos.ref.concept": "I am a leaf in the wind…",
+   "system.atributos.vol.concept": "Contagious serenity",
+   "system.atributos.int.concept": "There's always a way",
+   "system.habilidades.combate.concept": "Has been in the odd shoot-out",
+   "system.habilidades.subterfugio.concept": "Stealthy flight",
+   "system.habilidades.ffisica.concept": "Carry heavy parts",
+   "system.habilidades.percepcion.concept": "Neural link with the valkyrie",
+   "system.habilidades.interaccion.concept": "I prefer VTOLs",
+   "system.habilidades.cultura.concept": "Parts and gears",
+   "system.habilidades.profesion.concept": "Valkyrie pilot"
   }
  },
  "f98d1b83566b0609": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 175"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Hits whatever he aims at (Reflexes 9), Unshakeable (Strength 8), Combat arsenal (Combat 10), Biceps of steel (Fitness 7), Head of security (Profession 7)</li><li><b>Weakness:</b> Doesn't overthink things (Intellect 3)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 10; Defence 24; Endurance 10; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 175.</i></p>",
+   "system.fuente": "Trauma Unit, p. 175",
+   "system.atributos.for.concept": "Unshakeable",
+   "system.atributos.ref.concept": "Hits whatever he aims at",
+   "system.atributos.vol.concept": "Someone has to do it",
+   "system.atributos.int.concept": "Doesn't overthink things",
+   "system.habilidades.combate.concept": "Combat arsenal",
+   "system.habilidades.percepcion.concept": "Augmented senses",
+   "system.habilidades.ffisica.concept": "Biceps of steel",
+   "system.habilidades.subterfugio.concept": "Always head-on",
+   "system.habilidades.interaccion.concept": "Make my day",
+   "system.habilidades.cultura.concept": "Military",
+   "system.habilidades.profesion.concept": "Head of security"
   }
  },
  "16dba0e375d76da6": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 118"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Practical (Willpower 6), Cunning (Intellect 6), Everybody loves Cordi (Interaction 7), The Fence (Culture 7), Play dumb (Subterfuge 6)</li><li><b>Weakness:</b> Very agile (Reflexes 3)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 6; Defence 13; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 118.</i></p>",
+   "system.fuente": "Trauma Unit, p. 118",
+   "system.atributos.for.concept": "Slender body",
+   "system.atributos.ref.concept": "Very agile",
+   "system.atributos.vol.concept": "Practical",
+   "system.atributos.int.concept": "Cunning",
+   "system.habilidades.ffisica.concept": "Chase packards",
+   "system.habilidades.combate.concept": "Kick butt",
+   "system.habilidades.percepcion.concept": "Notice what doesn't fit",
+   "system.habilidades.subterfugio.concept": "Play dumb",
+   "system.habilidades.interaccion.concept": "Everybody loves Cordi",
+   "system.habilidades.cultura.concept": "The Fence",
+   "system.habilidades.profesion.concept": "Boundary police"
   }
  },
  "636c2b4e97404f37": {
   "name": "Scalper",
   "fields": {
-   "system.fuente": "Trauma Unit, p. 267"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Precise cuts (Reflexes 5), Pure nerve (Strength 4), Take scalps (Combat 7), Hunter (Profession 6), Lurking shadow (Subterfuge 5)</li><li><b>Weakness:</b> Follow Pontiac (Intellect 2)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 6; Defence 17; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 267.</i></p>",
+   "system.fuente": "Trauma Unit, p. 267",
+   "system.atributos.for.concept": "Pure nerve",
+   "system.atributos.ref.concept": "Precise cuts",
+   "system.atributos.vol.concept": "Pursuer",
+   "system.atributos.int.concept": "Follow Pontiac",
+   "system.habilidades.ffisica.concept": "Run without rest",
+   "system.habilidades.subterfugio.concept": "Lurking shadow",
+   "system.habilidades.combate.concept": "Take scalps",
+   "system.habilidades.percepcion.concept": "Follow trails",
+   "system.habilidades.interaccion.concept": "Algonquin",
+   "system.habilidades.cultura.concept": "Feats of chief Pontiac",
+   "system.habilidades.profesion.concept": "Hunter"
   }
  },
  "c7f43913cb843db4": {
   "name": "Various Databases",
   "fields": {
-   "system.fuente": "Trauma Unit, p. 139"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> 10</li><li><b>Strengths:</b> Cunning (Intellect 6), Human hulk (Strength 4), IT security administrator (Profession 7), Pure muscle (Combat 6), Computing (Culture 6)</li><li><b>Weakness:</b> Everything has a price, and mine is high (Willpower 4)</li><li><b>Suggested role:</b> Expert who provides a service</li><li><b>In combat:</b> Initiative 7; Defence 15; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 139.</i></p>",
+   "system.fuente": "Trauma Unit, p. 139",
+   "system.atributos.for.concept": "Human hulk",
+   "system.atributos.ref.concept": "Slow-moving",
+   "system.atributos.vol.concept": "Everything has a price, and mine is high",
+   "system.atributos.int.concept": "Cunning",
+   "system.habilidades.interaccion.concept": "Intimidating",
+   "system.habilidades.ffisica.concept": "Weightlifter",
+   "system.habilidades.combate.concept": "Pure muscle",
+   "system.habilidades.percepcion.concept": "Nothing gets past him",
+   "system.habilidades.subterfugio.concept": "Light-fingered",
+   "system.habilidades.cultura.concept": "Computing",
+   "system.habilidades.profesion.concept": "IT security administrator"
   }
  },
  "b2618ceceb416c30": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 278"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> There's no computer he can't hack (Intellect 9), Always achieves his goal (Willpower 4), Hide a trail on the net (Subterfuge 7), Computer swindler (Profession 7), Detect computer traps (Perception 5)</li><li><b>Weakness:</b> Slow (Reflexes 2)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 6; Defence 10; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 278.</i></p>",
+   "system.fuente": "Trauma Unit, p. 278",
+   "system.atributos.for.concept": "Scrawny",
+   "system.atributos.ref.concept": "Slow",
+   "system.atributos.vol.concept": "Always achieves his goal",
+   "system.atributos.int.concept": "There's no computer he can't hack",
+   "system.habilidades.percepcion.concept": "Detect computer traps",
+   "system.habilidades.subterfugio.concept": "Hide a trail on the net",
+   "system.habilidades.cultura.concept": "Historical and technical computer knowledge",
+   "system.habilidades.ffisica.concept": "Doesn't even leave home to go shopping",
+   "system.habilidades.combate.concept": "War video games",
+   "system.habilidades.interaccion.concept": "Rudimentary social skills",
+   "system.habilidades.profesion.concept": "Computer swindler"
   }
  },
  "a3ddf0aa5bc51290": {
   "name": "Surveillance drone",
   "fields": {
-   "system.fuente": "Trauma Unit, p. 116"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Fast (Reflexes 12), Light (Strength 5), Flight (Fitness 10), Locate intruders (Perception 8), Rotary machine gun (Combat 5)</li><li><b>Weakness:</b> Willpower 0</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 12; Defence 22; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 116.</i></p>",
+   "system.fuente": "Trauma Unit, p. 116",
+   "system.atributos.for.concept": "Light",
+   "system.atributos.ref.concept": "Fast",
+   "system.atributos.int.concept": "Follow protocols",
+   "system.habilidades.ffisica.concept": "Flight",
+   "system.habilidades.combate.concept": "Rotary machine gun",
+   "system.habilidades.percepcion.concept": "Locate intruders"
   }
  },
  "260d5c2e8a9c43cc": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 104"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Gargantuan (Strength 8), Inténtalo, yo soy más rápido (Reflexes 7), ¿Por qué me obligas a hacerte esto? (Combat 8), Ganador de Breaking Chains (Fitness 7), Intimidante (Interaction 6)</li><li><b>Weakness:</b> Problems cloud his mind (Intellect 2)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 8; Defence 20; Endurance 9; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 104.</i></p>",
+   "system.fuente": "Trauma Unit, p. 104",
+   "system.atributos.for.concept": "Gargantuan",
+   "system.atributos.ref.concept": "Try it, I'm faster",
+   "system.atributos.vol.concept": "You won't convince me",
+   "system.atributos.int.concept": "Problems cloud his mind",
+   "system.habilidades.subterfugio.concept": "Hide corpses",
+   "system.habilidades.interaccion.concept": "Intimidating",
+   "system.habilidades.ffisica.concept": "Breaking Chains winner",
+   "system.habilidades.combate.concept": "Why are you making me do this to you?",
+   "system.habilidades.percepcion.concept": "Find weak spots",
+   "system.habilidades.cultura.concept": "There are 215 bones in the human body, and that's one of them",
+   "system.habilidades.profesion.concept": "Bodyguard"
   }
  },
  "ff9caf910b1619e3": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 176"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Gifted (Intellect 10), Cheeky (Willpower 7), Trauma doctor (Profession 10), Clinical eye (Perception 8), Music lover (Culture 5)</li><li><b>Weakness:</b> Petite body (Strength 3)</li><li><b>Suggested role:</b> Expert who provides a service</li><li><b>In combat:</b> Initiative 9; Defence 13; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 176.</i></p>",
+   "system.fuente": "Trauma Unit, p. 176",
+   "system.atributos.for.concept": "Petite body",
+   "system.atributos.vol.concept": "Cheeky",
+   "system.atributos.int.concept": "Gifted",
+   "system.habilidades.ffisica.concept": "Runs five kilometres a day so as not to drink",
+   "system.habilidades.percepcion.concept": "Clinical eye",
+   "system.habilidades.combate.concept": "Clinton taught her a thing or two",
+   "system.habilidades.subterfugio.concept": "Light-footed",
+   "system.habilidades.interaccion.concept": "Says the wrong thing at the wrong time",
+   "system.habilidades.cultura.concept": "Music lover",
+   "system.habilidades.profesion.concept": "Trauma doctor"
   }
  },
  "44ee5d001d13f572": {
   "name": "Mechanical stevedore",
   "fields": {
-   "system.fuente": "Trauma Unit, p. 137"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Heavy (Strength 10), Precise (Reflexes 8), Carry heavy loads (Fitness 10), Spatial awareness (Perception 6), Hydraulic shovels (Combat 5)</li><li><b>Weakness:</b> Willpower 0</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 8; Defence 23; Endurance 10; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 137.</i></p>",
+   "system.fuente": "Trauma Unit, p. 137",
+   "system.atributos.for.concept": "Heavy",
+   "system.atributos.ref.concept": "Precise",
+   "system.atributos.int.concept": "Follow protocols",
+   "system.habilidades.percepcion.concept": "Spatial awareness",
+   "system.habilidades.ffisica.concept": "Carry heavy loads",
+   "system.habilidades.combate.concept": "Hydraulic shovels"
   }
  },
  "4b12b19f8a79b00f": {
   "name": "Feasibles",
   "fields": {
-   "system.fuente": "Trauma Unit, p. 274"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Muscles of steel (Strength 6), Ready for action (Reflexes 6), Suppress the threat (Interaction 9), Weekly training (Fitness 6), I've got you in my sights (Combat 6)</li><li><b>Weakness:</b> Highly trained (Intellect 4)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 8; Defence 20; Endurance 8; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 274.</i></p>",
+   "system.fuente": "Trauma Unit, p. 274",
+   "system.atributos.for.concept": "Muscles of steel",
+   "system.atributos.ref.concept": "Ready for action",
+   "system.atributos.vol.concept": "The mission is what matters",
+   "system.atributos.int.concept": "Highly trained",
+   "system.habilidades.ffisica.concept": "Weekly training",
+   "system.habilidades.interaccion.concept": "Suppress the threat",
+   "system.habilidades.subterfugio.concept": "Infiltration techniques",
+   "system.habilidades.combate.concept": "I've got you in my sights",
+   "system.habilidades.percepcion.concept": "Terse and brief",
+   "system.habilidades.cultura.concept": "Information relevant to the mission",
+   "system.habilidades.profesion.concept": "Paramilitary"
   }
  },
  "719528e866fdda78": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 103"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> The best on four wheels (Reflexes 7), Fearless (Willpower 5), Racing driver (Fitness 8), Black-market parts (Interaction 6), Watching the rear-view mirror (Perception 5)</li><li><b>Weakness:</b> Smart-aleck (Intellect 3)</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 8; Defence 17; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 103.</i></p>",
+   "system.fuente": "Trauma Unit, p. 103",
+   "system.atributos.for.concept": "Iron arms",
+   "system.atributos.ref.concept": "The best on four wheels",
+   "system.atributos.vol.concept": "Fearless",
+   "system.atributos.int.concept": "Smart-aleck",
+   "system.habilidades.percepcion.concept": "Watching the rear-view mirror",
+   "system.habilidades.ffisica.concept": "Racing driver",
+   "system.habilidades.combate.concept": "Speed sports",
+   "system.habilidades.subterfugio.concept": "Quarrelsome",
+   "system.habilidades.interaccion.concept": "Black-market parts",
+   "system.habilidades.cultura.concept": "Jet-set parties",
+   "system.habilidades.profesion.concept": "Mechanics"
   }
  },
  "24c7f123152fd8a9": {
   "name": "George «Strongarm»",
   "fields": {
-   "system.fuente": "Trauma Unit, p. 264"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Huge (Strength 8), Fast for his size (Reflexes 4), Mechanical arm (Combat 8), Neuroimplants (Profession 8), Knows everything about motorbikes (Culture 6)</li><li><b>Weakness:</b> Short-sighted (Intellect 2)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 5; Defence 17; Endurance 10; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 264.</i></p>",
+   "system.fuente": "Trauma Unit, p. 264",
+   "system.atributos.for.concept": "Huge",
+   "system.atributos.ref.concept": "Fast for his size",
+   "system.atributos.vol.concept": "Charismatic",
+   "system.atributos.int.concept": "Short-sighted",
+   "system.habilidades.percepcion.concept": "Hearing problems",
+   "system.habilidades.ffisica.concept": "Heart problems",
+   "system.habilidades.combate.concept": "Mechanical arm",
+   "system.habilidades.subterfugio.concept": "Back roads",
+   "system.habilidades.interaccion.concept": "Frightening smile",
+   "system.habilidades.cultura.concept": "Knows everything about motorbikes",
+   "system.habilidades.profesion.concept": "Neuroimplants"
   }
  },
  "ed2eb8e49b3bacdb": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 112"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Charming (Willpower 8), Pure nerve (Reflexes 5), Make the incredible believable (Subterfuge 8), Irresistible smile (Interaction 8), Notice something is wrong (Perception 7)</li><li><b>Weakness:</b> Wiry (Strength 3)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 7; Defence 16; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 112.</i></p>",
+   "system.fuente": "Trauma Unit, p. 112",
+   "system.atributos.for.concept": "Wiry",
+   "system.atributos.ref.concept": "Pure nerve",
+   "system.atributos.vol.concept": "Charming",
+   "system.atributos.int.concept": "Sharp",
+   "system.habilidades.ffisica.concept": "Run for it",
+   "system.habilidades.combate.concept": "Pull jobs",
+   "system.habilidades.percepcion.concept": "Notice something is wrong",
+   "system.habilidades.subterfugio.concept": "Make the incredible believable",
+   "system.habilidades.interaccion.concept": "Irresistible smile",
+   "system.habilidades.cultura.concept": "A bit of this and that",
+   "system.habilidades.profesion.concept": "Roam the streets"
   }
  },
  "30b7818498621cf0": {
   "name": "Wasteland raider",
   "fields": {
-   "system.fuente": "Trauma Unit, p. 272"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Pure muscle (Strength 8), Killer instincts (Reflexes 5), Force his way through (Fitness 8), Dismember (Combat 8), Son-in-Law's Law (Culture 5)</li><li><b>Weakness:</b> Brainless (Intellect 1)</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 5; Defence 18; Endurance 9; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 272.</i></p>",
+   "system.fuente": "Trauma Unit, p. 272",
+   "system.atributos.for.concept": "Pure muscle",
+   "system.atributos.ref.concept": "Killer instincts",
+   "system.atributos.vol.concept": "Insane",
+   "system.atributos.int.concept": "Brainless",
+   "system.habilidades.cultura.concept": "Son-in-Law's Law",
+   "system.habilidades.ffisica.concept": "Force his way through",
+   "system.habilidades.combate.concept": "Dismember",
+   "system.habilidades.percepcion.concept": "New prey",
+   "system.habilidades.subterfugio.concept": "An open book",
+   "system.habilidades.interaccion.concept": "Waaa!",
+   "system.habilidades.profesion.concept": "Banished"
   }
  },
  "aee2d4034a0fe583": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 120"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Persistent (Willpower 6), Knows how to move (Reflexes 5), Nobody ever suspects me (Interaction 7), Hard work (Combat 6), Building maintenance (Profession 6)</li><li><b>Weakness:</b> Always finds a way (Intellect 3)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 6; Defence 16; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 120.</i></p>",
+   "system.fuente": "Trauma Unit, p. 120",
+   "system.atributos.for.concept": "Very big",
+   "system.atributos.ref.concept": "Knows how to move",
+   "system.atributos.vol.concept": "Persistent",
+   "system.atributos.int.concept": "Always finds a way",
+   "system.habilidades.subterfugio.concept": "Hard to surprise",
+   "system.habilidades.ffisica.concept": "Move on the net",
+   "system.habilidades.combate.concept": "Hard work",
+   "system.habilidades.percepcion.concept": "Knock out",
+   "system.habilidades.interaccion.concept": "Nobody ever suspects me",
+   "system.habilidades.cultura.concept": "Introverted",
+   "system.habilidades.profesion.concept": "Building maintenance"
   }
  },
  "dc78fe46678917f8": {
   "name": "Inquisitor of the flesh",
   "fields": {
-   "system.fuente": "Trauma Unit, p. 268"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Idolater (Willpower 6), Energetic (Strength 3), Detect implants (Perception 6), Purge the impure (Combat 5), Ambush (Subterfuge 5)</li><li><b>Weakness:</b> Proselytiser (Intellect 3)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 4; Defence 13; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 268.</i></p>",
+   "system.fuente": "Trauma Unit, p. 268",
+   "system.atributos.for.concept": "Energetic",
+   "system.atributos.ref.concept": "Reliable",
+   "system.atributos.vol.concept": "Idolater",
+   "system.atributos.int.concept": "Proselytiser",
+   "system.habilidades.percepcion.concept": "Detect implants",
+   "system.habilidades.cultura.concept": "Theology",
+   "system.habilidades.ffisica.concept": "Good-looking",
+   "system.habilidades.combate.concept": "Purge the impure",
+   "system.habilidades.subterfugio.concept": "Ambush",
+   "system.habilidades.interaccion.concept": "Be likeable",
+   "system.habilidades.profesion.concept": "Paramilitary tactics"
   }
  },
  "5913be55ebb8c2ac": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 269"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Fighter (Reflexes 6), Many implants (Strength 4), Bodybuilding (Fitness 6), For the purity of the race (Combat 6), Sabotage techniques (Subterfuge 6)</li><li><b>Weakness:</b> Fixed ideas (Intellect 2)</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 7; Defence 17; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 269.</i></p>",
+   "system.fuente": "Trauma Unit, p. 269",
+   "system.atributos.for.concept": "Many implants",
+   "system.atributos.ref.concept": "Fighter",
+   "system.atributos.vol.concept": "Fanatic",
+   "system.atributos.int.concept": "Fixed ideas",
+   "system.habilidades.percepcion.concept": "Seek out the different",
+   "system.habilidades.interaccion.concept": "Intimidate",
+   "system.habilidades.ffisica.concept": "Bodybuilding",
+   "system.habilidades.combate.concept": "For the purity of the race",
+   "system.habilidades.subterfugio.concept": "Sabotage techniques",
+   "system.habilidades.cultura.concept": "Neo-Nazi ideology",
+   "system.habilidades.profesion.concept": "Customise cyberimplants"
   }
  },
  "7a100c45501717ca": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 142"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> The company is what matters (Willpower 7), Square-minded (Intellect 6), Central train supervisor (Profession 10), Eyes in the sky (Perception 8), One click away from knowing (Culture 8)</li><li><b>Weakness:</b> Mechanical movements (Reflexes 2)</li><li><b>Suggested role:</b> Expert who provides a service</li><li><b>In combat:</b> Initiative 5; Defence 9; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 142.</i></p>",
+   "system.fuente": "Trauma Unit, p. 142",
+   "system.atributos.for.concept": "Skeletal",
+   "system.atributos.ref.concept": "Mechanical movements",
+   "system.atributos.vol.concept": "The company is what matters",
+   "system.atributos.int.concept": "Square-minded",
+   "system.habilidades.percepcion.concept": "Eyes in the sky",
+   "system.habilidades.interaccion.concept": "Difficult to deal with",
+   "system.habilidades.cultura.concept": "One click away from knowing",
+   "system.habilidades.ffisica.concept": "Sedentary",
+   "system.habilidades.combate.concept": "The drones will take care of it",
+   "system.habilidades.subterfugio.concept": "Cards on the table",
+   "system.habilidades.profesion.concept": "Central train supervisor"
   }
  },
  "c34e783734c7242b": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 144"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Professional (Intellect 6), Burly (Strength 5), Thorium containment team (Profession 8), Cyberoptic (Perception 6), Advanced chemistry (Culture 6)</li><li><b>Weakness:</b> Paranoid (Willpower 3)</li><li><b>Suggested role:</b> Expert who provides a service</li><li><b>In combat:</b> Initiative 7; Defence 13; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 144.</i></p>",
+   "system.fuente": "Trauma Unit, p. 144",
+   "system.atributos.for.concept": "Burly",
+   "system.atributos.ref.concept": "Calculated movements",
+   "system.atributos.vol.concept": "Paranoid",
+   "system.atributos.int.concept": "Professional",
+   "system.habilidades.ffisica.concept": "Hates sweating",
+   "system.habilidades.combate.concept": "Use his weight",
+   "system.habilidades.percepcion.concept": "Cyberoptic",
+   "system.habilidades.subterfugio.concept": "Digital security",
+   "system.habilidades.interaccion.concept": "Evacuate the perimeter!",
+   "system.habilidades.cultura.concept": "Advanced chemistry",
+   "system.habilidades.profesion.concept": "Thorium containment team"
   }
  },
  "ca982f2025de0ff6": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 153"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Mountain of muscle (Strength 7), Now you see him, now you don't (Reflexes 5), Military training (Fitness 7), Hauler (Profession 7), Stealthy (Subterfuge 6)</li><li><b>Weakness:</b> Problems have easy solutions (Intellect 3)</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 6; Defence 17; Endurance 8; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 153.</i></p>",
+   "system.fuente": "Trauma Unit, p. 153",
+   "system.atributos.for.concept": "Mountain of muscle",
+   "system.atributos.ref.concept": "Now you see him, now you don't",
+   "system.atributos.vol.concept": "Brittle",
+   "system.atributos.int.concept": "Problems have easy solutions",
+   "system.habilidades.ffisica.concept": "Military training",
+   "system.habilidades.percepcion.concept": "Eyes in the back of his head",
+   "system.habilidades.subterfugio.concept": "Stealthy",
+   "system.habilidades.combate.concept": "Assault rifle",
+   "system.habilidades.interaccion.concept": "Direct",
+   "system.habilidades.cultura.concept": "ExtremeTV programming",
+   "system.habilidades.profesion.concept": "Hauler"
   }
  },
  "89a7b75455bfda10": {
   "name": "Kowalski the Knife",
   "fields": {
-   "system.fuente": "Trauma Unit, p. 271"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Never gives in (Willpower 8), Pot-bellied (Strength 6), Knives and blades (Combat 7), Smuggler (Profession 7), Bribes (Subterfuge 6)</li><li><b>Weakness:</b> Ruthless (Intellect 4)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 7; Defence 17; Endurance 10; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 271.</i></p>",
+   "system.fuente": "Trauma Unit, p. 271",
+   "system.atributos.for.concept": "Pot-bellied",
+   "system.atributos.ref.concept": "Steady hand",
+   "system.atributos.vol.concept": "Never gives in",
+   "system.atributos.int.concept": "Ruthless",
+   "system.habilidades.combate.concept": "Knives and blades",
+   "system.habilidades.ffisica.concept": "Out of shape",
+   "system.habilidades.percepcion.concept": "Smells cops a mile away",
+   "system.habilidades.subterfugio.concept": "Bribes",
+   "system.habilidades.interaccion.concept": "Seem harmless",
+   "system.habilidades.cultura.concept": "Slums",
+   "system.habilidades.profesion.concept": "Smuggler"
   }
  },
  "7008154db5a9d3a9": {
   "name": "Black legionnaire",
   "fields": {
-   "system.fuente": "Trauma Unit, p. 265"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Always in the right (Willpower 7), Healthy (Strength 3), Shotguns and burning crosses (Combat 6), Seek out the different (Perception 6), Ambush (Interaction 6)</li><li><b>Weakness:</b> Fixed ideas (Intellect 3)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 4; Defence 14; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 265.</i></p>",
+   "system.fuente": "Trauma Unit, p. 265",
+   "system.atributos.for.concept": "Healthy",
+   "system.atributos.ref.concept": "Calm under pressure",
+   "system.atributos.vol.concept": "Always in the right",
+   "system.atributos.int.concept": "Fixed ideas",
+   "system.habilidades.combate.concept": "Shotguns and burning crosses",
+   "system.habilidades.percepcion.concept": "Seek out the different",
+   "system.habilidades.ffisica.concept": "Lemonade and pie",
+   "system.habilidades.subterfugio.concept": "Usually looks after himself",
+   "system.habilidades.interaccion.concept": "Ambush",
+   "system.habilidades.cultura.concept": "Pseudo-Christian verbiage",
+   "system.habilidades.profesion.concept": "Executive"
   }
  },
  "d080a72f02624c18": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 149"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Perfect swing (Reflexes 7), Well built (Strength 6), Elite golfer (Profession 7), Follow the ball (Perception 6), Other sports (Culture 6)</li><li><b>Weakness:</b> Never loses his nerve (Willpower 5)</li><li><b>Suggested role:</b> Expert who provides a service</li><li><b>In combat:</b> Initiative 10; Defence 17; Endurance 8; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 149.</i></p>",
+   "system.fuente": "Trauma Unit, p. 149",
+   "system.atributos.for.concept": "Well built",
+   "system.atributos.ref.concept": "Perfect swing",
+   "system.atributos.vol.concept": "Never loses his nerve",
+   "system.atributos.int.concept": "Links concepts with astonishing ease",
+   "system.habilidades.ffisica.concept": "Daily exercise",
+   "system.habilidades.combate.concept": "Mastery of the clubs",
+   "system.habilidades.percepcion.concept": "Follow the ball",
+   "system.habilidades.subterfugio.concept": "Fair play",
+   "system.habilidades.interaccion.concept": "Tries to be likeable",
+   "system.habilidades.cultura.concept": "Other sports",
+   "system.habilidades.profesion.concept": "Elite golfer"
   }
  },
  "e9501c23922a0409": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 66"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> False innocence (Willpower 7), Deductive (Intellect 6), You can trust me (Interaction 10), Attentive to detail (Perception 8), Look like butter wouldn't melt (Subterfuge 7)</li><li><b>Weakness:</b> Calm (Reflexes 2)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 5; Defence 10; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 66.</i></p>",
+   "system.fuente": "Trauma Unit, p. 66",
+   "system.atributos.for.concept": "Voluptuous",
+   "system.atributos.ref.concept": "Calm",
+   "system.atributos.vol.concept": "False innocence",
+   "system.atributos.int.concept": "Deductive",
+   "system.habilidades.ffisica.concept": "Sedentary",
+   "system.habilidades.combate.concept": "Kick in the groin",
+   "system.habilidades.percepcion.concept": "Attentive to detail",
+   "system.habilidades.subterfugio.concept": "Look like butter wouldn't melt",
+   "system.habilidades.interaccion.concept": "You can trust me",
+   "system.habilidades.cultura.concept": "Who's who in Detroit",
+   "system.habilidades.profesion.concept": "Hospitality"
   }
  },
  "75683bd7dde6c455": {
   "name": "Lunatic",
   "fields": {
-   "system.fuente": "Trauma Unit, p. 265"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Unpredictable (Willpower 5), Erratic (Reflexes 4), Prowl (Subterfuge 6), Mechanics (Profession 6), Hardened by the Wasteland (Fitness 5)</li><li><b>Weakness:</b> Thoughtless (Intellect 3)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 5; Defence 14; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 265.</i></p>",
+   "system.fuente": "Trauma Unit, p. 265",
+   "system.atributos.for.concept": "Tireless",
+   "system.atributos.ref.concept": "Erratic",
+   "system.atributos.vol.concept": "Unpredictable",
+   "system.atributos.int.concept": "Thoughtless",
+   "system.habilidades.combate.concept": "Pointy or noisy weapons",
+   "system.habilidades.interaccion.concept": "Terrorise",
+   "system.habilidades.ffisica.concept": "Hardened by the Wasteland",
+   "system.habilidades.percepcion.concept": "Locate new prey",
+   "system.habilidades.subterfugio.concept": "Prowl",
+   "system.habilidades.cultura.concept": "Motor vehicles",
+   "system.habilidades.profesion.concept": "Mechanics"
   }
  },
  "7947bf8e616eb9f6": {
   "name": "Chaldean mobster",
   "fields": {
-   "system.fuente": "Trauma Unit, p. 269"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Forceful (Strength 6), Skilled (Reflexes 3), Beat people up (Combat 8), Fit (Fitness 5), Illegal activities (Subterfuge 5)</li><li><b>Weakness:</b> Convinced (Intellect 3)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 4; Defence 16; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 269.</i></p>",
+   "system.fuente": "Trauma Unit, p. 269",
+   "system.atributos.for.concept": "Forceful",
+   "system.atributos.ref.concept": "Skilled",
+   "system.atributos.vol.concept": "Religious",
+   "system.atributos.int.concept": "Convinced",
+   "system.habilidades.ffisica.concept": "Fit",
+   "system.habilidades.combate.concept": "Beat people up",
+   "system.habilidades.percepcion.concept": "Search",
+   "system.habilidades.subterfugio.concept": "Illegal activities",
+   "system.habilidades.interaccion.concept": "Be scary",
+   "system.habilidades.cultura.concept": "Middle East",
+   "system.habilidades.profesion.concept": "Internal hierarchy"
   }
  },
  "d354cdb4b16c9a62": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 97"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Thick-headed (Willpower 7), Cryptic (Intellect 5), Talk behind people's backs (Interaction 8), Con artist (Profession 7), Goes running every day (Fitness 6)</li><li><b>Weakness:</b> Slow (Reflexes 2)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 4; Defence 13; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 97.</i></p>",
+   "system.fuente": "Trauma Unit, p. 97",
+   "system.atributos.for.concept": "The street is tough",
+   "system.atributos.ref.concept": "Slow",
+   "system.atributos.vol.concept": "Thick-headed",
+   "system.atributos.int.concept": "Cryptic",
+   "system.habilidades.cultura.concept": "Thinks she knows everything",
+   "system.habilidades.ffisica.concept": "Goes running every day",
+   "system.habilidades.combate.concept": "Kick like a mule",
+   "system.habilidades.percepcion.concept": "Navel-gazing",
+   "system.habilidades.subterfugio.concept": "Beat about the bush",
+   "system.habilidades.interaccion.concept": "Talk behind people's backs",
+   "system.habilidades.profesion.concept": "Con artist"
   }
  },
  "b3642f560fc57558": {
   "name": "Mantis thug",
   "fields": {
-   "system.fuente": "Trauma Unit, p. 277"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Gunslinger (Reflexes 4), Fanatic (Willpower 4), Shoot-out (Combat 6), Through the gun sight (Perception 5), Watch and keep quiet (Interaction 5)</li><li><b>Weakness:</b> Traditionalist (Intellect 3)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 5; Defence 15; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 277.</i></p>",
+   "system.fuente": "Trauma Unit, p. 277",
+   "system.atributos.for.concept": "Tough",
+   "system.atributos.ref.concept": "Gunslinger",
+   "system.atributos.vol.concept": "Fanatic",
+   "system.atributos.int.concept": "Traditionalist",
+   "system.habilidades.combate.concept": "Shoot-out",
+   "system.habilidades.subterfugio.concept": "Hide in the shadows",
+   "system.habilidades.cultura.concept": "Laws of the clan",
+   "system.habilidades.ffisica.concept": "Acrobatics",
+   "system.habilidades.percepcion.concept": "Through the gun sight",
+   "system.habilidades.interaccion.concept": "Watch and keep quiet",
+   "system.habilidades.profesion.concept": "Unorthodox techniques"
   }
  },
  "9fd1962601395394": {
   "name": "Vernicelli thug",
   "fields": {
-   "system.fuente": "Trauma Unit, p. 268"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Lethal (Reflexes 5), Amedrentadores (Strength 4), Una oferta que no podrá rechazar (Subterfuge 6), Deja el arma, coge los cannoli (Combat 5), No me preguntes por mis negocios (Interaction 5)</li><li><b>Weakness:</b> Never say what you think (Intellect 3)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 6; Defence 15; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 268.</i></p>",
+   "system.fuente": "Trauma Unit, p. 268",
+   "system.atributos.for.concept": "Intimidating",
+   "system.atributos.ref.concept": "Lethal",
+   "system.atributos.int.concept": "Never say what you think",
+   "system.habilidades.combate.concept": "Leave the gun, take the cannoli",
+   "system.habilidades.percepcion.concept": "Mouth shut and eyes open",
+   "system.habilidades.interaccion.concept": "Don't ask me about my business",
+   "system.habilidades.ffisica.concept": "Burly",
+   "system.habilidades.subterfugio.concept": "An offer he can't refuse",
+   "system.habilidades.cultura.concept": "Money and friendship, oil and water",
+   "system.habilidades.profesion.concept": "Monday, Tuesday, Thursday, Wednesday…"
   }
  },
  "f9c946a0523b8ad5": {
   "name": "Naginata mercenary",
   "fields": {
-   "system.fuente": "Trauma Unit, p. 267"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Speed lover (Reflexes 8), Light body (Strength 4), Bushido (Combat 8), URS rider (Interaction 6), Reflective cyberoptics (Perception 5)</li><li><b>Weakness:</b> At the corporation's service (Intellect 4)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 10; Defence 21; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 267.</i></p>",
+   "system.fuente": "Trauma Unit, p. 267",
+   "system.atributos.for.concept": "Light body",
+   "system.atributos.ref.concept": "Speed lover",
+   "system.atributos.vol.concept": "Honourable",
+   "system.atributos.int.concept": "At the corporation's service",
+   "system.habilidades.cultura.concept": "From another culture",
+   "system.habilidades.ffisica.concept": "Athletic",
+   "system.habilidades.percepcion.concept": "Reflective cyberoptics",
+   "system.habilidades.subterfugio.concept": "Bad company",
+   "system.habilidades.interaccion.concept": "URS rider",
+   "system.habilidades.profesion.concept": "Mercenary"
   }
  },
  "62f840e5d8650d74": {
   "name": "Member of the Purple Gang",
   "fields": {
-   "system.fuente": "Trauma Unit, p. 270"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Trigger-happy (Reflexes 5), Has guts (Willpower 4), Streets of Detroit (Subterfuge 7), Drive/pilot (Profession 7), Shoot his way through (Combat 5)</li><li><b>Weakness:</b> Nobody's fool (Intellect 3)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 6; Defence 15; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 270.</i></p>",
+   "system.fuente": "Trauma Unit, p. 270",
+   "system.atributos.for.concept": "Tough guy",
+   "system.atributos.ref.concept": "Trigger-happy",
+   "system.atributos.vol.concept": "Has guts",
+   "system.atributos.int.concept": "Nobody's fool",
+   "system.habilidades.combate.concept": "Shoot his way through",
+   "system.habilidades.percepcion.concept": "Spot the cops",
+   "system.habilidades.ffisica.concept": "Carry heavy objects",
+   "system.habilidades.subterfugio.concept": "Streets of Detroit",
+   "system.habilidades.interaccion.concept": "Bribes",
+   "system.habilidades.cultura.concept": "Mechanics",
+   "system.habilidades.profesion.concept": "Drive/pilot"
   }
  },
  "f04fbfe976883b59": {
   "name": "Common biker",
   "fields": {
-   "system.fuente": "Trauma Unit, p. 263"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Good muscles (Strength 5), Always on two wheels (Reflexes 4), Clubs and chains (Combat 6), Mechanic (Profession 6), Good eyesight (Perception 5)</li><li><b>Weakness:</b> No schooling (Intellect 2)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 5; Defence 15; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 263.</i></p>",
+   "system.fuente": "Trauma Unit, p. 263",
+   "system.atributos.for.concept": "Good muscles",
+   "system.atributos.ref.concept": "Always on two wheels",
+   "system.atributos.vol.concept": "Follows the leader",
+   "system.atributos.int.concept": "No schooling",
+   "system.habilidades.percepcion.concept": "Good eyesight",
+   "system.habilidades.ffisica.concept": "Bad diet",
+   "system.habilidades.combate.concept": "Clubs and chains",
+   "system.habilidades.subterfugio.concept": "Not very discreet",
+   "system.habilidades.interaccion.concept": "Foul-mouthed bully",
+   "system.habilidades.cultura.concept": "Interstate 94",
+   "system.habilidades.profesion.concept": "Mechanic"
   }
  },
  "1deb01b6ef26b163": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 275"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Elusive (Reflexes 6), Daring (Willpower 4), Sneak in unseen (Subterfuge 7), Flee from the police (Fitness 6), Hack (Culture 6)</li><li><b>Weakness:</b> Insolent (Intellect 3)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 7; Defence 17; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 275.</i></p>",
+   "system.fuente": "Trauma Unit, p. 275",
+   "system.atributos.for.concept": "Hardened",
+   "system.atributos.ref.concept": "Elusive",
+   "system.atributos.vol.concept": "Daring",
+   "system.atributos.int.concept": "Insolent",
+   "system.habilidades.percepcion.concept": "Stay alert",
+   "system.habilidades.ffisica.concept": "Flee from the police",
+   "system.habilidades.combate.concept": "Urban guerrilla",
+   "system.habilidades.subterfugio.concept": "Sneak in unseen",
+   "system.habilidades.interaccion.concept": "Ask for help",
+   "system.habilidades.cultura.concept": "Hack",
+   "system.habilidades.profesion.concept": "A bit of everything"
   }
  },
  "2c09ff9163fac27f": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 78"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Very good at what he does (Intellect 7), Skilful hands (Reflexes 4), Command respect (Interaction 7), Mechanics teacher (Profession 7), Thorough inspection (Perception 5)</li><li><b>Weakness:</b> Patched-up body (Strength 3)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 7; Defence 14; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 78.</i></p>",
+   "system.fuente": "Trauma Unit, p. 78",
+   "system.atributos.for.concept": "Patched-up body",
+   "system.atributos.ref.concept": "Skilful hands",
+   "system.atributos.vol.concept": "Little patience",
+   "system.atributos.int.concept": "Very good at what he does",
+   "system.habilidades.percepcion.concept": "Thorough inspection",
+   "system.habilidades.ffisica.concept": "Limp",
+   "system.habilidades.combate.concept": "Integrated tools",
+   "system.habilidades.subterfugio.concept": "Get parts",
+   "system.habilidades.interaccion.concept": "Command respect",
+   "system.habilidades.cultura.concept": "Archaic music (20th century)",
+   "system.habilidades.profesion.concept": "Mechanics teacher"
   }
  },
  "cf1c6e106076f542": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 15"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Hard as iron (Strength 6), Automated responses (Reflexes 5), Fire at will (Combat 8), Military training (Fitness 5), Lynx eye (Perception 5)</li><li><b>Weakness:</b> Primal (Intellect 3)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 6; Defence 18; Endurance 8; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 15.</i></p>",
+   "system.fuente": "Trauma Unit, p. 15",
+   "system.atributos.for.concept": "Hard as iron",
+   "system.atributos.ref.concept": "Automated responses",
+   "system.atributos.vol.concept": "Unsociable",
+   "system.atributos.int.concept": "Primal",
+   "system.habilidades.ffisica.concept": "Military training",
+   "system.habilidades.percepcion.concept": "Lynx eye",
+   "system.habilidades.combate.concept": "Fire at will",
+   "system.habilidades.subterfugio.concept": "Cold as a machine",
+   "system.habilidades.interaccion.concept": "Conceited",
+   "system.habilidades.cultura.concept": "What the TV says",
+   "system.habilidades.profesion.concept": "Explosives"
   }
  },
  "ea8b25303de1d58f": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 70"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> There's always a solution (Intellect 6), Take whatever comes (Strength 4), Knows how to persuade (Interaction 8), Mechanics (Profession 7), Weave lies (Subterfuge 6)</li><li><b>Weakness:</b> My workshop, my rules (Willpower 4)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 7; Defence 13; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 70.</i></p>",
+   "system.fuente": "Trauma Unit, p. 70",
+   "system.atributos.for.concept": "Take whatever comes",
+   "system.atributos.ref.concept": "Step on the gas",
+   "system.atributos.vol.concept": "My workshop, my rules",
+   "system.atributos.int.concept": "There's always a solution",
+   "system.habilidades.ffisica.concept": "Lift heavy parts",
+   "system.habilidades.combate.concept": "Give me something to hit with",
+   "system.habilidades.percepcion.concept": "Keen hearing",
+   "system.habilidades.subterfugio.concept": "Weave lies",
+   "system.habilidades.interaccion.concept": "Knows how to persuade",
+   "system.habilidades.cultura.concept": "Expensive cars",
+   "system.habilidades.profesion.concept": "Mechanics"
   }
  },
  "733d90813f9fb1da": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 275"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> The way of the sabre (Reflexes 6), Upright (Willpower 6), Samurai arsenal (Combat 8), Run across rooftops (Fitness 5), Underworld (Subterfuge 5)</li><li><b>Weakness:</b> Straight to the point (Intellect 3)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 7; Defence 19; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 275.</i></p>",
+   "system.fuente": "Trauma Unit, p. 275",
+   "system.atributos.for.concept": "Tough",
+   "system.atributos.ref.concept": "The way of the sabre",
+   "system.atributos.vol.concept": "Upright",
+   "system.atributos.int.concept": "Straight to the point",
+   "system.habilidades.ffisica.concept": "Run across rooftops",
+   "system.habilidades.percepcion.concept": "Eyes in the night",
+   "system.habilidades.combate.concept": "Samurai arsenal",
+   "system.habilidades.subterfugio.concept": "Underworld",
+   "system.habilidades.interaccion.concept": "Help those in need",
+   "system.habilidades.cultura.concept": "Naginata Corporation",
+   "system.habilidades.profesion.concept": "Bodyguard"
   }
  },
  "b136a7ef085e100a": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 152"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Above average (Intellect 6), Big (Strength 5), Everybody likes him (Perception 7), Trader (Profession 7), Haggle (Interaction 6)</li><li><b>Weakness:</b> Take things calmly (Reflexes 3)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 6; Defence 13; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 152.</i></p>",
+   "system.fuente": "Trauma Unit, p. 152",
+   "system.atributos.for.concept": "Big",
+   "system.atributos.ref.concept": "Take things calmly",
+   "system.atributos.vol.concept": "I'm not moving from here",
+   "system.atributos.int.concept": "Above average",
+   "system.habilidades.combate.concept": "Fists like hams",
+   "system.habilidades.cultura.concept": "Know the value of things",
+   "system.habilidades.interaccion.concept": "Haggle",
+   "system.habilidades.ffisica.concept": "Load goods",
+   "system.habilidades.percepcion.concept": "Everybody likes him",
+   "system.habilidades.subterfugio.concept": "Knows everybody",
+   "system.habilidades.profesion.concept": "Trader"
   }
  },
  "d53dc2f386dc9c52": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 114"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Vigorous (Strength 5), Expeditious (Reflexes 5), Get his hands dirty (Combat 7), Impose his authority (Interaction 6), Ask for and call in favours (Subterfuge 6)</li><li><b>Weakness:</b> Fanatic (Intellect 3)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 6; Defence 17; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 114.</i></p>",
+   "system.fuente": "Trauma Unit, p. 114",
+   "system.atributos.for.concept": "Vigorous",
+   "system.atributos.ref.concept": "Expeditious",
+   "system.atributos.vol.concept": "Obstinate",
+   "system.atributos.int.concept": "Fanatic",
+   "system.habilidades.interaccion.concept": "Impose his authority",
+   "system.habilidades.ffisica.concept": "Eats too much",
+   "system.habilidades.combate.concept": "Get his hands dirty",
+   "system.habilidades.percepcion.concept": "Short-sighted",
+   "system.habilidades.subterfugio.concept": "Ask for and call in favours",
+   "system.habilidades.cultura.concept": "Lover of tradition"
   }
  },
  "1f160a2f81863c8b": {
   "name": "Cheap security",
   "fields": {
-   "system.fuente": "Trauma Unit, p. 273"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Intimidating (Strength 6), They pay me for this (Willpower 6), Bodybuilding (Fitness 8), Kick butt (Combat 8), Perceptive (Perception 5)</li><li><b>Weakness:</b> Whatever the boss wants (Intellect 1)</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 5; Defence 18; Endurance 9; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 273.</i></p>",
+   "system.fuente": "Trauma Unit, p. 273",
+   "system.atributos.for.concept": "Intimidating",
+   "system.atributos.ref.concept": "Accurate",
+   "system.atributos.vol.concept": "They pay me for this",
+   "system.atributos.int.concept": "Whatever the boss wants",
+   "system.habilidades.ffisica.concept": "Bodybuilding",
+   "system.habilidades.combate.concept": "Kick butt",
+   "system.habilidades.percepcion.concept": "Perceptive",
+   "system.habilidades.subterfugio.concept": "Knows all the tricks",
+   "system.habilidades.interaccion.concept": "Let me show you out",
+   "system.habilidades.cultura.concept": "Bioimplants",
+   "system.habilidades.profesion.concept": "Mercenary"
   }
  },
  "4be699b515597c6c": {
   "name": "Expensive security",
   "fields": {
-   "system.fuente": "Trauma Unit, p. 273"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Bouncer (Strength 8), Skilled (Reflexes 4), Beat people up (Combat 8), Intimidate (Interaction 6), Muscleman (Fitness 5)</li><li><b>Weakness:</b> Simple (Intellect 2)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 5; Defence 17; Endurance 10; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 273.</i></p>",
+   "system.fuente": "Trauma Unit, p. 273",
+   "system.atributos.for.concept": "Bouncer",
+   "system.atributos.ref.concept": "Skilled",
+   "system.atributos.vol.concept": "Fearless",
+   "system.habilidades.interaccion.concept": "Intimidate",
+   "system.habilidades.ffisica.concept": "Muscleman",
+   "system.habilidades.combate.concept": "Beat people up",
+   "system.habilidades.percepcion.concept": "Search",
+   "system.habilidades.subterfugio.concept": "Illegal activities",
+   "system.habilidades.cultura.concept": "Sports",
+   "system.habilidades.profesion.concept": "Sync with his partners"
   }
  },
  "ea6d8ee888d23b31": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 96"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Take it up with Sally (Reflexes 6), Seriously masculine (Willpower 5), Get good deals (Subterfuge 8), Make Sally sing (Combat 7), Gunsmith (Profession 7)</li><li><b>Weakness:</b> Sturdy (Strength 3)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 8; Defence 18; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 96.</i></p>",
+   "system.fuente": "Trauma Unit, p. 96",
+   "system.atributos.for.concept": "Sturdy",
+   "system.atributos.ref.concept": "Take it up with Sally",
+   "system.atributos.vol.concept": "Seriously masculine",
+   "system.atributos.int.concept": "Skilled negotiator",
+   "system.habilidades.interaccion.concept": "Dealing with criminals",
+   "system.habilidades.ffisica.concept": "Handle the recoil",
+   "system.habilidades.combate.concept": "Make Sally sing",
+   "system.habilidades.percepcion.concept": "Good aim",
+   "system.habilidades.subterfugio.concept": "Get good deals",
+   "system.habilidades.cultura.concept": "Hooked on ExtremeTV",
+   "system.habilidades.profesion.concept": "Gunsmith"
   }
  },
  "533994f6aa216cce": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 135"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Elite (Intellect 8), Primero yo, luego todo lo demás (Willpower 6), Corporativista (Perception 8), Dar órdenes (Interaction 6), Gimnasio propio (Fitness 5)</li><li><b>Weakness:</b> Faster than her shadow (Reflexes 4)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 8; Defence 14; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 135.</i></p>",
+   "system.fuente": "Trauma Unit, p. 135",
+   "system.atributos.for.concept": "Tempered iron",
+   "system.atributos.ref.concept": "Faster than her shadow",
+   "system.atributos.vol.concept": "Me first, then everything else",
+   "system.atributos.int.concept": "Elite",
+   "system.habilidades.interaccion.concept": "Give orders",
+   "system.habilidades.percepcion.concept": "Corporatist",
+   "system.habilidades.ffisica.concept": "Her own gym",
+   "system.habilidades.subterfugio.concept": "Fixation",
+   "system.habilidades.cultura.concept": "Distraction specialist",
+   "system.habilidades.profesion.concept": "Who's who in the business world"
   }
  },
  "82c83a285a48ac7a": {
   "name": "Titan",
   "fields": {
-   "system.fuente": "Trauma Unit, p. 276"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Enhancer implant (Strength 8), Reflexes 8, Combat protocols (Combat 8), Imposing superiority (Fitness 8), Corporate private security (Profession 8)</li><li><b>Weakness:</b> Hive mind (Intellect 4)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 10; Defence 21; Endurance 10; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 276.</i></p>",
+   "system.fuente": "Trauma Unit, p. 276",
+   "system.atributos.for.concept": "Enhancer implant",
+   "system.atributos.vol.concept": "Obey Cerberus",
+   "system.atributos.int.concept": "Hive mind",
+   "system.habilidades.combate.concept": "Combat protocols",
+   "system.habilidades.cultura.concept": "Popular culture",
+   "system.habilidades.ffisica.concept": "Imposing superiority",
+   "system.habilidades.percepcion.concept": "Identify suspects",
+   "system.habilidades.subterfugio.concept": "Criminal activity records",
+   "system.habilidades.interaccion.concept": "Papers and permits!",
+   "system.habilidades.profesion.concept": "Corporate private security"
   }
  },
  "421ca618bf164837": {
   "name": "Trauma Unit",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Capable (Reflexes 5), Educated (Intellect 5), Weekly training (Fitness 5), Self-defence (Combat 5), Miss nothing (Perception 5)</li><li><b>Weakness:</b> Steady (Willpower 4)</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 7; Defence 15; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 277.</i></p>",
    "system.especial": "<h3>Special abilities</h3><ul><li><b>Driver:</b> Driver variant: +2 Reflexes (+2 Defense and Initiative) and +4 to the driving skill.</li><li><b>Security:</b> Security variant: +2 Strength (+2 Endurance), +4 to a combat skill (+2 Defense) and +4 Paramilitary.</li></ul><p><i>Source: Trauma Unit, p. 277.</i></p>",
-   "system.fuente": "Trauma Unit, p. 277"
+   "system.fuente": "Trauma Unit, p. 277",
+   "system.atributos.for.concept": "Trained",
+   "system.atributos.ref.concept": "Capable",
+   "system.atributos.vol.concept": "Steady",
+   "system.atributos.int.concept": "Educated",
+   "system.habilidades.ffisica.concept": "Weekly training",
+   "system.habilidades.combate.concept": "Self-defence",
+   "system.habilidades.percepcion.concept": "Miss nothing",
+   "system.habilidades.subterfugio.concept": "Twist the truth",
+   "system.habilidades.interaccion.concept": "Tell you what you want to hear",
+   "system.habilidades.cultura.concept": "Streets of Detroit",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Intellect (+1 Initiative and Humanity);",
+     "categoria": "otra",
+     "valor": 2,
+     "spent": false
+    },
+    {
+     "nombre": "Doctor",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    }
+   ]
   }
  },
  "def467c3968c9cd5": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 148"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Intimidating security (Willpower 7), Graceful movements (Reflexes 6), Zoo director (Profession 7), Sculpted body (Culture 6), Zoology (Subterfuge 6)</li><li><b>Weakness:</b> Tireless (Strength 5)</li><li><b>Suggested role:</b> Expert who provides a service</li><li><b>In combat:</b> Initiative 9; Defence 17; Endurance 8; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 148.</i></p>",
+   "system.fuente": "Trauma Unit, p. 148",
+   "system.atributos.for.concept": "Tireless",
+   "system.atributos.ref.concept": "Graceful movements",
+   "system.atributos.vol.concept": "Intimidating security",
+   "system.atributos.int.concept": "Extensive vocabulary",
+   "system.habilidades.cultura.concept": "Sculpted body",
+   "system.habilidades.interaccion.concept": "Used to dealing with the public",
+   "system.habilidades.ffisica.concept": "Pacifist",
+   "system.habilidades.combate.concept": "Read expressions",
+   "system.habilidades.percepcion.concept": "Exploit the opponent's mistakes",
+   "system.habilidades.subterfugio.concept": "Zoology",
+   "system.habilidades.profesion.concept": "Zoo director"
   }
  },
  "87218b4a99c0548b": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 76"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> The way of the intercepting fist (Reflexes 7), Nobody can stop me (Willpower 6), Trigger-happy (Combat 7), Drug trafficking (Subterfuge 7), Here we do what I say (Interaction 6)</li><li><b>Weakness:</b> Sinewy body (Strength 4)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 9; Defence 19; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 76.</i></p>",
+   "system.fuente": "Trauma Unit, p. 76",
+   "system.atributos.for.concept": "Sinewy body",
+   "system.atributos.ref.concept": "The way of the intercepting fist",
+   "system.atributos.vol.concept": "Nobody can stop me",
+   "system.atributos.int.concept": "There's no problem without a solution",
+   "system.habilidades.ffisica.concept": "Almost no fat",
+   "system.habilidades.combate.concept": "Trigger-happy",
+   "system.habilidades.percepcion.concept": "Ocular scanners",
+   "system.habilidades.subterfugio.concept": "Drug trafficking",
+   "system.habilidades.interaccion.concept": "Here we do what I say",
+   "system.habilidades.cultura.concept": "Designer drugs",
+   "system.habilidades.profesion.concept": "Club owner"
   }
  },
  "fdf8138148523a12": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 140"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Ahead of her time (Intellect 7), High morals (Willpower 5), Knows how to go unnoticed (Subterfuge 7), Street artist (Profession 7), Attention to detail (Perception 6)</li><li><b>Weakness:</b> Reflexes 4</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 7; Defence 14; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 140.</i></p>",
+   "system.fuente": "Trauma Unit, p. 140",
+   "system.atributos.for.concept": "Tough",
+   "system.atributos.vol.concept": "High morals",
+   "system.atributos.int.concept": "Ahead of her time",
+   "system.habilidades.ffisica.concept": "Used to running",
+   "system.habilidades.subterfugio.concept": "Knows how to go unnoticed",
+   "system.habilidades.cultura.concept": "Popular culture",
+   "system.habilidades.combate.concept": "Pepper spray",
+   "system.habilidades.percepcion.concept": "Attention to detail",
+   "system.habilidades.interaccion.concept": "Too introverted",
+   "system.habilidades.profesion.concept": "Street artist"
   }
  },
  "6e8bd550f4b30fde": {
   "name": "Junkies",
   "fields": {
-   "system.fuente": "Trauma Unit, p. 276"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> The drug makes them fast (Reflexes 7), Wiry (Strength 5), Beat up (Combat 6), Cannon fodder (Fitness 5), Theft (Subterfuge 5)</li><li><b>Weakness:</b> Weak mind (Intellect 2)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 8; Defence 18; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 276.</i></p>",
+   "system.fuente": "Trauma Unit, p. 276",
+   "system.atributos.for.concept": "Wiry",
+   "system.atributos.ref.concept": "The drug makes them fast",
+   "system.atributos.vol.concept": "I need another fix",
+   "system.atributos.int.concept": "Weak mind",
+   "system.habilidades.interaccion.concept": "Dirty business",
+   "system.habilidades.ffisica.concept": "Cannon fodder",
+   "system.habilidades.combate.concept": "Beat up",
+   "system.habilidades.percepcion.concept": "Scattered",
+   "system.habilidades.subterfugio.concept": "Theft",
+   "system.habilidades.cultura.concept": "Untrustworthy",
+   "system.habilidades.profesion.concept": "Drugs"
   }
  },
  "f2e2cd842007eef4": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 126"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> I breathe the net (Intellect 8), Senshi Ketto (Reflexes 6), Sixth sense (Perception 7), Computer programmer (Profession 7), Computer traps (Subterfuge 6)</li><li><b>Weakness:</b> Slim (Strength 2)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 10; Defence 16; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 126.</i></p>",
+   "system.fuente": "Trauma Unit, p. 126",
+   "system.atributos.for.concept": "Slim",
+   "system.atributos.vol.concept": "Company, honour, family",
+   "system.atributos.int.concept": "I breathe the net",
+   "system.habilidades.combate.concept": "Self-defence course",
+   "system.habilidades.percepcion.concept": "Sixth sense",
+   "system.habilidades.ffisica.concept": "Always behind a keyboard",
+   "system.habilidades.subterfugio.concept": "Computer traps",
+   "system.habilidades.interaccion.concept": "Do we know each other? :(",
+   "system.habilidades.cultura.concept": "The net explains everything to me",
+   "system.habilidades.profesion.concept": "Computer programmer"
   }
  },
  "097368989e6c55ef": {
   "fields": {
-   "system.fuente": "Trauma Unit, p. 279"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Stubborn (Willpower 6), Peligroso (Reflexes 5), Contrabando de implantes y armas inteligentes (Combat 6), Cuerno de chivo (AK-47) (Perception 6), Paramilitar (Profession 6)</li><li><b>Weakness:</b> Impulsive (Intellect 3)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 6; Defence 16; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Trauma Unit, p. 279.</i></p>",
+   "system.fuente": "Trauma Unit, p. 279",
+   "system.atributos.for.concept": "Wiry",
+   "system.atributos.ref.concept": "Dangerous",
+   "system.atributos.vol.concept": "Stubborn",
+   "system.atributos.int.concept": "Impulsive",
+   "system.habilidades.combate.concept": "Smuggling of implants and smart weapons",
+   "system.habilidades.ffisica.concept": "Muscular",
+   "system.habilidades.percepcion.concept": "Goat horn (AK-47)",
+   "system.habilidades.subterfugio.concept": "Size up the gringos",
+   "system.habilidades.interaccion.concept": "Don't mess with me, wey",
+   "system.habilidades.cultura.concept": "Reggaeton",
+   "system.habilidades.profesion.concept": "Paramilitary"
   }
  }
 }

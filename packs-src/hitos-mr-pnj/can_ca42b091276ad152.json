@@ -65,7 +65,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Feroz (Fortaleza 5), Correr tras su presa (Reflejos 5), Olfatear rastros (Percepción 6), Derribo y mordisco (Combate 4), Alcanzar a su presa (Forma física 4)</li><li><b>Punto débil:</b> /1 (Intelecto 0)</li><li><b>Papel sugerido:</b> Vigía, testigo o rastreador</li><li><b>En combate:</b> Iniciativa 5; Defensa 14; Aguante 5; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 337.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -82,7 +83,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Can",

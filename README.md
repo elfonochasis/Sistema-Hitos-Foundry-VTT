@@ -100,7 +100,10 @@ Detalles útiles:
 - **Clic derecho** en un hito, rasgo, habilidad o complicación para tacharlo como **usado**.
 - **Mayús + clic** en una casilla de Resistencia la marca como daño consolidado.
 - **Habilidades extra** ilimitadas con su categoría, además de las adicionales personalizables.
-- En la barra de título: **Descanso** (recupera los aspectos usados), y para el director **Forzar aspecto** en personajes y **Modo bloque** y **Exposición al terror** en PNJ.
+- En la barra de título: **Descanso** (recupera los aspectos usados), **Evolución** y, en el motor clásico, **Asistente** de creación; para el director, **Forzar aspecto** en personajes y **Modo bloque** y **Exposición al terror** en PNJ.
+- **Munición y cargas:** cualquier objeto puede tener *usos* (actual / máximo). Cada ataque o poder gasta uno, la lista lo muestra y el botón de recarga los repone. Sin máximo no se cuentan.
+- **Mostrar en el chat:** al hacer clic en un objeto que no se tira (o con el botón de la cabecera de su hoja) se publica su tarjeta con imagen, resumen y descripción.
+- Las **habilidades extra** se pueden marcar como **magia**, **brujería** o **psíquicas**, con su icono.
 - Al soltar una **raza** o un **linaje** sobre la hoja se sustituye el anterior y se anota en la cabecera.
 
 <details>
@@ -112,7 +115,13 @@ Detalles útiles:
 
 </details>
 
-Otros tipos de actor: **PNJ** (con opción de puntuaciones derivadas a mano para respetar los perfiles del libro y marca de secuaz), **vehículo** (Estructura, Tamaño, Maniobrabilidad y Tecnología, blindaje e Integridad) y **organización**.
+Otros tipos de actor: **PNJ** (con opción de puntuaciones derivadas a mano para respetar los perfiles del libro y marca de secuaz), **vehículo** (Estructura, Tamaño, Maniobrabilidad y Tecnología, blindaje, Integridad, piloto y armas montadas) y **organización** (puntos de creación, motivación y miembros).
+
+### Asistente de creación y evolución
+
+El **asistente** (motor clásico) pide el nivel de poder de la campaña (Titanes, Héroes, Protagonistas, Gente corriente o uno personalizado para razas con tabla propia) y muestra cuántos puntos de característica y de habilidad quedan, los máximos y los avisos (características a 0, demasiadas o muy pocas habilidades). Al aplicar fija también el Drama.
+
+**Evolución** registra los *cambios* (mover puntos o cambiar un aspecto) y las *mejoras* (añadir puntos a cambio de un punto de Drama máximo, que se descuenta solo). El historial queda en el personaje y cada paso se anuncia en el chat.
 
 ## Tiradas
 
@@ -190,7 +199,7 @@ La **bonificación al daño** del atacante se suma sola y los **críticos** mult
 | Nivel | Dificultad | Pérdida si supera / si falla |
 |---|---|---|
 | Desasosiego | 10 | 0 / 1 |
-| Estupor | 10 | 0 / m |
+| Estupor | 15 | 1 / m |
 | Miedo | 15 | m / M |
 | Pánico | 20 | C / CM |
 | Horror | 25 | M / mCM |
@@ -199,15 +208,24 @@ La pérdida se aplica sola a la Estabilidad mental. Si iguala o supera la Entere
 
 Las habilidades arcanas indican sus usos menor, intermedio y mayor (dificultad 10/15/20 y pérdida m/C/M) y los **tomos** enlazan las habilidades y poderes que contienen.
 
+La pérdida se reduce en la **Degeneración** del personaje.
+
 ### Taura
 
 - **Tretas de esgrima:** el diálogo de ataque muestra las tretas que tenga el personaje (compendio *Taura · Tretas de esgrima*). Comprueba que la suma de **Maestría** no supere la mitad de los Reflejos, cobra el punto dramático de las de Maestría 4-5, ajusta los niveles de daño y la tarjeta muestra los **beneficios** si impacta o los **perjuicios** si falla.
+- **Efectos automáticos de las tretas:** si el ataque acierta, los aspectos que genera la treta («Espadas trabadas», «Desequilibrado»…) pasan a los rivales marcados como objetivo y la Fatiga que causa se les resta; los perjuicios («Expuesto», 1 punto de Fatiga…) se aplican al atacante. Lo que depende del director (derribos, desarmes) queda como nota.
 - **Escuelas** (Destreza verdadera, Esgrima común, Espadín, Mano y media, Sable) con su ventaja.
-- **Pociones:** botón **Consumir** que suma la **Toxicidad**, resta una dosis y aplica sus efectos temporales. Si la Toxicidad supera el Aguante sin armadura, el personaje queda **intoxicado**.
+- **Pociones:** botón **Consumir** que suma la **Toxicidad**, resta una dosis y aplica sus efectos temporales. Si la Toxicidad supera el Aguante sin armadura, el personaje queda **intoxicado**. El **descanso** elimina la Toxicidad y recupera la Fatiga.
 
 ### Postapocalyptica: Mundo roto
 
-Los rituales tecnochamánicos que exigen **varios éxitos** llevan la cuenta en el propio objeto (2/3 ✓). Al completarse se avisa en el chat y el personaje recibe el aspecto temporal **«Exhausto»**. Los efectos de **Sometimiento** incluyen la tabla de modificadores de dificultad.
+Los rituales tecnochamánicos que exigen **varios éxitos** llevan la cuenta en el propio objeto (2/3 ✓). Al completarse se avisa en el chat y el personaje recibe el aspecto temporal **«Exhausto»**. El **fuerce** (uso menor) cuesta un punto dramático, no se tira y deja el aspecto **«Agotado»**. El descanso quita los dos. Los efectos de **Sometimiento** incluyen la tabla de modificadores de dificultad.
+
+**El Murmullo:** el botón de la oreja en la hoja tira la exposición con la tabla de terror. Cada exposición en la misma zona suma +1 a la dificultad (*Salir de la zona* o descansar lo reinicia). Si el personaje pierde toda su Estabilidad mental, o falla la prueba de Entereza tras una pérdida masiva, gana un punto de Murmullo; el primero añade el aspecto «Afectado por El Murmullo» y la tarjeta describe qué supone el nuevo nivel.
+
+### 2084
+
+El director tiene en la hoja de cada personaje el botón **Expediente** (balanza) para registrar **infracciones** (leve, grave o muy grave, con su sanción editable y el motivo) y **méritos**. El cambio de puntos de ciudadanía se anuncia en nombre del Ministerio y, si el saldo llega a 0, la licencia queda **revocada**.
 
 ### Trauma Unit
 
@@ -220,6 +238,16 @@ Lanzar un **glifo** gasta sus puntos de **cobertura**. Si no queda cobertura suf
 ### Vehículos
 
 Aguante = Estructura + Tamaño (salvo que se escriba a mano), Resistencia = Aguante × 3. Estados Intacto, Dañado (−2), Deteriorado (−5) y Siniestro total. El blindaje actúa como RD, el daño masivo pide la prueba de Aguante a 12 y las armas personales hacen **un nivel menos de daño** contra vehículos.
+
+Arrastra un personaje a la hoja del vehículo para que sea el **piloto**. **Maniobra** tira Reflejos + la habilidad elegida del piloto + Maniobrabilidad (persecuciones y carreras). Las **armas montadas** se arrastran a la hoja y disparan con los Reflejos y la habilidad del piloto, sin su bonificación de daño. Si no hay piloto asignado se usa el token seleccionado o el personaje del usuario.
+
+### Organizaciones
+
+La hoja controla los **puntos de creación** (10 menor, 15 intermedia, 20 mayor) frente a lo repartido en Recursos, Influencia, Poder y Tamaño, guarda la **motivación** y la lista de **miembros** (arrastra personajes; cada uno con su rango). Al tirar una habilidad, los miembros pueden **sumar un atributo de la organización** desde el diálogo de tirada.
+
+### Tiradas enfrentadas
+
+Si las dos tiradas empatan y no hay crítico ni pifia, la tarjeta lo indica: hay tablas si la acción lo admite y, si no, se repiten.
 
 ## Efectos activos
 
@@ -241,20 +269,22 @@ Puedes crear tus propios efectos desde la hoja (pestaña *Equipo*) o desde la ho
 
 ## Compendios
 
-28 compendios en la carpeta **Sistema Hitos**, organizados por juego. Las descripciones son resúmenes de reglas redactados para el sistema, con los **nombres originales**, e indican libro y página.
+29 compendios en la carpeta **Sistema Hitos**, organizados por juego. Las descripciones son resúmenes de reglas redactados para el sistema, con los **nombres originales**, e indican libro y página.
 
 | Juego | Compendios |
 |---|---|
-| Común | Guía del sistema (diario) · Macros (8) |
+| Común | Guía del sistema (diario) · Macros (8) · Tablas aleatorias (15, dos por juego) |
 | Guía Genérica | Equipo (16) · Implantes y mutaciones (26) · Razas (8) · Bestiario y PNJ (25) · Personajes arquetípicos (45) |
 | Cultos Innombrables | Armas y protecciones (16) · Habilidades arcanas y poderes superiores (60) · Objetos con poderes y tomos (59) · Criaturas de los Mitos (26) · PNJ de las aventuras (5) |
 | 2084 | Equipo (30) · Ciudadanos, anticiudadanos y fauna (21) |
-| Mundo roto | Armas y protecciones (17) · Implantes (7) · Dones de los Despertados (18) · Arquetipos, bestias y PNJ (78) |
+| Mundo roto | Armas y protecciones (17) · Implantes (7) · Dones de los Despertados (19) · Arquetipos, bestias y PNJ (78) |
 | Trauma Unit | Equipo (30) · Ciberimplantes (27) · Personajes y antagonistas (64) |
 | Unrealms | Armas y protecciones (16) · Razas irreales (16) · Glifos oficiales (18) |
 | Taura | Razas y linajes (13) · Armamento y armaduras (17) · Alquimia y estilos de lucha (20) · Tretas de esgrima (47) |
 
-Los compendios de los otros juegos aparecen atenuados en el directorio. Los PNJ solo son visibles para el director.
+Los compendios de los otros juegos aparecen atenuados en el directorio. Los PNJ solo son visibles para el director. Cada PNJ trae una **ficha de interpretación** generada a partir de sus puntuaciones (puntos fuertes, punto débil, papel sugerido y datos de combate) y remite al libro para su historia completa.
+
+Las Corrientes del Tiempo no tiene compendios propios todavía, salvo su tabla de anomalías temporales.
 
 ### Buscador de compendios
 
@@ -337,12 +367,13 @@ Todos son opcionales; la integración se activa sola si el módulo está instala
 |---|---|
 | [Dice So Nice!](https://foundryvtt.com/packages/dice-so-nice) | Dados con los colores de cada juego (categoría *Hitos*). |
 | [Token Action HUD Core](https://foundryvtt.com/packages/token-action-hud-core) | Características, habilidades, armas, poderes, iniciativa, Aguante y Entereza desde el HUD. |
-| [Item Piles](https://foundryvtt.com/packages/item-piles) | Comercio y botín con el campo *Dinero* como moneda. |
-| [Drag Ruler](https://foundryvtt.com/packages/drag-ruler) | Rangos de andar y correr (a la mitad si el personaje está incapacitado). |
+| [Item Piles](https://foundryvtt.com/packages/item-piles) | Comercio y botín con el campo *Dinero* como moneda. El precio que usan las tiendas es el campo numérico **Valor** del objeto; si está a 0 se toma el número que aparezca en el texto del precio. |
+| [Drag Ruler](https://foundryvtt.com/packages/drag-ruler) | Rangos de andar y correr (a la mitad si el personaje está incapacitado). Hitos no fija una distancia por turno: ajústala en los ajustes del sistema. |
+| [Quench](https://foundryvtt.com/packages/quench) | Pruebas automáticas del sistema (dados, daño, documentos y juegos) que se lanzan desde Foundry. |
 
 ## Idiomas
 
-- Interfaz: castellano, inglés, catalán (gracias a [pixatintes](https://github.com/pixatintes)) y francés (gracias a [tissema](https://github.com/tissema)).
+- Interfaz: castellano, inglés, catalán (gracias a [pixatintes](https://github.com/pixatintes)) y francés (gracias a [tissema](https://github.com/tissema)). Los textos añadidos en la versión 2 están traducidos en los cuatro idiomas.
 - Compendios: castellano e inglés (los nombres propios y las técnicas de esgrima se mantienen en el original).
 
 ## Desarrollo y publicación de versiones

@@ -73,7 +73,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Bestia legendaria</li><li><b>Puntos fuertes:</b> Vivir en la montaña (Fortaleza 10), Calmado (Voluntad 3), Conoce la montaña como la palma de su mano (Interacción 6), Vivir en el frío (Forma física 5), Defenderse (Combate 4)</li><li><b>Punto débil:</b> Intuitivo (Intelecto 2)</li><li><b>Papel sugerido:</b> Negociador, informante o líder</li><li><b>En combate:</b> Iniciativa 3; Defensa 12; Aguante 11; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Hitos: Guía Genérica, pág. 185.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -90,7 +91,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Yeti",

@@ -81,7 +81,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> La compañía es lo que importa (Voluntad 7), Cuadriculado (Intelecto 6), Supervisor central de trenes (Profesión 10), Ojos en el cielo (Percepción 8), A un clic de saberlo (Cultura 8)</li><li><b>Punto débil:</b> Movimientos mecánicos (Reflejos 2)</li><li><b>Papel sugerido:</b> Experto que presta un servicio</li><li><b>En combate:</b> Iniciativa 5; Defensa 9; Aguante 6; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Trauma Unit, pág. 142.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -98,7 +99,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Isaac Reeves",

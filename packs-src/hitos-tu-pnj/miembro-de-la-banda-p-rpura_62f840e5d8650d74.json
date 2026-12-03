@@ -81,7 +81,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Gatillo fácil (Reflejos 5), Tiene bemoles (Voluntad 4), Calles de Detroit (Subterfugio 7), Conducir/pilotar (Profesión 7), Abrirse camino a tiros (Combate 5)</li><li><b>Punto débil:</b> No se chupa el dedo (Intelecto 3)</li><li><b>Papel sugerido:</b> Espía, ladrón o infiltrado</li><li><b>En combate:</b> Iniciativa 6; Defensa 15; Aguante 5; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Trauma Unit, pág. 270.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -98,7 +99,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Miembro de la Banda Púrpura",

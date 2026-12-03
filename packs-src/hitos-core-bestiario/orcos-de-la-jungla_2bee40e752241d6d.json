@@ -1,7 +1,7 @@
 {
   "_id": "2bee40e752241d6d",
   "_key": "!actors!2bee40e752241d6d",
-  "name": "los orcos de la jungla",
+  "name": "Orcos de la jungla",
   "type": "npc",
   "img": "systems/hitos/assets/tokens/humano.svg",
   "system": {
@@ -52,7 +52,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Salvaje goblinoide</li><li><b>Puntos fuertes:</b> Brazos nervudos (Fortaleza 4), Velocidad animal (Reflejos 4)</li><li><b>Punto débil:</b> Primario (Intelecto 2)</li><li><b>En combate:</b> Iniciativa 5; Defensa 13; Aguante 5; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Hitos: Guía Genérica, pág. 228.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -69,10 +70,10 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
-    "name": "los orcos de la jungla",
+    "name": "Orcos de la jungla",
     "actorLink": false,
     "bar1": {
       "attribute": "resistencia"

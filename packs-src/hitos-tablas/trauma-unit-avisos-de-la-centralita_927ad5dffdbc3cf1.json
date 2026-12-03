@@ -1,0 +1,177 @@
+{
+  "_id": "927ad5dffdbc3cf1",
+  "_key": "!tables!927ad5dffdbc3cf1",
+  "name": "Trauma Unit · Avisos de la centralita",
+  "img": "icons/magic/life/cross-beam-green.webp",
+  "description": "<p>Emergencias para empezar el turno.</p>",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "516952860bdafaaf",
+      "_key": "!tables.results!927ad5dffdbc3cf1.516952860bdafaaf",
+      "type": "text",
+      "name": "Cliente con contrato platino atrapado en un tiroteo de bandas.",
+      "description": "Cliente con contrato platino atrapado en un tiroteo de bandas.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "35cfb0ef44417e12",
+      "_key": "!tables.results!927ad5dffdbc3cf1.35cfb0ef44417e12",
+      "type": "text",
+      "name": "Ejecutivo con un implante en rechazo en mitad de una reunión.",
+      "description": "Ejecutivo con un implante en rechazo en mitad de una reunión.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f365031f63a90b3f",
+      "_key": "!tables.results!927ad5dffdbc3cf1.f365031f63a90b3f",
+      "type": "text",
+      "name": "Accidente múltiple en la autopista elevada.",
+      "description": "Accidente múltiple en la autopista elevada.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "af1dc5827af8f51a",
+      "_key": "!tables.results!927ad5dffdbc3cf1.af1dc5827af8f51a",
+      "type": "text",
+      "name": "Sobredosis de una droga de diseño en un club exclusivo.",
+      "description": "Sobredosis de una droga de diseño en un club exclusivo.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9800b5caec7b46d7",
+      "_key": "!tables.results!927ad5dffdbc3cf1.9800b5caec7b46d7",
+      "type": "text",
+      "name": "Señal de vida intermitente desde detrás de la Valla.",
+      "description": "Señal de vida intermitente desde detrás de la Valla.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "03612c4cd7a50440",
+      "_key": "!tables.results!927ad5dffdbc3cf1.03612c4cd7a50440",
+      "type": "text",
+      "name": "Un cliente pide extracción… pero está en territorio rival.",
+      "description": "Un cliente pide extracción… pero está en territorio rival.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d10f4b825c8865f8",
+      "_key": "!tables.results!927ad5dffdbc3cf1.d10f4b825c8865f8",
+      "type": "text",
+      "name": "Incendio en un laboratorio con material peligroso.",
+      "description": "Incendio en un laboratorio con material peligroso.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9525dfdc6e34aae0",
+      "_key": "!tables.results!927ad5dffdbc3cf1.9525dfdc6e34aae0",
+      "type": "text",
+      "name": "Ataque de ciberpsicosis en un centro comercial.",
+      "description": "Ataque de ciberpsicosis en un centro comercial.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4e3d46f6afa213a3",
+      "_key": "!tables.results!927ad5dffdbc3cf1.4e3d46f6afa213a3",
+      "type": "text",
+      "name": "Falsa alarma que resulta ser una emboscada.",
+      "description": "Falsa alarma que resulta ser una emboscada.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "93e57b4d4f404ce5",
+      "_key": "!tables.results!927ad5dffdbc3cf1.93e57b4d4f404ce5",
+      "type": "text",
+      "name": "Dos clientes heridos, solo hay sitio para uno.",
+      "description": "Dos clientes heridos, solo hay sitio para uno.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 800,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.2.0"
+  }
+}

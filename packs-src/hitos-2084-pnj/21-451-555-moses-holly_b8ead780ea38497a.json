@@ -1,7 +1,7 @@
 {
   "_id": "b8ead780ea38497a",
   "_key": "!actors!b8ead780ea38497a",
-  "name": "21 451 555 «moses Holly»",
+  "name": "21 451 555 «Moses Holly»",
   "type": "npc",
   "img": "systems/hitos/assets/tokens/humano.svg",
   "system": {
@@ -101,7 +101,8 @@
     "complicacion": {
       "value": "Su identidad es falsa y no tiene licencia",
       "spent": false
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Anticiudadano encubierto</li><li><b>Puntos fuertes:</b> Audaz (Voluntad 5), Carencias de conocimiento (Intelecto 5), Tapadera perfecta (Subterfugio 7), Observador (Percepción 6), Lo que ha aprendido del sistema (Cultura 6)</li><li><b>Punto débil:</b> Con los cinco sentidos (Reflejos 3)</li><li><b>Papel sugerido:</b> Espía, ladrón o infiltrado</li><li><b>En combate:</b> Iniciativa 5; Defensa 12; Aguante 5; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en 2084, pág. 143.</i></p>"
   },
   "items": [
     {
@@ -126,7 +127,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -144,10 +145,10 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
-    "name": "21 451 555 «moses Holly»",
+    "name": "21 451 555 «Moses Holly»",
     "actorLink": false,
     "bar1": {
       "attribute": "resistencia"

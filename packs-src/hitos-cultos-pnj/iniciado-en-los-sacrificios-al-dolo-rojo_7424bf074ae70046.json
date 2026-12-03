@@ -64,7 +64,8 @@
         "description": "Excesivo gusto por la violencia"
       }
     },
-    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Don Rojo:</b> El poder del Ídolo Rojo potencia el cuerpo o destruye al tocar. Ofensivo: uso menor a dificultad 9 + Voluntad de la víctima (daño M); intermedio a 14 + Voluntad (CM a uno o C a hasta diez); superior a 19 + Voluntad (mCM a uno o M a hasta diez). Potenciador: un uso menor (dificultad 7–11) da un aspecto temporal de capacidad física aumentada durante una escena.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 265.</i></p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Don Rojo:</b> El poder del Ídolo Rojo potencia el cuerpo o destruye al tocar. Ofensivo: uso menor a dificultad 9 + Voluntad de la víctima (daño M); intermedio a 14 + Voluntad (CM a uno o C a hasta diez); superior a 19 + Voluntad (mCM a uno o M a hasta diez). Potenciador: un uso menor (dificultad 7–11) da un aspecto temporal de capacidad física aumentada durante una escena.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 265.</i></p>",
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Iniciado en los sacrificios al Ídolo Rojo</li><li><b>Puntos fuertes:</b> Acostumbrados a la violencia (Fortaleza 3), 3   Reacciona primero, piensa después (Reflejos 3)</li><li><b>Punto débil:</b> Hacemos lo que nos ordenan (Intelecto 2)</li><li><b>En combate:</b> Iniciativa 4; Defensa 11; Aguante 4; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Cultos Innombrables, pág. 265.</i></p>"
   },
   "items": [
     {
@@ -89,7 +90,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
@@ -114,7 +115,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -132,7 +133,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Iniciado en los sacrificios al Ídolo Rojo",

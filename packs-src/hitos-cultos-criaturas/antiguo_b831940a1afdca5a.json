@@ -82,7 +82,8 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Poseen la Verdad:</b> Atesoran saberes vedados a la humanidad, entre ellos los secretos de su creación más obscena, los shoggoths: con esta habilidad pueden comunicarse con ellos, darles órdenes e incluso dominarlos, aunque no sin esfuerzo.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 128.</i></p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Poseen la Verdad:</b> Atesoran saberes vedados a la humanidad, entre ellos los secretos de su creación más obscena, los shoggoths: con esta habilidad pueden comunicarse con ellos, darles órdenes e incluso dominarlos, aunque no sin esfuerzo.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 128.</i></p>",
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Miembro de una civilización extinta</li><li><b>Puntos fuertes:</b> Robusto (Fortaleza 13), 6   ¿Cómo puede moverse tan rápido? (Reflejos 6), Arma de energía (Combate 6), Poseen la Verdad (Profesión 6), Comunicarse por silbidos (Interacción 5)</li><li><b>Punto débil:</b> Afán por crear (Voluntad 3)</li><li><b>Papel sugerido:</b> Rival, matón o guardaespaldas; Amenaza que provoca terror</li><li><b>En combate:</b> Iniciativa 8; Defensa 17; Aguante 14; RD 5</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Cultos Innombrables, pág. 128.</i></p>"
   },
   "items": [
     {
@@ -107,7 +108,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
@@ -132,7 +133,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
@@ -155,7 +156,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -173,7 +174,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Antiguo",

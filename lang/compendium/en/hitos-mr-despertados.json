@@ -66,6 +66,15 @@
    "system.fuente": "Postapocalyptica: Mundo roto, p. 177"
   }
  },
+ "f3a28387b26101a8": {
+  "name": "Forcing",
+  "fields": {
+   "system.description": "<p>The quickest use of technoshamanism: for an instant, the technoshaman forces their bond with the ether and compels one or more techno-spirits to obey, although they may take offence afterwards or not even remember it. It works for brief effects on a machine carried or nearby: drawing a blinding flash from a torch, making a vehicle brake sharply, getting an automatic door to open for a moment…</p><ul><li><b>Cost:</b> one drama point; announce what you want to achieve and no roll is needed.</li><li><b>Timing:</b> it activates on the technoshaman's turn, who spends their action concentrating and gesturing.</li><li><b>Duration:</b> one turn in combat; outside combat, whatever is interesting for the scene.</li><li><b>Afterwards:</b> the technoshaman gains the temporary aspect «Exhausted», lost after resting.</li></ul><p>In Foundry, using it from the sheet spends the drama point and adds the «Exhausted» state automatically.</p>",
+   "system.duracion": "One turn in combat; outside combat, whatever the scene needs",
+   "system.coste": "1 drama point",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 176"
+  }
+ },
  "b197d115e84b4bc5": {
   "name": "Supreme fusion",
   "fields": {

@@ -81,7 +81,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Alcohólico (Fortaleza 3), Desgarbado (Reflejos 3), Las calles tienen oídos (Percepción 4), Mendigar (Interacción 4), Esconderse entre la basura (Subterfugio 3)</li><li><b>Punto débil:</b> Desagradable (Voluntad 2)</li><li><b>Papel sugerido:</b> Vigía, testigo o rastreador</li><li><b>En combate:</b> Iniciativa 4; Defensa 11; Aguante 4; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Hitos: Guía Genérica, pág. 249.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -98,7 +99,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Vagabundo",

@@ -88,7 +88,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Aborigen</li><li><b>Puntos fuertes:</b> Convincente (Voluntad 4), Astuto (Intelecto 4), Reconocer plantas y raíces (Percepción 4), Trucos de manos (Subterfugio 4), Doctor brujo (Profesión 4)</li><li><b>Punto débil:</b> Todo tendones y huesos (Fortaleza 2)</li><li><b>Papel sugerido:</b> Vigía, testigo o rastreador</li><li><b>En combate:</b> Iniciativa 5; Defensa 11; Aguante 4; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Hitos: Guía Genérica, pág. 236.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -105,7 +106,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Chamán",

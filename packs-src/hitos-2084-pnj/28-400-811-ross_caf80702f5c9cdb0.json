@@ -1,7 +1,7 @@
 {
   "_id": "caf80702f5c9cdb0",
   "_key": "!actors!caf80702f5c9cdb0",
-  "name": "28 400 811 «ross»",
+  "name": "28 400 811 «Ross»",
   "type": "npc",
   "img": "systems/hitos/assets/tokens/humano.svg",
   "system": {
@@ -101,7 +101,8 @@
     "complicacion": {
       "value": "No es virgen y se siente culpable por ello",
       "spent": false
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Vocación por curar</li><li><b>Puntos fuertes:</b> Sensato (Intelecto 5), Algo obeso (Fortaleza 4), Calmar paciente (Interacción 6), Sanar (Profesión 6), Burocracia sanitaria (Cultura 5)</li><li><b>Punto débil:</b> Minucioso (Reflejos 3)</li><li><b>Papel sugerido:</b> Negociador, informante o líder</li><li><b>En combate:</b> Iniciativa 5; Defensa 13; Aguante 6; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en 2084, pág. 189.</i></p>"
   },
   "items": [
     {
@@ -126,7 +127,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -144,10 +145,10 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
-    "name": "28 400 811 «ross»",
+    "name": "28 400 811 «Ross»",
     "actorLink": false,
     "bar1": {
       "attribute": "resistencia"

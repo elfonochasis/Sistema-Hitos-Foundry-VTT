@@ -12,5 +12,28 @@
       {{/each}}
     </div>
   </section>
+  <section class="hitos-panel">
+    <h3 class="hitos-panel__title">{{localize "Hitos.Org.Titulo"}}</h3>
+    <label class="hitos-field hitos-field--wide"><span>{{localize "Hitos.Org.Motivacion"}}</span><input type="text" name="system.motivacion" value="{{system.motivacion}}"/></label>
+    <div class="hitos-org-points {{#if org.over}}over{{/if}}">
+      <label class="hitos-field"><span>{{localize "Hitos.Org.Puntos"}}</span>
+        <select name="system.puntosCreacion" data-dtype="Number">{{selectOptions org.sizes selected=system.puntosCreacion}}</select></label>
+      <span class="hitos-org-points__used">{{localize "Hitos.Org.Usados"}}: <b>{{org.used}}</b> / {{system.puntosCreacion}}</span>
+    </div>
+    <h4 class="hitos-subtitle">{{localize "Hitos.Org.Miembros"}}</h4>
+    <ol class="hitos-list">
+      {{#each org.members}}
+      <li class="hitos-item" data-index="{{index}}">
+        <img class="hitos-item__img" src="{{img}}" alt="" data-action="memberOpen" data-uuid="{{uuid}}"/>
+        <a class="hitos-item__name" data-action="memberOpen" data-uuid="{{uuid}}">{{name}}</a>
+        <input class="hitos-item__rank" type="text" name="system.miembros.{{index}}.rango" value="{{rango}}" placeholder="{{localize 'Hitos.Org.Rango'}}"/>
+        {{#if ../editable}}<span class="hitos-item__controls"><a data-action="memberRemove" data-index="{{index}}" title="{{localize 'Hitos.Borrar'}}"><i class="fa-solid fa-trash"></i></a></span>{{/if}}
+      </li>
+      {{else}}
+      <li class="hitos-empty">{{localize "Hitos.Org.MiembrosHint"}}</li>
+      {{/each}}
+    </ol>
+    <p class="hitos-hint">{{localize "Hitos.Org.UsoHint"}}</p>
+  </section>
   {{> "hitos.hitos-block"}}
 </section>

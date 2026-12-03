@@ -106,7 +106,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Tabernera incansable</li><li><b>Puntos fuertes:</b> Un buen par de... (Voluntad 6), Constitución recia (Fortaleza 4), Chantajear a antiguos amantes sobre su paternidad (Cultura 4), Detectar mozos de buen ver (Percepción 3), Años entre fogones (Forma física 3)</li><li><b>Punto débil:</b> Irreflexiva (Intelecto 3)</li><li><b>Papel sugerido:</b> Fuente de información o consejero</li><li><b>En combate:</b> Iniciativa 4; Defensa 11; Aguante 7; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 249.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -123,7 +124,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Meri",

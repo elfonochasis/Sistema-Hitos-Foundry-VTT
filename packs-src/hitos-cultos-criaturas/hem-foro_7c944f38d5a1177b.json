@@ -70,7 +70,8 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Chupar la sangre:</b> Recupera 1 punto de Resistencia por cada punto de daño que cause al morder, hasta 3 por turno.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 139.</i></p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Chupar la sangre:</b> Recupera 1 punto de Resistencia por cada punto de daño que cause al morder, hasta 3 por turno.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 139.</i></p>",
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Sanguijuela hambrienta</li><li><b>Puntos fuertes:</b> 6   Pasmosamente rápido (Reflejos 6), Nunca se da por vencido (Voluntad 6), Pasar desapercibido (Subterfugio 12), Detectar presa (Percepción 8), Chupar la sangre (Combate 5)</li><li><b>Punto débil:</b> Pequeño tamaño (Fortaleza 1)</li><li><b>Papel sugerido:</b> Espía, ladrón o infiltrado; Amenaza que provoca terror</li><li><b>En combate:</b> Iniciativa 7; Defensa 16; Aguante 4; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Cultos Innombrables, pág. 139.</i></p>"
   },
   "items": [
     {
@@ -95,7 +96,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -113,7 +114,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Hemóforo",

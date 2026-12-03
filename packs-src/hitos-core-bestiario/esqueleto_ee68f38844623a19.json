@@ -69,7 +69,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Huesos reanimados</li><li><b>Puntos fuertes:</b> Fuerza sobrenatural (Fortaleza 3), Rígido (Reflejos 3), Vista sin ojos (Percepción 3), Inspirar miedo (Interacción 3), Hasta el fin de los días (Forma física 3)</li><li><b>Punto débil:</b> Intelecto 0</li><li><b>Papel sugerido:</b> Vigía, testigo o rastreador</li><li><b>En combate:</b> Iniciativa 3; Defensa 11; Aguante 3; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Hitos: Guía Genérica, pág. 180.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -86,7 +87,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Esqueleto",

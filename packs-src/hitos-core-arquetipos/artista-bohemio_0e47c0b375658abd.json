@@ -81,7 +81,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Se cree especial (Voluntad 4), Su rodilla no se ha recuperado (Reflejos 3), Solo de jazz (Profesión 5), Fijarse en los pequeños detalles (Percepción 4), Pedir unas monedas (Subterfugio 4)</li><li><b>Punto débil:</b> Consumido por los excesos (Fortaleza 2)</li><li><b>Papel sugerido:</b> Experto que presta un servicio</li><li><b>En combate:</b> Iniciativa 4; Defensa 11; Aguante 4; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Hitos: Guía Genérica, pág. 234.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -98,7 +99,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Artista bohemio",

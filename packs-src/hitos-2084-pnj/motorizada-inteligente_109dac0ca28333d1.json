@@ -73,7 +73,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Pequeño pero robusto (Fortaleza 4), Movilidad limitada (Reflejos 1), Grabar a su alrededor (Combate 12), Captar luz y sonido (Percepción 10), Enviar señales con precisión (Interacción 8)</li><li><b>Punto débil:</b> Voluntad 0</li><li><b>Papel sugerido:</b> Rival, matón o guardaespaldas</li><li><b>En combate:</b> Iniciativa 1; Defensa 18; Aguante 4; RD 5</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en 2084, pág. 124.</i></p>"
   },
   "items": [
     {
@@ -96,7 +97,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -114,7 +115,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Motorizada Inteligente",

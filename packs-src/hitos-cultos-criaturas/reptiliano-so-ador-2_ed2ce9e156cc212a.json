@@ -1,7 +1,7 @@
 {
   "_id": "ed2ce9e156cc212a",
   "_key": "!actors!ed2ce9e156cc212a",
-  "name": "Reptiliano soñador",
+  "name": "Reptiliano soñador (2)",
   "type": "npc",
   "img": "systems/hitos/assets/tokens/horror.svg",
   "system": {
@@ -78,7 +78,8 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Soñar:</b> Se mueve con soltura por el mundo onírico: lee sueños ajenos, envía mensajes inquietantes y viaja grandes distancias a través de los puntos donde los sueños tocan el mundo físico.</li><li><b>Enviar pesadillas:</b> Ataque arcano contra una víctima dormida (daña su Estabilidad Mental) o presente en las Tierras del Sueño (daña su Resistencia).</li></ul><p><i>Fuente: Cultos Innombrables, pág. 143.</i></p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Soñar:</b> Se mueve con soltura por el mundo onírico: lee sueños ajenos, envía mensajes inquietantes y viaja grandes distancias a través de los puntos donde los sueños tocan el mundo físico.</li><li><b>Enviar pesadillas:</b> Ataque arcano contra una víctima dormida (daña su Estabilidad Mental) o presente en las Tierras del Sueño (daña su Resistencia).</li></ul><p><i>Fuente: Cultos Innombrables, pág. 143.</i></p>",
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Reptiliano soñador</li><li><b>Puntos fuertes:</b> La vida es sueño (Voluntad 5), Consciencia paralela (Intelecto 5), Soñar (Interacción 8), Movimiento antinatural (Forma física 5), Enviar pesadillas (Cultura 5)</li><li><b>Punto débil:</b> 4   Hipnótico (Reflejos 4)</li><li><b>Papel sugerido:</b> Negociador, informante o líder; Amenaza que provoca terror</li><li><b>En combate:</b> Iniciativa 6; Defensa 14; Aguante 6; RD 2</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Cultos Innombrables, pág. 143.</i></p>"
   },
   "items": [
     {
@@ -103,7 +104,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
@@ -126,7 +127,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -144,10 +145,10 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
-    "name": "Reptiliano soñador",
+    "name": "Reptiliano soñador (2)",
     "actorLink": false,
     "bar1": {
       "attribute": "resistencia"

@@ -82,7 +82,8 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Entrar en la mente:</b> Intercambia su cuerpo con el de otro ser (como el poder «Cambiar de recipiente») y lee las mentes que considera inferiores.</li><li><b>Viajar en el tiempo:</b> Proyecta su consciencia a cualquier época para intercambiar el cuerpo con un ser adecuado; si no lo encuentra, solo puede observar.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 136.</i></p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Entrar en la mente:</b> Intercambia su cuerpo con el de otro ser (como el poder «Cambiar de recipiente») y lee las mentes que considera inferiores.</li><li><b>Viajar en el tiempo:</b> Proyecta su consciencia a cualquier época para intercambiar el cuerpo con un ser adecuado; si no lo encuentra, solo puede observar.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 136.</i></p>",
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Viajero del espacio-tiempo</li><li><b>Puntos fuertes:</b> Por algo los llaman GRAN Raza* (Fortaleza 15), Más allá de la concepción humana (Intelecto 7), Biblioteca del saber (Cultura 10), Ojos que todo lo ven (Percepción 7), Entrar en la mente (Interacción 7)</li><li><b>Punto débil:</b> 2  Se mueve con torpeza* (Reflejos 2)</li><li><b>Papel sugerido:</b> Fuente de información o consejero; Amenaza que provoca terror</li><li><b>En combate:</b> Iniciativa 5; Defensa 13; Aguante 17; RD 4</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Cultos Innombrables, pág. 136.</i></p>"
   },
   "items": [
     {
@@ -107,7 +108,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
@@ -132,7 +133,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
@@ -155,7 +156,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -173,7 +174,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Gran Raza de Yith",

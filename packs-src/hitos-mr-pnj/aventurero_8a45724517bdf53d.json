@@ -88,7 +88,8 @@
     "estabilidadMental": {
       "value": 0,
       "max": 15
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Resistente (Fortaleza 5), Flexible (Reflejos 4), Explorador infatigable (Forma física 6), Embarcarse en viajes peligrosos (Profesión 6), Armas cortas de fuego (Combate 5)</li><li><b>Punto débil:</b> Curioso (Intelecto 3)</li><li><b>Papel sugerido:</b> Perseguidor, explorador o trabajador</li><li><b>En combate:</b> Iniciativa 5; Defensa 15; Aguante 7; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 329.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -105,7 +106,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Aventurero",

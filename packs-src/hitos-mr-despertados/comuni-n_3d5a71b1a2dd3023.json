@@ -13,13 +13,13 @@
   "effects": [],
   "flags": {},
   "folder": null,
-  "sort": 1000,
+  "sort": 1100,
   "ownership": {
     "default": 0
   },
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   }
 }

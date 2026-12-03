@@ -1,0 +1,177 @@
+{
+  "_id": "04991ce1c4738bd1",
+  "_key": "!tables!04991ce1c4738bd1",
+  "name": "Taura · Motivos de duelo",
+  "img": "icons/weapons/swords/sword-guard-steel-green.webp",
+  "description": "<p>Por qué alguien desenvaina en una posada.</p>",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "08edcb28e12415c0",
+      "_key": "!tables.results!04991ce1c4738bd1.08edcb28e12415c0",
+      "type": "text",
+      "name": "Una ofensa al honor de la familia.",
+      "description": "Una ofensa al honor de la familia.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "810371f2e4788948",
+      "_key": "!tables.results!04991ce1c4738bd1.810371f2e4788948",
+      "type": "text",
+      "name": "Una deuda de juego sin saldar.",
+      "description": "Una deuda de juego sin saldar.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f981e34c355cd042",
+      "_key": "!tables.results!04991ce1c4738bd1.f981e34c355cd042",
+      "type": "text",
+      "name": "Una mirada a la persona equivocada.",
+      "description": "Una mirada a la persona equivocada.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "db7834c58745bb95",
+      "_key": "!tables.results!04991ce1c4738bd1.db7834c58745bb95",
+      "type": "text",
+      "name": "Una disputa entre escuelas de esgrima.",
+      "description": "Una disputa entre escuelas de esgrima.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c3a2e8c97037cb57",
+      "_key": "!tables.results!04991ce1c4738bd1.c3a2e8c97037cb57",
+      "type": "text",
+      "name": "Un encargo de un noble que quiere a alguien humillado.",
+      "description": "Un encargo de un noble que quiere a alguien humillado.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1fb90bca59248503",
+      "_key": "!tables.results!04991ce1c4738bd1.1fb90bca59248503",
+      "type": "text",
+      "name": "Una acusación de brujería.",
+      "description": "Una acusación de brujería.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c9cc45c420ed9586",
+      "_key": "!tables.results!04991ce1c4738bd1.c9cc45c420ed9586",
+      "type": "text",
+      "name": "Un antiguo maestro traicionado.",
+      "description": "Un antiguo maestro traicionado.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0253b336dabd4931",
+      "_key": "!tables.results!04991ce1c4738bd1.0253b336dabd4931",
+      "type": "text",
+      "name": "Una apuesta entre borrachos que se ha ido de las manos.",
+      "description": "Una apuesta entre borrachos que se ha ido de las manos.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5ce884b5af234b69",
+      "_key": "!tables.results!04991ce1c4738bd1.5ce884b5af234b69",
+      "type": "text",
+      "name": "La defensa de alguien más débil.",
+      "description": "La defensa de alguien más débil.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "56ede40b71bc061d",
+      "_key": "!tables.results!04991ce1c4738bd1.56ede40b71bc061d",
+      "type": "text",
+      "name": "Nadie lo recuerda ya, pero ninguno quiere ceder.",
+      "description": "Nadie lo recuerda ya, pero ninguno quiere ceder.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 1200,
+  "flags": {
+    "hitos": {
+      "game": "taura"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.2.0"
+  }
+}

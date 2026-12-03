@@ -73,7 +73,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Movimientos elegantes (Reflejos 5), Garras como cuchillas (Fortaleza 2), Saltar (Forma física 6), Mordiscos y zarpazos (Combate 6), Una sombra en la noche (Subterfugio 6)</li><li><b>Punto débil:</b> Letales en grupo (Intelecto 1)</li><li><b>Papel sugerido:</b> Perseguidor, explorador o trabajador</li><li><b>En combate:</b> Iniciativa 5; Defensa 16; Aguante 3; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en 2084, pág. 148.</i></p>"
   },
   "items": [
     {
@@ -98,7 +99,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -116,7 +117,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Felino Salvaje",

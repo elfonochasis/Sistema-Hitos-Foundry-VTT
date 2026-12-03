@@ -1,0 +1,177 @@
+{
+  "_id": "30e42d5cadde177c",
+  "_key": "!tables!30e42d5cadde177c",
+  "name": "Cultos · Nombres de sectas",
+  "img": "icons/magic/symbols/runes-star-pentagon-orange.webp",
+  "description": "<p>Para cultos menores inventados por el director.</p>",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "20a0cd3af8e48c7a",
+      "_key": "!tables.results!30e42d5cadde177c.20a0cd3af8e48c7a",
+      "type": "text",
+      "name": "La Orden del Faro Hundido",
+      "description": "La Orden del Faro Hundido",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f5ac04322709a2e9",
+      "_key": "!tables.results!30e42d5cadde177c.f5ac04322709a2e9",
+      "type": "text",
+      "name": "Los Hijos del Eco",
+      "description": "Los Hijos del Eco",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e150ce8235fbbc50",
+      "_key": "!tables.results!30e42d5cadde177c.e150ce8235fbbc50",
+      "type": "text",
+      "name": "La Hermandad de la Llave Tercera",
+      "description": "La Hermandad de la Llave Tercera",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c9d0ffbac95c2249",
+      "_key": "!tables.results!30e42d5cadde177c.c9d0ffbac95c2249",
+      "type": "text",
+      "name": "El Círculo de la Marea Negra",
+      "description": "El Círculo de la Marea Negra",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8479e4f553b18671",
+      "_key": "!tables.results!30e42d5cadde177c.8479e4f553b18671",
+      "type": "text",
+      "name": "Los Custodios del Umbral",
+      "description": "Los Custodios del Umbral",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "141463cd09962782",
+      "_key": "!tables.results!30e42d5cadde177c.141463cd09962782",
+      "type": "text",
+      "name": "La Logia del Ojo Velado",
+      "description": "La Logia del Ojo Velado",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c473921b2b3db72b",
+      "_key": "!tables.results!30e42d5cadde177c.c473921b2b3db72b",
+      "type": "text",
+      "name": "Los Durmientes de Arcilla",
+      "description": "Los Durmientes de Arcilla",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "299c0c5901627159",
+      "_key": "!tables.results!30e42d5cadde177c.299c0c5901627159",
+      "type": "text",
+      "name": "La Asamblea del Viento Amarillo",
+      "description": "La Asamblea del Viento Amarillo",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3907ca8c3e8b1920",
+      "_key": "!tables.results!30e42d5cadde177c.3907ca8c3e8b1920",
+      "type": "text",
+      "name": "Los Contadores de Estrellas",
+      "description": "Los Contadores de Estrellas",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "046c3904a1f0a3b0",
+      "_key": "!tables.results!30e42d5cadde177c.046c3904a1f0a3b0",
+      "type": "text",
+      "name": "La Fundación Nueva Aurora (tapadera legal)",
+      "description": "La Fundación Nueva Aurora (tapadera legal)",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 300,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.2.0"
+  }
+}

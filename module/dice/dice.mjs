@@ -5,7 +5,7 @@
  */
 import { currentGame, currentGameId, skillLabel, mentalHealthEnabled } from "../config/games.mjs";
 import { toInt } from "../data/fields.mjs";
-import { emitSocket } from "../socket.mjs";
+import { emitSocket, updateAsGM } from "../socket.mjs";
 
 const SYSTEM = "hitos";
 const CARD = "systems/hitos/templates/chat/roll-card.hbs";
@@ -113,7 +113,7 @@ export async function evalDamage(formula, dice, { M = null } = {}) {
 }
 
 /** Aplica el modo de visibilidad del chat (v14) o el modo de tirada (v13). */
-function applyVisibility(data, mode = null) {
+export function applyVisibility(data, mode = null) {
   const CM = foundry.documents.ChatMessage;
   mode ||= currentRollMode();
   if (typeof CM.applyMode === "function") return CM.applyMode(data, mode);
@@ -257,7 +257,12 @@ export async function performRoll(actor, { title, subtitle = "", mods = [], weap
   for (const t of targets) t.hit = !crit.fumble && (crit.critical || total >= t.defensa);
 
   const dif = difficulty === "" || difficulty === null || difficulty === undefined ? null : toInt(difficulty);
-  const success = dif === null ? null : !crit.fumble && (crit.critical || total >= dif);
+  let success = dif === null ? null : !crit.fumble && (crit.critical || total >= dif);
+  // Prueba enfrentada empatada: hay tablas si la acción lo admite; si no, se repiten las tiradas (Guía Genérica).
+  if (extra.opposed && !crit.critical && !crit.fumble && total === toInt(extra.opposed.total)) {
+    success = null;
+    notes = [...notes, game.i18n.localize("Hitos.Enfrentada.Empate")];
+  }
 
   const flags = {
     actorUuid: actor.uuid,
@@ -327,6 +332,21 @@ async function payAspect(actor, opts) {
   return ok;
 }
 
+/** Organizaciones del mundo en las que figura el actor como miembro. */
+export function organizationsOf(actor) {
+  if (!actor || !game.actors) return [];
+  const ids = new Set([actor.uuid, actor.id, actor.token?.actor?.uuid, game.actors.get(actor.id)?.uuid].filter(Boolean));
+  return game.actors.filter(a => a.type === "organization" && (a.system.miembros ?? []).some(m => ids.has(m.uuid)));
+}
+
+/** Selector para sumar un atributo de organización a la tirada (Guía Genérica, cap. 10). */
+function orgSelect(orgs) {
+  if (!orgs.length) return "";
+  const opts = orgs.flatMap(o => Object.entries(o.system.atributos).map(([k, a]) =>
+    `<option value="${o.id}.${k}">${o.name}: ${game.i18n.localize(a.label)} (${toInt(a.value)})${a.concept ? ` · ${a.concept}` : ""}</option>`));
+  return `<div class="form-group"><label>${game.i18n.localize("Hitos.Org.Sumar")}</label><select name="organizacion"><option value="">—</option>${opts.join("")}</select></div>`;
+}
+
 /** Tirada de característica + habilidad (o característica + naturaleza en Taura). */
 export async function rollCheck(actor, { skill = null, extra = null, attribute = null, title = null, difficulty = null, event = null } = {}) {
   const g = currentGame();
@@ -345,9 +365,11 @@ export async function rollCheck(actor, { skill = null, extra = null, attribute =
   }
   const header = title ?? (skillName || game.i18n.localize(s.atributos?.[attribute]?.label ?? ""));
   const attrDefault = attribute ?? defaultAttribute(skill);
+  const orgs = organizationsOf(actor);
   const opts = await rollDialog({
     title: header, actor, attribute: attrDefault, difficulty, event,
-    showNature: g.engine === "taura", physical: ["for", "ref"].includes(attrDefault)
+    showNature: g.engine === "taura", physical: ["for", "ref"].includes(attrDefault),
+    extraHtml: orgSelect(orgs)
   });
   if (!opts) return;
   if (!(await payAspect(actor, opts))) return;
@@ -355,6 +377,12 @@ export async function rollCheck(actor, { skill = null, extra = null, attribute =
   const attr = s.atributos[attrKey];
   const mods = [{ label: game.i18n.localize(attr.label), value: toInt(attr.value) }];
   if (skillName && skillValue) mods.push({ label: skillName, value: skillValue });
+  if (opts.organizacion) {
+    const [orgId, key] = String(opts.organizacion).split(".");
+    const org = orgs.find(o => o.id === orgId);
+    const a = org?.system.atributos?.[key];
+    if (a) mods.push({ label: `${org.name}: ${a.concept || game.i18n.localize(a.label)}`, value: toInt(a.value) });
+  }
   if (g.engine === "taura" && opts.naturaleza) {
     mods.push({ label: game.i18n.localize(`Hitos.Naturaleza.${opts.naturaleza}`), value: toInt(s.naturalezas[opts.naturaleza]) });
   }
@@ -421,7 +449,12 @@ export async function rollAttack(actor, item, { event = null } = {}) {
       damageShift += toInt(it?.system.danioNivel);
     }
   }
+  if (item.uses && item.uses.value < 1) return ui.notifications.warn(game.i18n.format("Hitos.Usos.SinUsos", { name: item.name }));
   if (!(await payAspect(actor, opts))) return;
+  if (item.uses) {
+    await item.spendUse(1);
+    notes.push(game.i18n.format("Hitos.Usos.Quedan", { value: item.uses.value, max: item.uses.max }));
+  }
 
   const attr = s.atributos[opts.atributo];
   const mods = [{ label: game.i18n.localize(attr.label), value: toInt(attr.value) }];
@@ -435,7 +468,7 @@ export async function rollAttack(actor, item, { event = null } = {}) {
   pushPenalties(actor, mods, opts);
   const kind = w.kind || "cuerpo";
   const formula = damageShift ? shiftDamage(w.damage, damageShift) : w.damage;
-  return performRoll(actor, {
+  const msg = await performRoll(actor, {
     title: item.name,
     subtitle: `${game.i18n.localize("Hitos.Ataque")} · ${game.i18n.localize(CONFIG.HITOS.weaponKind[kind] ?? kind)}`,
     mods, notes,
@@ -444,6 +477,165 @@ export async function rollAttack(actor, item, { event = null } = {}) {
     aspect: opts.aspecto, rollMode: opts.rollMode, difficulty: opts.dificultad,
     weapon: { name: item.name, damage: formula, kind, tipo: w.tipoDanio },
     extra: { tretas: chosen.map(t => ({ name: t.name, maestria: t.maestria, beneficio: t.beneficio, perjuicio: t.perjuicio })) }
+  });
+  if (chosen.length && msg) await applyTretaEffects(actor, chosen, msg);
+  return msg;
+}
+
+/** Aspectos entre comillas angulares de un texto: «Arma controlada» → ["Arma controlada"]. */
+function quotedAspects(text) {
+  return Array.from(String(text ?? "").matchAll(/«([^»]+)»/g), m => m[1].trim());
+}
+
+/**
+ * Taura: aplica lo que las tretas dicen de forma mecánica.
+ *  - «Generas el aspecto «X»» → el rival alcanzado recibe el estado X.
+ *  - «Sufres el aspecto «Y»» → el atacante recibe el estado Y.
+ *  - «Sufres 1 punto de Fatiga» / «causas 1 punto de Fatiga» → se resta de la Fatiga.
+ * Lo que depende del criterio del director (derribos, desarmes…) queda como nota en la tarjeta.
+ */
+export async function applyTretaEffects(actor, tretas, message) {
+  const flags = message.flags?.[SYSTEM] ?? {};
+  const hitTargets = (flags.targets ?? []).filter(t => t.hit);
+  const hit = hitTargets.length > 0 || (flags.success ?? !flags.crit?.fumble);
+  const lines = [];
+  for (const t of tretas) {
+    const ben = String(t.beneficio ?? ""), per = String(t.perjuicio ?? "");
+    // Perjuicios: se aplican siempre al atacante.
+    for (const a of quotedAspects(per)) {
+      await actor.addEstado?.(a);
+      lines.push(game.i18n.format("Hitos.Treta.TuAspecto", { treta: t.name, aspect: a }));
+    }
+    const selfFatigue = per.match(/sufres (\d+) punto/i);
+    if (selfFatigue && actor.system.taura?.fatiga) {
+      const f = actor.system.taura.fatiga;
+      await actor.update({ "system.taura.fatiga.value": Math.max(0, toInt(f.value) - Number(selfFatigue[1])) });
+      lines.push(game.i18n.format("Hitos.Treta.TuFatiga", { treta: t.name, n: selfFatigue[1] }));
+    }
+    if (!hit) continue;
+    // Beneficios: aspectos generados sobre el rival («Generas…», «Eliminas…» no cuenta).
+    const generated = /generas|secuela/i.test(ben) ? quotedAspects(ben.split(/;| y anulas| y nadie/)[0].replace(/«[^»]+» o «[^»]+»/g, "")) : [];
+    const rivalFatigue = ben.match(/(?:causas|sufre) (\d+) punto(?:s)? de Fatiga/i);
+    for (const target of hitTargets) {
+      const rival = await fromUuid(target.uuid);
+      if (!rival) continue;
+      for (const a of generated) await addEstadoAsGM(rival, a);
+      if (rivalFatigue && rival.system.taura?.fatiga && !/si se resiste|si fracasan/i.test(ben)) {
+        await updateAsGM(rival, { "system.taura.fatiga.value": Math.max(0, toInt(rival.system.taura.fatiga.value) - Number(rivalFatigue[1])) });
+      }
+    }
+    if (generated.length && hitTargets.length) lines.push(game.i18n.format("Hitos.Treta.AspectoRival", { treta: t.name, aspect: generated.join(", "), targets: hitTargets.map(x => x.name).join(", ") }));
+    else if (generated.length) lines.push(game.i18n.format("Hitos.Treta.AspectoSinObjetivo", { treta: t.name, aspect: generated.join(", ") }));
+  }
+  if (!lines.length) return;
+  return ChatMessage.create({
+    speaker: ChatMessage.getSpeaker({ actor }),
+    content: `<div class="hitos-card hitos-theme-${currentGame().theme}"><header class="hitos-card__head"><h3><i class="fa-solid fa-khanda"></i> ${game.i18n.localize("Hitos.Treta.Efectos")}</h3></header>
+      <ul class="hitos-card__list">${lines.map(l => `<li>${l}</li>`).join("")}</ul></div>`
+  });
+}
+
+/** Añade un estado (aspecto temporal) a un actor, aunque no sea nuestro. */
+async function addEstadoAsGM(actor, nombre) {
+  if (!actor.system.estados) return;
+  if (actor.isOwner) return actor.addEstado(nombre);
+  const list = foundry.utils.deepClone(actor.system._source.estados ?? []);
+  if (list.some(e => e.nombre === nombre)) return;
+  list.push({ nombre, spent: false });
+  return updateAsGM(actor, { "system.estados": list });
+}
+
+/* -------------------------------------------- */
+/*  Vehículos                                   */
+/* -------------------------------------------- */
+
+/** Piloto del vehículo: el asignado en la hoja o, si no hay, el token o personaje del usuario. */
+async function vehiclePilot(vehicle) {
+  const pilot = vehicle.system.piloto ? await fromUuid(vehicle.system.piloto) : null;
+  const actor = pilot ?? defaultActor();
+  if (!actor || actor === vehicle || !actor.system?.atributos?.ref) {
+    ui.notifications.warn(game.i18n.localize("Hitos.Vehiculo.SinPiloto"));
+    return null;
+  }
+  return actor;
+}
+
+/** Opciones de habilidad del piloto para el diálogo. */
+function pilotSkillSelect(pilot, preferred = "") {
+  const s = pilot.system;
+  const opts = Object.entries(s.habilidades ?? {}).map(([k, v]) => ({ key: `h:${k}`, label: `${v.concept || game.i18n.localize(skillLabel(k) || v.label || k)} (${toInt(v.value)})` }));
+  for (const [i, e] of (s.habilidadesExtra ?? []).entries()) if (e.nombre) opts.push({ key: `e:${i}`, label: `${e.nombre} (${toInt(e.valor)})` });
+  return `<div class="form-group"><label>${game.i18n.localize("Hitos.Habilidad")}</label><select name="habilidad"><option value="">—</option>${opts.map(o => `<option value="${o.key}" ${o.key === preferred ? "selected" : ""}>${o.label}</option>`).join("")}</select></div>`;
+}
+
+function pilotSkillMod(pilot, key) {
+  if (!key) return null;
+  const s = pilot.system;
+  if (key.startsWith("h:")) {
+    const k = key.slice(2);
+    const v = s.habilidades?.[k];
+    return v ? { label: v.concept || game.i18n.localize(skillLabel(k) || v.label || k), value: toInt(v.value) } : null;
+  }
+  const e = s.habilidadesExtra?.[Number(key.slice(2))];
+  return e ? { label: e.nombre, value: toInt(e.valor) } : null;
+}
+
+/** Maniobra o persecución: Reflejos + habilidad del piloto + Maniobrabilidad del vehículo. */
+export async function rollVehicleManeuver(vehicle, { event = null } = {}) {
+  const pilot = await vehiclePilot(vehicle);
+  if (!pilot) return;
+  const opts = await rollDialog({
+    title: `${game.i18n.localize("Hitos.Vehiculo.Maniobra")}: ${vehicle.name}`, actor: pilot, attribute: "ref", event,
+    extraHtml: pilotSkillSelect(pilot, "h:profesion"), physical: true
+  });
+  if (!opts) return;
+  if (!(await payAspect(pilot, opts))) return;
+  const attr = pilot.system.atributos[opts.atributo];
+  const mods = [{ label: game.i18n.localize(attr.label), value: toInt(attr.value) }];
+  const sk = pilotSkillMod(pilot, opts.habilidad);
+  if (sk) mods.push(sk);
+  mods.push({ label: game.i18n.localize("Hitos.MAN"), value: toInt(vehicle.system.atributos.man?.value) });
+  const vmod = toInt(vehicle.system.resistencia?.mod);
+  if (vmod) mods.push({ label: vehicle.system.resistencia.status || game.i18n.localize("Hitos.Vehiculo.Danado"), value: vmod });
+  pushPenalties(pilot, mods, opts);
+  return performRoll(pilot, {
+    title: vehicle.name, subtitle: `${game.i18n.localize("Hitos.Vehiculo.Maniobra")} · ${pilot.name}`,
+    mods, aspect: opts.aspecto, rollMode: opts.rollMode, difficulty: opts.dificultad
+  });
+}
+
+/**
+ * Disparo con un arma montada: lo hace el piloto (o el usuario como artillero) con Reflejos + habilidad.
+ * Las armas de vehículo no suman la bonificación de daño del personaje (Guía Genérica).
+ */
+export async function rollVehicleAttack(vehicle, item, { event = null } = {}) {
+  const pilot = await vehiclePilot(vehicle);
+  if (!pilot) return;
+  const opts = await rollDialog({
+    title: `${item.name} (${vehicle.name})`, actor: pilot, attribute: "ref", event, showUnaware: true, physical: true,
+    extraHtml: pilotSkillSelect(pilot, "h:combate")
+  });
+  if (!opts) return;
+  if (item.uses && item.uses.value < 1) return ui.notifications.warn(game.i18n.format("Hitos.Usos.SinUsos", { name: item.name }));
+  if (!(await payAspect(pilot, opts))) return;
+  const notes = [];
+  if (item.uses) {
+    await item.spendUse(1);
+    notes.push(game.i18n.format("Hitos.Usos.Quedan", { value: item.uses.value, max: item.uses.max }));
+  }
+  const attr = pilot.system.atributos[opts.atributo];
+  const mods = [{ label: game.i18n.localize(attr.label), value: toInt(attr.value) }];
+  const sk = pilotSkillMod(pilot, opts.habilidad);
+  if (sk) mods.push(sk);
+  const vmod = toInt(vehicle.system.resistencia?.mod);
+  if (vmod) mods.push({ label: vehicle.system.resistencia.status || game.i18n.localize("Hitos.Vehiculo.Danado"), value: vmod });
+  pushPenalties(pilot, mods, opts);
+  const w = item.system;
+  return performRoll(pilot, {
+    title: item.name, subtitle: `${vehicle.name} · ${pilot.name}`,
+    mods, notes, attack: true, unaware: !!opts.desprevenido,
+    aspect: opts.aspecto, rollMode: opts.rollMode, difficulty: opts.dificultad,
+    weapon: { name: item.name, damage: w.damage, kind: w.kind || "distancia", tipo: w.tipoDanio, bonus: 0 }
   });
 }
 
@@ -458,16 +650,22 @@ export async function rollPower(actor, item, { event = null } = {}) {
   const g = currentGame();
   const s = actor.system;
   const p = item.system;
-  if (p.categoria === "treta") return item.sheet.render(true);
+  if (p.categoria === "treta") return item.toChat();
+  if (p.fuerce) return useFuerce(actor, item);
   const attrDefault = p.atributo || (p.categoria === "alquimia" ? "int" : "vol");
   const opts = await rollDialog({
     title: item.name, actor, attribute: attrDefault, event, difficulty: parseDifficulty(p.dificultad) ?? "",
     showNature: g.engine === "taura", physical: false, showUnaware: !!p.damage
   });
   if (!opts) return;
+  if (item.uses && item.uses.value < 1) return ui.notifications.warn(game.i18n.format("Hitos.Usos.SinUsos", { name: item.name }));
   if (!(await payAspect(actor, opts))) return;
 
   const notes = [];
+  if (item.uses) {
+    await item.spendUse(1);
+    notes.push(game.i18n.format("Hitos.Usos.Quedan", { value: item.uses.value, max: item.uses.max }));
+  }
   // Unrealms: los glifos consumen cobertura; sin cobertura (o si el glifo lo indica) la AIT se entera.
   let aitAlert = !!p.alertaAIT;
   if (p.categoria === "glifo" && actor.system.cobertura) {
@@ -507,6 +705,21 @@ export async function rollPower(actor, item, { event = null } = {}) {
     await ritualComplete(actor, item);
   }
   return msg;
+}
+
+/** Mundo roto: fuerce de un tecnochamán. Cuesta un punto dramático, no se tira y deja el aspecto «Agotado». */
+export async function useFuerce(actor, item) {
+  const tired = game.i18n.localize("Hitos.MR.Agotado");
+  if (actor.system.estados?.some(e => e.nombre === tired)) ui.notifications.warn(game.i18n.format("Hitos.MR.YaAgotado", { name: actor.name }));
+  if (!(await actor.spendDrama?.(1))) return ui.notifications.warn(game.i18n.localize("Hitos.Aspecto.SinPuntos"));
+  await actor.addEstado?.(tired);
+  const TE = foundry.applications.ux.TextEditor.implementation;
+  return ChatMessage.create({
+    speaker: ChatMessage.getSpeaker({ actor }),
+    content: `<div class="hitos-card hitos-theme-${currentGame().theme}"><header class="hitos-card__head"><img src="${item.img}" alt="" width="36" height="36"/><h3>${item.name}</h3>
+      <span class="hitos-card__sub">${game.i18n.localize("Hitos.MR.FuerceSub")}</span></header>
+      <p class="hitos-card__note">${game.i18n.format("Hitos.MR.FuerceNota", { name: actor.name, aspect: tired })}</p></div>`
+  });
 }
 
 /** Ritual terminado: aviso en el chat y aspecto temporal «Exhausto» (Mundo roto). */
@@ -602,29 +815,90 @@ export async function rollEndureTest(actor, kind = "aguante") {
   }, roll);
 }
 
-/** Exposición al terror (Cultos, salud mental): prueba de Entereza contra la dificultad del nivel. */
-export async function rollTerror(actor, levelKey, { source = "" } = {}) {
+/**
+ * Exposición al terror (Cultos, salud mental): prueba de Entereza contra la dificultad del nivel.
+ * Con `murmullo` (Mundo roto) la dificultad sube +1 por cada exposición anterior en la misma zona
+ * y, si el personaje pierde toda su Estabilidad mental, gana un punto de Murmullo.
+ */
+export async function rollTerror(actor, levelKey, { source = "", murmullo = false } = {}) {
   const level = CONFIG.HITOS.terror[levelKey];
   if (!level || !actor?.system?.estabilidadMental) return;
   const s = actor.system;
   const entereza = toInt(s.entereza.value);
+  const exposures = murmullo ? toInt(actor.getFlag(SYSTEM, "murmulloExposiciones")) : 0;
+  const dif = level.dif + exposures;
   const { roll, dice } = await roll3d10();
   const crit = critInfo(dice);
   const total = dice[1] + entereza;
-  const success = !crit.fumble && (crit.critical || total >= level.dif);
+  const success = !crit.fumble && (crit.critical || total >= dif);
   const formula = success ? level.menor : level.mayor;
-  const loss = formula === "0" ? 0 : (await evalDamage(formula, dice)).total;
-  if (loss) await actor.update({ "system.estabilidadMental.value": Math.min(toInt(s.estabilidadMental.max), toInt(s.estabilidadMental.value) + loss) });
+  const raw = formula === "0" ? 0 : (await evalDamage(formula, dice)).total;
+  // La Degeneración se resta de las pérdidas por exposición a los Mitos.
+  const degeneracion = currentGame().degeneracion ? toInt(s.estabilidadMental.degeneracion?.value) : 0;
+  const loss = Math.max(0, raw - degeneracion);
+  const max = toInt(s.estabilidadMental.max);
+  const before = toInt(s.estabilidadMental.value);
+  const after = Math.min(max, before + loss);
+  if (loss) await actor.update({ "system.estabilidadMental.value": after });
+  if (murmullo) await actor.setFlag(SYSTEM, "murmulloExposiciones", exposures + 1);
   const notes = [game.i18n.format("Hitos.Terror.Perdida", { loss, formula })];
+  if (degeneracion && raw) notes.push(game.i18n.format("Hitos.Terror.Degeneracion", { value: degeneracion, raw }));
+  if (exposures) notes.push(game.i18n.format("Hitos.Murmullo.Creciente", { n: exposures }));
   const massive = loss > 0 && loss >= entereza;
   if (massive) notes.push(game.i18n.localize("Hitos.Terror.Encajar"));
+  const title = murmullo ? game.i18n.localize("Hitos.Murmullo.Titulo") : game.i18n.localize("Hitos.Terror.Titulo");
   const msg = await postCard(actor, {
-    actorUuid: actor.uuid, title: `${game.i18n.localize("Hitos.Terror.Titulo")}: ${game.i18n.localize(level.label)}`,
+    actorUuid: actor.uuid, title: `${title}: ${game.i18n.localize(level.label)}`,
     subtitle: source, dice, mods: [{ label: game.i18n.localize("Hitos.Entereza"), value: entereza }], total, modTotal: entereza,
-    crit, difficulty: level.dif, success, margin: total - level.dif, notes
+    crit, difficulty: dif, success, margin: total - dif, notes
   }, roll);
-  if (massive) await rollEndureTest(actor, "entereza");
+  let broken = loss > 0 && after >= max;
+  if (massive) {
+    const test = await rollEndureTest(actor, "entereza");
+    if (test?.flags?.[SYSTEM]?.success === false) broken = true;
+  }
+  if (murmullo && broken) await gainMurmullo(actor);
   return msg;
+}
+
+/** Mundo roto: el personaje gana un punto de Murmullo; el primero se anota como aspecto. */
+export async function gainMurmullo(actor) {
+  const m = actor.system.murmullo;
+  if (!m) return;
+  const value = Math.min(10, toInt(m.value) + 1);
+  await actor.update({ "system.murmullo.value": value });
+  const aspect = game.i18n.localize("Hitos.Murmullo.Aspecto");
+  if (value === 1) await actor.addEstado?.(aspect);
+  const effect = game.i18n.localize(`Hitos.Murmullo.Nivel${Math.min(value, 10)}`);
+  return ChatMessage.create({
+    speaker: ChatMessage.getSpeaker({ actor }),
+    content: `<div class="hitos-card hitos-theme-${currentGame().theme} is-fumble"><header class="hitos-card__head"><h3><i class="fa-solid fa-ear-listen"></i> ${game.i18n.localize("Hitos.Murmullo.Titulo")}</h3>
+      <span class="hitos-card__sub">${actor.name} · ${game.i18n.localize("Hitos.Contador.murmullo")} ${value}</span></header>
+      <p class="hitos-card__note">${game.i18n.format("Hitos.Murmullo.Gana", { name: actor.name, value })}</p>
+      <p class="hitos-card__note"><i>${effect}</i></p></div>`
+  });
+}
+
+/** Mundo roto: pide la tirada de exposición al Murmullo (la dificultad la elige el director con la tabla de terror). */
+export async function promptMurmullo(actor) {
+  const choices = Object.entries(CONFIG.HITOS.terror).map(([k, v]) => `<option value="${k}" ${k === "desasosiego" ? "selected" : ""}>${game.i18n.localize(v.label)} (${v.dif}; ${v.menor}/${v.mayor})</option>`).join("");
+  const exposures = toInt(actor.getFlag(SYSTEM, "murmulloExposiciones"));
+  const result = await DialogV2.wait({
+    window: { title: game.i18n.localize("Hitos.Murmullo.Titulo"), icon: "fa-solid fa-ear-listen" },
+    content: `<div class="form-group"><label>${game.i18n.localize("Hitos.Terror.Nivel")}</label><select name="nivel">${choices}</select></div>
+      <p class="hint">${game.i18n.format("Hitos.Murmullo.Exposiciones", { n: exposures })}</p>`,
+    buttons: [
+      { action: "roll", label: game.i18n.localize("Hitos.Roll.Tirar"), icon: "fa-solid fa-dice", default: true, callback: (ev, button) => button.form.elements.nivel.value },
+      { action: "reset", label: game.i18n.localize("Hitos.Murmullo.SalirZona"), icon: "fa-solid fa-person-walking-arrow-right" }
+    ],
+    rejectClose: false
+  });
+  if (!result) return;
+  if (result === "reset") {
+    await actor.unsetFlag(SYSTEM, "murmulloExposiciones");
+    return ui.notifications.info(game.i18n.format("Hitos.Murmullo.Reiniciado", { name: actor.name }));
+  }
+  return rollTerror(actor, result, { murmullo: true });
 }
 
 /** Detecta el nivel de terror en un texto como «Miedo (media, m/M)». */
@@ -858,8 +1132,8 @@ export async function rollItemMacro(uuid) {
   if (actor && item.parent !== actor) owned = actor.items.find(i => i.name === item.name && i.type === item.type) ?? item;
   if (!owned.parent) return owned.sheet.render(true);
   if (owned.type === "weapon") return rollAttack(owned.parent, owned);
-  if (owned.type === "poder") return rollPower(owned.parent, owned);
-  return owned.sheet.render(true);
+  if (owned.type === "poder" && owned.system.categoria !== "treta") return rollPower(owned.parent, owned);
+  return owned.toChat();
 }
 
 /** Tira una habilidad o característica del actor seleccionado (para macros y enlaces). */

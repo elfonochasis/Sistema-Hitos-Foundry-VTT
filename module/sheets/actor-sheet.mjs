@@ -1,7 +1,8 @@
 import { currentGame, currentGameId, skillLabel, skillVisible, mentalHealthEnabled, ALL_SKILLS } from "../config/games.mjs";
 import { toInt } from "../data/fields.mjs";
 import * as Dice from "../dice/dice.mjs";
-import { forceAspect, restActor } from "../drama.mjs";
+import { forceAspect, restActor, citizenshipDialog } from "../drama.mjs";
+import { openCreationWizard, openEvolution } from "../apps/creation.mjs";
 
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ActorSheetV2 } = foundry.applications.sheets;
@@ -29,6 +30,7 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       itemToggle: HitosActorSheet.#onItemToggle,
       itemQuantity: HitosActorSheet.#onItemQuantity,
       itemPost: HitosActorSheet.#onItemPost,
+      itemReload: HitosActorSheet.#onItemReload,
       trackBox: HitosActorSheet.#onTrackBox,
       trackStep: HitosActorSheet.#onTrackStep,
       counterBox: HitosActorSheet.#onCounterBox,
@@ -41,6 +43,14 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       forceAspect: HitosActorSheet.#onForceAspect,
       rest: HitosActorSheet.#onRest,
       terror: HitosActorSheet.#onTerror,
+      murmullo: HitosActorSheet.#onMurmullo,
+      ciudadania: HitosActorSheet.#onCiudadania,
+      creationWizard: HitosActorSheet.#onCreationWizard,
+      evolution: HitosActorSheet.#onEvolution,
+      pilotClear: HitosActorSheet.#onPilotClear,
+      pilotOpen: HitosActorSheet.#onPilotOpen,
+      vehicleManeuver: HitosActorSheet.#onVehicleManeuver,
+      vehicleAttack: HitosActorSheet.#onVehicleAttack,
       toggleStatblock: HitosActorSheet.#onToggleStatblock,
       effectCreate: HitosActorSheet.#onEffectCreate,
       effectEdit: HitosActorSheet.#onEffectEdit,
@@ -121,6 +131,12 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       controls.unshift({ icon: "fa-solid fa-bed", label: "Hitos.Descanso.Boton", action: "rest" });
     }
     if (game.user.isGM && type === "character") controls.unshift({ icon: "fa-solid fa-hand-point-right", label: "Hitos.Forzar.Boton", action: "forceAspect" });
+    if (type === "character" && this.isEditable) {
+      controls.push({ icon: "fa-solid fa-arrow-trend-up", label: "Hitos.Evolucion.Boton", action: "evolution" });
+      if (currentGame().engine === "classic") controls.push({ icon: "fa-solid fa-wand-magic-sparkles", label: "Hitos.Creacion.Boton", action: "creationWizard" });
+    }
+    if (game.user.isGM && type === "character" && currentGame().counters?.includes("ciudadania")) controls.unshift({ icon: "fa-solid fa-scale-balanced", label: "Hitos.Ciudadania.Boton", action: "ciudadania" });
+    if (type === "character" && currentGame().counters?.includes("murmullo") && this.isEditable) controls.unshift({ icon: "fa-solid fa-ear-listen", label: "Hitos.Murmullo.Boton", action: "murmullo" });
     if (game.user.isGM && type === "npc") {
       controls.unshift({ icon: "fa-solid fa-table-list", label: "Hitos.Statblock.Boton", action: "toggleStatblock" });
       if (currentGame().mentalHealth || mentalHealthEnabled()) controls.unshift({ icon: "fa-solid fa-skull", label: "Hitos.Terror.Boton", action: "terror" });
@@ -163,7 +179,11 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     });
     context.attributes = this.#prepareAttributes();
     context.skills = this.#prepareSkills();
-    context.extras = (system.habilidadesExtra ?? []).map((e, i) => ({ ...e, index: i }));
+    context.extras = (system.habilidadesExtra ?? []).map((e, i) => {
+      const t = CONFIG.HITOS.skillTypes[e.tipo ?? ""] ?? CONFIG.HITOS.skillTypes[""];
+      return { ...e, index: i, typeIcon: t.icon, typeLabel: game.i18n.localize(t.label) };
+    });
+    context.skillTypes = Object.fromEntries(Object.entries(CONFIG.HITOS.skillTypes).map(([k, v]) => [k, game.i18n.localize(v.label)]));
     context.hitos = this.#prepareHitos();
     context.items = this.#prepareItems();
     context.tracks = this.#prepareTracks();
@@ -229,7 +249,7 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     const groups = { weapon: [], armor: [], item: [], poder: [], implante: [], raza: [] };
     const sorted = this.actor.items.contents.sort((a, b) => (a.sort || 0) - (b.sort || 0));
     for (const item of sorted) (groups[item.type] ??= []).push({
-      id: item.id, name: item.name, img: item.img, system: item.system, summary: item.summary, uuid: item.uuid,
+      id: item.id, name: item.name, img: item.img, system: item.system, summary: item.summary, uuid: item.uuid, uses: item.uses,
       consumable: item.type === "poder" && item.system.categoria === "alquimia" && /toxicidad/i.test(item.system.coste),
       ritual: item.type === "poder" && toInt(item.system.exitos?.max) > 1 && toInt(item.system.exitos?.value) > 0,
       treta: item.type === "poder" && item.system.categoria === "treta"
@@ -352,6 +372,7 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
 
   async #onDropFallback(event) {
     const data = TextEditor.getDragEventData(event);
+    if (data.type === "Actor" && this._onDropActor) return this._onDropActor(event, await Actor.implementation.fromDropData(data));
     if (data.type !== "Item") return;
     const item = await Item.implementation.fromDropData(data);
     if (!item || item.parent === this.actor) return;
@@ -389,6 +410,11 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       const current = foundry.utils.deepClone(this.actor.system._source.habilidadesExtra ?? []);
       for (const [i, v] of Object.entries(sys.habilidadesExtra)) current[Number(i)] = { ...current[Number(i)], ...v };
       sys.habilidadesExtra = current;
+    }
+    if (sys?.miembros && !Array.isArray(sys.miembros)) {
+      const current = foundry.utils.deepClone(this.actor.system._source.miembros ?? []);
+      for (const [i, v] of Object.entries(sys.miembros)) current[Number(i)] = { ...current[Number(i)], ...v };
+      sys.miembros = current;
     }
     if (sys?.estados && !Array.isArray(sys.estados)) {
       const current = foundry.utils.deepClone(this.actor.system._source.estados ?? []);
@@ -474,12 +500,14 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
 
   static async #onItemPost(event, target) {
     const item = this.actor.items.get(target.closest("[data-item-id]")?.dataset.itemId);
-    if (!item) return;
-    const content = await foundry.applications.handlebars.renderTemplate("systems/hitos/templates/chat/item-card.hbs", {
-      item, summary: item.summary, theme: currentGame().theme,
-      description: await TextEditor.enrichHTML(item.system.description, { relativeTo: item })
-    });
-    return ChatMessage.create({ content, speaker: ChatMessage.getSpeaker({ actor: this.actor }) });
+    return item?.toChat();
+  }
+
+  /** Recarga la munición o las cargas al máximo. */
+  static async #onItemReload(event, target) {
+    const item = this.actor.items.get(target.closest("[data-item-id]")?.dataset.itemId);
+    if (!item?.uses) return;
+    return item.update({ "system.usos.value": item.uses.max });
   }
 
   /** Clic en una casilla de daño: marca hasta ella (Mayús: daño consolidado). */
@@ -562,6 +590,39 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     ui.notifications.info(game.i18n.format("Hitos.Descanso.Hecho", { name: this.actor.name }));
   }
 
+  static #onCreationWizard() {
+    return openCreationWizard(this.actor);
+  }
+
+  static #onEvolution() {
+    return openEvolution(this.actor);
+  }
+
+  static #onPilotClear() {
+    return this.actor.update({ "system.piloto": "" });
+  }
+
+  static async #onPilotOpen() {
+    (await fromUuid(this.actor.system.piloto))?.sheet.render(true);
+  }
+
+  static #onVehicleManeuver(event) {
+    return Dice.rollVehicleManeuver(this.actor, { event });
+  }
+
+  static #onVehicleAttack(event, target) {
+    const item = this.actor.items.get(target.closest("[data-item-id]")?.dataset.itemId);
+    if (item) return Dice.rollVehicleAttack(this.actor, item, { event });
+  }
+
+  static #onCiudadania() {
+    return citizenshipDialog(this.actor);
+  }
+
+  static #onMurmullo() {
+    return Dice.promptMurmullo(this.actor);
+  }
+
   static #onTerror() {
     return Dice.promptTerror(this.actor);
   }
@@ -636,10 +697,73 @@ export class HitosVehicleSheet extends HitosActorSheet {
     bio: { template: "systems/hitos/templates/actor/parts/bio.hbs", scrollable: [""] }
   };
   get showPowers() { return false; }
+
+  /** @override */
+  async _prepareContext(options) {
+    const context = await super._prepareContext(options);
+    if (this.actor.type !== "vehicle") return context;
+    const pilot = this.actor.system.piloto ? await fromUuid(this.actor.system.piloto) : null;
+    context.pilot = pilot ? { name: pilot.name, img: pilot.img, uuid: pilot.uuid } : null;
+    context.vehicleWeapons = this.actor.items.filter(i => i.type === "weapon").map(i => ({
+      id: i.id, name: i.name, img: i.img, summary: i.summary, uses: i.uses
+    }));
+    return context;
+  }
+
+  /** Soltar un personaje en la hoja del vehículo lo pone a pilotar. */
+  async _onDropActor(event, actor) {
+    if (!this.isEditable || this.actor.type !== "vehicle") return super._onDropActor?.(event, actor);
+    if (!["character", "npc"].includes(actor?.type)) return;
+    await this.actor.update({ "system.piloto": actor.uuid });
+    ui.notifications.info(game.i18n.format("Hitos.Vehiculo.PilotoAsignado", { pilot: actor.name, vehicle: this.actor.name }));
+  }
 }
 
 /** Hoja de organizaciones. */
 export class HitosOrganizationSheet extends HitosVehicleSheet {
+  static DEFAULT_OPTIONS = {
+    actions: {
+      memberOpen: HitosOrganizationSheet.#onMemberOpen,
+      memberRemove: HitosOrganizationSheet.#onMemberRemove
+    }
+  };
+
+  /** @override */
+  async _prepareContext(options) {
+    const context = await super._prepareContext(options);
+    const s = this.actor.system;
+    const used = Object.values(s.atributos).reduce((a, x) => a + toInt(x.value), 0);
+    const members = [];
+    for (const [index, m] of (s.miembros ?? []).entries()) {
+      const a = m.uuid ? await fromUuid(m.uuid) : null;
+      members.push({ index, uuid: m.uuid, rango: m.rango, name: a?.name ?? game.i18n.localize("Hitos.Org.Desconocido"), img: a?.img ?? "icons/svg/mystery-man.svg" });
+    }
+    context.org = {
+      used, over: used > toInt(s.puntosCreacion), members,
+      sizes: { 10: game.i18n.localize("Hitos.Org.Menor"), 15: game.i18n.localize("Hitos.Org.Intermedia"), 20: game.i18n.localize("Hitos.Org.Mayor") }
+    };
+    return context;
+  }
+
+  /** Soltar un personaje lo añade como miembro. */
+  async _onDropActor(event, actor) {
+    if (!this.isEditable || !["character", "npc"].includes(actor?.type)) return;
+    const list = foundry.utils.deepClone(this.actor.system._source.miembros ?? []);
+    if (list.some(m => m.uuid === actor.uuid)) return;
+    list.push({ uuid: actor.uuid, rango: "" });
+    return this.actor.update({ "system.miembros": list });
+  }
+
+  static async #onMemberOpen(event, target) {
+    (await fromUuid(target.dataset.uuid))?.sheet.render(true);
+  }
+
+  static #onMemberRemove(event, target) {
+    const list = foundry.utils.deepClone(this.actor.system._source.miembros ?? []);
+    list.splice(Number(target.dataset.index), 1);
+    return this.actor.update({ "system.miembros": list });
+  }
+
   static PARTS = {
     header: { template: "systems/hitos/templates/actor/parts/header.hbs" },
     tabs: { template: "systems/hitos/templates/actor/parts/tabs.hbs" },

@@ -88,7 +88,8 @@
     "estabilidadMental": {
       "value": 0,
       "max": 9
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Cargar terneros en brazos (Fortaleza 5), «Más cornadas da el hambre» (Voluntad 5), Vigilar el huerto (Percepción 6), Sabiduría popular (Cultura 6), Conseguir alimentos con su esfuerzo (Profesión 6)</li><li><b>Punto débil:</b> Calcular provisiones para el invierno (Intelecto 2)</li><li><b>Papel sugerido:</b> Vigía, testigo o rastreador</li><li><b>En combate:</b> Iniciativa 5; Defensa 13; Aguante 5; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 332.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -105,7 +106,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Granjero",

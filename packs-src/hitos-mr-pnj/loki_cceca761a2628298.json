@@ -78,7 +78,8 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Resistencia al daño:</b> Su cuerpo apenas tangible le da RD 4. Espíritu ligado a un lugar natural; si se destruye su forma física, regresa al plano espiritual durante un tiempo.</li></ul><p><i>Fuente: Postapocalyptica: Mundo roto, pág. 343.</i></p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Resistencia al daño:</b> Su cuerpo apenas tangible le da RD 4. Espíritu ligado a un lugar natural; si se destruye su forma física, regresa al plano espiritual durante un tiempo.</li></ul><p><i>Fuente: Postapocalyptica: Mundo roto, pág. 343.</i></p>",
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Siempre activo (Reflejos 7), Semicorpóreo (Fortaleza 6), Ofertas tentadoras (Interacción 8), Combate imaginativo (Combate 6), Hermoso a la vista (Percepción 5)</li><li><b>Punto débil:</b> Simplón (Intelecto 5)</li><li><b>Papel sugerido:</b> Negociador, informante o líder</li><li><b>En combate:</b> Iniciativa 9; Defensa 18; Aguante 9; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 343.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -95,7 +96,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Loki",

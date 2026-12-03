@@ -1,7 +1,7 @@
 {
   "_id": "2de03d5deb93075b",
   "_key": "!actors!2de03d5deb93075b",
-  "name": "28 997 147 «selena»",
+  "name": "28 997 147 «Selena»",
   "type": "npc",
   "img": "systems/hitos/assets/tokens/humano.svg",
   "system": {
@@ -108,7 +108,8 @@
     "complicacion": {
       "value": "Padece un ligero problema de visión",
       "spent": false
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Archivista eficiente</li><li><b>Puntos fuertes:</b> Organizada (Intelecto 6), Teclea muy rápido (Reflejos 4), Observar minuciosamente (Percepción 7), Argumentar de forma lógica (Interacción 6), Números y normas (Cultura 6)</li><li><b>Punto débil:</b> Poquita cosa (Fortaleza 2)</li><li><b>Papel sugerido:</b> Vigía, testigo o rastreador</li><li><b>En combate:</b> Iniciativa 5; Defensa 13; Aguante 6; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en 2084, pág. 188.</i></p>"
   },
   "items": [
     {
@@ -133,7 +134,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -151,10 +152,10 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
-    "name": "28 997 147 «selena»",
+    "name": "28 997 147 «Selena»",
     "actorLink": false,
     "bar1": {
       "attribute": "resistencia"

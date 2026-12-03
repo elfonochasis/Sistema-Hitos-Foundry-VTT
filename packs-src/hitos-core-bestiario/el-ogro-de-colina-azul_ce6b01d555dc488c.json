@@ -88,7 +88,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Cabecilla rebelde</li><li><b>Puntos fuertes:</b> Nervudo (18 Músculos como rocas) (Fortaleza 4), Vigilante (Reflejos 3), Abrazo del oso (Combate 8), Mercaderías (Subterfugio 7), Buen ojo para la tasación (Percepción 6)</li><li><b>Punto débil:</b> Indisciplinado (Voluntad 2)</li><li><b>Papel sugerido:</b> Rival, matón o guardaespaldas</li><li><b>En combate:</b> Iniciativa 4; Defensa 16; Aguante 5; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Hitos: Guía Genérica, pág. 228.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -105,7 +106,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "El Ogro de Colina Azul",

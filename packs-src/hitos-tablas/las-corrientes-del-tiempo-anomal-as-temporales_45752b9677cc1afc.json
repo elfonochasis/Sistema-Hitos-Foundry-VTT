@@ -1,0 +1,177 @@
+{
+  "_id": "45752b9677cc1afc",
+  "_key": "!tables!45752b9677cc1afc",
+  "name": "Las Corrientes del Tiempo · Anomalías temporales",
+  "img": "icons/sundries/misc/hourglass-wood.webp",
+  "description": "<p>Señales de que algo se ha movido en la línea temporal.</p>",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "60fb4e644060b72e",
+      "_key": "!tables.results!45752b9677cc1afc.60fb4e644060b72e",
+      "type": "text",
+      "name": "Un objeto anacrónico en una foto antigua.",
+      "description": "Un objeto anacrónico en una foto antigua.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e5015401006d720c",
+      "_key": "!tables.results!45752b9677cc1afc.e5015401006d720c",
+      "type": "text",
+      "name": "Alguien recuerda un acontecimiento que no ocurrió.",
+      "description": "Alguien recuerda un acontecimiento que no ocurrió.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "48d2ecea988b2ec2",
+      "_key": "!tables.results!45752b9677cc1afc.48d2ecea988b2ec2",
+      "type": "text",
+      "name": "Un edificio emblemático ha cambiado de color.",
+      "description": "Un edificio emblemático ha cambiado de color.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7239839a1ddf5282",
+      "_key": "!tables.results!45752b9677cc1afc.7239839a1ddf5282",
+      "type": "text",
+      "name": "Una palabra que nadie más conoce.",
+      "description": "Una palabra que nadie más conoce.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9e43d7315dd6707f",
+      "_key": "!tables.results!45752b9677cc1afc.9e43d7315dd6707f",
+      "type": "text",
+      "name": "Un reloj que retrocede en presencia de un personaje.",
+      "description": "Un reloj que retrocede en presencia de un personaje.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c6e8bb182f6bc1c9",
+      "_key": "!tables.results!45752b9677cc1afc.c6e8bb182f6bc1c9",
+      "type": "text",
+      "name": "Una carta dirigida a un personaje, fechada siglos atrás.",
+      "description": "Una carta dirigida a un personaje, fechada siglos atrás.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5a8d8fc18a925ca0",
+      "_key": "!tables.results!45752b9677cc1afc.5a8d8fc18a925ca0",
+      "type": "text",
+      "name": "Un pariente que ya no existe… o que ahora sí existe.",
+      "description": "Un pariente que ya no existe… o que ahora sí existe.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4f234a4a302225f3",
+      "_key": "!tables.results!45752b9677cc1afc.4f234a4a302225f3",
+      "type": "text",
+      "name": "Un eco de conversación que llega con segundos de retraso.",
+      "description": "Un eco de conversación que llega con segundos de retraso.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e7019356ef17e310",
+      "_key": "!tables.results!45752b9677cc1afc.e7019356ef17e310",
+      "type": "text",
+      "name": "Un libro de historia con un capítulo distinto.",
+      "description": "Un libro de historia con un capítulo distinto.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9ca450e7da61dc32",
+      "_key": "!tables.results!45752b9677cc1afc.9ca450e7da61dc32",
+      "type": "text",
+      "name": "El mismo desconocido aparece en todas las épocas visitadas.",
+      "description": "El mismo desconocido aparece en todas las épocas visitadas.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 1400,
+  "flags": {
+    "hitos": {
+      "game": "lcdt"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.2.0"
+  }
+}

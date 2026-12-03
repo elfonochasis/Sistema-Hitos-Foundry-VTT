@@ -77,7 +77,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Afán de saberlo todo (Intelecto 4), Liviana (Fortaleza 3), Preguntas incómodas (Interacción 4), Temas de actualidad (Cultura 4), Correr con la cámara a cuestas (Forma física 3)</li><li><b>Punto débil:</b> Inconformista (Voluntad 3)</li><li><b>Papel sugerido:</b> Negociador, informante o líder</li><li><b>En combate:</b> Iniciativa 5; Defensa 11; Aguante 4; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Hitos: Guía Genérica, pág. 246.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -94,7 +95,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Periodista",

@@ -69,7 +69,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Patas largas (Reflejos 6), /4 (Fortaleza 2), Camuflarse y temblar (Subterfugio 6), Huir de depredadores y buscar pareja (Percepción 5), Nervioso (Forma física 4)</li><li><b>Punto débil:</b> Intelecto 0</li><li><b>Papel sugerido:</b> Espía, ladrón o infiltrado</li><li><b>En combate:</b> Iniciativa 6; Defensa 15; Aguante 2; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 346.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -86,7 +87,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Mutanejo",

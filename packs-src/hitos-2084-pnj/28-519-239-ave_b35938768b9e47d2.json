@@ -1,7 +1,7 @@
 {
   "_id": "b35938768b9e47d2",
   "_key": "!actors!b35938768b9e47d2",
-  "name": "28 519 239 «ave»",
+  "name": "28 519 239 «Ave»",
   "type": "npc",
   "img": "systems/hitos/assets/tokens/humano.svg",
   "system": {
@@ -108,7 +108,8 @@
     "complicacion": {
       "value": "Está más apegada a su madre de lo que el sistema vería con buenos ojos",
       "spent": false
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Espíritu libre</li><li><b>Puntos fuertes:</b> Indómita (Voluntad 6), Pensamiento paralelo (Intelecto 4), Labia (Interacción 6), Permanecer alerta (Percepción 5), Salir por patas (Forma física 5)</li><li><b>Punto débil:</b> Inquieta (Reflejos 3)</li><li><b>Papel sugerido:</b> Negociador, informante o líder</li><li><b>En combate:</b> Iniciativa 5; Defensa 13; Aguante 6; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en 2084, pág. 190.</i></p>"
   },
   "items": [
     {
@@ -133,7 +134,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -151,10 +152,10 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
-    "name": "28 519 239 «ave»",
+    "name": "28 519 239 «Ave»",
     "actorLink": false,
     "bar1": {
       "attribute": "resistencia"

@@ -1,0 +1,177 @@
+{
+  "_id": "1f52ca8ec489e11c",
+  "_key": "!tables!1f52ca8ec489e11c",
+  "name": "Mundo roto · Encuentros en el Yermo",
+  "img": "icons/commodities/tech/cog-brass.webp",
+  "description": "<p>Para viajes entre asentamientos.</p>",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "28362ff82e1cfa40",
+      "_key": "!tables.results!1f52ca8ec489e11c.28362ff82e1cfa40",
+      "type": "text",
+      "name": "Una caravana que ofrece trueque y noticias.",
+      "description": "Una caravana que ofrece trueque y noticias.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cc071520043f1dbb",
+      "_key": "!tables.results!1f52ca8ec489e11c.cc071520043f1dbb",
+      "type": "text",
+      "name": "Una jauría hambrienta sigue al grupo desde lejos.",
+      "description": "Una jauría hambrienta sigue al grupo desde lejos.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1f35a646df20d9f4",
+      "_key": "!tables.results!1f52ca8ec489e11c.1f35a646df20d9f4",
+      "type": "text",
+      "name": "Bugas de saqueadores levantando polvo en el horizonte.",
+      "description": "Bugas de saqueadores levantando polvo en el horizonte.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "166b254c661a566a",
+      "_key": "!tables.results!1f52ca8ec489e11c.166b254c661a566a",
+      "type": "text",
+      "name": "Un peregrino que asegura haber hablado con la Ciudad.",
+      "description": "Un peregrino que asegura haber hablado con la Ciudad.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6fe44c3d461c7c18",
+      "_key": "!tables.results!1f52ca8ec489e11c.6fe44c3d461c7c18",
+      "type": "text",
+      "name": "Una tormenta de arena obliga a refugiarse.",
+      "description": "Una tormenta de arena obliga a refugiarse.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a6ad17a9262306bc",
+      "_key": "!tables.results!1f52ca8ec489e11c.a6ad17a9262306bc",
+      "type": "text",
+      "name": "Un asentamiento abandonado con la mesa aún puesta.",
+      "description": "Un asentamiento abandonado con la mesa aún puesta.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b82e4577183f8e45",
+      "_key": "!tables.results!1f52ca8ec489e11c.b82e4577183f8e45",
+      "type": "text",
+      "name": "Un tecnochamán errante busca ayudantes para un ritual.",
+      "description": "Un tecnochamán errante busca ayudantes para un ritual.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a68ad496cbd3f5ea",
+      "_key": "!tables.results!1f52ca8ec489e11c.a68ad496cbd3f5ea",
+      "type": "text",
+      "name": "Esclavistas con prisioneros encadenados.",
+      "description": "Esclavistas con prisioneros encadenados.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8843c73e65e89805",
+      "_key": "!tables.results!1f52ca8ec489e11c.8843c73e65e89805",
+      "type": "text",
+      "name": "Un pozo de agua limpia… vigilado.",
+      "description": "Un pozo de agua limpia… vigilado.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "57cde6a610484e2b",
+      "_key": "!tables.results!1f52ca8ec489e11c.57cde6a610484e2b",
+      "type": "text",
+      "name": "Ruinas del mundo antiguo que no estaban en el mapa.",
+      "description": "Ruinas del mundo antiguo que no estaban en el mapa.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 700,
+  "flags": {
+    "hitos": {
+      "game": "mundoroto"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.2.0"
+  }
+}

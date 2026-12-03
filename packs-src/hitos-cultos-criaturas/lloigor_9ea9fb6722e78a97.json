@@ -69,7 +69,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Acechador invisible</li><li><b>Puntos fuertes:</b> Tetradimensional (Fortaleza 17), Incapaz de olvidar (Intelecto 7), Forma de reptil (Forma física 7), Contacto mental (Subterfugio 6), Percepción alienígena (Percepción 4)</li><li><b>Punto débil:</b> 3   Se mueve de forma extraña (Reflejos 3)</li><li><b>Papel sugerido:</b> Perseguidor, explorador o trabajador; Amenaza que provoca terror</li><li><b>En combate:</b> Iniciativa 6; Defensa 15; Aguante 19; RD 8</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Cultos Innombrables, pág. 146.</i></p>"
   },
   "items": [
     {
@@ -94,7 +95,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
@@ -119,7 +120,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
@@ -142,7 +143,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -160,7 +161,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Lloigor",

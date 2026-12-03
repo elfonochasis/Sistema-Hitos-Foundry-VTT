@@ -78,7 +78,8 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Llamar bestia lunar:</b> Convoca a las bestias lunares, se comunica con ellas y las mantiene a raya para que no le ataquen, aunque no puede darles órdenes.</li><li><b>Maldición de Leng:</b> Magia que deforma el cuerpo de la víctima con llagas y laceraciones (las bestias lunares son inmunes); también permite forjar dagas de Leng y realizar invocaciones peligrosas, incluida la de las arañas de Leng.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 141.</i></p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Llamar bestia lunar:</b> Convoca a las bestias lunares, se comunica con ellas y las mantiene a raya para que no le ataquen, aunque no puede darles órdenes.</li><li><b>Maldición de Leng:</b> Magia que deforma el cuerpo de la víctima con llagas y laceraciones (las bestias lunares son inmunes); también permite forjar dagas de Leng y realizar invocaciones peligrosas, incluida la de las arañas de Leng.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 141.</i></p>",
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Sacerdote de las bestias lunares</li><li><b>Puntos fuertes:</b> Disciplinado (Voluntad 4), Astuto (Intelecto 4), Comerciar (Interacción 5), Conocimiento de Leng (Cultura 5), Llamar bestia lunar (Forma física 5)</li><li><b>Punto débil:</b> Débil (Fortaleza 2)</li><li><b>Papel sugerido:</b> Negociador, informante o líder; Amenaza que provoca terror</li><li><b>En combate:</b> Iniciativa 5; Defensa 10; Aguante 4; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Cultos Innombrables, pág. 141.</i></p>"
   },
   "items": [
     {
@@ -103,7 +104,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -121,7 +122,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Sacerdote de las bestias lunares",

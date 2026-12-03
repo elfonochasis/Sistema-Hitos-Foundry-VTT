@@ -1,8 +1,12 @@
 <li class="hitos-item draggable {{#if treta}}is-treta{{/if}} {{#if system.equipped}}equipped{{/if}}" data-item-id="{{id}}" draggable="true">
-  <img class="hitos-item__img" src="{{img}}" alt="" {{#if rollable}}data-action="rollItem"{{else}}data-action="itemEdit"{{/if}}/>
-  <a class="hitos-item__name {{#if rollable}}rollable{{/if}}" {{#if rollable}}data-action="rollItem"{{else}}data-action="itemEdit"{{/if}}>{{name}}</a>
+  <img class="hitos-item__img" src="{{img}}" alt="" {{#if rollable}}data-action="rollItem"{{else}}data-action="itemPost"{{/if}}/>
+  <a class="hitos-item__name rollable" {{#if rollable}}data-action="rollItem"{{else}}data-action="itemPost" data-tooltip="Hitos.MostrarChat"{{/if}}>{{name}}</a>
   <span class="hitos-item__summary">{{summary}}</span>
   <span class="hitos-item__controls">
+    {{#if uses}}
+    <span class="hitos-item__uses {{#unless uses.value}}empty{{/unless}}" data-tooltip="Hitos.Usos.Titulo">{{uses.value}}/{{uses.max}}</span>
+    <a data-action="itemReload" title="{{localize 'Hitos.Usos.Recargar'}}"><i class="fa-solid fa-rotate"></i></a>
+    {{/if}}
     {{#if quantity}}
     <a data-action="itemQuantity" data-delta="-1" title="−1"><i class="fa-solid fa-minus"></i></a>
     <span class="hitos-item__qty">{{system.quantity}}</span>

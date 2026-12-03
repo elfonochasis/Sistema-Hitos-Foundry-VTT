@@ -77,7 +77,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Le han disparado ya tres veces (Fortaleza 3), Despierto las 24 horas (Voluntad 3), Vigilar posibles hurtos (Percepción 4), Tendero (Cultura 4), Bajar cajas al almacén (Forma física 3)</li><li><b>Punto débil:</b> Mejor sentado que de pie (Reflejos 2)</li><li><b>Papel sugerido:</b> Vigía, testigo o rastreador</li><li><b>En combate:</b> Iniciativa 3; Defensa 10; Aguante 4; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Hitos: Guía Genérica, pág. 238.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -94,7 +95,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Dependiente de licorería",

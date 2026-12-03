@@ -74,7 +74,8 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Orientarse en las estrellas:</b> Siempre sabe llevar a su amo al destino que desea, sin indicaciones, y sobrevive en el vacío.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 153.</i></p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Orientarse en las estrellas:</b> Siempre sabe llevar a su amo al destino que desea, sin indicaciones, y sobrevive en el vacío.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 153.</i></p>",
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Rapaz servidora de Nyarlathotep</li><li><b>Puntos fuertes:</b> Grande como un elefante (Fortaleza 13), 3   Montura perfecta (Reflejos 3), Volar largas distancias (Forma física 8), Orientarse en las estrellas (Interacción 7), Sentidos primarios (Percepción 5)</li><li><b>Punto débil:</b> Servil (Intelecto 1)</li><li><b>Papel sugerido:</b> Perseguidor, explorador o trabajador; Amenaza que provoca terror</li><li><b>En combate:</b> Iniciativa 3; Defensa 16; Aguante 14; RD 8</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Cultos Innombrables, pág. 153.</i></p>"
   },
   "items": [
     {
@@ -99,7 +100,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
@@ -122,7 +123,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -140,7 +141,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Shantak",

@@ -2,269 +2,892 @@
  "d6b117b3545d5610": {
   "name": "Successful lawyer",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 232"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Loves himself too much (Intellect 5), Born winner (Willpower 4), Find favourable case law (Perception 6), Shyster (Combat 5), Question witnesses (Subterfuge 4)</li><li><b>Weakness:</b> Quick response (Reflexes 3)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 5; Defence 13; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 232.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 232",
+   "system.atributos.for.concept": "Keeps in shape",
+   "system.atributos.ref.concept": "Quick response",
+   "system.atributos.vol.concept": "Born winner",
+   "system.atributos.int.concept": "Loves himself too much",
+   "system.habilidades.percepcion.concept": "Find favourable case law",
+   "system.habilidades.ffisica.concept": "The Saturday squash match",
+   "system.habilidades.combate.concept": "Shyster",
+   "system.habilidades.subterfugio.concept": "Question witnesses",
+   "system.habilidades.interaccion.concept": "Drives a flashy car",
+   "system.habilidades.cultura.concept": "DIY bodges",
+   "system.habilidades.profesion.concept": "Deal with unhappy clients"
   }
  },
  "ee8ddf66214ccfb5": {
   "name": "Aboriginal",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 232"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Hostile environment (Strength 4), Life is a constant danger (Reflexes 4), Sharpened senses (Perception 5), Stalk and hide (Subterfuge 5), Spear (Combat 4)</li><li><b>Weakness:</b> Their culture is very different from ours (Intellect 2)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 5; Defence 13; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 232.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 232",
+   "system.atributos.for.concept": "Hostile environment",
+   "system.atributos.ref.concept": "Life is a constant danger",
+   "system.atributos.vol.concept": "Fears the unknown",
+   "system.atributos.int.concept": "Their culture is very different from ours",
+   "system.habilidades.combate.concept": "Spear",
+   "system.habilidades.percepcion.concept": "Sharpened senses",
+   "system.habilidades.subterfugio.concept": "Stalk and hide",
+   "system.habilidades.cultura.concept": "Legends of their culture",
+   "system.habilidades.ffisica.concept": "Wildlife",
+   "system.habilidades.interaccion.concept": "Doesn't know your language"
+  }
+ },
+ "773657ea5ea1ebaa": {
+  "name": "Police officer (2)",
+  "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> patrol officer</li><li><b>Strengths:</b> Hardened (Strength 3), Eaten up by routine (Intellect 3), Arrest the suspect (Perception 4), Patrol the streets (Profession 4), Chase (Fitness 3)</li><li><b>Weakness:</b> Disenchanted (Willpower 2)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 3; Defence 11; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 233.</i></p>",
+   "system.concepto": "patrol officer",
+   "system.fuente": "Hitos: Guía Genérica, p. 233",
+   "system.atributos.for.concept": "Hardened",
+   "system.atributos.ref.concept": "Prominent belly",
+   "system.atributos.vol.concept": "Disenchanted",
+   "system.atributos.int.concept": "Eaten up by routine",
+   "system.habilidades.ffisica.concept": "Chase",
+   "system.habilidades.combate.concept": "Ask you to lower your weapon",
+   "system.habilidades.percepcion.concept": "Arrest the suspect",
+   "system.habilidades.subterfugio.concept": "Sleepless night",
+   "system.habilidades.interaccion.concept": "Argue about hockey",
+   "system.habilidades.cultura.concept": "CPR",
+   "system.habilidades.profesion.concept": "Patrol the streets",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Fill in reports",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    }
+   ]
   }
  },
  "1678b74bfac5c8a4": {
   "name": "Police officer",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 232"
-  }
- },
- "773657ea5ea1ebaa": {
-  "name": "Police officer",
-  "fields": {
-   "system.concepto": "patrol officer",
-   "system.fuente": "Hitos: Guía Genérica, p. 233"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> detective</li><li><b>Strengths:</b> Intuitive (Intellect 4), In good shape (Strength 3), Shooting range (Combat 4), Interrogation (Interaction 4), Physical tests (Fitness 3)</li><li><b>Weakness:</b> More paperwork than action (Reflexes 2)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 4; Defence 11; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 232.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 232",
+   "system.atributos.for.concept": "In good shape",
+   "system.atributos.ref.concept": "More paperwork than action",
+   "system.atributos.vol.concept": "Has seen it all",
+   "system.atributos.int.concept": "Intuitive",
+   "system.habilidades.combate.concept": "Shooting range",
+   "system.habilidades.ffisica.concept": "Physical tests",
+   "system.habilidades.percepcion.concept": "Drive to the crime scene",
+   "system.habilidades.subterfugio.concept": "The suit opens many doors",
+   "system.habilidades.interaccion.concept": "Interrogation",
+   "system.habilidades.cultura.concept": "Basics of forensic medicine",
+   "system.habilidades.profesion.concept": "Fond of reading",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Police work",
+     "categoria": "otra",
+     "valor": 5,
+     "spent": false
+    },
+    {
+     "nombre": "Book 3 / Chapter 14",
+     "categoria": "otra",
+     "valor": 232,
+     "spent": false
+    }
+   ]
   }
  },
  "ea61c143612c6d76": {
   "name": "Cheerleader",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 233"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Coordinated (Reflexes 4), Skittish (Willpower 3), Avoid the creep of the night (Subterfuge 5), Recite her team's line-up (Profession 5), Dance with style (Fitness 4)</li><li><b>Weakness:</b> Don't ask me, I'm just a girl (Intellect 2)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 5; Defence 14; Endurance 3; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 233.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 233",
+   "system.atributos.for.concept": "Stunning",
+   "system.atributos.ref.concept": "Coordinated",
+   "system.atributos.vol.concept": "Skittish",
+   "system.atributos.int.concept": "Don't ask me, I'm just a girl",
+   "system.habilidades.combate.concept": "Catfight",
+   "system.habilidades.percepcion.concept": "Spot familiar faces in the crowd",
+   "system.habilidades.ffisica.concept": "Dance with style",
+   "system.habilidades.subterfugio.concept": "Avoid the creep of the night",
+   "system.habilidades.interaccion.concept": "Melt you with a look",
+   "system.habilidades.cultura.concept": "Queen of the party",
+   "system.habilidades.profesion.concept": "Recite her team's line-up",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Enrolled in Philosophy",
+     "categoria": "otra",
+     "valor": 2,
+     "spent": false
+    }
+   ]
   }
  },
  "ff365dc7e7d49fa1": {
   "name": "Antiquarian",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 233"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Fascinating (Willpower 5), Well of wisdom (Intellect 5), History of Mankind (Culture 6), Look over his spectacles (Perception 5), Catch your attention (Interaction 4)</li><li><b>Weakness:</b> Slight limp (Reflexes 2)</li><li><b>Suggested role:</b> Source of information or adviser</li><li><b>In combat:</b> Initiative 4; Defence 9; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 233.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 233",
+   "system.atributos.for.concept": "Asthma",
+   "system.atributos.ref.concept": "Slight limp",
+   "system.atributos.vol.concept": "Fascinating",
+   "system.atributos.int.concept": "Well of wisdom",
+   "system.habilidades.ffisica.concept": "Moves with effort",
+   "system.habilidades.percepcion.concept": "Look over his spectacles",
+   "system.habilidades.subterfugio.concept": "Elaborate lie",
+   "system.habilidades.cultura.concept": "History of Mankind",
+   "system.habilidades.combate.concept": "Cane blow",
+   "system.habilidades.interaccion.concept": "Catch your attention",
+   "system.habilidades.profesion.concept": "Knowledge unknown to Mankind"
   }
  },
  "0e47c0b375658abd": {
   "name": "Bohemian artist",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 234"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Thinks he's special (Willpower 4), His knee never recovered (Reflexes 3), Jazz solo (Profession 5), Notice the little details (Perception 4), Beg for a few coins (Subterfuge 4)</li><li><b>Weakness:</b> Consumed by excess (Strength 2)</li><li><b>Suggested role:</b> Expert who provides a service</li><li><b>In combat:</b> Initiative 4; Defence 11; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 234.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 234",
+   "system.atributos.for.concept": "Consumed by excess",
+   "system.atributos.ref.concept": "His knee never recovered",
+   "system.atributos.vol.concept": "Thinks he's special",
+   "system.habilidades.cultura.concept": "Tell an outlandish story",
+   "system.habilidades.ffisica.concept": "Lug his briefcase around",
+   "system.habilidades.combate.concept": "Quarrelsome",
+   "system.habilidades.percepcion.concept": "Notice the little details",
+   "system.habilidades.subterfugio.concept": "Beg for a few coins",
+   "system.habilidades.interaccion.concept": "History of music",
+   "system.habilidades.profesion.concept": "Jazz solo"
   }
  },
  "8c048f108a142ef8": {
   "name": "Librarian",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 234"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Reads a lot (Intellect 4), Calm (Reflexes 3), Find books (Perception 4), General knowledge (Culture 4), Walk silently (Subterfuge 3)</li><li><b>Weakness:</b> Petite (Strength 2)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 5; Defence 11; Endurance 3; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 234.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 234",
+   "system.atributos.for.concept": "Petite",
+   "system.atributos.ref.concept": "Calm",
+   "system.atributos.vol.concept": "Patient",
+   "system.atributos.int.concept": "Reads a lot",
+   "system.habilidades.percepcion.concept": "Find books",
+   "system.habilidades.subterfugio.concept": "Walk silently",
+   "system.habilidades.cultura.concept": "General knowledge",
+   "system.habilidades.ffisica.concept": "Climb stairs",
+   "system.habilidades.combate.concept": "Slap on the neck",
+   "system.habilidades.interaccion.concept": "Shush"
   }
  },
  "3984912378a42329": {
   "name": "Firefighter",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 234"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> The bravest in the city (Willpower 5), Daily training (Strength 4), Physical feat (Fitness 5), Fight fire… with an axe (Combat 4), Locate the fire (Perception 4)</li><li><b>Weakness:</b> Quick decisions (Intellect 3)</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 4; Defence 13; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 234.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 234",
+   "system.atributos.for.concept": "Daily training",
+   "system.atributos.ref.concept": "Every second counts",
+   "system.atributos.vol.concept": "The bravest in the city",
+   "system.atributos.int.concept": "Quick decisions",
+   "system.habilidades.cultura.concept": "Knowledge of chemistry",
+   "system.habilidades.ffisica.concept": "Physical feat",
+   "system.habilidades.combate.concept": "Fight fire… with an axe",
+   "system.habilidades.percepcion.concept": "Locate the fire",
+   "system.habilidades.subterfugio.concept": "Get into dangerous places",
+   "system.habilidades.interaccion.concept": "Calm survivors",
+   "system.habilidades.profesion.concept": "Fire engine",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Emergency procedures",
+     "categoria": "otra",
+     "valor": 5,
+     "spent": false
+    },
+    {
+     "nombre": "Book 3 / Chapter 14",
+     "categoria": "otra",
+     "valor": 234,
+     "spent": false
+    }
+   ]
   }
  },
  "ad645e9c322eac56": {
   "name": "Knight",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 235"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Quickly learned the art of battle (Reflexes 4), Fought in a famous battle (Strength 3), Carry his armour around (Combat 4), Crusader sword (Subterfuge 4), Gallop! (Profession 4)</li><li><b>Weakness:</b> Weakness for beauty (Willpower 2)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 5; Defence 13; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 235.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 235",
+   "system.atributos.for.concept": "Fought in a famous battle",
+   "system.atributos.ref.concept": "Quickly learned the art of battle",
+   "system.atributos.vol.concept": "Weakness for beauty",
+   "system.atributos.int.concept": "Has read religious and chivalric books",
+   "system.habilidades.combate.concept": "Carry his armour around",
+   "system.habilidades.percepcion.concept": "See through the helm",
+   "system.habilidades.ffisica.concept": "Jousting lance",
+   "system.habilidades.subterfugio.concept": "Crusader sword",
+   "system.habilidades.interaccion.concept": "Recited a poem to his beloved",
+   "system.habilidades.cultura.concept": "Gigues and cantatas",
+   "system.habilidades.profesion.concept": "Gallop!"
   }
  },
  "d67a30ea176e3e74": {
   "name": "Asylum orderly",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 235"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Burly (Strength 4), Works half-heartedly (Reflexes 3), Tell the mad from the sane (Subterfuge 4), Orderly duties (Culture 4), Physical work (Fitness 3)</li><li><b>Weakness:</b> Not bright (Intellect 2)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 4; Defence 11; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 235.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 235",
+   "system.atributos.for.concept": "Burly",
+   "system.atributos.ref.concept": "Works half-heartedly",
+   "system.atributos.vol.concept": "Little surprises him",
+   "system.atributos.int.concept": "Not bright",
+   "system.habilidades.ffisica.concept": "Physical work",
+   "system.habilidades.combate.concept": "Subdue aggressive patients",
+   "system.habilidades.percepcion.concept": "Hear, see and keep quiet",
+   "system.habilidades.subterfugio.concept": "Tell the mad from the sane",
+   "system.habilidades.interaccion.concept": "Say yes to everything",
+   "system.habilidades.cultura.concept": "Orderly duties"
   }
  },
  "fd74397f76039895": {
   "name": "Celebrity",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 235"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Looks great in photos (Willpower 6), Watches her diet (Strength 3), Media star (Culture 7), Keep the fans happy (Interaction 6), See the opportunities (Perception 4)</li><li><b>Weakness:</b> Isn't there for his brains (Intellect 2)</li><li><b>Suggested role:</b> Source of information or adviser</li><li><b>In combat:</b> Initiative 4; Defence 11; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 235.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 235",
+   "system.atributos.for.concept": "Watches her diet",
+   "system.atributos.ref.concept": "Moves with style",
+   "system.atributos.vol.concept": "Looks great in photos",
+   "system.atributos.int.concept": "Isn't there for his brains",
+   "system.habilidades.percepcion.concept": "See the opportunities",
+   "system.habilidades.combate.concept": "Exotic martial art",
+   "system.habilidades.subterfugio.concept": "Go unnoticed",
+   "system.habilidades.interaccion.concept": "Keep the fans happy",
+   "system.habilidades.cultura.concept": "Media star"
   }
  },
  "2e8b1387a5d9a72b": {
   "name": "Shaman",
   "fields": {
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Concept:</b> Aboriginal</li><li><b>Strengths:</b> Convincing (Willpower 4), Cunning (Intellect 4), Recognise plants and roots (Perception 4), Sleight of hand (Subterfuge 4), Witch doctor (Profession 4)</li><li><b>Weakness:</b> All sinew and bone (Strength 2)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 5; Defence 11; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 236.</i></p>",
    "system.concepto": "Aboriginal",
-   "system.fuente": "Hitos: Guía Genérica, p. 236"
+   "system.fuente": "Hitos: Guía Genérica, p. 236",
+   "system.atributos.for.concept": "All sinew and bone",
+   "system.atributos.ref.concept": "Fluid movements",
+   "system.atributos.vol.concept": "Convincing",
+   "system.atributos.int.concept": "Cunning",
+   "system.habilidades.combate.concept": "Spear",
+   "system.habilidades.cultura.concept": "Tribal stories",
+   "system.habilidades.ffisica.concept": "Wildlife",
+   "system.habilidades.percepcion.concept": "Recognise plants and roots",
+   "system.habilidades.subterfugio.concept": "Sleight of hand",
+   "system.habilidades.interaccion.concept": "Curses",
+   "system.habilidades.profesion.concept": "Witch doctor",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Natural poisons",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    }
+   ]
   }
  },
  "9334934eaad06195": {
   "name": "Scientist",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 237"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Human calculator (Intellect 7), Too passionate about her work (Willpower 5), Scientific jargon (Perception 6), Biochemistry (Culture 6), Computing (Profession 6)</li><li><b>Weakness:</b> Precise (Reflexes 2)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 5; Defence 10; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 237.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 237",
+   "system.atributos.for.concept": "Puny",
+   "system.atributos.ref.concept": "Precise",
+   "system.atributos.vol.concept": "Too passionate about her work",
+   "system.atributos.int.concept": "Human calculator",
+   "system.habilidades.combate.concept": "Improvised weapon",
+   "system.habilidades.subterfugio.concept": "Hide if there's trouble",
+   "system.habilidades.ffisica.concept": "Evacuate the building",
+   "system.habilidades.percepcion.concept": "Scientific jargon",
+   "system.habilidades.interaccion.concept": "Logical argument",
+   "system.habilidades.cultura.concept": "Biochemistry",
+   "system.habilidades.profesion.concept": "Computing"
   }
  },
  "83d6cbc9b8b135c5": {
   "name": "Escaped convict",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 237"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Forged in the prison gym (Strength 4), Trigger-happy (Reflexes 3), Escape artist (Interaction 6), King of the yard (Fitness 5), Put a bullet between your eyes (Combat 5)</li><li><b>Weakness:</b> Never got to study (Intellect 3)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 4; Defence 13; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 237.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 237",
+   "system.atributos.for.concept": "Forged in the prison gym",
+   "system.atributos.ref.concept": "Trigger-happy",
+   "system.atributos.vol.concept": "Tough guy",
+   "system.atributos.int.concept": "Never got to study",
+   "system.habilidades.percepcion.concept": "Scare you with a look",
+   "system.habilidades.ffisica.concept": "King of the yard",
+   "system.habilidades.combate.concept": "Put a bullet between your eyes",
+   "system.habilidades.subterfugio.concept": "Hears sirens a kilometre away",
+   "system.habilidades.interaccion.concept": "Escape artist",
+   "system.habilidades.cultura.concept": "Has been to many trials",
+   "system.habilidades.profesion.concept": "Community service"
   }
  },
  "6f08848728f17367": {
   "name": "Cultist",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 237"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Feeds on books (Intellect 5), Surprisingly fast (Reflexes 4), See beyond (Perception 4), Art supplies salesman (Interaction 4), Respectable member of the community (Culture 4)</li><li><b>Weakness:</b> Puny (Strength 2)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 6; Defence 12; Endurance 3; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 237.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 237",
+   "system.atributos.for.concept": "Puny",
+   "system.atributos.ref.concept": "Surprisingly fast",
+   "system.atributos.vol.concept": "Unstable",
+   "system.atributos.int.concept": "Feeds on books",
+   "system.habilidades.ffisica.concept": "Outrun the other cultists",
+   "system.habilidades.percepcion.concept": "See beyond",
+   "system.habilidades.subterfugio.concept": "Move in the shadows",
+   "system.habilidades.combate.concept": "Sacrificial dagger",
+   "system.habilidades.interaccion.concept": "Art supplies salesman",
+   "system.habilidades.cultura.concept": "Respectable member of the community",
+   "system.habilidades.profesion.concept": "Hidden myths and legends"
   }
  },
  "249d64b9ba11acc1": {
   "name": "Liquor store clerk",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 238"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Has been shot three times already (Strength 3), Awake 24 hours (Willpower 3), Watch for shoplifting (Perception 4), Shopkeeper (Culture 4), Carry boxes down to the storeroom (Fitness 3)</li><li><b>Weakness:</b> Better sitting than standing (Reflexes 2)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 3; Defence 10; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 238.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 238",
+   "system.atributos.for.concept": "Has been shot three times already",
+   "system.atributos.ref.concept": "Better sitting than standing",
+   "system.atributos.vol.concept": "Awake 24 hours",
+   "system.atributos.int.concept": "Suspicious",
+   "system.habilidades.percepcion.concept": "Watch for shoplifting",
+   "system.habilidades.ffisica.concept": "Carry boxes down to the storeroom",
+   "system.habilidades.combate.concept": "Wrestle with robbers",
+   "system.habilidades.subterfugio.concept": "Shotgun under the counter",
+   "system.habilidades.interaccion.concept": "Swindle the sucker",
+   "system.habilidades.cultura.concept": "Shopkeeper"
   }
  },
  "a50a30e793df180b": {
   "name": "Nurse",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 238"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Exquisite patience (Willpower 4), Plump (Strength 3), Cross the hospital end to end (Fitness 4), Symptoms and drugs (Perception 4), Slip medicine into food (Subterfuge 3)</li><li><b>Weakness:</b> Knows her duties (Intellect 3)</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 4; Defence 12; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 238.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 238",
+   "system.atributos.for.concept": "Plump",
+   "system.atributos.ref.concept": "Has given many injections",
+   "system.atributos.vol.concept": "Exquisite patience",
+   "system.atributos.int.concept": "Knows her duties",
+   "system.habilidades.ffisica.concept": "Cross the hospital end to end",
+   "system.habilidades.combate.concept": "Tranquiliser syringe",
+   "system.habilidades.percepcion.concept": "Symptoms and drugs",
+   "system.habilidades.subterfugio.concept": "Slip medicine into food",
+   "system.habilidades.interaccion.concept": "Authority",
+   "system.habilidades.cultura.concept": "Understand what the patient wants"
   }
  },
  "a07c70018afe88d2": {
   "name": "Gravedigger",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 238"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Come rain or shine (Strength 4), Long fingers (Reflexes 3), Detect intruders at night (Perception 4), Dig (Fitness 4), Shovel blow (Combat 3)</li><li><b>Weakness:</b> Can't keep his mouth shut (Intellect 2)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 4; Defence 12; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 238.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 238",
+   "system.atributos.for.concept": "Come rain or shine",
+   "system.atributos.ref.concept": "Long fingers",
+   "system.atributos.vol.concept": "Talks to corpses",
+   "system.atributos.int.concept": "Can't keep his mouth shut",
+   "system.habilidades.percepcion.concept": "Detect intruders at night",
+   "system.habilidades.ffisica.concept": "Dig",
+   "system.habilidades.combate.concept": "Shovel blow",
+   "system.habilidades.subterfugio.concept": "Steal jewels from the dead",
+   "system.habilidades.interaccion.concept": "Deal with relatives",
+   "system.habilidades.cultura.concept": "Identify a corpse",
+   "system.habilidades.profesion.concept": "Hearse",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Book 3 / Chapter 14",
+     "categoria": "otra",
+     "valor": 238,
+     "spent": false
+    }
+   ]
   }
  },
  "027da396933a3ce2": {
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 239"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Graceful movements (Reflexes 4), Sensual (Willpower 4), The best night of your life (Fitness 5), Toy with men (Interaction 5), Good eye for expensive things (Perception 4)</li><li><b>Weakness:</b> Fragile body (Strength 2)</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 5; Defence 14; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 239.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 239",
+   "system.atributos.for.concept": "Fragile body",
+   "system.atributos.ref.concept": "Graceful movements",
+   "system.atributos.int.concept": "Blonde, but not dumb",
+   "system.habilidades.combate.concept": "A hidden weapon",
+   "system.habilidades.percepcion.concept": "Good eye for expensive things",
+   "system.habilidades.cultura.concept": "Escort culture",
+   "system.habilidades.ffisica.concept": "The best night of your life",
+   "system.habilidades.subterfugio.concept": "Play innocent",
+   "system.habilidades.interaccion.concept": "Toy with men",
+   "system.habilidades.profesion.concept": "Live without effort"
   }
  },
  "ea181209ef370cfb": {
   "name": "Occult geek",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 242"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> A little short-sighted (Intellect 4), Poor diet (Strength 3), Detect a conspiracy (Perception 6), Argue on forums (Interaction 6), Hack a computer (Profession 6)</li><li><b>Weakness:</b> Obese (Reflexes 2)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 4; Defence 9; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 242.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 242",
+   "system.atributos.for.concept": "Poor diet",
+   "system.atributos.ref.concept": "Obese",
+   "system.atributos.vol.concept": "Paranoid",
+   "system.atributos.int.concept": "A little short-sighted",
+   "system.habilidades.percepcion.concept": "Detect a conspiracy",
+   "system.habilidades.ffisica.concept": "Lifts weights now and then",
+   "system.habilidades.combate.concept": "Kick",
+   "system.habilidades.subterfugio.concept": "Stammer around women",
+   "system.habilidades.interaccion.concept": "Argue on forums",
+   "system.habilidades.cultura.concept": "The truth is out there",
+   "system.habilidades.profesion.concept": "Hack a computer"
   }
  },
  "10cf2508ba092979": {
   "name": "Clan warrior",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 241"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Burly (Strength 5), Ready for anything (Reflexes 4), Woodcutter's axe (Combat 5), Climb icy mountains (Fitness 4), Hawk eyes (Perception 4)</li><li><b>Weakness:</b> What's the point of reading? (Intellect 2)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 5; Defence 14; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 241.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 241",
+   "system.atributos.for.concept": "Burly",
+   "system.atributos.ref.concept": "Ready for anything",
+   "system.atributos.vol.concept": "Superstitious",
+   "system.atributos.int.concept": "What's the point of reading?",
+   "system.habilidades.ffisica.concept": "Climb icy mountains",
+   "system.habilidades.percepcion.concept": "Hawk eyes",
+   "system.habilidades.interaccion.concept": "Shouted threats",
+   "system.habilidades.cultura.concept": "Campfire stories",
+   "system.habilidades.combate.concept": "Woodcutter's axe",
+   "system.habilidades.subterfugio.concept": "Hunt in the forests",
+   "system.habilidades.profesion.concept": "Work at the forge"
   }
  },
  "5505bbe8e95ce45e": {
   "name": "Private investigator",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 242"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Pure instinct (Intellect 5), Good left hook (Strength 4), Uncover evidence (Subterfuge 6), Subdue a suspect (Combat 5), Inspire trust (Interaction 5)</li><li><b>Weakness:</b> Guy with guts (Willpower 4)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 6; Defence 14; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 242.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 242",
+   "system.atributos.for.concept": "Good left hook",
+   "system.atributos.ref.concept": "Runs fast",
+   "system.atributos.vol.concept": "Guy with guts",
+   "system.atributos.int.concept": "Pure instinct",
+   "system.habilidades.combate.concept": "Subdue a suspect",
+   "system.habilidades.interaccion.concept": "Inspire trust",
+   "system.habilidades.cultura.concept": "Things nobody should know",
+   "system.habilidades.percepcion.concept": "Detective licence",
+   "system.habilidades.ffisica.concept": "Keeps in shape",
+   "system.habilidades.subterfugio.concept": "Uncover evidence",
+   "system.habilidades.profesion.concept": "Sneak onto the scene"
   }
  },
  "b6c5899dd11826e2": {
   "name": "Political leader",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 243"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Magnetic (Willpower 6), Cryptic (Intellect 5), Governor (Profession 7), Tells you what you want to hear (Interaction 6), Knows what you want to hear (Perception 5)</li><li><b>Weakness:</b> The good life (Reflexes 2)</li><li><b>Suggested role:</b> Expert who provides a service</li><li><b>In combat:</b> Initiative 4; Defence 10; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 243.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 243",
+   "system.atributos.for.concept": "Veteran of some war",
+   "system.atributos.ref.concept": "The good life",
+   "system.atributos.vol.concept": "Magnetic",
+   "system.atributos.int.concept": "Cryptic",
+   "system.habilidades.combate.concept": "Still remembers how to use a rifle",
+   "system.habilidades.ffisica.concept": "Member of the NRA",
+   "system.habilidades.percepcion.concept": "Knows what you want to hear",
+   "system.habilidades.subterfugio.concept": "False promises",
+   "system.habilidades.interaccion.concept": "Tells you what you want to hear",
+   "system.habilidades.cultura.concept": "Cocktails and celebrations",
+   "system.habilidades.profesion.concept": "Governor"
   }
  },
  "dfedc3abf326ca1c": {
   "name": "Legionnaire",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 242"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> March or die (Strength 3), Marching in formation (Reflexes 3), Walk day and night (Subterfuge 5), Spear and shield (Combat 4), Watch on the wall (Perception 3)</li><li><b>Weakness:</b> Join the army and see the world, they said (Intellect 2)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 4; Defence 13; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 242.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 242",
+   "system.atributos.for.concept": "March or die",
+   "system.atributos.ref.concept": "Marching in formation",
+   "system.atributos.vol.concept": "Resigned",
+   "system.atributos.int.concept": "Join the army and see the world, they said",
+   "system.habilidades.combate.concept": "Spear and shield",
+   "system.habilidades.percepcion.concept": "Watch on the wall",
+   "system.habilidades.ffisica.concept": "Raise palisades",
+   "system.habilidades.subterfugio.concept": "Walk day and night",
+   "system.habilidades.interaccion.concept": "Get a double ration of grub",
+   "system.habilidades.cultura.concept": "Curry favour with the officers",
+   "system.habilidades.profesion.concept": "Ride a horse",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Book 3 / Chapter 14",
+     "categoria": "otra",
+     "valor": 242,
+     "spent": false
+    }
+   ]
   }
  },
  "4b92aadf1171b1a6": {
   "name": "Seductive doctor",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 243"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Success with women (Willpower 4), Knows what he's doing (Intellect 4), Medicine (Culture 5), Clinical eye (Perception 4), Inspire trust (Interaction 4)</li><li><b>Weakness:</b> He's a surgeon for a reason (Reflexes 3)</li><li><b>Suggested role:</b> Source of information or adviser</li><li><b>In combat:</b> Initiative 5; Defence 10; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 243.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 243",
+   "system.atributos.for.concept": "No spring chicken",
+   "system.atributos.ref.concept": "He's a surgeon for a reason",
+   "system.atributos.vol.concept": "Success with women",
+   "system.atributos.int.concept": "Knows what he's doing",
+   "system.habilidades.combate.concept": "Boxed when he was young",
+   "system.habilidades.percepcion.concept": "Clinical eye",
+   "system.habilidades.subterfugio.concept": "Cheats on his wife",
+   "system.habilidades.interaccion.concept": "Inspire trust",
+   "system.habilidades.ffisica.concept": "Plays tennis on Thursdays",
+   "system.habilidades.cultura.concept": "Medicine"
   }
  },
  "2e9177a52992a83b": {
   "name": "Mechanic",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 243"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Strong arms (Strength 4), Handy (Reflexes 3), Find the fault (Perception 4), Repairs (Culture 4), Lift weights (Fitness 3)</li><li><b>Weakness:</b> Couldn't study (Intellect 2)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 4; Defence 11; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 243.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 243",
+   "system.atributos.for.concept": "Strong arms",
+   "system.atributos.ref.concept": "Handy",
+   "system.atributos.vol.concept": "Rough manners",
+   "system.atributos.int.concept": "Couldn't study",
+   "system.habilidades.ffisica.concept": "Lift weights",
+   "system.habilidades.combate.concept": "Hit with a wrench",
+   "system.habilidades.percepcion.concept": "Find the fault",
+   "system.habilidades.interaccion.concept": "Negotiate the terms",
+   "system.habilidades.subterfugio.concept": "Inflate the price",
+   "system.habilidades.cultura.concept": "Repairs",
+   "system.habilidades.profesion.concept": "Van"
   }
  },
  "62b968b36c0d020c": {
   "name": "Merchant",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 244"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Good at changing currency (Intellect 4), Back used to carrying sacks (Strength 3), Cutthroat bargaining (Interaction 5), Steelyard scale (Subterfuge 4), Loading and unloading goods (Fitness 3)</li><li><b>Weakness:</b> Stubborn (Willpower 3)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 5; Defence 11; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 244.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 244",
+   "system.atributos.for.concept": "Back used to carrying sacks",
+   "system.atributos.ref.concept": "Move without losing a sale",
+   "system.atributos.vol.concept": "Stubborn",
+   "system.atributos.int.concept": "Good at changing currency",
+   "system.habilidades.interaccion.concept": "Cutthroat bargaining",
+   "system.habilidades.ffisica.concept": "Loading and unloading goods",
+   "system.habilidades.combate.concept": "Hazel rod",
+   "system.habilidades.percepcion.concept": "Inventory",
+   "system.habilidades.subterfugio.concept": "Steelyard scale",
+   "system.habilidades.cultura.concept": "Local traditions",
+   "system.habilidades.profesion.concept": "Logistics",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Estimate costs",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    }
+   ]
   }
  },
  "de80f54f85cc620c": {
   "name": "Biker",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 244"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Good muscles (Strength 4), Always on two wheels (Reflexes 4), His bike is his life (Fitness 6), Chains and clubs (Perception 5), Arms dealer (Combat 4)</li><li><b>Weakness:</b> No schooling (Intellect 2)</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 5; Defence 15; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 244.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 244",
+   "system.atributos.for.concept": "Good muscles",
+   "system.atributos.ref.concept": "Always on two wheels",
+   "system.atributos.vol.concept": "Follows the leader",
+   "system.atributos.int.concept": "No schooling",
+   "system.habilidades.combate.concept": "Arms dealer",
+   "system.habilidades.ffisica.concept": "His bike is his life",
+   "system.habilidades.percepcion.concept": "Chains and clubs",
+   "system.habilidades.subterfugio.concept": "Can tell a bike model a mile away",
+   "system.habilidades.interaccion.concept": "Not very discreet",
+   "system.habilidades.cultura.concept": "Foul-mouthed bully",
+   "system.habilidades.profesion.concept": "The motorways are his home"
   }
  },
  "1ad8cc8ee6d1d03a": {
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 244"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Fast as lightning (Reflexes 6), Enforcer (Strength 4), Lurk in the shadows (Subterfuge 9), Feline agility (Fitness 8), Lethal assassin (Combat 8)</li><li><b>Weakness:</b> Too sure of himself (Intellect 3)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 7; Defence 19; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 244.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 244",
+   "system.atributos.for.concept": "Enforcer",
+   "system.atributos.ref.concept": "Fast as lightning",
+   "system.atributos.vol.concept": "Can't work in a team",
+   "system.atributos.int.concept": "Too sure of himself",
+   "system.habilidades.ffisica.concept": "Feline agility",
+   "system.habilidades.percepcion.concept": "Keep watch",
+   "system.habilidades.subterfugio.concept": "Lurk in the shadows",
+   "system.habilidades.combate.concept": "Lethal assassin",
+   "system.habilidades.interaccion.concept": "Seem harmless",
+   "system.habilidades.cultura.concept": "Treat his wounds"
   }
  },
  "a4a67936ffe04614": {
   "name": "Office worker",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 245"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Grey (Willpower 3), Methodical (Intellect 3), Pay attention (Subterfuge 4), Creative accounting (Interaction 3), Customer service (Culture 3)</li><li><b>Weakness:</b> Unhurried (Reflexes 2)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 3; Defence 9; Endurance 3; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 245.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 245",
+   "system.atributos.for.concept": "Wiry",
+   "system.atributos.ref.concept": "Unhurried",
+   "system.atributos.vol.concept": "Grey",
+   "system.atributos.int.concept": "Methodical",
+   "system.habilidades.combate.concept": "Paperwork",
+   "system.habilidades.ffisica.concept": "Sedentary life",
+   "system.habilidades.percepcion.concept": "Stab with a pen",
+   "system.habilidades.subterfugio.concept": "Pay attention",
+   "system.habilidades.interaccion.concept": "Creative accounting",
+   "system.habilidades.cultura.concept": "Customer service",
+   "system.habilidades.profesion.concept": "Office software"
   }
  },
  "50ea46791eae7379": {
   "name": "Standard 2084 operative",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 245"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Hardened by work (Strength 3), Efficient at her tasks (Reflexes 3), Perform his duties (Interaction 4), Barely defends herself (Combat 3), Knowledge of the rules (Culture 3)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 4; Defence 11; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 245.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 245",
+   "system.atributos.for.concept": "Hardened by work",
+   "system.atributos.ref.concept": "Efficient at her tasks",
+   "system.atributos.vol.concept": "Discouraged",
+   "system.atributos.int.concept": "Knows what's good for her",
+   "system.habilidades.combate.concept": "Barely defends herself",
+   "system.habilidades.cultura.concept": "Knowledge of the rules",
+   "system.habilidades.ffisica.concept": "Harsh physical conditions",
+   "system.habilidades.percepcion.concept": "Keep the Blue Helmet from getting angry",
+   "system.habilidades.subterfugio.concept": "Stay away from trouble",
+   "system.habilidades.interaccion.concept": "Perform his duties"
   }
  },
  "e886b657dc111b51": {
   "name": "Clown",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 245"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Hilarious (Willpower 4), Flabby (Strength 3), Make people laugh (Profession 5), Costume (Subterfuge 3), Funny capers (Fitness 3)</li><li><b>Weakness:</b> Witty (Intellect 3)</li><li><b>Suggested role:</b> Expert who provides a service</li><li><b>In combat:</b> Initiative 5; Defence 11; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 245.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 245",
+   "system.atributos.for.concept": "Flabby",
+   "system.atributos.ref.concept": "Clumsy movements",
+   "system.atributos.vol.concept": "Hilarious",
+   "system.atributos.int.concept": "Witty",
+   "system.habilidades.combate.concept": "Throw pies",
+   "system.habilidades.subterfugio.concept": "Costume",
+   "system.habilidades.ffisica.concept": "Funny capers",
+   "system.habilidades.percepcion.concept": "Giant hammer",
+   "system.habilidades.interaccion.concept": "Magic tricks",
+   "system.habilidades.cultura.concept": "Handle the beasts",
+   "system.habilidades.profesion.concept": "Make people laugh",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Balloon modelling",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    }
+   ]
   }
  },
  "8197fdf2e6126538": {
   "name": "Journalist",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 246"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Eager to know everything (Intellect 4), Light (Strength 3), Awkward questions (Interaction 4), Current affairs (Culture 4), Run with the camera on her back (Fitness 3)</li><li><b>Weakness:</b> Nonconformist (Willpower 3)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 5; Defence 11; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 246.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 246",
+   "system.atributos.for.concept": "Light",
+   "system.atributos.ref.concept": "Always in the know",
+   "system.atributos.vol.concept": "Nonconformist",
+   "system.atributos.int.concept": "Eager to know everything",
+   "system.habilidades.ffisica.concept": "Run with the camera on her back",
+   "system.habilidades.combate.concept": "Self-defence",
+   "system.habilidades.percepcion.concept": "Look for the perfect photo",
+   "system.habilidades.subterfugio.concept": "Lie to get into places",
+   "system.habilidades.interaccion.concept": "Awkward questions",
+   "system.habilidades.cultura.concept": "Current affairs"
   }
  },
  "7fcea52e41da5af0": {
   "name": "Commercial pilot",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 246"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Well coordinated (Reflexes 4), Higher education (Intellect 4), Commercial aircraft (Interaction 5), See through the clouds (Perception 4), Gym on days off (Subterfuge 3)</li><li><b>Weakness:</b> Disciplined (Willpower 3)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 6; Defence 12; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 246.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 246",
+   "system.atributos.for.concept": "Healthy life",
+   "system.atributos.ref.concept": "Well coordinated",
+   "system.atributos.vol.concept": "Disciplined",
+   "system.atributos.int.concept": "Higher education",
+   "system.habilidades.combate.concept": "Hasn't been in a fight since high school",
+   "system.habilidades.percepcion.concept": "See through the clouds",
+   "system.habilidades.ffisica.concept": "Negotiate the flight rota",
+   "system.habilidades.interaccion.concept": "Commercial aircraft",
+   "system.habilidades.subterfugio.concept": "Gym on days off",
+   "system.habilidades.cultura.concept": "Gifts through customs",
+   "system.habilidades.profesion.concept": "Jet lag is easier with television",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Navigation",
+     "categoria": "otra",
+     "valor": 4,
+     "spent": false
+    }
+   ]
   }
  },
  "96b75bb90a763f3c": {
   "name": "Street prostitute",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 246"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> The low life (Strength 3), A veces hay que salir corriendo (Reflexes 3), Hola, guapo, ¿quieres pasar un buen rato? (Interaction 4), Encontrar al pardillo es fácil, si sabes cómo (Perception 3), No sé de qué me habla, agente (Subterfuge 3)</li><li><b>Weakness:</b> The street was her school (Intellect 2)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 4; Defence 10; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 246.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 246",
+   "system.atributos.for.concept": "The low life",
+   "system.atributos.ref.concept": "Sometimes you have to run",
+   "system.atributos.vol.concept": "Anything for money",
+   "system.atributos.int.concept": "The street was her school",
+   "system.habilidades.combate.concept": "Carries a knife in her bag",
+   "system.habilidades.ffisica.concept": "Up the street, down the street",
+   "system.habilidades.percepcion.concept": "Finding the sucker is easy, if you know how",
+   "system.habilidades.subterfugio.concept": "I don't know what you mean, officer",
+   "system.habilidades.interaccion.concept": "Hi, handsome, fancy a good time?",
+   "system.habilidades.cultura.concept": "I know every paving stone in this neighbourhood",
+   "system.habilidades.profesion.concept": "Her body as a working tool"
   }
  },
  "0c3f39685cf018e3": {
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 247"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Muscleman (Strength 4), Runs towards victory (Reflexes 4), sit-ups a day (Fitness 1000), Gain lots of yards (Combat 4), Precise pass (Culture 4)</li><li><b>Weakness:</b> Will never win a Nobel Prize (Intellect 2)</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 5; Defence 13; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 247.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 247",
+   "system.atributos.for.concept": "Muscleman",
+   "system.atributos.ref.concept": "Runs towards victory",
+   "system.atributos.vol.concept": "Winning spirit",
+   "system.atributos.int.concept": "Will never win a Nobel Prize",
+   "system.habilidades.percepcion.concept": "Game vision",
+   "system.habilidades.interaccion.concept": "Intimidate the nerds",
+   "system.habilidades.ffisica.concept": "sit-ups a day",
+   "system.habilidades.combate.concept": "Gain lots of yards",
+   "system.habilidades.subterfugio.concept": "Make up excuses to skip class",
+   "system.habilidades.cultura.concept": "Precise pass"
   }
  },
  "20761311935b9561": {
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 247"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Too many beers (Strength 3), Trigger-happy (Reflexes 3), His trusty shotgun (Combat 5), Find intruders on his land (Perception 5), Farmer (Fitness 4)</li><li><b>Weakness:</b> Full of prejudice (Intellect 2)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 4; Defence 13; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 247.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 247",
+   "system.atributos.for.concept": "Too many beers",
+   "system.atributos.ref.concept": "Trigger-happy",
+   "system.atributos.int.concept": "Full of prejudice",
+   "system.habilidades.ffisica.concept": "Farmer",
+   "system.habilidades.combate.concept": "His trusty shotgun",
+   "system.habilidades.percepcion.concept": "Find intruders on his land",
+   "system.habilidades.subterfugio.concept": "Loyal to his friends",
+   "system.habilidades.interaccion.concept": "Functionally illiterate",
+   "system.habilidades.cultura.concept": "Sunday mass",
+   "system.habilidades.profesion.concept": "His old station wagon",
+   "system.habilidadesExtra": [
+    {
+     "nombre": "Hunt",
+     "categoria": "otra",
+     "valor": 3,
+     "spent": false
+    }
+   ]
   }
  },
  "ecb4896dbce9f4b9": {
   "name": "Priest",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 247"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Man of faith (Willpower 4), Wise (Intellect 4), Preach (Interaction 4), Turn the other cheek (Profession 4), Vigil (Perception 3)</li><li><b>Weakness:</b> Aged (Reflexes 2)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 4; Defence 7; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 247.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 247",
+   "system.atributos.for.concept": "Rotund",
+   "system.atributos.ref.concept": "Aged",
+   "system.atributos.vol.concept": "Man of faith",
+   "system.atributos.int.concept": "Wise",
+   "system.habilidades.percepcion.concept": "Vigil",
+   "system.habilidades.cultura.concept": "Well of wisdom",
+   "system.habilidades.subterfugio.concept": "White lie",
+   "system.habilidades.ffisica.concept": "Peace be with you!",
+   "system.habilidades.combate.concept": "Son, don't lie to me",
+   "system.habilidades.interaccion.concept": "Preach",
+   "system.habilidades.profesion.concept": "Turn the other cheek"
   }
  },
  "9a22978a0a8dfffd": {
   "name": "Cybernetic servant",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 248"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Cybernetic limbs (Strength 6), Stiffness (Reflexes 2), Heavy tasks (Fitness 4), Mechanics (Profession 4), Welding (Interaction 3)</li><li><b>Weakness:</b> Willpower 0</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 2; Defence 11; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 248.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 248",
+   "system.atributos.for.concept": "Cybernetic limbs",
+   "system.atributos.ref.concept": "Stiffness",
+   "system.atributos.int.concept": "Mental formatting",
+   "system.habilidades.percepcion.concept": "Seek his programmed target",
+   "system.habilidades.cultura.concept": "Operating protocols and regulations",
+   "system.habilidades.ffisica.concept": "Heavy tasks",
+   "system.habilidades.combate.concept": "Implanted drill",
+   "system.habilidades.subterfugio.concept": "Mutter words",
+   "system.habilidades.interaccion.concept": "Welding",
+   "system.habilidades.profesion.concept": "Mechanics"
   }
  },
  "21a08d0e95b70229": {
   "name": "Mafia hitman",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 248"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Wardrobe-sized (Strength 5), Ugly (Willpower 3), Extort (Interaction 5), Pull the trigger (Combat 4), Beat people up (Subterfuge 4)</li><li><b>Weakness:</b> There are smarter ones (Intellect 2)</li><li><b>Suggested role:</b> Negotiator, informant or leader</li><li><b>In combat:</b> Initiative 3; Defence 11; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 248.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 248",
+   "system.atributos.for.concept": "Wardrobe-sized",
+   "system.atributos.ref.concept": "A bit clumsy",
+   "system.atributos.vol.concept": "Ugly",
+   "system.atributos.int.concept": "There are smarter ones",
+   "system.habilidades.percepcion.concept": "Guard the warehouse",
+   "system.habilidades.ffisica.concept": "Escape from the police",
+   "system.habilidades.combate.concept": "Pull the trigger",
+   "system.habilidades.subterfugio.concept": "Beat people up",
+   "system.habilidades.interaccion.concept": "Extort",
+   "system.habilidades.cultura.concept": "Pick locks",
+   "system.habilidades.profesion.concept": "Stolen car"
   }
  },
  "3d5de7478234c3cc": {
   "name": "Soldier",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 248"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Well trained (Strength 4), Martial moves (Reflexes 3), Training camp (Fitness 4), Trained for combat (Combat 4), Battle senses (Perception 3)</li><li><b>Weakness:</b> His job isn't to think (Intellect 2)</li><li><b>Suggested role:</b> Pursuer, explorer or worker</li><li><b>In combat:</b> Initiative 4; Defence 12; Endurance 5; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 248.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 248",
+   "system.atributos.for.concept": "Well trained",
+   "system.atributos.ref.concept": "Martial moves",
+   "system.atributos.vol.concept": "Loyal",
+   "system.atributos.int.concept": "His job isn't to think",
+   "system.habilidades.ffisica.concept": "Training camp",
+   "system.habilidades.combate.concept": "Trained for combat",
+   "system.habilidades.percepcion.concept": "Battle senses",
+   "system.habilidades.subterfugio.concept": "Camouflage",
+   "system.habilidades.interaccion.concept": "Canteen chat",
+   "system.habilidades.cultura.concept": "Interrogate prisoners",
+   "system.habilidades.profesion.concept": "Vehicle handling"
   }
  },
  "1b8b7cab821321be": {
   "name": "Superspy",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 249"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Wiry (Strength 5), Always on the edge (Reflexes 5), Licence to kill (Combat 7), Impossible stunts (Fitness 6), Reckless driving (Profession 6)</li><li><b>Suggested role:</b> Rival, thug or bodyguard</li><li><b>In combat:</b> Initiative 7; Defence 17; Endurance 7; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 249.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 249",
+   "system.atributos.for.concept": "Wiry",
+   "system.atributos.ref.concept": "Always on the edge",
+   "system.atributos.vol.concept": "Knows no fear",
+   "system.atributos.int.concept": "Never runs out of ideas",
+   "system.habilidades.combate.concept": "Licence to kill",
+   "system.habilidades.subterfugio.concept": "Master of disguise",
+   "system.habilidades.interaccion.concept": "Born seducer",
+   "system.habilidades.ffisica.concept": "Impossible stunts",
+   "system.habilidades.percepcion.concept": "A shadow in the night",
+   "system.habilidades.cultura.concept": "The life of the party",
+   "system.habilidades.profesion.concept": "Reckless driving"
   }
  },
  "0c7115ea310580dd": {
   "name": "Vagrant",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 249"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> Alcoholic (Strength 3), Gangly (Reflexes 3), The streets have ears (Perception 4), Beg (Interaction 4), Hide among the rubbish (Subterfuge 3)</li><li><b>Weakness:</b> Unpleasant (Willpower 2)</li><li><b>Suggested role:</b> Lookout, witness or tracker</li><li><b>In combat:</b> Initiative 4; Defence 11; Endurance 4; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 249.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 249",
+   "system.atributos.for.concept": "Alcoholic",
+   "system.atributos.ref.concept": "Gangly",
+   "system.atributos.vol.concept": "Unpleasant",
+   "system.atributos.int.concept": "Flashes of genius",
+   "system.habilidades.combate.concept": "Street fighting",
+   "system.habilidades.percepcion.concept": "The streets have ears",
+   "system.habilidades.subterfugio.concept": "Hide among the rubbish",
+   "system.habilidades.cultura.concept": "Tell stories",
+   "system.habilidades.ffisica.concept": "Survivor",
+   "system.habilidades.interaccion.concept": "Beg",
+   "system.habilidades.profesion.concept": "Shout insults"
   }
  },
  "d819ce43b8fa3485": {
   "name": "Psychopathic neighbour",
   "fields": {
-   "system.fuente": "Hitos: Guía Genérica, p. 249"
+   "system.biografia": "<h3>Roleplaying profile</h3><ul><li><b>Strengths:</b> The guy you'd want as a neighbour (Willpower 5), Sly (Intellect 5), Hidden monster (Subterfuge 6), Ear-to-ear grin (Interaction 6), Find the hidden child (Perception 5)</li><li><b>Weakness:</b> Dangerous (Reflexes 3)</li><li><b>Suggested role:</b> Spy, thief or infiltrator</li><li><b>In combat:</b> Initiative 5; Defence 12; Endurance 6; DR 0</li></ul><p><i>Summary generated from its scores. Its full story, motivations and abilities are in Hitos: Guía Genérica, p. 249.</i></p>",
+   "system.fuente": "Hitos: Guía Genérica, p. 249",
+   "system.atributos.for.concept": "Hides strength behind his façade",
+   "system.atributos.ref.concept": "Dangerous",
+   "system.atributos.vol.concept": "The guy you'd want as a neighbour",
+   "system.atributos.int.concept": "Sly",
+   "system.habilidades.combate.concept": "Stab you as soon as you turn around",
+   "system.habilidades.percepcion.concept": "Find the hidden child",
+   "system.habilidades.subterfugio.concept": "Hidden monster",
+   "system.habilidades.ffisica.concept": "Takes care of his body",
+   "system.habilidades.interaccion.concept": "Ear-to-ear grin",
+   "system.habilidades.cultura.concept": "Drive the ice-cream cart"
   }
  }
 }

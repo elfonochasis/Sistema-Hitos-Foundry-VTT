@@ -1,7 +1,7 @@
 {
   "_id": "12bfaeda84b1b074",
   "_key": "!actors!12bfaeda84b1b074",
-  "name": "21 512 191 «günter»",
+  "name": "21 512 191 «Günter»",
   "type": "npc",
   "img": "systems/hitos/assets/tokens/humano.svg",
   "system": {
@@ -108,7 +108,8 @@
     "complicacion": {
       "value": "Su actividad es claramente ilegal",
       "spent": false
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Tabernero clandestino</li><li><b>Puntos fuertes:</b> Sonrisa falsa (Voluntad 5), Permanentemente alerta (Intelecto 5), Conocedor del sistema (Cultura 6), Conserva la visión (Percepción 5), Parecer entrañable e inofensivo (Subterfugio 5)</li><li><b>Punto débil:</b> Leve cojera (Reflejos 3)</li><li><b>Papel sugerido:</b> Fuente de información o consejero</li><li><b>En combate:</b> Iniciativa 5; Defensa 11; Aguante 5; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en 2084, pág. 182.</i></p>"
   },
   "items": [
     {
@@ -133,7 +134,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
@@ -158,7 +159,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -176,10 +177,10 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
-    "name": "21 512 191 «günter»",
+    "name": "21 512 191 «Günter»",
     "actorLink": false,
     "bar1": {
       "attribute": "resistencia"

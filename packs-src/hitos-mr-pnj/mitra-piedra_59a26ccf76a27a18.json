@@ -106,7 +106,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Cazadora con un gran destino</li><li><b>Puntos fuertes:</b> Dispuesta a la mejora (Voluntad 7), Dura (Reflejos 6), Permanecer quieta y en silencio (Subterfugio 5), Arco (Interacción 5), Cuchillo (Combate 4)</li><li><b>Punto débil:</b> Práctica (Intelecto 3)</li><li><b>Papel sugerido:</b> Espía, ladrón o infiltrado</li><li><b>En combate:</b> Iniciativa 7; Defensa 16; Aguante 7; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 226.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -123,7 +124,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Mitra Piedra",

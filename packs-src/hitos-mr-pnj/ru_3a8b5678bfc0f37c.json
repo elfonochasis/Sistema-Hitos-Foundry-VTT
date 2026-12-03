@@ -88,7 +88,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> La Niña Anunciada</li><li><b>Puntos fuertes:</b> Predestinada (Voluntad 7), Una inteligencia sobrenatural (Intelecto 7), Su misión en el mundo (Profesión 7), Una mirada que traspasa el alma (Percepción 5), Intensa mirada cautivadora (Interacción 5)</li><li><b>Punto débil:</b> Carácter tranquilo (Reflejos 1)</li><li><b>Papel sugerido:</b> Experto que presta un servicio</li><li><b>En combate:</b> Iniciativa 4; Defensa 10; Aguante 4; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 297.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -105,7 +106,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Ru",

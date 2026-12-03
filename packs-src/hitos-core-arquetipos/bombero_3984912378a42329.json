@@ -94,7 +94,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Los más valientes de la ciudad (Voluntad 5), Entrenamiento diario (Fortaleza 4), Proeza física (Forma física 5), Combatir el fuego… a hachazos (Combate 4), Localizar incendio (Percepción 4)</li><li><b>Punto débil:</b> Rapidez de decisión (Intelecto 3)</li><li><b>Papel sugerido:</b> Perseguidor, explorador o trabajador</li><li><b>En combate:</b> Iniciativa 4; Defensa 13; Aguante 6; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Hitos: Guía Genérica, pág. 234.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -111,7 +112,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Bombero",

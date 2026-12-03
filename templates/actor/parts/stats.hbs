@@ -76,6 +76,10 @@
         </select>
         <a class="hitos-skill__roll rollable" data-action="rollExtra" data-index="{{index}}" title="{{localize 'Hitos.Roll.Tirar'}}"><i class="fa-solid fa-dice-d10"></i></a>
         <input class="hitos-skill__value" type="number" name="system.habilidadesExtra.{{index}}.valor" value="{{valor}}"/>
+        <select class="hitos-skill__type" name="system.habilidadesExtra.{{index}}.tipo" data-tooltip="Hitos.TipoHab.Titulo">
+          {{selectOptions ../skillTypes selected=tipo}}
+        </select>
+        {{#if typeIcon}}<i class="hitos-skill__mark {{typeIcon}}" data-tooltip="{{typeLabel}}"></i>{{/if}}
         <input class="hitos-aspect" type="text" name="system.habilidadesExtra.{{index}}.nombre" value="{{nombre}}" placeholder="{{localize 'Hitos.NombreHabilidad'}}"/>
         <a class="hitos-skill__delete" data-action="extraDelete" data-index="{{index}}" title="{{localize 'Hitos.Borrar'}}"><i class="fa-solid fa-trash"></i></a>
       </div>

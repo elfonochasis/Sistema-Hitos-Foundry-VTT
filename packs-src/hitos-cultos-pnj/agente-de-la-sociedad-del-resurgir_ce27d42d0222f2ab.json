@@ -92,7 +92,8 @@
         "value": 0,
         "description": ""
       }
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Agente de operaciones encubiertas</li><li><b>Puntos fuertes:</b> Fornido (Fortaleza 5), 4   Entrenado para reaccionar rápidamente (Reflejos 4), Artes marciales mixtas (Combate 6), Entrenamiento habitual (Forma física 5), Seguimiento de incógnito (Interacción 5)</li><li><b>Punto débil:</b> Trabajo por un fin mayor (Intelecto 3)</li><li><b>Papel sugerido:</b> Rival, matón o guardaespaldas</li><li><b>En combate:</b> Iniciativa 5; Defensa 15; Aguante 7; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Cultos Innombrables, pág. 256.</i></p>"
   },
   "items": [
     {
@@ -117,7 +118,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
@@ -142,7 +143,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
@@ -167,7 +168,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -185,7 +186,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Agente de la Sociedad del Resurgir",

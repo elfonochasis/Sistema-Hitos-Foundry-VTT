@@ -69,7 +69,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Androide de combate</li><li><b>Puntos fuertes:</b> Muro de metal (Fortaleza 6), Servomotores hidráulicos (Reflejos 3), Disparo disuasorio (Combate 5), Sensores de movimiento (Percepción 5), Retener multitudes (Forma física 4)</li><li><b>Punto débil:</b> Voluntad 0</li><li><b>Papel sugerido:</b> Rival, matón o guardaespaldas</li><li><b>En combate:</b> Iniciativa 3; Defensa 13; Aguante 6; RD 5</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Hitos: Guía Genérica, pág. 184.</i></p>"
   },
   "items": [
     {
@@ -92,7 +93,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -110,7 +111,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Robot guardián",

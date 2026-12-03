@@ -1,0 +1,177 @@
+{
+  "_id": "42358bd4d476c560",
+  "_key": "!tables!42358bd4d476c560",
+  "name": "Trauma Unit · Complicaciones de la extracción",
+  "img": "icons/magic/life/cross-beam-green.webp",
+  "description": "<p>Cuando todo parece bajo control.</p>",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "21ca722d7664a841",
+      "_key": "!tables.results!42358bd4d476c560.21ca722d7664a841",
+      "type": "text",
+      "name": "El vehículo recibe un impacto y pierde potencia.",
+      "description": "El vehículo recibe un impacto y pierde potencia.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "10c56d0eb984537f",
+      "_key": "!tables.results!42358bd4d476c560.10c56d0eb984537f",
+      "type": "text",
+      "name": "Los medios retransmiten la operación en directo.",
+      "description": "Los medios retransmiten la operación en directo.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d6b9f08a04bde4d4",
+      "_key": "!tables.results!42358bd4d476c560.d6b9f08a04bde4d4",
+      "type": "text",
+      "name": "El contrato del cliente caducó hace una hora.",
+      "description": "El contrato del cliente caducó hace una hora.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a55190bd4123fa30",
+      "_key": "!tables.results!42358bd4d476c560.a55190bd4123fa30",
+      "type": "text",
+      "name": "La policía de delimitación bloquea la ruta.",
+      "description": "La policía de delimitación bloquea la ruta.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fa7885da4adcbb98",
+      "_key": "!tables.results!42358bd4d476c560.fa7885da4adcbb98",
+      "type": "text",
+      "name": "El paciente necesita un órgano que no llevan.",
+      "description": "El paciente necesita un órgano que no llevan.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "197b848a724ad297",
+      "_key": "!tables.results!42358bd4d476c560.197b848a724ad297",
+      "type": "text",
+      "name": "Un dron hostil sigue al equipo.",
+      "description": "Un dron hostil sigue al equipo.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ac0cb42f0b696e74",
+      "_key": "!tables.results!42358bd4d476c560.ac0cb42f0b696e74",
+      "type": "text",
+      "name": "Interferencias cortan la comunicación con la base.",
+      "description": "Interferencias cortan la comunicación con la base.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fb4561566c39d5be",
+      "_key": "!tables.results!42358bd4d476c560.fb4561566c39d5be",
+      "type": "text",
+      "name": "El cliente no quiere ser rescatado.",
+      "description": "El cliente no quiere ser rescatado.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "026ea8c979b149bf",
+      "_key": "!tables.results!42358bd4d476c560.026ea8c979b149bf",
+      "type": "text",
+      "name": "Aparece otra unidad de rescate de la competencia.",
+      "description": "Aparece otra unidad de rescate de la competencia.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5e395f47da022f18",
+      "_key": "!tables.results!42358bd4d476c560.5e395f47da022f18",
+      "type": "text",
+      "name": "Un implante del equipo empieza a fallar.",
+      "description": "Un implante del equipo empieza a fallar.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 900,
+  "flags": {
+    "hitos": {
+      "game": "traumaunit"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.2.0"
+  }
+}

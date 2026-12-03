@@ -88,7 +88,8 @@
     "estabilidadMental": {
       "value": 0,
       "max": 15
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Salvaje civilizada contra su voluntad</li><li><b>Puntos fuertes:</b> Asustadiza (Reflejos 6), Deprimida (Intelecto 4), Fingir ante su esposo (Subterfugio 5), Ser una buena esposa (Profesión 5), Anhela correr libre (Forma física 4)</li><li><b>Punto débil:</b> Sometida (Voluntad 3)</li><li><b>Papel sugerido:</b> Espía, ladrón o infiltrado</li><li><b>En combate:</b> Iniciativa 8; Defensa 15; Aguante 4; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Postapocalyptica: Mundo roto, pág. 367.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -105,7 +106,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Mia",

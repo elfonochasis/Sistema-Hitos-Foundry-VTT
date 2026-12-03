@@ -89,7 +89,8 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Cuerpo lunar:</b> Con una prueba fácil cambia de tamaño: transfiere entre Fortaleza y Reflejos (en cualquier sentido) tantos puntos como el dado menor.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 130.</i></p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Cuerpo lunar:</b> Con una prueba fácil cambia de tamaño: transfiere entre Fortaleza y Reflejos (en cualquier sentido) tantos puntos como el dado menor.</li></ul><p><i>Fuente: Cultos Innombrables, pág. 130.</i></p>",
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Esclavista interplanetario</li><li><b>Puntos fuertes:</b> Mutable y resbaladiza (Fortaleza 5), Más evolucionada (Intelecto 4), Sabiduría lunar (Cultura 6), Ocultarse (Subterfugio 5), Adaptación a la gravedad lunar (Forma física 5)</li><li><b>Punto débil:</b> Sádica (Voluntad 3)</li><li><b>Papel sugerido:</b> Fuente de información o consejero; Amenaza que provoca terror</li><li><b>En combate:</b> Iniciativa 5; Defensa 13; Aguante 6; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Cultos Innombrables, pág. 130.</i></p>"
   },
   "items": [
     {
@@ -114,7 +115,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -132,7 +133,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Bestia Lunar",

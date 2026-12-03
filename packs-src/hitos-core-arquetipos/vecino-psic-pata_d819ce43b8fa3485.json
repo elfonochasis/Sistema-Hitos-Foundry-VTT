@@ -77,7 +77,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> El tipo que querrías como vecino (Voluntad 5), Ladino (Intelecto 5), Monstruo oculto (Subterfugio 6), Sonrisa de oreja a oreja (Interacción 6), Buscar al niño escondido (Percepción 5)</li><li><b>Punto débil:</b> Peligroso (Reflejos 3)</li><li><b>Papel sugerido:</b> Espía, ladrón o infiltrado</li><li><b>En combate:</b> Iniciativa 5; Defensa 12; Aguante 6; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Hitos: Guía Genérica, pág. 249.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -94,7 +95,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Vecino psicópata",

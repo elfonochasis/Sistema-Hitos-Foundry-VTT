@@ -1,0 +1,177 @@
+{
+  "_id": "ba44e8403d25c0d7",
+  "_key": "!tables!ba44e8403d25c0d7",
+  "name": "Cultos · Indicios de los Mitos",
+  "img": "icons/magic/symbols/runes-star-pentagon-orange.webp",
+  "description": "<p>Detalles inquietantes para sembrar una investigación.</p>",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "e7269d5379e6c3bb",
+      "_key": "!tables.results!ba44e8403d25c0d7.e7269d5379e6c3bb",
+      "type": "text",
+      "name": "Un símbolo grabado que nadie recuerda haber hecho.",
+      "description": "Un símbolo grabado que nadie recuerda haber hecho.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d26e9d156d69e54f",
+      "_key": "!tables.results!ba44e8403d25c0d7.d26e9d156d69e54f",
+      "type": "text",
+      "name": "Animales que evitan una zona concreta del barrio.",
+      "description": "Animales que evitan una zona concreta del barrio.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "feb44d5e92b7a020",
+      "_key": "!tables.results!ba44e8403d25c0d7.feb44d5e92b7a020",
+      "type": "text",
+      "name": "Un olor salobre lejos de cualquier costa.",
+      "description": "Un olor salobre lejos de cualquier costa.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8044c247b73a21ca",
+      "_key": "!tables.results!ba44e8403d25c0d7.8044c247b73a21ca",
+      "type": "text",
+      "name": "Varios vecinos sueñan la misma ciudad imposible.",
+      "description": "Varios vecinos sueñan la misma ciudad imposible.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2bb9f3456ed7b025",
+      "_key": "!tables.results!ba44e8403d25c0d7.2bb9f3456ed7b025",
+      "type": "text",
+      "name": "Páginas arrancadas de un libro en una biblioteca pública.",
+      "description": "Páginas arrancadas de un libro en una biblioteca pública.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9a0952aef5f318b3",
+      "_key": "!tables.results!ba44e8403d25c0d7.9a0952aef5f318b3",
+      "type": "text",
+      "name": "Una grabación con un sonido que no debería existir.",
+      "description": "Una grabación con un sonido que no debería existir.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "43c00f1c990bb294",
+      "_key": "!tables.results!ba44e8403d25c0d7.43c00f1c990bb294",
+      "type": "text",
+      "name": "Desapariciones que coinciden con una fase lunar.",
+      "description": "Desapariciones que coinciden con una fase lunar.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b75598d6648564df",
+      "_key": "!tables.results!ba44e8403d25c0d7.b75598d6648564df",
+      "type": "text",
+      "name": "Una estatuilla de piedra verdosa en una tienda de antigüedades.",
+      "description": "Una estatuilla de piedra verdosa en una tienda de antigüedades.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "74fc2a94d77cc88a",
+      "_key": "!tables.results!ba44e8403d25c0d7.74fc2a94d77cc88a",
+      "type": "text",
+      "name": "Huellas húmedas que salen de un sótano sellado.",
+      "description": "Huellas húmedas que salen de un sótano sellado.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f34db5a0575f86c9",
+      "_key": "!tables.results!ba44e8403d25c0d7.f34db5a0575f86c9",
+      "type": "text",
+      "name": "Un foro en internet donde alguien sabe demasiado.",
+      "description": "Un foro en internet donde alguien sabe demasiado.",
+      "img": "icons/svg/d10-grey.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 200,
+  "flags": {
+    "hitos": {
+      "game": "cultos"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.2.0"
+  }
+}

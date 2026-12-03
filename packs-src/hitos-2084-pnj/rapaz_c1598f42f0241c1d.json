@@ -77,7 +77,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Alas poderosas (Reflejos 6), Si te agarra no te suelta (Fortaleza 2), Ver en la distancia (Percepción 9), Defender a sus crías (Combate 8), Aletear (Forma física 7)</li><li><b>Punto débil:</b> Astucia rapaz (Intelecto 1)</li><li><b>Papel sugerido:</b> Vigía, testigo o rastreador</li><li><b>En combate:</b> Iniciativa 6; Defensa 19; Aguante 3; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en 2084, pág. 149.</i></p>"
   },
   "items": [
     {
@@ -102,7 +103,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -120,7 +121,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Rapaz",

@@ -78,7 +78,8 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Ser uno con la oscuridad:</b> Lejos de la luz directa se vuelve casi imperceptible para todos los sentidos: no hace ruido ni desprende olor, y aparece o desaparece a voluntad (los testigos pierden Estabilidad como ante un uso menor de habilidad arcana).</li></ul><p><i>Fuente: Cultos Innombrables, pág. 127.</i></p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Ser uno con la oscuridad:</b> Lejos de la luz directa se vuelve casi imperceptible para todos los sentidos: no hace ruido ni desprende olor, y aparece o desaparece a voluntad (los testigos pierden Estabilidad como ante un uso menor de habilidad arcana).</li></ul><p><i>Fuente: Cultos Innombrables, pág. 127.</i></p>",
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Horror alado</li><li><b>Puntos fuertes:</b> Flaco (Fortaleza 5), 5   Silencioso (Reflejos 5), Ser uno con la oscuridad (Forma física 9), Agarrar y no soltar (Combate 8), Vuelo en silencio (Subterfugio 7)</li><li><b>Punto débil:</b> No piensa (Intelecto 1)</li><li><b>Papel sugerido:</b> Perseguidor, explorador o trabajador; Amenaza que provoca terror</li><li><b>En combate:</b> Iniciativa 5; Defensa 18; Aguante 6; RD 1</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Cultos Innombrables, pág. 127.</i></p>"
   },
   "items": [
     {
@@ -103,7 +104,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     },
     {
@@ -126,7 +127,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -144,7 +145,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Ángel Descarnado de la Noche",

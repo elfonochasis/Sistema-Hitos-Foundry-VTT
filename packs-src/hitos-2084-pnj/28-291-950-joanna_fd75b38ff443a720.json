@@ -1,7 +1,7 @@
 {
   "_id": "fd75b38ff443a720",
   "_key": "!actors!fd75b38ff443a720",
-  "name": "28 291 950 «joanna»",
+  "name": "28 291 950 «Joanna»",
   "type": "npc",
   "img": "systems/hitos/assets/tokens/humano.svg",
   "system": {
@@ -108,7 +108,8 @@
     "complicacion": {
       "value": "Su padre, un casco azul, fue declarado traidor y dado de baja",
       "spent": false
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Orgullosa de su herencia</li><li><b>Puntos fuertes:</b> Alta y fuerte (Fortaleza 5), Siempre hacia delante (Voluntad 5), Se machaca el cuerpo (Subterfugio 6), Puro instinto (Cultura 6), Reparar armas de fuego (Combate 5)</li><li><b>Punto débil:</b> Solo confía en si misma (Intelecto 3)</li><li><b>Papel sugerido:</b> Espía, ladrón o infiltrado</li><li><b>En combate:</b> Iniciativa 4; Defensa 14; Aguante 7; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en 2084, pág. 190.</i></p>"
   },
   "items": [
     {
@@ -133,7 +134,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -151,10 +152,10 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
-    "name": "28 291 950 «joanna»",
+    "name": "28 291 950 «Joanna»",
     "actorLink": false,
     "bar1": {
       "attribute": "resistencia"

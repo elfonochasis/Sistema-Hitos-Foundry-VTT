@@ -100,7 +100,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Comando psíquico</li><li><b>Puntos fuertes:</b> Hombros anchos (Fortaleza 5), Disciplinado (Voluntad 5), Fuego cruzado (Subterfugio 6), Levantamiento de pesas (Forma física 5), Detector de movimiento (Percepción 4)</li><li><b>Punto débil:</b> Astuto (Intelecto 3)</li><li><b>Papel sugerido:</b> Espía, ladrón o infiltrado</li><li><b>En combate:</b> Iniciativa 5; Defensa 15; Aguante 7; RD 8</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Hitos: Guía Genérica, pág. 213.</i></p>"
   },
   "items": [
     {
@@ -123,7 +124,7 @@
       "_stats": {
         "coreVersion": "14",
         "systemId": "hitos",
-        "systemVersion": "2.1.0"
+        "systemVersion": "2.2.0"
       }
     }
   ],
@@ -141,7 +142,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Psi-corp",

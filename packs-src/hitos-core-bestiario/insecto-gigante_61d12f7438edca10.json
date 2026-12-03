@@ -69,7 +69,8 @@
     "drama": {
       "value": 0,
       "max": 0
-    }
+    },
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Concepto:</b> Insecto mutante</li><li><b>Puntos fuertes:</b> Rápido en el agua (Reflejos 4), Grande como una rata (Fortaleza 2), Sentir presas incluso en la oscuridad (Percepción 4), Coordinar sus esfuerzos (Forma física 4), Morder (Combate 2)</li><li><b>Punto débil:</b> Intelecto 0</li><li><b>Papel sugerido:</b> Vigía, testigo o rastreador</li><li><b>En combate:</b> Iniciativa 4; Defensa 13; Aguante 2; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Hitos: Guía Genérica, pág. 181.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -86,7 +87,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Insecto gigante",

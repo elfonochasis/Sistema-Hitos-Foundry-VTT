@@ -1,0 +1,28 @@
+{
+  "_id": "f3a28387b26101a8",
+  "_key": "!items!f3a28387b26101a8",
+  "name": "Fuerce",
+  "type": "poder",
+  "img": "systems/hitos/assets/icons/talent.svg",
+  "system": {
+    "categoria": "tecnochamanismo",
+    "atributo": "vol",
+    "fuente": "Postapocalyptica: Mundo roto, pág. 176",
+    "fuerce": true,
+    "coste": "1 punto dramático",
+    "duracion": "Un turno en combate; fuera de él, lo que pida la escena",
+    "description": "<p>El uso más rápido del tecnochamanismo: durante un instante, el tecnochamán fuerza su vínculo con el éter y obliga a uno o varios tecnoespíritus a obedecerle, aunque después puedan ofenderse o ni siquiera recordarlo. Sirve para efectos breves sobre una máquina que lleve encima o tenga cerca: arrancar un destello cegador de una linterna, hacer que un vehículo frene de golpe, que una puerta automática se abra un momento…</p><ul><li><b>Coste:</b> un punto dramático; se anuncia qué se quiere conseguir y no hace falta tirada.</li><li><b>Momento:</b> se activa en el turno del tecnochamán, que dedica su acción a concentrarse y gesticular.</li><li><b>Duración:</b> un turno en combate; fuera de él, lo que resulte interesante para la escena.</li><li><b>Después:</b> el tecnochamán queda con el aspecto temporal «Agotado», que se pierde tras un descanso.</li></ul><p>En Foundry, al usarlo desde la hoja se gasta el punto dramático y se añade el estado «Agotado» automáticamente.</p>"
+  },
+  "effects": [],
+  "flags": {},
+  "folder": null,
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "hitos",
+    "systemVersion": "2.2.0"
+  }
+}

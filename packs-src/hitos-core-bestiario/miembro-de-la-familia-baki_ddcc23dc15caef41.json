@@ -89,7 +89,8 @@
       "value": 0,
       "max": 0
     },
-    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Puntos de magia:</b> Dispone de 10 puntos de magia para alimentar sus hechizos del Tejido.</li><li><b>Ustible:</b> Su ustible (el foco de su magia) son los tatuajes y escarificaciones que cubren su piel.</li></ul><p><i>Fuente: Hitos: Guía Genérica, pág. 224.</i></p>"
+    "especial": "<h3>Capacidades especiales</h3><ul><li><b>Puntos de magia:</b> Dispone de 10 puntos de magia para alimentar sus hechizos del Tejido.</li><li><b>Ustible:</b> Su ustible (el foco de su magia) son los tatuajes y escarificaciones que cubren su piel.</li></ul><p><i>Fuente: Hitos: Guía Genérica, pág. 224.</i></p>",
+    "biografia": "<h3>Ficha de interpretación</h3><ul><li><b>Puntos fuertes:</b> Ambición desmedida (Voluntad 5), Consumido (Fortaleza 4), ¡Ataca a su ustible! (Combate 6), Taichi (Forma física 5), Siempre en segundo plano (Subterfugio 5)</li><li><b>Punto débil:</b> Conocimiento de las dos dimensiones (Intelecto 3)</li><li><b>Papel sugerido:</b> Rival, matón o guardaespaldas</li><li><b>En combate:</b> Iniciativa 5; Defensa 15; Aguante 6; RD 0</li></ul><p><i>Resumen generado a partir de sus puntuaciones. Su historia, motivaciones y capacidades completas están en Hitos: Guía Genérica, pág. 224.</i></p>"
   },
   "items": [],
   "effects": [],
@@ -106,7 +107,7 @@
   "_stats": {
     "coreVersion": "14",
     "systemId": "hitos",
-    "systemVersion": "2.1.0"
+    "systemVersion": "2.2.0"
   },
   "prototypeToken": {
     "name": "Miembro de la familia Baki",
