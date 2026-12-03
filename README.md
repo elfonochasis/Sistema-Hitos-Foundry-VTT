@@ -72,9 +72,13 @@ npm run packs
 
 ## Publicar una versión
 
-1. Sube los cambios a la rama principal.
-2. Crea una *release* en GitHub con una etiqueta `vX.Y.Z` (por ejemplo `v2.1.0`).
-3. La acción **Publicar versión** pone esa versión en `system.json`, apunta `download` al zip de la etiqueta, compila los compendios, adjunta `system.json` y `hitos.zip` a la release y guarda el manifest actualizado en la rama principal. No hay que tocar `system.json` a mano.
+Cada commit en la rama `main` publica una versión nueva automáticamente (acción **Publicar versión**):
+
+1. Si la versión de `system.json` aún no está publicada, se usa tal cual; si ya lo está, se sube el último número (2.1.0 → 2.1.1). Para un salto mayor, cambia tú la versión en `system.json` (por ejemplo a 2.2.0) en ese commit.
+2. Se compilan los compendios, se crea la etiqueta `vX.Y.Z` y una release con `system.json` y `hitos.zip`.
+3. El bot guarda el `system.json` actualizado en `main` (ese commit no genera otra versión).
+
+Foundry detecta la actualización porque el manifest apunta a la última release. Para que un commit no publique versión, añade `[skip release]` al mensaje. También puedes lanzar la acción a mano desde la pestaña *Actions* indicando una versión.
 
 La acción **Comprobar** revisa la sintaxis de los módulos, los JSON y la compilación de los compendios en cada cambio.
 
