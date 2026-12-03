@@ -319,6 +319,7 @@ function pushPenalties(actor, mods, opts = {}) {
     } else if (s.resistencia) {
       if (toInt(s.resistencia.mod)) mods.push({ label: game.i18n.localize(actor.type === "vehicle" ? "Hitos.Vehiculo.Integridad" : "Hitos.Resistencia"), value: toInt(s.resistencia.mod) });
       if (mentalHealthEnabled() && toInt(s.estabilidadMental?.mod)) mods.push({ label: game.i18n.localize("Hitos.EstabilidadMental"), value: toInt(s.estabilidadMental.mod) });
+      if (currentGameId() === "traumaunit" && toInt(s.humanidad?.mod)) mods.push({ label: game.i18n.localize("Hitos.Ciberneurosis.Titulo"), value: toInt(s.humanidad.mod) });
     }
   }
   if (toInt(opts.modificador)) mods.push({ label: game.i18n.localize("Hitos.Roll.Modificador"), value: toInt(opts.modificador) });
@@ -816,6 +817,51 @@ export async function rollEndureTest(actor, kind = "aguante") {
 }
 
 /**
+ * Moribundo (Guía Genérica): cada turno, prueba de Aguante a dificultad 15.
+ * Si falla, el personaje muere; con un crítico se estabiliza y deja de tirar.
+ */
+export async function rollDyingTest(actor) {
+  const s = actor.system;
+  const stat = toInt(s.aguante?.value);
+  const { roll, dice } = await roll3d10();
+  const crit = critInfo(dice);
+  const total = dice[1] + stat;
+  const success = !crit.fumble && (crit.critical || total >= 15);
+  const notes = [];
+  if (!success) {
+    notes.push(game.i18n.localize("Hitos.Moribundo.Muere"));
+    await actor.toggleStatusEffect?.("dead", { active: true, overlay: true });
+  } else if (crit.critical) {
+    notes.push(game.i18n.localize("Hitos.Moribundo.Estable"));
+    await actor.setFlag(SYSTEM, "estabilizado", true);
+  } else notes.push(game.i18n.localize("Hitos.Moribundo.Aguanta"));
+  return postCard(actor, {
+    actorUuid: actor.uuid, title: game.i18n.localize("Hitos.Moribundo.Titulo"),
+    subtitle: actor.name, dice, mods: [{ label: game.i18n.localize("Hitos.Aguante"), value: stat }], total, modTotal: stat,
+    crit, difficulty: 15, success, margin: total - 15, notes
+  }, roll);
+}
+
+/** Al empezar el turno de un personaje moribundo, el director recibe el aviso con el botón de la prueba. */
+export async function promptDying(combat) {
+  const actor = combat.combatant?.actor;
+  if (!actor || currentGame().engine === "taura" || actor.type === "vehicle") return;
+  const s = actor.system;
+  if (!s.resistencia || toInt(s.resistencia.value) < toInt(s.resistencia.max) || actor.getFlag(SYSTEM, "estabilizado")) return;
+  if (actor.statuses?.has("dead")) return;
+  const whisper = new Set(game.users.filter(u => u.isGM).map(u => u.id));
+  for (const u of game.users) if (actor.testUserPermission(u, "OWNER")) whisper.add(u.id);
+  return ChatMessage.create({
+    speaker: ChatMessage.getSpeaker({ actor }), whisper: Array.from(whisper),
+    flags: { [SYSTEM]: { dyingPrompt: true } },
+    content: `<div class="hitos-card hitos-theme-${currentGame().theme} is-fumble"><header class="hitos-card__head"><h3><i class="fa-solid fa-heart-crack"></i> ${game.i18n.localize("Hitos.Moribundo.Titulo")}</h3>
+      <span class="hitos-card__sub">${actor.name}</span></header>
+      <p class="hitos-card__note">${game.i18n.localize("Hitos.Moribundo.Aviso")}</p>
+      <div class="hitos-card__buttons"><button type="button" data-hitos-action="dying" data-uuid="${actor.uuid}"><i class="fa-solid fa-dice-d10"></i> ${game.i18n.localize("Hitos.Moribundo.Tirar")}</button></div></div>`
+  });
+}
+
+/**
  * Exposición al terror (Cultos, salud mental): prueba de Entereza contra la dificultad del nivel.
  * Con `murmullo` (Mundo roto) la dificultad sube +1 por cada exposición anterior en la misma zona
  * y, si el personaje pierde toda su Estabilidad mental, gana un punto de Murmullo.
@@ -1106,6 +1152,11 @@ export function onRenderChatMessage(message, html) {
         const actor = defaultActor();
         if (!actor) return ui.notifications.warn(game.i18n.localize("Hitos.Enfrentada.SinActor"));
         return rollTerror(actor, flags.terrorPrompt, { source: flags.source });
+      }
+      if (action === "dying") {
+        const actor = await fromUuid(el.dataset.uuid);
+        if (!actor?.isOwner) return ui.notifications.warn(game.i18n.localize("Hitos.Socket.NoPropietario"));
+        return rollDyingTest(actor);
       }
       if (action === "endure") {
         const actor = await fromUuid(el.dataset.uuid);

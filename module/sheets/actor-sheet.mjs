@@ -301,7 +301,7 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
         const boxes = Array.from({ length: Math.max(0, toInt(c.max)) }, (_, i) => ({ index: i, filled: i < toInt(c.value) }));
         out.push({ key, kind: "boxes", path: `system.taura.${key}`, label: game.i18n.localize(`Hitos.Taura.${key.charAt(0).toUpperCase() + key.slice(1)}`), value: c.value, max: c.max, boxes, hint: game.i18n.localize(`Hitos.Taura.Hint.${key}`) });
       } else if (key === "humanidad") {
-        out.push({ key, kind: "humanidad", humanidad: s.humanidad.value, transhumanismo: s.humanidad.transhumanismo, ajuste: s.humanidad._source?.ajuste ?? s.humanidad.ajuste, diferencia: s.humanidad.diferencia, warning: s.humanidad.diferencia <= 0 });
+        out.push({ key, kind: "humanidad", humanidad: s.humanidad.value, transhumanismo: s.humanidad.transhumanismo, ajuste: s.humanidad._source?.ajuste ?? s.humanidad.ajuste, diferencia: s.humanidad.diferencia, warning: s.humanidad.estado !== "cuerdo", estado: game.i18n.localize(`Hitos.Ciberneurosis.${s.humanidad.estado ?? "cuerdo"}`), efecto: game.i18n.localize(`Hitos.Ciberneurosis.Efecto.${s.humanidad.estado ?? "cuerdo"}`) });
       } else if (key === "cobertura") {
         out.push({ key, kind: "pair", label: game.i18n.localize("Hitos.Contador.cobertura"), path: "system.cobertura", value: s.cobertura.value, max: s.cobertura.max });
       } else {

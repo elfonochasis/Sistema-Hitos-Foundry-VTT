@@ -121,7 +121,7 @@
           </div>
           {{/with}}
           <label>{{localize "Hitos.Ajuste"}} <input type="number" name="system.humanidad.ajuste" value="{{ajuste}}"/></label>
-          {{#if warning}}<span class="hitos-warning"><i class="fa-solid fa-triangle-exclamation"></i> {{localize "Hitos.Ciberneurosis"}}</span>{{/if}}
+          {{#if warning}}<span class="hitos-warning" data-tooltip="{{efecto}}"><i class="fa-solid fa-triangle-exclamation"></i> {{estado}}</span>{{/if}}
         </div>
         {{/if}}
       {{/each}}
