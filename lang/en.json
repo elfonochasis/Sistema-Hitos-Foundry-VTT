@@ -456,5 +456,8 @@
   "Hitos.Vehiculo.Deteriorado": "Wrecked",
   "Hitos.Vehiculo.Siniestro": "Write-off",
   "Hitos.Vehiculo.DanioContra": "against vehicles",
-  "Hitos.Vehiculo.Hint": "Endurance = Structure + Size; Resistance = Endurance × 3. Damage ≥ Endurance: Endurance test at 12 or lose all Resistance. Weapons deal one damage level less against vehicles."
+  "Hitos.Vehiculo.Hint": "Endurance = Structure + Size; Resistance = Endurance × 3. Damage ≥ Endurance: Endurance test at 12 or lose all Resistance. Weapons deal one damage level less against vehicles.",
+  "Hitos.Settings.CompendiumLanguage.Name": "Compendium language",
+  "Hitos.Settings.CompendiumLanguage.Hint": "The compendiums are written in Spanish; choose another language to see their translation (proper names and some game terms stay in the original).",
+  "Hitos.Settings.CompendiumLanguage.Auto": "Follow Foundry's language"
 }

@@ -1,0 +1,126 @@
+{
+ "2ee29c227f2cf51d": {
+  "name": "Light melee weapon",
+  "fields": {
+   "system.description": "<p>Small, easily concealed weapons: knives, switchblades, knuckledusters or a taser.</p><p><b>Damage:</b> C. <b>Aspects:</b> Knives, knuckledusters, taser.</p><p><i>Damage in Hitos notation: m (low die), C (central) and M (high die) of the attack roll, which can be combined (mM, CM, mCM). «+1d», «+2d»… add extra dice. The attacker's damage bonus is added and the target's DR reduces it.</i></p>",
+   "system.aspectos": "Knives, knuckledusters, taser",
+   "system.fuente": "Unrealms, p. 47"
+  }
+ },
+ "762231ec0c99ded6": {
+  "name": "Melee weapon",
+  "fields": {
+   "system.description": "<p>Swords, axes, bats, clubs and weapons of a similar size.</p><p><b>Damage:</b> M. <b>Aspects:</b> Swords, axes, bats, clubs.</p><p><i>Damage in Hitos notation: m (low die), C (central) and M (high die) of the attack roll, which can be combined (mM, CM, mCM). «+1d», «+2d»… add extra dice. The attacker's damage bonus is added and the target's DR reduces it.</i></p>",
+   "system.aspectos": "Swords, axes, bats, clubs",
+   "system.fuente": "Unrealms, p. 47"
+  }
+ },
+ "4a92e9db0260f0f5": {
+  "name": "Large firearm (rocket launcher, machine gun, grenades)",
+  "fields": {
+   "system.description": "<p>Heavy or explosive weaponry that can affect an area.</p><p><b>Damage:</b> mCM. <b>Aspects:</b> Area damage.</p><p><i>Damage in Hitos notation: m (low die), C (central) and M (high die) of the attack roll, which can be combined (mM, CM, mCM). «+1d», «+2d»… add extra dice. The attacker's damage bonus is added and the target's DR reduces it.</i></p>",
+   "system.aspectos": "Area damage",
+   "system.fuente": "Unrealms, p. 47"
+  }
+ },
+ "a15d72f2efc0fa6b": {
+  "name": "Medium firearm (rifle, submachine gun, shotgun)",
+  "fields": {
+   "system.description": "<p>Long arms and submachine guns: powerful and loud.</p><p><b>Damage:</b> CM. <b>Aspects:</b> Loud.</p><p><i>Damage in Hitos notation: m (low die), C (central) and M (high die) of the attack roll, which can be combined (mM, CM, mCM). «+1d», «+2d»… add extra dice. The attacker's damage bonus is added and the target's DR reduces it.</i></p>",
+   "system.aspectos": "Loud",
+   "system.fuente": "Unrealms, p. 47"
+  }
+ },
+ "170779eb02034f90": {
+  "name": "Small firearm (pistol)",
+  "fields": {
+   "system.description": "<p>Pistols and revolvers: easy to hide.</p><p><b>Damage:</b> mM. <b>Aspects:</b> Can be concealed.</p><p><i>Damage in Hitos notation: m (low die), C (central) and M (high die) of the attack roll, which can be combined (mM, CM, mCM). «+1d», «+2d»… add extra dice. The attacker's damage bonus is added and the target's DR reduces it.</i></p>",
+   "system.aspectos": "Can be concealed",
+   "system.fuente": "Unrealms, p. 47"
+  }
+ },
+ "98781fa6e51b94c6": {
+  "name": "Riot armour or chainmail",
+  "fields": {
+   "system.description": "<p>Body protection designed for close combat.</p><p><b>DR:</b> 4.</p><p><i>Damage Resistance (DR) is subtracted from every hit taken while the protection is equipped.</i></p>",
+   "system.fuente": "Unrealms, p. 47"
+  }
+ },
+ "36ff91ad173d2181": {
+  "name": "Small animal or swarm attack",
+  "fields": {
+   "system.description": "<p>Stings, scratches or bites from tiny creatures. Only deals 1 point, but in numbers it can be lethal.</p><p><b>Damage:</b> 1. <b>Aspects:</b> Harmless unless in numbers.</p><p><i>Damage in Hitos notation: m (low die), C (central) and M (high die) of the attack roll, which can be combined (mM, CM, mCM). «+1d», «+2d»… add extra dice. The attacker's damage bonus is added and the target's DR reduces it.</i></p>",
+   "system.aspectos": "Harmless unless in numbers",
+   "system.fuente": "Unrealms, p. 47"
+  }
+ },
+ "b06356dd681bd62a": {
+  "name": "Unarmed attack",
+  "fields": {
+   "system.description": "<p>Punches, kicks, headbutts or grapples.</p><p><b>Damage:</b> m. <b>Aspects:</b> Fists; Kicks.</p><p><i>Damage in Hitos notation: m (low die), C (central) and M (high die) of the attack roll, which can be combined (mM, CM, mCM). «+1d», «+2d»… add extra dice. The attacker's damage bonus is added and the target's DR reduces it.</i></p>",
+   "system.aspectos": "Fists; Kicks",
+   "system.fuente": "Unrealms, p. 47"
+  }
+ },
+ "b441b867f51a4c8f": {
+  "name": "Light tank cannon",
+  "fields": {
+   "system.description": "<p>Vehicle weaponry, meant to fight other vehicles.</p><p><b>Damage:</b> mCM+1d. <b>Aspects:</b> Against vehicles.</p><p><i>Damage in Hitos notation: m (low die), C (central) and M (high die) of the attack roll, which can be combined (mM, CM, mCM). «+1d», «+2d»… add extra dice. The attacker's damage bonus is added and the target's DR reduces it.</i></p>",
+   "system.aspectos": "Against vehicles",
+   "system.fuente": "Unrealms, p. 47"
+  }
+ },
+ "f36c56f100db80fe": {
+  "name": "Heavy cannon",
+  "fields": {
+   "system.description": "<p>Large-calibre artillery against armour and fortifications.</p><p><b>Damage:</b> mCM+2d. <b>Aspects:</b> Against vehicles.</p><p><i>Damage in Hitos notation: m (low die), C (central) and M (high die) of the attack roll, which can be combined (mM, CM, mCM). «+1d», «+2d»… add extra dice. The attacker's damage bonus is added and the target's DR reduces it.</i></p>",
+   "system.aspectos": "Against vehicles",
+   "system.fuente": "Unrealms, p. 47"
+  }
+ },
+ "b4e279a478f745ac": {
+  "name": "Motorcycle helmet or great helm",
+  "fields": {
+   "system.description": "<p>Head protection.</p><p><b>DR:</b> 2.</p><p><i>Damage Resistance (DR) is subtracted from every hit taken while the protection is equipped.</i></p>",
+   "system.fuente": "Unrealms, p. 47"
+  }
+ },
+ "0db1fc66e35e06c7": {
+  "name": "Bulletproof vest or full medieval armour",
+  "fields": {
+   "system.description": "<p>Heavy protection: very effective, but it hampers movement.</p><p><b>DR:</b> 8 · aspects «Heavy» and «Cumbersome».</p><p><i>Damage Resistance (DR) is subtracted from every hit taken while the protection is equipped.</i></p>",
+   "system.aspectos": "Heavy; Cumbersome",
+   "system.fuente": "Unrealms, p. 47"
+  }
+ },
+ "5c7ff11193829f57": {
+  "name": "Kevlar vest or mail shirt",
+  "fields": {
+   "system.description": "<p>Light torso protection, effective against impacts and cuts.</p><p><b>DR:</b> 6.</p><p><i>Damage Resistance (DR) is subtracted from every hit taken while the protection is equipped.</i></p>",
+   "system.fuente": "Unrealms, p. 47"
+  }
+ },
+ "8b5f20cf15cdf5b8": {
+  "name": "Thick jacket or leather coat",
+  "fields": {
+   "system.description": "<p>Sturdy clothing that softens blows and scratches.</p><p><b>DR:</b> 1.</p><p><i>Damage Resistance (DR) is subtracted from every hit taken while the protection is equipped.</i></p>",
+   "system.fuente": "Unrealms, p. 47"
+  }
+ },
+ "6476e7d20e9117ec": {
+  "name": "Howitzer shell or missile",
+  "fields": {
+   "system.description": "<p>Artillery shells or missiles with area damage.</p><p><b>Damage:</b> mCM+3d. <b>Aspects:</b> Area damage.</p><p><i>Damage in Hitos notation: m (low die), C (central) and M (high die) of the attack roll, which can be combined (mM, CM, mCM). «+1d», «+2d»… add extra dice. The attacker's damage bonus is added and the target's DR reduces it.</i></p>",
+   "system.aspectos": "Area damage",
+   "system.fuente": "Unrealms, p. 47"
+  }
+ },
+ "c5f8a5e91e16fece": {
+  "name": "Full kevlar suit",
+  "fields": {
+   "system.description": "<p>Full-body military or police protection; heavy and cumbersome.</p><p><b>DR:</b> 10 · aspects «Heavy» and «Cumbersome».</p><p><i>Damage Resistance (DR) is subtracted from every hit taken while the protection is equipped.</i></p>",
+   "system.aspectos": "Heavy; Cumbersome",
+   "system.fuente": "Unrealms, p. 47"
+  }
+ }
+}

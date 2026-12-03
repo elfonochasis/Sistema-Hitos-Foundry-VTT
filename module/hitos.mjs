@@ -20,6 +20,7 @@ import { registerSocket, onSocket, isResponsibleGM } from "./socket.mjs";
 import { registerEnrichers } from "./enrichers.mjs";
 import { registerIntegrations } from "./integrations.mjs";
 import { registerHandlebars } from "./helpers/handlebars.mjs";
+import { loadCompendiumTranslations, applyCompendiumTranslations } from "./compendium-i18n.mjs";
 import { runMigrations } from "./migration.mjs";
 
 Hooks.once("init", () => {
@@ -39,6 +40,7 @@ Hooks.once("init", () => {
   };
 
   registerSettings();
+  loadCompendiumTranslations();
   const g = currentGame();
 
   // Documentos y modelos de datos
@@ -104,6 +106,7 @@ Hooks.once("init", () => {
 });
 
 Hooks.once("setup", () => {
+  applyCompendiumTranslations();
   registerSocket();
   Drama.registerDrama();
   onSocket("applyDamage", msg => {

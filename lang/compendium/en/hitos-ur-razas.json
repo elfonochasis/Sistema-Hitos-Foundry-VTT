@@ -1,0 +1,211 @@
+{
+ "4db71fb86d976de7": {
+  "fields": {
+   "system.description": "<p>Reddish-skinned beings with horns, tails or hooves who inspired the demons of many cultures. Serious, calculating and introspective, they prefer to pull the strings from the shadows in offices and boardrooms.</p><ul><li><b>Unreal attribute:</b> Intellect or Reflexes (2 extra points at creation, maximum 12).</li><li><b>Common racial trait:</b> Natural weapon (horns) — Horns, claws, jaws, a stinger or similar: attacks as with a light melee weapon (C damage unless stated).</li></ul><h3>Racial traits (choose one at creation; the rest are gained with experience)</h3><ul><li><b>Gliding wings:</b> Leather or feathered wings to glide from heights without falling damage; while gliding, jumps three times the normal distance.</li><li><b>Elemental attack (fire breath):</b> (Requires Drama or exhausting the aspect.) Breath or gaze of an element chosen at character creation, in a 3 m area: those affected roll Reflexes + Fitness at 16; if they beat it they suffer m, otherwise M.</li><li><b>Tail:</b> A prehensile tail (it holds but does not manipulate) that also serves as a natural weapon dealing C damage.</li><li><b>Hide in the shadows:</b> (Requires Drama or exhausting the aspect.) Melts into the darkness: positive aspect in dim light for as many rounds as their Willpower.</li><li><b>Short-range teleport:</b> (Requires Drama or exhausting the aspect.) Teleports to a visible spot within Intellect + 3 metres.</li><li><b>Low-light vision:</b> Sees clearly in the faintest light, but nothing in total darkness.</li></ul><h3>Racial flaw (one)</h3><ul><li><b>Stench of sulphur:</b> A smell that gives a negative aspect in all their interactions.</li><li><b>Animals hate them:</b> Animals get agitated around them and may attack if they come within 5 m.</li></ul><p><b>Typical aspects:</b> Stern, Intimidating, Introspective, Deep voice.</p><p><i>Traits marked «requires Drama» are activated by spending a drama point or exhausting the aspect. When a flaw gives a negative aspect, the m die is used in the affected rolls (or C if a positive aspect is activated at the same time).</i></p>",
+   "system.rasgos": "Gliding wings, Elemental attack (fire breath), Tail, Hide in the shadows, Short-range teleport, Low-light vision",
+   "system.taras": "Stench of sulphur or Animals hate them",
+   "system.caracteristica": "Intellect or Reflexes",
+   "system.rasgoComun": "Natural weapon (horns)",
+   "system.ejemplos": "Stern, Intimidating, Introspective, Deep voice",
+   "system.fuente": "Unrealms, p. 24"
+  }
+ },
+ "7172649d059d7376": {
+  "name": "Misfits",
+  "fields": {
+   "system.description": "<p>Unreals of any race whom the Weave's pattern fails to hide completely. Their appearance unsettles humans, they live on the margins in the worst neighbourhoods and the AIT watches them closely.</p><ul><li><b>Unreal attribute:</b> Strength (2 extra points at creation, maximum 12).</li><li><b>Common racial trait:</b> Non-human heritage — Inherits a racial trait from the race of their unreal parent.</li></ul><h3>Racial traits (choose one at creation; the rest are gained with experience)</h3><ul><li><b>Tail:</b> A prehensile tail (it holds but does not manipulate) that also serves as a natural weapon dealing C damage.</li><li><b>Fury:</b> Fights with superhuman rage: unarmed, deals C damage, as with a melee weapon.</li><li><b>Additional limbs:</b> More arms or legs: carries more, acts faster or does things at once (like reloading for free); agreed with the GM.</li><li><b>Underground orientation:</b> Underground, they always know the time of day, where north is and how to get back.</li><li><b>Low-light vision:</b> Sees clearly in the faintest light, but nothing in total darkness.</li><li><b>360° vision:</b> A complete field of vision: it is almost impossible to surprise them.</li></ul><h3>Racial flaw (one)</h3><ul><li><b>Belligerent:</b> Solves everything with fists or bullets; receives a negative aspect when they must hold back.</li><li><b>Outcast:</b> Receives a second complication that the GM uses without granting Drama.</li></ul><p><b>Typical aspects:</b> Smelly, Distrustful, Unsettling, Introverted, Surly.</p><p><i>Traits marked «requires Drama» are activated by spending a drama point or exhausting the aspect. When a flaw gives a negative aspect, the m die is used in the affected rolls (or C if a positive aspect is activated at the same time).</i></p>",
+   "system.rasgos": "Tail, Fury, Additional limbs, Underground orientation, Low-light vision, 360° vision",
+   "system.taras": "Belligerent or Outcast",
+   "system.caracteristica": "Strength",
+   "system.rasgoComun": "Non-human heritage",
+   "system.ejemplos": "Smelly, Distrustful, Unsettling, Introverted, Surly",
+   "system.fuente": "Unrealms, p. 24"
+  }
+ },
+ "bbfc7c76e30ad2cf": {
+  "fields": {
+   "system.description": "<p>An example race created with the custom race rules: almost featureless beings with grey or ivory skin, able to take on any appearance. Born spies and infiltrators.</p><ul><li><b>Unreal attribute:</b> Intellect or Reflexes (2 extra points at creation, maximum 12).</li><li><b>Common racial trait:</b> Change own appearance — (Requires Drama or exhausting the aspect.) Takes any humanoid form of similar mass, voice included, without a pattern; lasts 10 minutes per point of Willpower. An eye needs an average test to see their real form.</li></ul><h3>Racial traits (choose one at creation; the rest are gained with experience)</h3><ul><li><b>Nondescript:</b> An ordinary, easily forgotten appearance: slips in almost anywhere and witnesses cannot describe them.</li><li><b>Camouflage:</b> (Requires Drama or exhausting the aspect.) Takes on the colour and texture of the surroundings: their stealth tests benefit as if they had spent a drama point for as many rounds as their Willpower.</li><li><b>Eidetic memory:</b> Remembers exactly everything they have seen, heard or read.</li><li><b>Polyglot:</b> Understands and speaks any language they hear.</li><li><b>Telepathy:</b> Mental communication with creatures they can see or that can see them.</li><li><b>Low-light vision:</b> Sees clearly in the faintest light, but nothing in total darkness.</li></ul><h3>Racial flaw (one)</h3><ul><li><b>Animals hate them:</b> Animals get agitated around them and may attack if they come within 5 m.</li><li><b>Complicated life:</b> Receives a second complication that grants no Drama when activated.</li></ul><p><b>Typical aspects:</b> Curious, Deceitful, Elusive, Manipulative, Nomad.</p><p><i>Traits marked «requires Drama» are activated by spending a drama point or exhausting the aspect. When a flaw gives a negative aspect, the m die is used in the affected rolls (or C if a positive aspect is activated at the same time).</i></p>",
+   "system.rasgos": "Nondescript, Camouflage, Eidetic memory, Polyglot, Telepathy, Low-light vision",
+   "system.taras": "Animals hate them or Complicated life",
+   "system.caracteristica": "Intellect or Reflexes",
+   "system.rasgoComun": "Change own appearance",
+   "system.ejemplos": "Curious, Deceitful, Elusive, Manipulative, Nomad",
+   "system.fuente": "Unrealms, p. 32"
+  }
+ },
+ "db9a11cc464d0364": {
+  "name": "Dwarves",
+  "fields": {
+   "system.description": "<p>Short, sturdy and proud of their beards. They gather in clans or sworn brotherhoods, love motorbikes, rock and a good fight, and have their great nation in Svartholm (Norway).</p><ul><li><b>Unreal attribute:</b> Strength (2 extra points at creation, maximum 12).</li><li><b>Common racial trait:</b> Sturdy — Never suffers massive damage.</li></ul><h3>Racial traits (choose one at creation; the rest are gained with experience)</h3><ul><li><b>Fury:</b> Fights with superhuman rage: unarmed, deals C damage, as with a melee weapon.</li><li><b>Iron liver:</b> Drinks without consequences and resists ingested poisons at one difficulty category lower (minimum 8).</li><li><b>Additional combat manoeuvre:</b> Gets 4 extra points in a Combat skill.</li><li><b>Underground orientation:</b> Underground, they always know the time of day, where north is and how to get back.</li><li><b>Persevering:</b> Cumulative +1 for each retry of a failed test (maximum half their Willpower).</li><li><b>Darkvision:</b> Sees perfectly in total darkness, in black and white.</li></ul><h3>Racial flaw (one)</h3><ul><li><b>Difficult character:</b> Their personality is offensive: negative aspect in all their interactions.</li><li><b>Square:</b> Their Drama is reduced by 1 point.</li></ul><p><b>Typical aspects:</b> Bearded, Belligerent, Honourable, Loud, Stubborn.</p><p><i>Traits marked «requires Drama» are activated by spending a drama point or exhausting the aspect. When a flaw gives a negative aspect, the m die is used in the affected rolls (or C if a positive aspect is activated at the same time).</i></p>",
+   "system.rasgos": "Fury, Iron liver, Additional combat manoeuvre, Underground orientation, Persevering, Darkvision",
+   "system.taras": "Difficult character or Square",
+   "system.caracteristica": "Strength",
+   "system.rasgoComun": "Sturdy",
+   "system.ejemplos": "Bearded, Belligerent, Honourable, Loud, Stubborn",
+   "system.fuente": "Unrealms, p. 24"
+  }
+ },
+ "abbcd04410ec8004": {
+  "name": "Ferals",
+  "fields": {
+   "system.description": "<p>Feline or canine humanoids, covered in fur, with claws, snouts and tails: the origin of werewolves and berserkers. They think in terms of predator and prey and always seek to be the alpha.</p><ul><li><b>Unreal attribute:</b> Reflexes (2 extra points at creation, maximum 12).</li><li><b>Common racial trait:</b> Natural armour (fur) — Scales, fur, chitin or hardened skin: +2 to DR unless stated otherwise.</li></ul><h3>Racial traits (choose one at creation; the rest are gained with experience)</h3><ul><li><b>Jaws:</b> Horns, claws, jaws, a stinger or similar: attacks as with a light melee weapon (C damage unless stated).</li><li><b>Fury:</b> Fights with superhuman rage: unarmed, deals C damage, as with a melee weapon.</li><li><b>Claws:</b> Horns, claws, jaws, a stinger or similar: attacks as with a light melee weapon (C damage unless stated).</li><li><b>Leaves no trace:</b> Leaves no trail and makes no noise when moving: positive aspect on stealth tests.</li><li><b>Smell:</b> Uses smell as if it were sight: recognises people by their scent and finds their way blind.</li><li><b>Low-light vision:</b> Sees clearly in the faintest light, but nothing in total darkness.</li></ul><h3>Racial flaw (one)</h3><ul><li><b>Animals hate them:</b> Animals get agitated around them and may attack if they come within 5 m.</li><li><b>Sensitive nose:</b> Negative aspect against strong smells.</li></ul><p><b>Typical aspects:</b> Predator, Gregarious, Intimidating, Irascible, Violent.</p><p><i>Traits marked «requires Drama» are activated by spending a drama point or exhausting the aspect. When a flaw gives a negative aspect, the m die is used in the affected rolls (or C if a positive aspect is activated at the same time).</i></p>",
+   "system.rasgos": "Jaws, Fury, Claws, Leaves no trace, Smell, Low-light vision",
+   "system.taras": "Animals hate them or Sensitive nose",
+   "system.caracteristica": "Reflexes",
+   "system.rasgoComun": "Natural armour (fur)",
+   "system.ejemplos": "Predator, Gregarious, Intimidating, Irascible, Violent",
+   "system.fuente": "Unrealms, p. 25"
+  },
+  "effects": {
+   "180eb89379026f86": {
+    "name": "Natural armour (fur)"
+   }
+  }
+ },
+ "584a16f583520651": {
+  "name": "Humans",
+  "fields": {
+   "system.description": "<p>The vast majority of the population and the reason for the Great Sham. They can be anything, and among them are sometimes born the «eyes», able to see through the Weave.</p><ul><li><b>Unreal attribute:</b> None (2 extra points at creation, maximum 12).</li><li><b>Common racial trait:</b> Master of their destiny — Starts with 5 Drama points.</li></ul><h3>Racial traits (choose one at creation; the rest are gained with experience)</h3><ul><li><b>Nondescript:</b> An ordinary, easily forgotten appearance: slips in almost anywhere and witnesses cannot describe them.</li><li><b>Nimble fingers:</b> Positive aspect on manual dexterity tests.</li><li><b>Additional combat manoeuvre:</b> Gets 4 extra points in a Combat skill.</li><li><b>Persevering:</b> Cumulative +1 for each retry of a failed test (maximum half their Willpower).</li><li><b>Eye:</b> Humans only. Perceives reality as it is, without the Weave's cover or illusion glyphs. As an extra trait it costs 2 Drama points.</li></ul><p><b>Typical aspects:</b> Adaptable, Passionate, Unpredictable, Racist.</p><p><i>Traits marked «requires Drama» are activated by spending a drama point or exhausting the aspect. When a flaw gives a negative aspect, the m die is used in the affected rolls (or C if a positive aspect is activated at the same time).</i></p>",
+   "system.rasgos": "Nondescript, Nimble fingers, Additional combat manoeuvre, Persevering, Eye",
+   "system.caracteristica": "None",
+   "system.rasgoComun": "Master of their destiny",
+   "system.ejemplos": "Adaptable, Passionate, Unpredictable, Racist",
+   "system.fuente": "Unrealms, p. 25"
+  }
+ },
+ "99f48fc94f7c81d6": {
+  "name": "Immortals",
+  "fields": {
+   "system.description": "<p>Born to human parents, hairless and with skin of impossible hues, they stop ageing in adulthood. Over the centuries they become calm and patient; many were worshipped as gods.</p><ul><li><b>Unreal attribute:</b> Intellect (2 extra points at creation, maximum 12).</li><li><b>Common racial trait:</b> Immortal — Does not age or die of natural causes.</li></ul><h3>Racial traits (choose one at creation; the rest are gained with experience)</h3><ul><li><b>Arcanotech affinity:</b> Willpower counts double when calculating cover points.</li><li><b>Nondescript:</b> An ordinary, easily forgotten appearance: slips in almost anywhere and witnesses cannot describe them.</li><li><b>Eidetic memory:</b> Remembers exactly everything they have seen, heard or read.</li><li><b>Memory of past lives:</b> Once between long rests, rerolls a roll they take part in, adding their Intellect.</li><li><b>Telepathy:</b> Mental communication with creatures they can see or that can see them.</li></ul><h3>Racial flaw (one)</h3><ul><li><b>Square:</b> Their Drama is reduced by 1 point.</li><li><b>Complicated life:</b> Receives a second complication that grants no Drama when activated.</li></ul><p><b>Typical aspects:</b> Calm, Dispassionate, Observant, Far-sighted, Thoughtful.</p><p><i>Traits marked «requires Drama» are activated by spending a drama point or exhausting the aspect. When a flaw gives a negative aspect, the m die is used in the affected rolls (or C if a positive aspect is activated at the same time).</i></p>",
+   "system.rasgos": "Arcanotech affinity, Nondescript, Eidetic memory, Memory of past lives, Telepathy",
+   "system.taras": "Square or Complicated life",
+   "system.caracteristica": "Intellect",
+   "system.rasgoComun": "Immortal",
+   "system.ejemplos": "Calm, Dispassionate, Observant, Far-sighted, Thoughtful",
+   "system.fuente": "Unrealms, p. 26"
+  }
+ },
+ "14886426aa4a62e6": {
+  "name": "Insectoids",
+  "fields": {
+   "system.description": "<p>Beings of insectoid or arachnid appearance, with chitin, extra limbs and sometimes wings. Highly hierarchical among their own and predatory with others; their jerky movements make anyone nervous.</p><ul><li><b>Unreal attribute:</b> Strength or Reflexes (2 extra points at creation, maximum 12).</li><li><b>Common racial trait:</b> Chitinous natural armour — </li></ul><h3>Racial traits (choose one at creation; the rest are gained with experience)</h3><ul><li><b>Gliding wings:</b> Leather or feathered wings to glide from heights without falling damage; while gliding, jumps three times the normal distance.</li><li><b>Natural weapon (stinger):</b> Horns, claws, jaws, a stinger or similar: attacks as with a light melee weapon (C damage unless stated).</li><li><b>Natural weapon (serrated limbs):</b> Horns, claws, jaws, a stinger or similar: attacks as with a light melee weapon (C damage unless stated).</li><li><b>Hard to kill:</b> Suffers no penalty for being wounded; only when incapacitated.</li><li><b>Additional limbs:</b> More arms or legs: carries more, acts faster or does things at once (like reloading for free); agreed with the GM.</li><li><b>Climb like a spider:</b> Sticks to any surface and moves along it without tests.</li><li><b>360° vision:</b> A complete field of vision: it is almost impossible to surprise them.</li></ul><h3>Racial flaw (one)</h3><ul><li><b>Difficult character:</b> Their personality is offensive: negative aspect in all their interactions.</li><li><b>Bane substance:</b> A substance (silver, cold iron, salt…) gives them a negative aspect and deals double damage to them.</li></ul><p><b>Typical aspects:</b> Hunter, Gregarious, Hyperactive, Unsettling, Restless, Nervous.</p><p><i>Traits marked «requires Drama» are activated by spending a drama point or exhausting the aspect. When a flaw gives a negative aspect, the m die is used in the affected rolls (or C if a positive aspect is activated at the same time).</i></p>",
+   "system.rasgos": "Gliding wings, Natural weapon (stinger), Natural weapon (serrated limbs), Hard to kill, Additional limbs, Climb like a spider, 360° vision",
+   "system.taras": "Difficult character or Bane substance",
+   "system.caracteristica": "Strength or Reflexes",
+   "system.rasgoComun": "Chitinous natural armour",
+   "system.ejemplos": "Hunter, Gregarious, Hyperactive, Unsettling, Restless, Nervous",
+   "system.fuente": "Unrealms, p. 26"
+  },
+  "effects": {
+   "f188bf67f87874e6": {
+    "name": "Chitinous natural armour"
+   }
+  }
+ },
+ "b9aacf07ee28ef39": {
+  "name": "Kelonians",
+  "fields": {
+   "system.description": "<p>Scale-covered reptilians, sometimes with wings or tails, of Mediterranean origin. Proud and morally firm, they abound in law enforcement; fast by day and sluggish at night.</p><ul><li><b>Unreal attribute:</b> Strength or Reflexes (2 extra points at creation, maximum 12).</li><li><b>Common racial trait:</b> Natural armour (scales) — Scales, fur, chitin or hardened skin: +2 to DR unless stated otherwise.</li></ul><h3>Racial traits (choose one at creation; the rest are gained with experience)</h3><ul><li><b>Gliding wings:</b> Leather or feathered wings to glide from heights without falling damage; while gliding, jumps three times the normal distance.</li><li><b>Elemental attack (breath):</b> (Requires Drama or exhausting the aspect.) Breath or gaze of an element chosen at character creation, in a 3 m area: those affected roll Reflexes + Fitness at 16; if they beat it they suffer m, otherwise M.</li><li><b>Camouflage:</b> (Requires Drama or exhausting the aspect.) Takes on the colour and texture of the surroundings: their stealth tests benefit as if they had spent a drama point for as many rounds as their Willpower.</li><li><b>Tail:</b> A prehensile tail (it holds but does not manipulate) that also serves as a natural weapon dealing C damage.</li><li><b>Horns:</b> Natural weapon dealing C damage.</li><li><b>Venomous blood:</b> Their blood is noxious: after suffering a wound they can deal m damage with a successful attack.</li></ul><h3>Racial flaw (one)</h3><ul><li><b>Excessive morality:</b> Negative aspect on Subterfuge tests or immoral or illegal actions.</li><li><b>Need for sun:</b> Negative aspect when away from sunlight.</li></ul><p><b>Typical aspects:</b> Altruistic, Trustworthy, Direct, Honourable, Proud.</p><p><i>Traits marked «requires Drama» are activated by spending a drama point or exhausting the aspect. When a flaw gives a negative aspect, the m die is used in the affected rolls (or C if a positive aspect is activated at the same time).</i></p>",
+   "system.rasgos": "Gliding wings, Elemental attack (breath), Camouflage, Tail, Horns, Venomous blood",
+   "system.taras": "Excessive morality or Need for sun",
+   "system.caracteristica": "Strength or Reflexes",
+   "system.rasgoComun": "Natural armour (scales)",
+   "system.ejemplos": "Altruistic, Trustworthy, Direct, Honourable, Proud",
+   "system.fuente": "Unrealms, p. 27"
+  },
+  "effects": {
+   "fa88cac016cc349f": {
+    "name": "Natural armour (scales)"
+   }
+  }
+ },
+ "8d33dd9cc35fecc2": {
+  "name": "Mechans",
+  "fields": {
+   "system.description": "<p>Arcanotech constructs endowed with life and free will. Logical and pragmatic, they can be centuries old and «reproduce» by building an improved version of themselves.</p><ul><li><b>Unreal attribute:</b> Intellect (2 extra points at creation, maximum 12).</li><li><b>Common racial trait:</b> Autonomy — Does not need to eat, drink, sleep or breathe, does not tire, does not fall ill and cannot be poisoned.</li></ul><h3>Racial traits (choose one at creation; the rest are gained with experience)</h3><ul><li><b>Arcanotech affinity:</b> Willpower counts double when calculating cover points.</li><li><b>Natural armour (mechanical body):</b> Scales, fur, chitin or hardened skin: +2 to DR unless stated otherwise.</li><li><b>Hard to kill:</b> Suffers no penalty for being wounded; only when incapacitated.</li><li><b>Eidetic memory:</b> Remembers exactly everything they have seen, heard or read.</li><li><b>Additional limbs:</b> More arms or legs: carries more, acts faster or does things at once (like reloading for free); agreed with the GM.</li><li><b>Sturdy:</b> Never suffers massive damage.</li></ul><h3>Racial flaw (one)</h3><ul><li><b>Difficult character:</b> Their personality is offensive: negative aspect in all their interactions.</li><li><b>Animals hate them:</b> Animals get agitated around them and may attack if they come within 5 m.</li></ul><p><b>Typical aspects:</b> Reliable, Insensitive, Logical, Predictable, Self-assured.</p><p><i>Traits marked «requires Drama» are activated by spending a drama point or exhausting the aspect. When a flaw gives a negative aspect, the m die is used in the affected rolls (or C if a positive aspect is activated at the same time).</i></p>",
+   "system.rasgos": "Arcanotech affinity, Natural armour (mechanical body), Hard to kill, Eidetic memory, Additional limbs, Sturdy",
+   "system.taras": "Difficult character or Animals hate them",
+   "system.caracteristica": "Intellect",
+   "system.rasgoComun": "Autonomy",
+   "system.ejemplos": "Reliable, Insensitive, Logical, Predictable, Self-assured",
+   "system.fuente": "Unrealms, p. 28"
+  }
+ },
+ "848acec1d8ae901f": {
+  "name": "Halflings",
+  "fields": {
+   "system.description": "<p>Goblins, gnomes and halflings: small, pointy-eared and quick-handed. Curious and restless, they often use childlike patterns and change cities to avoid questions.</p><ul><li><b>Unreal attribute:</b> Reflexes (2 extra points at creation, maximum 12).</li><li><b>Common racial trait:</b> Small size — No taller than 1.20 m and cannot use large weapons.</li></ul><h3>Racial traits (choose one at creation; the rest are gained with experience)</h3><ul><li><b>Nondescript:</b> An ordinary, easily forgotten appearance: slips in almost anywhere and witnesses cannot describe them.</li><li><b>Nimble fingers:</b> Positive aspect on manual dexterity tests.</li><li><b>Leaves no trace:</b> Leaves no trail and makes no noise when moving: positive aspect on stealth tests.</li><li><b>Persevering:</b> Cumulative +1 for each retry of a failed test (maximum half their Willpower).</li><li><b>Precision:</b> After aiming for at least a round, can reroll one of their dice in a ranged attack.</li><li><b>Low-light vision:</b> Sees clearly in the faintest light, but nothing in total darkness.</li></ul><h3>Racial flaw (one)</h3><ul><li><b>Fear of loneliness:</b> Negative aspect if they have no companion within as many metres as their Willpower.</li></ul><p><b>Typical aspects:</b> Swaggering, Rascal, Curious, Cheeky, Quiet.</p><p><i>Traits marked «requires Drama» are activated by spending a drama point or exhausting the aspect. When a flaw gives a negative aspect, the m die is used in the affected rolls (or C if a positive aspect is activated at the same time).</i></p>",
+   "system.rasgos": "Nondescript, Nimble fingers, Leaves no trace, Persevering, Precision, Low-light vision",
+   "system.taras": "Fear of loneliness",
+   "system.caracteristica": "Reflexes",
+   "system.rasgoComun": "Small size",
+   "system.ejemplos": "Swaggering, Rascal, Curious, Cheeky, Quiet",
+   "system.fuente": "Unrealms, p. 29"
+  }
+ },
+ "ee609918418d37b7": {
+  "name": "Undead",
+  "fields": {
+   "system.description": "<p>People who came back from death with their soul and will intact, bound to a decaying body. They withstand enormous punishment, but to heal they must replace parts or devour fresh flesh.</p><ul><li><b>Unreal attribute:</b> Strength (2 extra points at creation, maximum 12).</li><li><b>Common racial trait:</b> Autonomy — Does not need to eat, drink, sleep or breathe, does not tire, does not fall ill and cannot be poisoned.</li></ul><h3>Racial traits (choose one at creation; the rest are gained with experience)</h3><ul><li><b>Natural weapon (jaws):</b> Horns, claws, jaws, a stinger or similar: attacks as with a light melee weapon (C damage unless stated).</li><li><b>Devour:</b> By eating a corpse or drinking its blood for at least a minute, recovers Resistance as if activating an aspect (M instead of C if wounded; C instead of m if incapacitated).</li><li><b>Hard to kill:</b> Suffers no penalty for being wounded; only when incapacitated.</li><li><b>Infravision:</b> Sees heat masses in greys and reds (their only way of seeing); detects nerves or lies through changes in temperature.</li><li><b>Underground orientation:</b> Underground, they always know the time of day, where north is and how to get back.</li><li><b>Sturdy:</b> Never suffers massive damage.</li></ul><h3>Racial flaw (one)</h3><ul><li><b>Putrid stench:</b> A smell of rot: negative aspect in all their interactions.</li><li><b>Bane substance:</b> A substance (silver, cold iron, salt…) gives them a negative aspect and deals double damage to them.</li></ul><p><b>Typical aspects:</b> Low self-esteem, Quiet, Distrustful, Smell of decay, Unsettling.</p><p><i>Traits marked «requires Drama» are activated by spending a drama point or exhausting the aspect. When a flaw gives a negative aspect, the m die is used in the affected rolls (or C if a positive aspect is activated at the same time).</i></p>",
+   "system.rasgos": "Natural weapon (jaws), Devour, Hard to kill, Infravision, Underground orientation, Sturdy",
+   "system.taras": "Putrid stench or Bane substance",
+   "system.caracteristica": "Strength",
+   "system.rasgoComun": "Autonomy",
+   "system.ejemplos": "Low self-esteem, Quiet, Distrustful, Smell of decay, Unsettling",
+   "system.fuente": "Unrealms, p. 29"
+  }
+ },
+ "5322351bdf2ce450": {
+  "name": "Wilds",
+  "fields": {
+   "system.description": "<p>The elves and fey beings of legend: graceful, bound to nature and often activists. They fled Scandinavia and founded the powerful nation of Veleidar in the Amazon.</p><ul><li><b>Unreal attribute:</b> Reflexes (2 extra points at creation, maximum 12).</li><li><b>Common racial trait:</b> Immortal — Does not age or die of natural causes.</li></ul><h3>Racial traits (choose one at creation; the rest are gained with experience)</h3><ul><li><b>Communication with animals and plants:</b> Gets simple information from animals and plants, after earning their trust with a social test.</li><li><b>Nimble fingers:</b> Positive aspect on manual dexterity tests.</li><li><b>Leaves no trace:</b> Leaves no trail and makes no noise when moving: positive aspect on stealth tests.</li><li><b>Precision:</b> After aiming for at least a round, can reroll one of their dice in a ranged attack.</li><li><b>Low-light vision:</b> Sees clearly in the faintest light, but nothing in total darkness.</li></ul><h3>Racial flaw (one)</h3><ul><li><b>Need for sun:</b> Negative aspect when away from sunlight.</li><li><b>Inept with arcanotech:</b> Arcanotech fails them half the time: negative aspect when using it.</li></ul><p><b>Typical aspects:</b> Nature lover, Androgynous, Distrustful, Slender.</p><p><i>Traits marked «requires Drama» are activated by spending a drama point or exhausting the aspect. When a flaw gives a negative aspect, the m die is used in the affected rolls (or C if a positive aspect is activated at the same time).</i></p>",
+   "system.rasgos": "Communication with animals and plants, Nimble fingers, Leaves no trace, Precision, Low-light vision",
+   "system.taras": "Need for sun or Inept with arcanotech",
+   "system.caracteristica": "Reflexes",
+   "system.rasgoComun": "Immortal",
+   "system.ejemplos": "Nature lover, Androgynous, Distrustful, Slender",
+   "system.fuente": "Unrealms, p. 29"
+  }
+ },
+ "313b2edc908ee641": {
+  "name": "Half-humans",
+  "fields": {
+   "system.description": "<p>Children of one human and one unreal parent. They may be proud of their blood or reject it; OMNI and the AIT treat them as unreals for all purposes.</p><ul><li><b>Unreal attribute:</b> Any (2 extra points at creation, maximum 12).</li><li><b>Common racial trait:</b> Non-human heritage — Inherits a racial trait from the race of their unreal parent.</li></ul><h3>Racial traits (choose one at creation; the rest are gained with experience)</h3><ul><li><b>Nimble fingers:</b> Positive aspect on manual dexterity tests.</li><li><b>Additional combat manoeuvre:</b> Gets 4 extra points in a Combat skill.</li><li><b>Persevering:</b> Cumulative +1 for each retry of a failed test (maximum half their Willpower).</li><li><b>Low-light vision:</b> Sees clearly in the faintest light, but nothing in total darkness.</li></ul><h3>Racial flaw (one)</h3><ul><li><b>One from their non-human heritage:</b> Inherits a flaw from the race of their unreal parent.</li><li><b>Complicated life:</b> Receives a second complication that grants no Drama when activated.</li></ul><p><b>Typical aspects:</b> Insecure, Self-taught, Distrustful, Nomad, Pariah.</p><p><i>Traits marked «requires Drama» are activated by spending a drama point or exhausting the aspect. When a flaw gives a negative aspect, the m die is used in the affected rolls (or C if a positive aspect is activated at the same time).</i></p>",
+   "system.rasgos": "Nimble fingers, Additional combat manoeuvre, Persevering, Low-light vision",
+   "system.taras": "One from their non-human heritage or Complicated life",
+   "system.caracteristica": "Any",
+   "system.rasgoComun": "Non-human heritage",
+   "system.ejemplos": "Insecure, Self-taught, Distrustful, Nomad, Pariah",
+   "system.fuente": "Unrealms, p. 30"
+  }
+ },
+ "d9fbbda9d718df23": {
+  "name": "Half-stone",
+  "fields": {
+   "system.description": "<p>Ogres, trolls, cyclopes and other giants as hard as rock. Craftier than their enemies think, slow but terribly strong; many work as mercenaries or bodyguards.</p><ul><li><b>Unreal attribute:</b> Strength (2 extra points at creation, maximum 12).</li><li><b>Common racial trait:</b> Natural armour — Scales, fur, chitin or hardened skin: +2 to DR unless stated otherwise.</li></ul><h3>Racial traits (choose one at creation; the rest are gained with experience)</h3><ul><li><b>Passive damage:</b> Spines or extreme hardness: whoever attacks them in melee makes an average Strength test or suffers m damage.</li><li><b>Hard to kill:</b> Suffers no penalty for being wounded; only when incapacitated.</li><li><b>Fury:</b> Fights with superhuman rage: unarmed, deals C damage, as with a melee weapon.</li><li><b>Additional combat manoeuvre:</b> Gets 4 extra points in a Combat skill.</li><li><b>Stone fists:</b> Natural weapon: their fists strike like a melee weapon.</li><li><b>Sturdy:</b> Never suffers massive damage.</li></ul><h3>Racial flaw (one)</h3><ul><li><b>Belligerent:</b> Solves everything with fists or bullets; receives a negative aspect when they must hold back.</li><li><b>Huge:</b> Negative aspect in narrow places, in crowds or when they must move carefully.</li></ul><p><b>Typical aspects:</b> Rockhead, Huge, Unsettling, Intimidating, Simple-minded.</p><p><i>Traits marked «requires Drama» are activated by spending a drama point or exhausting the aspect. When a flaw gives a negative aspect, the m die is used in the affected rolls (or C if a positive aspect is activated at the same time).</i></p>",
+   "system.rasgos": "Passive damage, Hard to kill, Fury, Additional combat manoeuvre, Stone fists, Sturdy",
+   "system.taras": "Belligerent or Huge",
+   "system.caracteristica": "Strength",
+   "system.rasgoComun": "Natural armour",
+   "system.ejemplos": "Rockhead, Huge, Unsettling, Intimidating, Simple-minded",
+   "system.fuente": "Unrealms, p. 30"
+  },
+  "effects": {
+   "7f64490df5ac405f": {
+    "name": "Natural armour"
+   }
+  }
+ },
+ "38deb3f6841ff2a1": {
+  "name": "Shadowkin",
+  "fields": {
+   "system.description": "<p>Pale-skinned nocturnal predators who inspired vampires and ghouls. Equally charismatic and intimidating, many became rock stars.</p><ul><li><b>Unreal attribute:</b> Reflexes or Willpower (2 extra points at creation, maximum 12).</li><li><b>Common racial trait:</b> Devour — By eating a corpse or drinking its blood for at least a minute, recovers Resistance as if activating an aspect (M instead of C if wounded; C instead of m if incapacitated).</li></ul><h3>Racial traits (choose one at creation; the rest are gained with experience)</h3><ul><li><b>Natural weapon (jaws):</b> Horns, claws, jaws, a stinger or similar: attacks as with a light melee weapon (C damage unless stated).</li><li><b>Natural weapon (claws):</b> Horns, claws, jaws, a stinger or similar: attacks as with a light melee weapon (C damage unless stated).</li><li><b>Immortal:</b> Does not age or die of natural causes.</li><li><b>Leaves no trace:</b> Leaves no trail and makes no noise when moving: positive aspect on stealth tests.</li><li><b>Hide in the shadows:</b> (Requires Drama or exhausting the aspect.) Melts into the darkness: positive aspect in dim light for as many rounds as their Willpower.</li><li><b>Darkvision:</b> Sees perfectly in total darkness, in black and white.</li></ul><h3>Racial flaw (one)</h3><ul><li><b>Creature of the night:</b> Negative aspect in broad daylight.</li><li><b>Bane substance:</b> A substance (silver, cold iron, salt…) gives them a negative aspect and deals double damage to them.</li></ul><p><b>Typical aspects:</b> Charming, Uncontrollable hunger, Intimidating, Nocturnal, Self-assured.</p><p><i>Traits marked «requires Drama» are activated by spending a drama point or exhausting the aspect. When a flaw gives a negative aspect, the m die is used in the affected rolls (or C if a positive aspect is activated at the same time).</i></p>",
+   "system.rasgos": "Natural weapon (jaws), Natural weapon (claws), Immortal, Leaves no trace, Hide in the shadows, Darkvision",
+   "system.taras": "Creature of the night or Bane substance",
+   "system.caracteristica": "Reflexes or Willpower",
+   "system.rasgoComun": "Devour",
+   "system.ejemplos": "Charming, Uncontrollable hunger, Intimidating, Nocturnal, Self-assured",
+   "system.fuente": "Unrealms, p. 31"
+  }
+ }
+}

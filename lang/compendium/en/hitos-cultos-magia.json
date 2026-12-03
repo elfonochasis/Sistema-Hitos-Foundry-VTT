@@ -1,0 +1,520 @@
+{
+ "bcabf3eb48e94551": {
+  "name": "Aura drinker",
+  "fields": {
+   "system.description": "<p>Lets the user probe the aura of a living being with the mind to learn its emotional state, intentions and most primal impulses. In doing so they drink part of that aura: the target suffers physical damage that can weaken, knock out or kill it.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 189"
+  }
+ },
+ "26b43795329dadc1": {
+  "name": "Change of vessel",
+  "fields": {
+   "system.description": "<p>Transfers the cultist's mind to another living, conscious body to cheat old age. It is performed in a room without doors or windows during a specific planetary conjunction, reciting formulas while incense of Leng burns. On a success, an opposed Willpower + Occultism test is fought between both minds: the winner keeps the body and the loser is trapped in its mind (or annihilated on a fumble or if the rival rolls a critical). The old body dies. The character takes the victim's STR and REF and keeps their own WIL and INT; they keep their knowledge and lose the victim's.</p><p><b>Greater power:</b> it is not learned like a skill; it is performed by following precise instructions (usually from a tome) and meeting its conditions. After the preparation, Willpower + Occultism test at the stated difficulty. On a success, the performer is exposed to panic: Composure test, losing M Mental Stability on a success and CM on a failure. On a failure, or if the instructions are not followed properly, there is no effect and no loss, but the time and materials are wasted. A fumble unleashes something terrible. Several cultists can collaborate: one success is enough, but a single fumble ruins the ritual. Memorising it costs one skill point (by swapping or improving) after weeks of study or four or five successful performances.</p>",
+   "system.coste": "Composure: M / CM Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 194"
+  }
+ },
+ "836a89e692cf8f18": {
+  "name": "Caress of Shub-Niggurath",
+  "fields": {
+   "system.description": "<p>Speeds up healing by invoking boundless multiplication: recovers a considerable amount of consolidated damage in a short time (hours with a minor use, minutes with an intermediate one, seconds with a major one). On a fumble, the subject gains 1 point of Degeneration. It can also be used offensively (causing a tumour or an aberrant growth): the target receives an aspect that lasts a scene, an adventure or a campaign depending on the use.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 190"
+  }
+ },
+ "57a1e79e4a21df02": {
+  "name": "Corruption of Tulzscha",
+  "fields": {
+   "system.description": "<p>For Tulzscha's worshippers it is the ultimate communion: it turns the victim into a crawler, a humanoid made of thousands of worms, larvae and insects, in exchange for their humanity. First, the gift of Tulzscha (a green fire that absorbs heat and casts no shadows) is obtained by burning alive a sacrifice soaked in alchemical embalming oils while chanting to keep them alive; the gift appears in their skull and burns for as many minutes as the victim had Resistance points. With that fire the person to be cursed is set alight (it only burns living flesh, ignoring clothing or protection) while chanting praises. On a success the transformation is irreversible; it can be done on oneself, perhaps with an Endurance test at 15 to keep singing. A transformed PC is no longer playable. Complication: the fire of Tulzscha is always hungry.</p><p><b>Greater power:</b> it is not learned like a skill; it is performed by following precise instructions (usually from a tome) and meeting its conditions. After the preparation, Willpower + Occultism test at the stated difficulty. On a success, the performer is exposed to panic: Composure test, losing M Mental Stability on a success and CM on a failure. On a failure, or if the instructions are not followed properly, there is no effect and no loss, but the time and materials are wasted. A fumble unleashes something terrible. Several cultists can collaborate: one success is enough, but a single fumble ruins the ritual. Memorising it costs one skill point (by swapping or improving) after weeks of study or four or five successful performances.</p>",
+   "system.coste": "Composure: M / CM Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 194"
+  }
+ },
+ "953ddc278d00bdd2": {
+  "name": "Create amulet of protection",
+  "fields": {
+   "system.description": "<p>Crafts an amulet engraved with protective runes. It can be made of any material, but star-metal, the black stone of the mi-go or the black metal of Leng give better results, as does engraving it with a Magic Needle. When finished, the test is made: the m die becomes the amulet's «Ward against the arcane» score, improved if magical materials or the Needle were used.</p><p><b>Greater power:</b> it is not learned like a skill; it is performed by following precise instructions (usually from a tome) and meeting its conditions. After the preparation, Willpower + Occultism test at the stated difficulty. On a success, the performer is exposed to panic: Composure test, losing M Mental Stability on a success and CM on a failure. On a failure, or if the instructions are not followed properly, there is no effect and no loss, but the time and materials are wasted. A fumble unleashes something terrible. Several cultists can collaborate: one success is enough, but a single fumble ruins the ritual. Memorising it costs one skill point (by swapping or improving) after weeks of study or four or five successful performances.</p>",
+   "system.coste": "Composure: M / CM Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 195"
+  }
+ },
+ "c02abcaac6ea7b57": {
+  "name": "Create crystal of Yog-Sothoth",
+  "fields": {
+   "system.description": "<p>An alchemical process that fuses diamonds (the more, the bigger the lens) with black metal of Leng and a «tear» of Yog-Sothoth, whose method of obtaining is itself a secret. The result is a round, opaque crystal which, with the right enchantments, becomes a window to other times and places (see «Crystal of Yog-Sothoth»).</p><p><b>Greater power:</b> it is not learned like a skill; it is performed by following precise instructions (usually from a tome) and meeting its conditions. After the preparation, Willpower + Occultism test at the stated difficulty. On a success, the performer is exposed to panic: Composure test, losing M Mental Stability on a success and CM on a failure. On a failure, or if the instructions are not followed properly, there is no effect and no loss, but the time and materials are wasted. A fumble unleashes something terrible. Several cultists can collaborate: one success is enough, but a single fumble ruins the ritual. Memorising it costs one skill point (by swapping or improving) after weeks of study or four or five successful performances.</p>",
+   "system.coste": "Composure: M / CM Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 196"
+  }
+ },
+ "3cab8ee9b67f9885": {
+  "name": "Formless body",
+  "fields": {
+   "system.description": "<p>The character moulds their body at will: stretches or deforms limbs, grows claws, fangs or horns as natural weapons, changes their face to look like someone else, slips between bars or takes the shape of an animal or other creature.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 190"
+  }
+ },
+ "1ffe2b309f8e20e0": {
+  "name": "Gift of Hastur",
+  "fields": {
+   "system.description": "<p>Hastur's favour allows summoning, communicating with and controlling byakhees. A summoned byakhee serves the character and does not attack them, but it may turn on them if forced to act against the goals of Hastur, its true lord.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 190"
+  }
+ },
+ "104abdafbf6257e0": {
+  "name": "Red Gift",
+  "fields": {
+   "system.description": "<p>Granted by the Red Idol, it bestows superhuman combat abilities along with an intense bloodlust. It only affects the body and mind of its bearer; it cannot be used on others.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 190"
+  }
+ },
+ "5793fca806031618": {
+  "name": "Duplication",
+  "fields": {
+   "system.description": "<p>Creates an identical copy of the cultist. It requires a mirror before which an innocent has been sacrificed and two personal items that have touched their skin for at least a month. The mirror is split in two: the cultist keeps one piece and one item, and the others are left where the copy will appear. The copy is identical except for one aspect the GM changes, and acts freely for as many days as the item was in contact with the skin. Afterwards, original and copy face off with Composure: the loser and the mirror shards turn to ash.</p><p><b>Greater power:</b> it is not learned like a skill; it is performed by following precise instructions (usually from a tome) and meeting its conditions. After the preparation, Willpower + Occultism test at the stated difficulty. On a success, the performer is exposed to panic: Composure test, losing M Mental Stability on a success and CM on a failure. On a failure, or if the instructions are not followed properly, there is no effect and no loss, but the time and materials are wasted. A fumble unleashes something terrible. Several cultists can collaborate: one success is enough, but a single fumble ruins the ritual. Memorising it costs one skill point (by swapping or improving) after weeks of study or four or five successful performances.</p>",
+   "system.coste": "Composure: M / CM Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 196"
+  }
+ },
+ "df2f6fa09d24456a": {
+  "name": "The breath of the frozen god",
+  "fields": {
+   "system.description": "<p>Quickly and drastically lowers the temperature of a place, object or creature; it is harder the bigger the target and the sharper the change. It also allows the user to withstand extremely low temperatures without trouble.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 190"
+  }
+ },
+ "9ce821e723cf6565": {
+  "name": "The whip of the Elder Things",
+  "fields": {
+   "system.description": "<p>Allows communicating with shoggoths, commanding them and even dominating them. They never willingly accept being slaves again and will try to break free as soon as they can; the more complex or contrary to their impulses the order, the harder it is for them to obey.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 190"
+  }
+ },
+ "7c769bf00b35b41d": {
+  "name": "Send nightmares",
+  "fields": {
+   "system.description": "<p>Sends lesser entities of the Dreamlands to torment a sleeper or someone travelling through them. The victim suffers mental imbalance (according to the minor, intermediate or major use) and wakes with the temporary aspect «Couldn't sleep well».</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 190"
+  }
+ },
+ "65754f883e979793": {
+  "name": "Listen to the dweller in the well",
+  "fields": {
+   "system.description": "<p>Long-distance communication with the creature that lives in the old well on the family farm: one can ask it for help or wisdom and learn about other beings or people linked to it, or about what happens near the well.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 190"
+  }
+ },
+ "61434201cbc3faa2": {
+  "name": "Ash evoker",
+  "fields": {
+   "system.description": "<p>Refines the «essential salts» of a living being from its body (which must be fresh or well preserved), destroying it, and allows it to be reconstituted later with its memories and abilities for a short time. Extracting and reconstituting are separate tests. It requires knowledge of chemistry or alchemy and a cylinder of star-metal alloy.</p><p><b>Greater power:</b> it is not learned like a skill; it is performed by following precise instructions (usually from a tome) and meeting its conditions. After the preparation, Willpower + Occultism test at the stated difficulty. On a success, the performer is exposed to panic: Composure test, losing M Mental Stability on a success and CM on a failure. On a failure, or if the instructions are not followed properly, there is no effect and no loss, but the time and materials are wasted. A fumble unleashes something terrible. Several cultists can collaborate: one success is enough, but a single fumble ruins the ritual. Memorising it costs one skill point (by swapping or improving) after weeks of study or four or five successful performances.</p>",
+   "system.coste": "Composure: M / CM Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 196"
+  }
+ },
+ "2e286c70be2a189a": {
+  "name": "Build mi-go ray gun",
+  "fields": {
+   "system.description": "<p>Builds the ray gun from reports dating back to the fifties: any stock, a metal helicoid (preferably silver or gold) instead of a barrel and a tip of black stone from the depths, the hardest component, controlled by the mi-go. The result gives the score of its «Fry the nervous system».</p><p><b>Greater power:</b> it is not learned like a skill; it is performed by following precise instructions (usually from a tome) and meeting its conditions. After the preparation, Willpower + Occultism test at the stated difficulty. On a success, the performer is exposed to panic: Composure test, losing M Mental Stability on a success and CM on a failure. On a failure, or if the instructions are not followed properly, there is no effect and no loss, but the time and materials are wasted. A fumble unleashes something terrible. Several cultists can collaborate: one success is enough, but a single fumble ruins the ritual. Memorising it costs one skill point (by swapping or improving) after weeks of study or four or five successful performances.</p>",
+   "system.coste": "Composure: M / CM Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 197"
+  }
+ },
+ "e3860e9b07731fc8": {
+  "name": "Build Dream Chain",
+  "fields": {
+   "system.description": "<p>Builds an electronic machine (once a contraption, now the size of a laptop) that chains two sleepers together in the Dreamlands. It requires no strange components, only advanced electronics and programming. On a success, the C die is the score of its «Chain the dreams» skill. Complication: calibrating it is long and complex.</p><p><b>Greater power:</b> it is not learned like a skill; it is performed by following precise instructions (usually from a tome) and meeting its conditions. After the preparation, Willpower + Occultism test at the stated difficulty. On a success, the performer is exposed to panic: Composure test, losing M Mental Stability on a success and CM on a failure. On a failure, or if the instructions are not followed properly, there is no effect and no loss, but the time and materials are wasted. A fumble unleashes something terrible. Several cultists can collaborate: one success is enough, but a single fumble ruins the ritual. Memorising it costs one skill point (by swapping or improving) after weeks of study or four or five successful performances.</p>",
+   "system.coste": "Composure: M / CM Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 197"
+  }
+ },
+ "9de6fb0718198eeb": {
+  "name": "Make dust of Ibn Ghazi",
+  "fields": {
+   "system.description": "<p>An ancient alchemical recipe whose main ingredient is dust from a tomb where a body has lain for at least two centuries (using too little worsens the quality). The mixture must be made with Saturn in the right position (once every thirty years or so), tracing the sign of Voor and speaking the formulas. The result sets the dust's «Sign of Voor» score.</p><p><b>Greater power:</b> it is not learned like a skill; it is performed by following precise instructions (usually from a tome) and meeting its conditions. After the preparation, Willpower + Occultism test at the stated difficulty. On a success, the performer is exposed to panic: Composure test, losing M Mental Stability on a success and CM on a failure. On a failure, or if the instructions are not followed properly, there is no effect and no loss, but the time and materials are wasted. A fumble unleashes something terrible. Several cultists can collaborate: one success is enough, but a single fumble ruins the ritual. Memorising it costs one skill point (by swapping or improving) after weeks of study or four or five successful performances.</p>",
+   "system.coste": "Composure: M / CM Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 197"
+  }
+ },
+ "833be322dafbcd35": {
+  "name": "Forge Magic Needle",
+  "fields": {
+   "system.description": "<p>Forges a span-long rod of star-iron and tempers it with the «blood» of a Mythos creature (dipping it in or driving it into the living creature) while speaking the words. Blood from hybrids such as Deep Ones, or from someone with Degeneration 7 or more, will do. The C die gives the score of its «Engrave magical symbols».</p><p><b>Greater power:</b> it is not learned like a skill; it is performed by following precise instructions (usually from a tome) and meeting its conditions. After the preparation, Willpower + Occultism test at the stated difficulty. On a success, the performer is exposed to panic: Composure test, losing M Mental Stability on a success and CM on a failure. On a failure, or if the instructions are not followed properly, there is no effect and no loss, but the time and materials are wasted. A fumble unleashes something terrible. Several cultists can collaborate: one success is enough, but a single fumble ruins the ritual. Memorising it costs one skill point (by swapping or improving) after weeks of study or four or five successful performances.</p>",
+   "system.coste": "Composure: M / CM Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 198"
+  }
+ },
+ "e7553b20fca5a8f0": {
+  "name": "Forge dagger of Leng",
+  "fields": {
+   "system.description": "<p>Forges a dagger of black metal of Leng (a mundane process, as it melts at a low temperature) and enchants it by reciting litanies under the right constellations. The ritual ends when the dagger claims its first mortal victim. The result sets the score of its «Harm the immaterial».</p><p><b>Greater power:</b> it is not learned like a skill; it is performed by following precise instructions (usually from a tome) and meeting its conditions. After the preparation, Willpower + Occultism test at the stated difficulty. On a success, the performer is exposed to panic: Composure test, losing M Mental Stability on a success and CM on a failure. On a failure, or if the instructions are not followed properly, there is no effect and no loss, but the time and materials are wasted. A fumble unleashes something terrible. Several cultists can collaborate: one success is enough, but a single fumble ruins the ritual. Memorising it costs one skill point (by swapping or improving) after weeks of study or four or five successful performances.</p>",
+   "system.coste": "Composure: M / CM Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 198"
+  }
+ },
+ "d9fdeeeaf9e37a84": {
+  "name": "Forge star-iron spiral",
+  "fields": {
+   "system.description": "<p>Forges star-metal into a spiral following precise instructions and enchants it in absolute darkness, so the spell must be recited from memory. The C die of the roll is the spiral's «Sense the arcane» score. Complication: it is hard to remember the exact words.</p><p><b>Greater power:</b> it is not learned like a skill; it is performed by following precise instructions (usually from a tome) and meeting its conditions. After the preparation, Willpower + Occultism test at the stated difficulty. On a success, the performer is exposed to panic: Composure test, losing M Mental Stability on a success and CM on a failure. On a failure, or if the instructions are not followed properly, there is no effect and no loss, but the time and materials are wasted. A fumble unleashes something terrible. Several cultists can collaborate: one success is enough, but a single fumble ruins the ritual. Memorising it costs one skill point (by swapping or improving) after weeks of study or four or five successful performances.</p>",
+   "system.coste": "Composure: M / CM Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 198"
+  }
+ },
+ "6f6790a04deecf05": {
+  "name": "Fry the nervous system",
+  "fields": {
+   "system.description": "<p>Emits a thin, bright beam of light that leaves no visible wound but overloads the target's nervous system: it deals mCM damage from the roll. The beam passes through several centimetres of almost any material.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 190"
+  }
+ },
+ "3e9a5d60d44bc054": {
+  "name": "Generate intelligent computer entity",
+  "fields": {
+   "system.description": "<p>Creates a machine that is half computer, half living being. First the electronic housing is built (Intellect + Technology or Computing at difficulty 20; without knowing what one is doing, one suffers «Doesn't know what they're really building»). Then a star-iron awl engraved with runes is driven into a living brain and attached. The entity moves through computers and the Internet better than any program; its abilities depend on the brain used, and its owner is at the mercy of its creator.</p><p><b>Greater power:</b> it is not learned like a skill; it is performed by following precise instructions (usually from a tome) and meeting its conditions. After the preparation, Willpower + Occultism test at the stated difficulty. On a success, the performer is exposed to panic: Composure test, losing M Mental Stability on a success and CM on a failure. On a failure, or if the instructions are not followed properly, there is no effect and no loss, but the time and materials are wasted. A fumble unleashes something terrible. Several cultists can collaborate: one success is enough, but a single fumble ruins the ritual. Memorising it costs one skill point (by swapping or improving) after weeks of study or four or five successful performances.</p>",
+   "system.coste": "Composure: M / CM Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 198"
+  }
+ },
+ "d17ffeb76f760ec2": {
+  "name": "Engrave magical symbols",
+  "fields": {
+   "system.description": "<p>Allows engraving arcane words and symbols into the essence of any object. It is the basis for creating objects with powers and for many rituals; mastering it requires an enormous capacity for abstraction.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 190"
+  }
+ },
+ "d3ac6dc7b324b445": {
+  "name": "Scream from beyond the grave",
+  "fields": {
+   "system.description": "<p>Inhuman screams that can paralyse, terrify or knock out people and animals. They also allow basic communication with some Mythos creatures, and thereby summoning or driving them away.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 190"
+  }
+ },
+ "7e6f6c9f046c434f": {
+  "name": "Harm the immaterial",
+  "fields": {
+   "system.description": "<p>By speaking the right arcane words, attacks made with this skill damage spiritual substance: in addition to the weapon's physical damage, the victim loses as many Mental Stability points as damage suffered.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 190"
+  }
+ },
+ "df2cfad1a8186a20": {
+  "name": "Question the dead",
+  "fields": {
+   "system.description": "<p>Lets the user peer into a corpse's last experiences. It must be fresh: the longer since death, the harder it is. There is a risk that the dead person's mind will take over the questioner's body.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 191"
+  }
+ },
+ "3a7b7a3e84e254ca": {
+  "name": "Mi-go intuition",
+  "fields": {
+   "system.description": "<p>An innate affinity with the mi-go and their technology: it makes it easier to communicate with or understand them, grasp their devices at a basic level and even reproduce or rebuild one from a model or its fragments.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 191"
+  }
+ },
+ "eca228847f071ce0": {
+  "name": "Summon Azathoth",
+  "fields": {
+   "system.description": "<p>Opens a breach towards Azathoth that would destroy a vast region of the universe, certainly including the Earth. It requires a sacrifice with a dagger of Leng (accounts disagree on whom) on a block of Primordial Stone, chanting during a favourable stellar alignment. If it succeeds, destruction is certain.</p><p><b>Greater power:</b> it is not learned like a skill; it is performed by following precise instructions (usually from a tome) and meeting its conditions. After the preparation, Willpower + Occultism test at the stated difficulty. On a success, the performer is exposed to panic: Composure test, losing M Mental Stability on a success and CM on a failure. On a failure, or if the instructions are not followed properly, there is no effect and no loss, but the time and materials are wasted. A fumble unleashes something terrible. Several cultists can collaborate: one success is enough, but a single fumble ruins the ritual. Memorising it costs one skill point (by swapping or improving) after weeks of study or four or five successful performances.</p>",
+   "system.coste": "Composure: M / CM Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 199"
+  }
+ },
+ "6dcbdec58ab661ae": {
+  "name": "Read the web of chaos",
+  "fields": {
+   "system.description": "<p>Finds patterns in the apparently random (leaves in the wind, tea leaves, newspaper clippings, radio static, frantic channel-surfing…) to answer questions. The answers show connections, not the thing sought, so they tend to be vague and open to interpretation. When ritualised, it is usually accompanied by large fractal drawings.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 191"
+  }
+ },
+ "cea14fd4c7f8b309": {
+  "name": "Read the stars",
+  "fields": {
+   "system.description": "<p>Observing the night sky reveals information about the Mythos, its origin and intentions, points to the most favourable dates for any purpose (not only rituals) and warns of great future events related to the Mythos.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 191"
+  }
+ },
+ "049af2b75c229403": {
+  "name": "Call to the infinite",
+  "fields": {
+   "system.description": "<p>Draws a being from beyond our time and space. Normally one does not choose who comes, although one can try to call a specific type if it is known. Calling it does not guarantee it is friendly: controlling or subduing it requires another skill.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 191"
+  }
+ },
+ "ba53328fbca6d40b": {
+  "name": "Call Hastur",
+  "fields": {
+   "system.description": "<p>Brings Hastur into the cultist's presence. It only works with Aldebaran visible (clear nights from October to March, at certain latitudes) and next to nine stone blocks of more than nine cubic metres, engraved with the Yellow Sign and arranged in a V like the constellation of Taurus. After an hour of litanies, the test is made. It grants no control over Hastur. Complication: speaking his name brings destruction.</p><p><b>Greater power:</b> it is not learned like a skill; it is performed by following precise instructions (usually from a tome) and meeting its conditions. After the preparation, Willpower + Occultism test at the stated difficulty. On a success, the performer is exposed to panic: Composure test, losing M Mental Stability on a success and CM on a failure. On a failure, or if the instructions are not followed properly, there is no effect and no loss, but the time and materials are wasted. A fumble unleashes something terrible. Several cultists can collaborate: one success is enough, but a single fumble ruins the ritual. Memorising it costs one skill point (by swapping or improving) after weeks of study or four or five successful performances.</p>",
+   "system.coste": "Composure: M / CM Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 199"
+  }
+ },
+ "f9e4066ddeb2de91": {
+  "name": "Curse of Ghatanothoa",
+  "fields": {
+   "system.description": "<p>Paralyses the victim by temporarily reducing their Reflexes. Depending on its power, it ranges from slowing them for a few seconds to turning them to stone. The paralysis never kills.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 191"
+  }
+ },
+ "769eeb4776367cba": {
+  "name": "Blood curse",
+  "fields": {
+   "system.description": "<p>Immortality through an «Ark»: an object or place dear to the cultist that is soaked in the blood of a relative sacrificed on a specific date or alignment. On death, the cultist's mind lies dormant in the Ark, and the curse reaches everyone who shares their blood.</p><p><b>Greater power:</b> it is not learned like a skill; it is performed by following precise instructions (usually from a tome) and meeting its conditions. After the preparation, Willpower + Occultism test at the stated difficulty. On a success, the performer is exposed to panic: Composure test, losing M Mental Stability on a success and CM on a failure. On a failure, or if the instructions are not followed properly, there is no effect and no loss, but the time and materials are wasted. A fumble unleashes something terrible. Several cultists can collaborate: one success is enough, but a single fumble ruins the ritual. Memorising it costs one skill point (by swapping or improving) after weeks of study or four or five successful performances.</p>",
+   "system.coste": "Composure: M / CM Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 200"
+  }
+ },
+ "6363b87dfc4a0ee4": {
+  "name": "Horrid curse",
+  "fields": {
+   "system.description": "<p>Dooms the victim to a horrible end. The victim's blood is turned into a black powder; the victim must ingest or inhale half and the cultist the other half. The next time both sleep they meet in the Dreamlands, where the curse is cast: an opposed test against the victim's Willpower + Occultism (or arcane skill), also beating the difficulty. On waking they will be cursed: a Mythos creature will come to kill them and devour their soul. Complication: it almost always has unexpected effects.</p><p><b>Greater power:</b> it is not learned like a skill; it is performed by following precise instructions (usually from a tome) and meeting its conditions. After the preparation, Willpower + Occultism test at the stated difficulty. On a success, the performer is exposed to panic: Composure test, losing M Mental Stability on a success and CM on a failure. On a failure, or if the instructions are not followed properly, there is no effect and no loss, but the time and materials are wasted. A fumble unleashes something terrible. Several cultists can collaborate: one success is enough, but a single fumble ruins the ritual. Memorising it costs one skill point (by swapping or improving) after weeks of study or four or five successful performances.</p>",
+   "system.coste": "Composure: M / CM Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 200"
+  }
+ },
+ "153a2d0322cc3d6b": {
+  "name": "Innsmouth mark",
+  "fields": {
+   "system.description": "<p>Heritage of the people of Dagon: communicate with sea creatures (especially those of the Mythos), move easily in the water, hold one's breath and swim faster; at high levels, grow gills and withstand the pressure and darkness of the abyss. Dreams of R'lyeh come, and with enough power it allows summoning Deep Ones and even Father Dagon and Mother Hydra.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 191"
+  }
+ },
+ "fea0436a00f0a616": {
+  "name": "Infernal melody",
+  "fields": {
+   "system.description": "<p>A blasphemous melody, sung or played on a cursed instrument, plunges those who hear it into an ecstasy that overrides their will: they act as in a dream or nightmare without control of their actions, which drives them towards madness.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 191"
+  }
+ },
+ "29b5c4dff8bf71cf": {
+  "name": "Gaze of entropy",
+  "fields": {
+   "system.description": "<p>Everything the character looks at begins to age at a dizzying speed; the victim's life expectancy shrinks as they age.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 191"
+  }
+ },
+ "8c7789ad7fc93833": {
+  "name": "Cursed mist",
+  "fields": {
+   "system.description": "<p>Enchants a place surrounded by a circle of salt with a Primordial Stone engraved with a Magic Needle in the centre, chanting on a moonless night under the right stars. At dawn the place vanishes into the mist, cut off from the universe, and time does not pass for those inside. On moonless nights with the same stars, the mist rises again where it was.</p><p><b>Greater power:</b> it is not learned like a skill; it is performed by following precise instructions (usually from a tome) and meeting its conditions. After the preparation, Willpower + Occultism test at the stated difficulty. On a success, the performer is exposed to panic: Composure test, losing M Mental Stability on a success and CM on a failure. On a failure, or if the instructions are not followed properly, there is no effect and no loss, but the time and materials are wasted. A fumble unleashes something terrible. Several cultists can collaborate: one success is enough, but a single fumble ruins the ritual. Memorising it costs one skill point (by swapping or improving) after weeks of study or four or five successful performances.</p>",
+   "system.coste": "Composure: M / CM Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 199"
+  }
+ },
+ "9cbb6ff38cb427e6": {
+  "name": "Obfuscation of Yig",
+  "fields": {
+   "system.description": "<p>A blessing of deceit: creates the illusion of another appearance (serpent men use it to pass as human) or, more subtly, adjusts features and voice so lies seem sincere and the character seems completely trustworthy.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 192"
+  }
+ },
+ "cf813a12b3053ab1": {
+  "name": "Cat's eyes",
+  "fields": {
+   "system.description": "<p>A special bond with felines: communicate with them (they will feel empathy, though not blind obedience), attract them and, at a certain level, copy their aptitudes: night vision, balance, speed… With enough power one can cheat death by drawing on the cat's «nine lives».</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 191"
+  }
+ },
+ "e7888081c95fe664": {
+  "name": "Eyes of the abyss",
+  "fields": {
+   "system.description": "<p>Whoever looks into the character's eyes sees reflections of inconceivable places and creatures from beyond time and space. It serves to intimidate, hypnotise or terrify.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 192"
+  }
+ },
+ "969ed6c442114c39": {
+  "name": "Passage of Yog-Sothoth",
+  "fields": {
+   "system.description": "<p>Travel between distant places in the universe, alone or accompanied; at high levels, also small jumps in time. It is dangerous: some creatures hunt in the interstices of space-time or use the passage to slip through, and the traveller can get lost.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 192"
+  }
+ },
+ "56c9d65eba4d2482": {
+  "name": "Dream Gate",
+  "fields": {
+   "system.description": "<p>Weakens the barrier with the Dreamlands at a specific spot to create quick, simple and safe access. Arcane inscriptions are traced on the ground and the spell is cast from inside them.</p><p><b>Greater power:</b> it is not learned like a skill; it is performed by following precise instructions (usually from a tome) and meeting its conditions. After the preparation, Willpower + Occultism test at the stated difficulty. On a success, the performer is exposed to panic: Composure test, losing M Mental Stability on a success and CM on a failure. On a failure, or if the instructions are not followed properly, there is no effect and no loss, but the time and materials are wasted. A fumble unleashes something terrible. Several cultists can collaborate: one success is enough, but a single fumble ruins the ritual. Memorising it costs one skill point (by swapping or improving) after weeks of study or four or five successful performances.</p>",
+   "system.coste": "Composure: M / CM Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 200"
+  }
+ },
+ "28b0114da49245e7": {
+  "name": "Greater rune of Koth",
+  "fields": {
+   "system.description": "<p>A permanent version of the sign of Koth: it is engraved with a Magic Needle above the lintel of an entrance at a favourable cosmic moment, repeating in the litany the word that will act as the lock. That entrance will only let through those who speak the word, even if it has no door, and can only be removed by magical means.</p><p><b>Greater power:</b> it is not learned like a skill; it is performed by following precise instructions (usually from a tome) and meeting its conditions. After the preparation, Willpower + Occultism test at the stated difficulty. On a success, the performer is exposed to panic: Composure test, losing M Mental Stability on a success and CM on a failure. On a failure, or if the instructions are not followed properly, there is no effect and no loss, but the time and materials are wasted. A fumble unleashes something terrible. Several cultists can collaborate: one success is enough, but a single fumble ruins the ritual. Memorising it costs one skill point (by swapping or improving) after weeks of study or four or five successful performances.</p>",
+   "system.coste": "Composure: M / CM Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 201"
+  }
+ },
+ "6e70037d2a71fa69": {
+  "name": "Ward against the arcane",
+  "fields": {
+   "system.description": "<p>Protection rituals that prevent Mythos creatures or powers from harming the cultist, create places certain creatures cannot cross and reverse non-permanent arcane effects.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 192"
+  }
+ },
+ "dd492c377b16b56b": {
+  "name": "Seed in the blood",
+  "fields": {
+   "system.description": "<p>Leaves a dormant «seed» in the cultist's bloodline (a message, a craving, an obsession) that will sprout, perhaps generations later, in the right descendant and drive them to carry out the cultist's will. It requires sacrificing a relative with a dagger of Leng, bleeding them for ninety-nine days until they die under the correct stellar alignment, and speaking the words over their blood.</p><p><b>Greater power:</b> it is not learned like a skill; it is performed by following precise instructions (usually from a tome) and meeting its conditions. After the preparation, Willpower + Occultism test at the stated difficulty. On a success, the performer is exposed to panic: Composure test, losing M Mental Stability on a success and CM on a failure. On a failure, or if the instructions are not followed properly, there is no effect and no loss, but the time and materials are wasted. A fumble unleashes something terrible. Several cultists can collaborate: one success is enough, but a single fumble ruins the ritual. Memorising it costs one skill point (by swapping or improving) after weeks of study or four or five successful performances.</p>",
+   "system.coste": "Composure: M / CM Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 201"
+  }
+ },
+ "24968dbd61703d9e": {
+  "name": "Sense the arcane",
+  "fields": {
+   "system.description": "<p>Detects the supernatural through hunches (spasms, tics, changes in pulse). It can be channelled through a focus object, such as a dowsing rod or a deck of cards, which gives the warning.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 192"
+  }
+ },
+ "b401220f757d4423": {
+  "name": "Sign of Koth",
+  "fields": {
+   "system.description": "<p>A gesture that imposes the character's will to close a door or entrance (including magical portals), deny passage to something or someone, or banish Mythos creatures.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 192"
+  }
+ },
+ "27d835a0909bfede": {
+  "name": "Sign of Voor",
+  "fields": {
+   "system.description": "<p>Supernatural perception of the hidden fabric of the universe: see the invisible, discover the nature of magically disguised beings, follow magical trails and have impressions about the past or future of objects and people.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 192"
+  }
+ },
+ "9cf456b7513caa71": {
+  "name": "Red sign of Shude’Mell",
+  "fields": {
+   "system.description": "<p>Causes pain at a distance, merely by wishing it, to any living being the character can see and that can feel pain, up to causing real wounds. If it gets out of control (for example, on a fumble), the harm may turn on the user.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 192"
+  }
+ },
+ "9af8723e6bb4b31b": {
+  "name": "Dreamer",
+  "fields": {
+   "system.description": "<p>A special connection with the Dreamlands: enter them at will while sleeping and, once there, do almost anything (travel quickly and safely, create or destroy places, objects or creatures, wake up to escape). It can be used as an arcane combat skill against their inhabitants, there or in the real world. Masters can carry objects from one world to the other without a portal.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 192"
+  }
+ },
+ "38fe9f6f9b98f914": {
+  "name": "Herbert West's reanimating serum",
+  "fields": {
+   "system.description": "<p>A laboratory chemical mixture that brings a corpse back to life. The body must be very fresh; in truth the serum forces the psyche, maddened by what lies beyond death, back into the body, so the resurrected usually wake with homicidal madness.</p><p><b>Greater power:</b> it is not learned like a skill; it is performed by following precise instructions (usually from a tome) and meeting its conditions. After the preparation, Willpower + Occultism test at the stated difficulty. On a success, the performer is exposed to panic: Composure test, losing M Mental Stability on a success and CM on a failure. On a failure, or if the instructions are not followed properly, there is no effect and no loss, but the time and materials are wasted. A fumble unleashes something terrible. Several cultists can collaborate: one success is enough, but a single fumble ruins the ritual. Memorising it costs one skill point (by swapping or improving) after weeks of study or four or five successful performances.</p>",
+   "system.coste": "Composure: M / CM Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 201"
+  }
+ },
+ "3ccf24e888d53e67": {
+  "name": "Whispers",
+  "fields": {
+   "system.description": "<p>Plants an idea in the mind of someone the user can see; the target takes it as their own. It works better the simpler and more plausible it is: a minor use implants something trivial (going shopping), an intermediate one something harmful to someone already vulnerable, and a major one a delirious and dangerous idea.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 192"
+  }
+ },
+ "65d4012d36aa4017": {
+  "name": "Succubus tentacles",
+  "fields": {
+   "system.description": "<p>Alters others' perception without changing what they see: however repulsive, the character seems charming and wonderful to them. This seduction knows no sex or species and is not mind control: the victim decides, but will tend to please them.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 192"
+  }
+ },
+ "cceed22f7ccb92f3": {
+  "name": "Touched by Nodens",
+  "fields": {
+   "system.description": "<p>Nodens' favour allows communicating with him (especially by the sea), sharing the wisdom of the ocean, understanding, calling or controlling his creatures and even summoning nightgaunts to his service.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 193"
+  }
+ },
+ "2928a73e0baaf613": {
+  "name": "Touch of Azathoth",
+  "fields": {
+   "system.description": "<p>Channels Azathoth's entropy to accelerate the decay of an object or being. Serving as a channel is harmful: the entropy can also affect the user.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 193"
+  }
+ },
+ "4d52c07d3ac5b703": {
+  "name": "Dream journey",
+  "fields": {
+   "system.description": "<p>Travel to the Dreamlands in a trance, without sleeping, or send the mind to explore distant places one knows how to reach. In that state only certain creatures and spells detect the character, their body only suffers magical damage and they cannot interact with the physical world.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 193"
+  }
+ },
+ "5220296ea9c87c1e": {
+  "name": "Voices in the void",
+  "fields": {
+   "system.description": "<p>The brain picks up and interprets electromagnetic signals from television, radio, mobile phones, wifi or satellites. Filtering the desired information from so much noise is hard, especially if one does not know what one is looking for.</p><p><b>Use:</b> Willpower + the arcane skill test. Minor use: difficulty 10, the user loses m Mental Stability (1 if activating an aspect) and witnesses suffer Unease (10, 0/1). Intermediate use: difficulty 15, loses C (2 with an aspect); witnesses suffer Shock (12, 1/m). Major use: difficulty 20, loses M (3 with an aspect; activating an aspect gives 1 point of Degeneration instead of spending Drama); witnesses suffer Fear (15, m/M). If the target resists, add its Willpower to the difficulty. Degeneration is subtracted from every Mental Stability loss.</p>",
+   "system.dificultad": "10 / 15 / 20 (minor / intermediate / major use)",
+   "system.coste": "m / C / M Mental Stability",
+   "system.fuente": "Cultos Innombrables, p. 193"
+  }
+ }
+}

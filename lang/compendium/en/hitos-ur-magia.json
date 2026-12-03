@@ -1,0 +1,145 @@
+{
+ "eac4c72a287300a2": {
+  "name": "Dynamic armour",
+  "fields": {
+   "system.description": "<p>+2 to DR for three rounds; it is lost when taking a hit.</p><p><i>Casting a glyph is a test of the corresponding arcane skill and consumes cover points; a poorly hidden glyph can alert the AIT.</i></p>",
+   "system.coste": "1 cover point",
+   "system.fuente": "Unrealms, p. 60"
+  }
+ },
+ "fa0ef6324e600c79": {
+  "name": "Camouflage",
+  "fields": {
+   "system.description": "<p>Takes on the colour and texture of the surroundings: positive aspect to avoid detection (about five minutes).</p><p><i>Casting a glyph is a test of the corresponding arcane skill and consumes cover points; a poorly hidden glyph can alert the AIT.</i></p>",
+   "system.coste": "1 cover point",
+   "system.fuente": "Unrealms, p. 60"
+  }
+ },
+ "9f30bd44065f3890": {
+  "name": "Electronic communication",
+  "fields": {
+   "system.description": "<p>Lets the caster ask a device a question and receive the answer mentally.</p><p><i>Casting a glyph is a test of the corresponding arcane skill and consumes cover points; a poorly hidden glyph can alert the AIT.</i></p>",
+   "system.coste": "1 cover point",
+   "system.fuente": "Unrealms, p. 60"
+  }
+ },
+ "9bf669d31e60c676": {
+  "name": "Environmental control",
+  "fields": {
+   "system.description": "<p>Controls cold, heat, rain, fog or wind in a small area for a minute.</p><p><i>Casting a glyph is a test of the corresponding arcane skill and consumes cover points; a poorly hidden glyph can alert the AIT.</i></p>",
+   "system.coste": "1 cover point",
+   "system.fuente": "Unrealms, p. 60"
+  }
+ },
+ "cfe1acc1208bf69e": {
+  "name": "Time control",
+  "fields": {
+   "system.description": "<p>Slows time for a round: +5 to an offensive action.</p><p><i>Casting a glyph is a test of the corresponding arcane skill and consumes cover points; a poorly hidden glyph can alert the AIT.</i></p>",
+   "system.coste": "1 cover point",
+   "system.fuente": "Unrealms, p. 60"
+  }
+ },
+ "f23f75ea3347e54a": {
+  "fields": {
+   "system.description": "<p>Avoids the visual effect of cover for a few seconds; alerts the AIT.</p><p><i>Casting a glyph is a test of the corresponding arcane skill and consumes cover points; a poorly hidden glyph can alert the AIT.</i></p>",
+   "system.coste": "1 cover point",
+   "system.fuente": "Unrealms, p. 60"
+  }
+ },
+ "c8fcde9c0f7f9b8d": {
+  "name": "Special effects",
+  "fields": {
+   "system.description": "<p>Adds an extra effect to a previous spell.</p><p><i>Casting a glyph is a test of the corresponding arcane skill and consumes cover points; a poorly hidden glyph can alert the AIT.</i></p>",
+   "system.coste": "1 cover point",
+   "system.fuente": "Unrealms, p. 60"
+  }
+ },
+ "3f1d2f0beb65c926": {
+  "name": "Shield",
+  "fields": {
+   "system.description": "<p>Invisible barrier: +2 to the target's Defense.</p><p><i>Casting a glyph is a test of the corresponding arcane skill and consumes cover points; a poorly hidden glyph can alert the AIT.</i></p>",
+   "system.coste": "1 cover point",
+   "system.fuente": "Unrealms, p. 60"
+  }
+ },
+ "1e1744b527ae1f83": {
+  "name": "Energy sphere",
+  "fields": {
+   "system.description": "<p>A projectile dealing C damage; there is an explosive variant that harms those nearby.</p><p><i>Casting a glyph is a test of the corresponding arcane skill and consumes cover points; a poorly hidden glyph can alert the AIT.</i></p>",
+   "system.coste": "1 cover point",
+   "system.fuente": "Unrealms, p. 60"
+  }
+ },
+ "536b86b3c1e30a3d": {
+  "name": "Basting",
+  "fields": {
+   "system.description": "<p>Folds the Weave to hide something or someone for a few seconds (Willpower test).</p><p><i>Casting a glyph is a test of the corresponding arcane skill and consumes cover points; a poorly hidden glyph can alert the AIT.</i></p>",
+   "system.coste": "1 cover point",
+   "system.fuente": "Unrealms, p. 60"
+  }
+ },
+ "83439d852f163acd": {
+  "name": "Illusion",
+  "fields": {
+   "system.description": "<p>Creates illusory images, sounds or tastes on a target or area.</p><p><i>Casting a glyph is a test of the corresponding arcane skill and consumes cover points; a poorly hidden glyph can alert the AIT.</i></p>",
+   "system.coste": "1 cover point",
+   "system.fuente": "Unrealms, p. 60"
+  }
+ },
+ "571f3e4986565fbb": {
+  "name": "Arcane impulse",
+  "fields": {
+   "system.description": "<p>Positive aspect on the caster's next action.</p><p><i>Casting a glyph is a test of the corresponding arcane skill and consumes cover points; a poorly hidden glyph can alert the AIT.</i></p>",
+   "system.coste": "1 cover point",
+   "system.fuente": "Unrealms, p. 60"
+  }
+ },
+ "09bf10ba6d6e2e10": {
+  "name": "Influence",
+  "fields": {
+   "system.description": "<p>Instils a brief emotion (friendship, fear, trust…) that the subject forgets afterwards.</p><p><i>Casting a glyph is a test of the corresponding arcane skill and consumes cover points; a poorly hidden glyph can alert the AIT.</i></p>",
+   "system.coste": "1 cover point",
+   "system.fuente": "Unrealms, p. 60"
+  }
+ },
+ "591d370dbaeed92e": {
+  "name": "Energy wall",
+  "fields": {
+   "system.description": "<p>Creates a wall of energy that blocks the way.</p><p><i>Casting a glyph is a test of the corresponding arcane skill and consumes cover points; a poorly hidden glyph can alert the AIT.</i></p>",
+   "system.coste": "1 cover point",
+   "system.fuente": "Unrealms, p. 60"
+  }
+ },
+ "0781771cb59ec871": {
+  "name": "First aid",
+  "fields": {
+   "system.description": "<p>Heals 10 Resistance points, neutralises poisons or restores external flaws.</p><p><i>Casting a glyph is a test of the corresponding arcane skill and consumes cover points; a poorly hidden glyph can alert the AIT.</i></p>",
+   "system.coste": "1 cover point",
+   "system.fuente": "Unrealms, p. 60"
+  }
+ },
+ "de65ba0331396dd2": {
+  "name": "Energy ray",
+  "fields": {
+   "system.description": "<p>Ranged attack: Reflexes + skill against the target's Defense.</p><p><i>Casting a glyph is a test of the corresponding arcane skill and consumes cover points; a poorly hidden glyph can alert the AIT.</i></p>",
+   "system.coste": "1 cover point",
+   "system.fuente": "Unrealms, p. 60"
+  }
+ },
+ "8ac5de6f32013326": {
+  "name": "Telepathy",
+  "fields": {
+   "system.description": "<p>Mental communication with willing subjects.</p><p><i>Casting a glyph is a test of the corresponding arcane skill and consumes cover points; a poorly hidden glyph can alert the AIT.</i></p>",
+   "system.coste": "1 cover point",
+   "system.fuente": "Unrealms, p. 60"
+  }
+ },
+ "089f081fd085c042": {
+  "name": "Special vision",
+  "fields": {
+   "system.description": "<p>Alters the target's visual perception (night, thermal…).</p><p><i>Casting a glyph is a test of the corresponding arcane skill and consumes cover points; a poorly hidden glyph can alert the AIT.</i></p>",
+   "system.coste": "1 cover point",
+   "system.fuente": "Unrealms, p. 60"
+  }
+ }
+}

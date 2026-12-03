@@ -89,6 +89,17 @@ export function registerSettings() {
     default: 10
   });
 
+  game.settings.register("hitos", "compendiumLanguage", {
+    name: "Hitos.Settings.CompendiumLanguage.Name",
+    hint: "Hitos.Settings.CompendiumLanguage.Hint",
+    scope: "world",
+    config: true,
+    type: String,
+    choices: { auto: "Hitos.Settings.CompendiumLanguage.Auto", es: "Español", en: "English" },
+    default: "auto",
+    requiresReload: true
+  });
+
   game.settings.register("hitos", "showWelcome", {
     name: "Hitos.Settings.Welcome.Name",
     hint: "Hitos.Settings.Welcome.Hint",

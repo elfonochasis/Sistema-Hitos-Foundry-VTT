@@ -1,0 +1,499 @@
+{
+ "9f329febb3bd0abd": {
+  "name": "Magic Needle (reproducible)",
+  "fields": {
+   "system.description": "<p>A span-long rod of dark metal ending in a point, sometimes with a handle or symbols. It engraves almost any surface and allows inscribing spells into the very essence of an object, making it essential for many rituals. As a weapon it deals the damage of a similar weapon.</p><p><b>Arcane skill:</b> Engrave magical symbols (1-10 depending on its quality).</p>",
+   "system.componentes": "Engrave magical symbols (1-10 depending on its quality)",
+   "system.fuente": "Cultos Innombrables, p. 203"
+  }
+ },
+ "e101d7808ef49827": {
+  "name": "Allegory of Purgatory (altarpiece)",
+  "fields": {
+   "system.description": "<p>An altarpiece by Van Weyden with an almost alien landscape full of figures; its details hide alchemical instructions, and whoever contemplates it for long thinks they see it move.</p><ul><li><b>Complexity:</b> 19</li><li><b>Occultism:</b> 6</li><li><b>Arcane skills:</b> Send nightmares 1, Read the stars 2, Eyes of the abyss 2, Dream journey 4</li><li><b>Greater powers:</b> @UUID[Compendium.hitos.hitos-cultos-magia.Item.953ddc278d00bdd2]{Create amulet of protection}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.833be322dafbcd35]{Forge Magic Needle}</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "It is part of Van Weyden's plan to achieve immortality; Looking at it for a long time alters perception and causes unease",
+   "system.componentes": "Send nightmares 1, Read the stars 2, Eyes of the abyss 2, Dream journey 4; Create amulet of protection, Forge Magic Needle",
+   "system.fuente": "Cultos Innombrables, p. 212"
+  }
+ },
+ "d796a71f965ad3e2": {
+  "name": "Amulet of protection (reproducible)",
+  "fields": {
+   "system.description": "<p>A bronze medallion about fifteen centimetres across, engraved with signs around a central protective symbol. A shield against aggressive arcane powers and Mythos creatures. Complication: no protection is infallible.</p><p><b>Arcane skill:</b> Ward against the arcane (depending on version and quality).</p>",
+   "system.componentes": "Ward against the arcane (depending on version and quality)",
+   "system.fuente": "Cultos Innombrables, p. 203"
+  }
+ },
+ "09c791c16a85544e": {
+  "name": "Ring of Pain of Shude’Mell",
+  "fields": {
+   "system.description": "<p>A copper band with a red stone engraved with the sign of Shude'Mell. When worn and the magic word is spoken, it casts the red sign against whoever its bearer points at. At least five exist. Complications: the ring likes to inflict pain; it does not tell friends from foes.</p><p><b>Arcane skill:</b> Red sign of Shude’Mell 5.</p><p>The object uses its own score in the stated arcane skill; the user rolls their Willpower + that score and suffers the usual Mental Stability losses.</p>",
+   "system.componentes": "Red sign of Shude’Mell 5",
+   "system.fuente": "Cultos Innombrables, p. 203"
+  }
+ },
+ "5924f2f33ad6fd8d": {
+  "name": "Dreamer's Ring",
+  "fields": {
+   "system.description": "<p>According to the Necronomicon, a gift from Hypnos to Abdul Alhazred. Simply wearing it while sleeping or meditating allows travel through the Dreamlands. Complication: it serves Hypnos' purposes.</p><p><b>Arcane skill:</b> Dreamer 10.</p><p>The object uses its own score in the stated arcane skill; the user rolls their Willpower + that score and suffers the usual Mental Stability losses.</p>",
+   "system.componentes": "Dreamer 10",
+   "system.fuente": "Cultos Innombrables, p. 203"
+  }
+ },
+ "a4cb94129b1eaab7": {
+  "name": "Mi-go ray gun (reproducible)",
+  "fields": {
+   "system.description": "<p>A weapon built by human scientists in the fifties with mi-go technology; few were made and they ended up on the occult black market. Its black-stone-tipped helicoid fires the beam that fries the nervous system (mCM damage).</p><p><b>Arcane skill:</b> Fry the nervous system 6.</p><p>The object uses its own score in the stated arcane skill; the user rolls their Willpower + that score and suffers the usual Mental Stability losses.</p>",
+   "system.componentes": "Fry the nervous system 6",
+   "system.fuente": "Cultos Innombrables, p. 203"
+  }
+ },
+ "ba77468592220074": {
+  "name": "Self-portrait of Van Weyden (oil on panel)",
+  "fields": {
+   "system.description": "<p>Van Weyden's most elusive work, lost since the Second World War. It is said that part of his soul lives in the painting and that, with the right spells, it shares all its knowledge.</p><ul><li><b>Complexity:</b> 19</li><li><b>Occultism:</b> 8</li><li><b>Arcane skills:</b> Send nightmares 3, Read the stars 4, Eyes of the abyss 3, Succubus tentacles 3, Dream journey 8</li><li><b>Greater powers:</b> @UUID[Compendium.hitos.hitos-cultos-magia.Item.953ddc278d00bdd2]{Create amulet of protection}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.833be322dafbcd35]{Forge Magic Needle}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.e7553b20fca5a8f0]{Forge dagger of Leng}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.56c9d65eba4d2482]{Dream Gate}</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "It is part of Van Weyden's plan to achieve immortality; Looking at it for a long time alters perception and causes unease",
+   "system.componentes": "Send nightmares 3, Read the stars 4, Eyes of the abyss 3, Succubus tentacles 3, Dream journey 8; Create amulet of protection, Forge Magic Needle, Forge dagger of Leng, Dream Gate",
+   "system.fuente": "Cultos Innombrables, p. 212"
+  }
+ },
+ "7ebb9830034ba618": {
+  "name": "Purple kiss (reproducible)",
+  "fields": {
+   "system.description": "<p>A greenish, foul-smelling drug of plant origin that stains the lips purple. Only some members of the Let's Save the Earth! cult know the recipe. It temporarily sends the user's mind to the Dreamlands.</p><p><b>Arcane skill:</b> Dream journey 3.</p><p>The object uses its own score in the stated arcane skill; the user rolls their Willpower + that score and suffers the usual Mental Stability losses.</p>",
+   "system.componentes": "Dream journey 3",
+   "system.fuente": "Cultos Innombrables, p. 204"
+  }
+ },
+ "eaa1820f259c9519": {
+  "name": "Chalice of Shub-Niggurath",
+  "fields": {
+   "system.description": "<p>An alien chalice of red and black stone with tentacular carvings. Human blood poured into it becomes a black ichor which, ingested or applied, heals wounds in minutes and can regrow an amputated limb in days. It only works once a day and the ichor decomposes once it leaves the chalice.</p><p><b>Arcane skill:</b> Caress of Shub-Niggurath 6.</p><p>The object uses its own score in the stated arcane skill; the user rolls their Willpower + that score and suffers the usual Mental Stability losses.</p>",
+   "system.componentes": "Caress of Shub-Niggurath 6",
+   "system.fuente": "Cultos Innombrables, p. 204"
+  }
+ },
+ "0371b3fe3872bf75": {
+  "name": "Chants of the dhole",
+  "fields": {
+   "system.description": "<p>An anonymous collection of songs of the inhabitants of Leng; performing them requires inhuman sounds and tones.</p><ul><li><b>Complexity:</b> 20</li><li><b>Occultism:</b> 2</li><li><b>Arcane skills:</b> Scream from beyond the grave 5, Infernal melody 3, Call to the infinite 4</li><li><b>Greater powers:</b> @UUID[Compendium.hitos.hitos-cultos-magia.Item.ba53328fbca6d40b]{Call Hastur}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.e7553b20fca5a8f0]{Forge dagger of Leng}</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "Songs of inhuman voices; Their echoes can reach Leng; Their words make no human sense",
+   "system.componentes": "Scream from beyond the grave 5, Infernal melody 3, Call to the infinite 4; Call Hastur, Forge dagger of Leng",
+   "system.fuente": "Cultos Innombrables, p. 212"
+  }
+ },
+ "dd8019bedd8319db": {
+  "name": "Dream Chain (reproducible)",
+  "fields": {
+   "system.description": "<p>An electrical device with wires placed on the heads of two people. While connected, if one travels to the Dreamlands the other goes along and they cannot be separated there.</p><p><b>Arcane skill:</b> Chain the dreams (depending on the version).</p>",
+   "system.componentes": "Chain the dreams (depending on the version)",
+   "system.fuente": "Cultos Innombrables, p. 204"
+  }
+ },
+ "05b6c3d707cc2fcf": {
+  "name": "Crystal of Yog-Sothoth",
+  "fields": {
+   "system.description": "<p>A round, opaque crystal, also called the «crystal of Leng». By tracing cabbalistic drawings and thinking of the desired time and place, it becomes a window to other times, worlds or universes. If the test fails the window opens anyway, but somewhere else, which can be very dangerous.</p><p><b>Arcane skill:</b> Window to distant places and times 6.</p><p>The object uses its own score in the stated arcane skill; the user rolls their Willpower + that score and suffers the usual Mental Stability losses.</p>",
+   "system.componentes": "Window to distant places and times 6",
+   "system.fuente": "Cultos Innombrables, p. 204"
+  }
+ },
+ "aa1d167ebef2d7af": {
+  "name": "Black Horn",
+  "fields": {
+   "system.description": "<p>A twisted horn from no earthly creature, sticky to the touch and carved with runes and tentacular shapes. Its hooting sound seems to scratch at reality and attracts beings from beyond; its results are unpredictable.</p><p><b>Arcane skill:</b> Call to the infinite 8.</p><p>The object uses its own score in the stated arcane skill; the user rolls their Willpower + that score and suffers the usual Mental Stability losses.</p>",
+   "system.componentes": "Call to the infinite 8",
+   "system.fuente": "Cultos Innombrables, p. 205"
+  }
+ },
+ "b54eb43708306586": {
+  "fields": {
+   "system.description": "<p>Written in French in 1702 by the Comte d'Erlette and condemned by the Church; very few copies remain and it was never translated.</p><ul><li><b>Complexity:</b> 9</li><li><b>Occultism:</b> 6</li><li><b>Arcane skills:</b> The breath of the frozen god 3, Call to the infinite 1, Ward against the arcane 3, Sign of Koth 2, Sign of Voor 2, Red sign of Shude’Mell 3, Succubus tentacles 2, Whispers 2</li><li><b>Greater powers:</b> @UUID[Compendium.hitos.hitos-cultos-magia.Item.833be322dafbcd35]{Forge Magic Needle}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.d9fdeeeaf9e37a84]{Forge star-iron spiral}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.953ddc278d00bdd2]{Create amulet of protection}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.28b0114da49245e7]{Greater rune of Koth}</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "Contains a lot of baseless quackery; Contains many references and keys to understanding earlier works; Some passages were censored by its author",
+   "system.componentes": "The breath of the frozen god 3, Call to the infinite 1, Ward against the arcane 3, Sign of Koth 2, Sign of Voor 2, Red sign of Shude’Mell 3, Succubus tentacles 2, Whispers 2; Forge Magic Needle, Forge star-iron spiral, Create amulet of protection, Greater rune of Koth",
+   "system.fuente": "Cultos Innombrables, p. 213"
+  }
+ },
+ "d64e4ce2e319f7cd": {
+  "fields": {
+   "system.description": "<p>A 1595 guide by Judge Nicholas Remy (Remigius) on witchcraft and how to prosecute it, full of legends.</p><ul><li><b>Complexity:</b> 10</li><li><b>Occultism:</b> 5</li><li><b>Arcane skills:</b> None</li><li><b>Greater powers:</b> None</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "Contains no spells, only hints and descriptions; Contains a lot of historical information; Contains little reliable information about the Mythos",
+   "system.componentes": "None; None",
+   "system.fuente": "Cultos Innombrables, p. 213"
+  }
+ },
+ "2eb263bd97159a65": {
+  "name": "Dagger of Leng (reproducible)",
+  "fields": {
+   "system.description": "<p>A heavy dagger of black metal, cold and engraved with abominable symbols. It deals M damage; if one attacks using its arcane skill instead of the combat skill, the victim also loses that same amount of Mental Stability, as it wounds the spirit.</p><p><b>Arcane skill:</b> Harm the immaterial (1-10 depending on its quality).</p>",
+   "system.componentes": "Harm the immaterial (1-10 depending on its quality)",
+   "system.fuente": "Cultos Innombrables, p. 205"
+  }
+ },
+ "fbb2ea49f9ec3832": {
+  "name": "Research diary of Herbert West",
+  "fields": {
+   "system.description": "<p>Diary of the Arkham surgeon who researched resurrection until he lost his humanity; he disappeared in 1921.</p><ul><li><b>Complexity:</b> 13</li><li><b>Occultism:</b> 2</li><li><b>Arcane skills:</b> None</li><li><b>Greater powers:</b> @UUID[Compendium.hitos.hitos-cultos-magia.Item.38fe9f6f9b98f914]{Herbert West's reanimating serum}</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "It is very convincing in its theses on resurrection; Understanding it requires advanced knowledge of chemistry and medicine",
+   "system.componentes": "None; Herbert West's reanimating serum",
+   "system.fuente": "Cultos Innombrables, p. 213"
+  }
+ },
+ "4880df80019bffb2": {
+  "name": "Diary of Joseph Curwen",
+  "fields": {
+   "system.description": "<p>Notes of the 17th-century necromancer who raised the dead from their essential salts to tear their knowledge from them.</p><ul><li><b>Complexity:</b> 14</li><li><b>Occultism:</b> 6</li><li><b>Arcane skills:</b> Call to the infinite 8, Ward against the arcane 4</li><li><b>Greater powers:</b> @UUID[Compendium.hitos.hitos-cultos-magia.Item.953ddc278d00bdd2]{Create amulet of protection}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.61434201cbc3faa2]{Ash evoker}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.dd492c377b16b56b]{Seed in the blood}</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "It is encrypted using complex alchemical keys",
+   "system.componentes": "Call to the infinite 8, Ward against the arcane 4; Create amulet of protection, Ash evoker, Seed in the blood",
+   "system.fuente": "Cultos Innombrables, p. 213"
+  }
+ },
+ "19d66f73811681e0": {
+  "name": "Red Idol",
+  "fields": {
+   "system.description": "<p>A fist-sized idol of red stone with sharp edges, found in Vietnam and the origin of the Red Reapers cult. It craves blood and sacrifice; in return it grants superhuman physical abilities and a lust for violence, and it speaks to its worshippers through dreams and whispers.</p><p><b>Arcane skill:</b> Red Gift 10.</p><p>The object uses its own score in the stated arcane skill; the user rolls their Willpower + that score and suffers the usual Mental Stability losses.</p>",
+   "system.componentes": "Red Gift 10",
+   "system.fuente": "Cultos Innombrables, p. 206"
+  }
+ },
+ "1b3e9bf1ae582b12": {
+  "name": "Van Weyden's mirror",
+  "fields": {
+   "system.description": "<p>A 16th-century dressing-table mirror with two spells: one shows in the reflection the invisible, the magically hidden or what comes from another dimension; the other drives mad with terrible images whoever looks into it. Both are so alike that a mispronunciation can trigger the wrong one.</p><p><b>Arcane skill:</b> Reflect the Truth 7.</p><p>The object uses its own score in the stated arcane skill; the user rolls their Willpower + that score and suffers the usual Mental Stability losses.</p>",
+   "system.componentes": "Reflect the Truth 7",
+   "system.fuente": "Cultos Innombrables, p. 205"
+  }
+ },
+ "442ac99adede9076": {
+  "name": "The fifth book of Ptolemy",
+  "fields": {
+   "system.description": "<p>The secret fifth book of the Tetrabiblos, about stellar alignments and conjunctions and their effects.</p><ul><li><b>Complexity:</b> 16</li><li><b>Occultism:</b> 5</li><li><b>Arcane skills:</b> Read the stars 10, Sign of Voor 4</li><li><b>Greater powers:</b> None</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "Written in Ancient Greek; Understanding it requires astronomical calculations; The stars can be very ambiguous; They came from the stars",
+   "system.componentes": "Read the stars 10, Sign of Voor 4; None",
+   "system.fuente": "Cultos Innombrables, p. 214"
+  }
+ },
+ "1609404cd5088df9": {
+  "name": "The account of Bartolomeo Corsi",
+  "fields": {
+   "system.description": "<p>A 12th-century manuscript by a monk whose mind was carried into the body of a member of the Great Race of Yith.</p><ul><li><b>Complexity:</b> 11</li><li><b>Occultism:</b> 6</li><li><b>Arcane skills:</b> None</li><li><b>Greater powers:</b> None</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "Written in old Italian; Written from a purely Christian perspective; Great secrets of the Great Race are revealed in the details; Only one copy exists",
+   "system.componentes": "None; None",
+   "system.fuente": "Cultos Innombrables, p. 214"
+  }
+ },
+ "18e15b7f89c6f7e8": {
+  "name": "Intelligent computer entity (reproducible)",
+  "fields": {
+   "system.description": "<p>A brain (animal, human or other) connected to a computer system through a rune-carved star-iron awl. It navigates computers and the Internet very efficiently; its abilities depend on the brain, which degrades and only works a limited number of times.</p><p><b>Arcane skill:</b> None.</p>",
+   "system.componentes": "None",
+   "system.fuente": "Cultos Innombrables, p. 206"
+  }
+ },
+ "bc92f2c55ffb9bd2": {
+  "name": "Star-iron spiral (reproducible)",
+  "fields": {
+   "system.description": "<p>A star-iron spiral of any size (ring, pendant…). It warns of nearby supernatural activity with sudden changes in temperature; a bearer familiar with it can interpret nuances.</p><p><b>Arcane skill:</b> Sense the arcane (1-10 depending on its quality).</p>",
+   "system.componentes": "Sense the arcane (1-10 depending on its quality)",
+   "system.fuente": "Cultos Innombrables, p. 206"
+  }
+ },
+ "09043f21116d1086": {
+  "name": "Flute of the Abyss",
+  "fields": {
+   "system.description": "<p>Rough-looking wooden flutes with subtle tentacular carvings; they are said to come from otherworldly trees brought from the stars to worship the Great Old Ones. They produce the melody that overrides the will of whoever hears it.</p><p><b>Arcane skill:</b> Infernal melody 5.</p><p>The object uses its own score in the stated arcane skill; the user rolls their Willpower + that score and suffers the usual Mental Stability losses.</p>",
+   "system.componentes": "Infernal melody 5",
+   "system.fuente": "Cultos Innombrables, p. 206"
+  }
+ },
+ "70b8b241025c300a": {
+  "name": "Hideous statuette of a sea deity",
+  "fields": {
+   "system.description": "<p>A statuette of unknown greenish stone depicting Cthulhu, seized from a cult in New Orleans in 1907 and later taken to a museum. It grants its owner the gifts of the people of Dagon.</p><p><b>Arcane skill:</b> Innsmouth mark 6.</p><p>The object uses its own score in the stated arcane skill; the user rolls their Willpower + that score and suffers the usual Mental Stability losses.</p>",
+   "system.componentes": "Innsmouth mark 6",
+   "system.fuente": "Cultos Innombrables, p. 206"
+  }
+ },
+ "2a1f6f66b3d67113": {
+  "fields": {
+   "system.description": "<p>A dark web page that appears and disappears in step with Mythos events; some cults believe Nyarlathotep is behind it.</p><ul><li><b>Complexity:</b> at the GM's discretion</li><li><b>Occultism:</b> at the GM's discretion</li><li><b>Arcane skills:</b> At the GM's discretion</li><li><b>Greater powers:</b> At the GM's discretion</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "Anything can show up there",
+   "system.componentes": "At the GM's discretion; At the GM's discretion",
+   "system.dificultad": "at the GM's discretion",
+   "system.fuente": "Cultos Innombrables, p. 214"
+  }
+ },
+ "cd82bd5f045dd860": {
+  "name": "Black Lamp",
+  "fields": {
+   "system.description": "<p>A 19th-century oil lamp that, lit with the right words, gives off a cylinder of bluish smoke (about two metres in radius and height, adjustable) that hides whatever surrounds the servants of Nyarlathotep and, sometimes, other Mythos creatures.</p><p><b>Arcane skill:</b> Circle of concealing smoke 8.</p><p>The object uses its own score in the stated arcane skill; the user rolls their Willpower + that score and suffers the usual Mental Stability losses.</p>",
+   "system.componentes": "Circle of concealing smoke 8",
+   "system.fuente": "Cultos Innombrables, p. 207"
+  }
+ },
+ "e91f15aa497ab0d9": {
+  "name": "The Hastur recording",
+  "fields": {
+   "system.description": "<p>A roll of film from the early 20th century that records a ritual to bring Hastur; its last frames show something that could be him.</p><ul><li><b>Complexity:</b> 21</li><li><b>Occultism:</b> 3</li><li><b>Arcane skills:</b> None</li><li><b>Greater powers:</b> @UUID[Compendium.hitos.hitos-cultos-magia.Item.ba53328fbca6d40b]{Call Hastur}</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "It is a poor-quality recording from early in the century; It has no sound; The ending is maddening",
+   "system.componentes": "None; Call Hastur",
+   "system.fuente": "Cultos Innombrables, p. 215"
+  }
+ },
+ "491cf729cb1b4a14": {
+  "name": "Book of Eibon (Latin copy)",
+  "fields": {
+   "system.description": "<p>A work attributed to Eibon, a wizard of Hyperborea devoted to Tsathoggua; only fragments survive in various languages.</p><ul><li><b>Complexity:</b> 14</li><li><b>Occultism:</b> 6</li><li><b>Arcane skills:</b> Formless body 6</li><li><b>Greater powers:</b> @UUID[Compendium.hitos.hitos-cultos-magia.Item.5793fca806031618]{Duplication}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.56c9d65eba4d2482]{Dream Gate}</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "The text is an endless praise of Tsathoggua; Its words make you mutate; Written in Latin",
+   "system.componentes": "Formless body 6; Duplication, Dream Gate",
+   "system.fuente": "Cultos Innombrables, p. 215"
+  }
+ },
+ "f30d13f20954442a": {
+  "name": "Book of Eibon (Hyperborean fragment)",
+  "fields": {
+   "system.description": "<p>The most powerful fragment, in the original language.</p><ul><li><b>Complexity:</b> 20</li><li><b>Occultism:</b> 15</li><li><b>Arcane skills:</b> Caress of Shub-Niggurath 4, Formless body 8, Cat's eyes 6, Ward against the arcane 6, Dream journey 7</li><li><b>Greater powers:</b> @UUID[Compendium.hitos.hitos-cultos-magia.Item.c02abcaac6ea7b57]{Create crystal of Yog-Sothoth}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.5793fca806031618]{Duplication}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.28b0114da49245e7]{Greater rune of Koth}</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "The text is an endless praise of Tsathoggua; Written in Hyperborean; Written in otherworldly blood on the hide of an impossible creature",
+   "system.componentes": "Caress of Shub-Niggurath 4, Formless body 8, Cat's eyes 6, Ward against the arcane 6, Dream journey 7; Create crystal of Yog-Sothoth, Duplication, Greater rune of Koth",
+   "system.fuente": "Cultos Innombrables, p. 215"
+  }
+ },
+ "c32235bbca5b71a4": {
+  "fields": {
+   "system.description": "<p>A medieval French translation of the Book of Eibon, with errors, but containing passages lost in the Latin version.</p><ul><li><b>Complexity:</b> 14</li><li><b>Occultism:</b> 4</li><li><b>Arcane skills:</b> Formless body 3, Cat's eyes 4</li><li><b>Greater powers:</b> None</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "The text is an endless praise of Tsathoggua; Contains many errors and inaccuracies; Written in medieval French",
+   "system.componentes": "Formless body 3, Cat's eyes 4; None",
+   "system.fuente": "Cultos Innombrables, p. 212"
+  }
+ },
+ "26453e3cb2d41db6": {
+  "name": "Locomotive 53",
+  "fields": {
+   "system.description": "<p>A German steam locomotive that disappeared in 1940 with a train loaded with looted goods. It allows physical travel to the Dreamlands.</p><p><b>Arcane skill:</b> Travel to the Dreamlands 7.</p><p>The object uses its own score in the stated arcane skill; the user rolls their Willpower + that score and suffers the usual Mental Stability losses.</p>",
+   "system.componentes": "Travel to the Dreamlands 7",
+   "system.fuente": "Cultos Innombrables, p. 207"
+  }
+ },
+ "80cc46d3cdb98acd": {
+  "name": "The seven cryptical books of Hsan (original)",
+  "fields": {
+   "system.description": "<p>Books of unknown origin, perhaps from Ulthar or Leng; rumour has it the original is in the temple of the Elder Gods in Ulthar.</p><ul><li><b>Complexity:</b> 24</li><li><b>Occultism:</b> at the GM's discretion</li><li><b>Arcane skills:</b> At the GM's discretion (maximum 10; up to five with maximum 12)</li><li><b>Greater powers:</b> At the GM's discretion</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "Written in a language no human being ever spoke; Its content is a riddle to be solved; Contains secrets unknown to humankind; Endowed with utterly maddening wisdom",
+   "system.componentes": "At the GM's discretion (maximum 10; up to five with maximum 12); At the GM's discretion",
+   "system.fuente": "Cultos Innombrables, p. 216"
+  }
+ },
+ "859f357678f403c2": {
+  "name": "The seven cryptical books of Hsan (Chinese compilation)",
+  "fields": {
+   "system.description": "<p>The compilation closest to a complete version.</p><ul><li><b>Complexity:</b> 19</li><li><b>Occultism:</b> 12</li><li><b>Arcane skills:</b> At the GM's discretion (maximum 6; up to three with maximum 8)</li><li><b>Greater powers:</b> @UUID[Compendium.hitos.hitos-cultos-magia.Item.5793fca806031618]{Duplication}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.26b43795329dadc1]{Change of vessel}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.ba53328fbca6d40b]{Call Hastur}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.8c7789ad7fc93833]{Cursed mist}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.56c9d65eba4d2482]{Dream Gate}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.28b0114da49245e7]{Greater rune of Koth}</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "Written in a mix of ancient Chinese dialects; Its content is a riddle to be solved; Utterly maddening wisdom",
+   "system.fuente": "Cultos Innombrables, p. 216"
+  }
+ },
+ "a61b58813f33853c": {
+  "name": "Pnakotic Manuscripts",
+  "fields": {
+   "system.description": "<p>Attributed to the Great Race of Yith; they deal with space, time and travel through them. The known version is a Greek translation called the Pnakotica.</p><ul><li><b>Complexity:</b> 18</li><li><b>Occultism:</b> 11</li><li><b>Arcane skills:</b> Passage of Yog-Sothoth 7, Read the stars 6, Sign of Koth 5, Sign of Voor 5, Ward against the arcane 8</li><li><b>Greater powers:</b> @UUID[Compendium.hitos.hitos-cultos-magia.Item.26b43795329dadc1]{Change of vessel}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.c02abcaac6ea7b57]{Create crystal of Yog-Sothoth}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.6363b87dfc4a0ee4]{Horrid curse}</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "In many places it refers to terms only an inhuman perception can grasp; Its revelations can be maddening; There are clues to the location of the cities of the Great Race; Agents of the Great Race watch those who read these manuscripts",
+   "system.componentes": "Passage of Yog-Sothoth 7, Read the stars 6, Sign of Koth 5, Sign of Voor 5, Ward against the arcane 8; Change of vessel, Create crystal of Yog-Sothoth, Horrid curse",
+   "system.fuente": "Cultos Innombrables, p. 217"
+  }
+ },
+ "5d0477d011009e9e": {
+  "name": "Materialiser of Ulthar",
+  "fields": {
+   "system.description": "<p>A carved wooden box measuring 40×40×30 cm. If someone sleeps touching it and enters the Dreamlands, the box and its contents go with them; it also works in reverse to bring objects back from there, as long as they fit and the box can be closed.</p><p><b>Arcane skill:</b> Materialise objects from «the other side» 5.</p><p>The object uses its own score in the stated arcane skill; the user rolls their Willpower + that score and suffers the usual Mental Stability losses.</p>",
+   "system.componentes": "Materialise objects from «the other side» 5",
+   "system.fuente": "Cultos Innombrables, p. 208"
+  }
+ },
+ "c2124b1cc07da3c3": {
+  "name": "Nameless Cults (1909 edition)",
+  "fields": {
+   "system.description": "<p>An expurgated English edition, easy to find even in ordinary bookshops.</p><ul><li><b>Complexity:</b> 12</li><li><b>Occultism:</b> 4</li><li><b>Arcane skills:</b> Dream journey 1</li><li><b>Greater powers:</b> None</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "The greatest encyclopaedia of arcane cults in existence; Key data appears under pseudonyms or in code; Expurgated version with very little useful information; Serious translation errors",
+   "system.componentes": "Dream journey 1; None",
+   "system.fuente": "Cultos Innombrables, p. 212"
+  }
+ },
+ "d2f8860dbd61b29c": {
+  "name": "Nameless Cults (complete English translation)",
+  "fields": {
+   "system.description": "<p>A translation riddled with errors; most of the spells are inaccurate.</p><ul><li><b>Complexity:</b> 11</li><li><b>Occultism:</b> 5</li><li><b>Arcane skills:</b> Sign of Koth 2, Sign of Voor 2, Dream journey 1</li><li><b>Greater powers:</b> None</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "The greatest encyclopaedia of arcane cults in existence; Key data appears under pseudonyms or in code; Serious translation errors and inaccuracies",
+   "system.componentes": "Sign of Koth 2, Sign of Voor 2, Dream journey 1; None",
+   "system.fuente": "Cultos Innombrables, p. 212"
+  }
+ },
+ "d187451db591f222": {
+  "name": "Necronomicon (Al Azif, Arabic original)",
+  "fields": {
+   "system.description": "<p>The most infamous volume of arcane knowledge, written by Abdul Alhazred in the 8th century as Kitab al-Azif.</p><ul><li><b>Complexity:</b> 16</li><li><b>Occultism:</b> 18</li><li><b>Arcane skills:</b> At the GM's discretion (maximum 10; up to three with maximum 15)</li><li><b>Greater powers:</b> At the GM's discretion</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "It is probably the last one in existence; Written in old Arabic; Only a true initiate can try to understand it; Some of its fragments are pure madness; Everything any man has ever learned about the Great Old Ones is in its pages; It is much more than leather, paper and ink; Whoever reads its pages is doomed to madness and a horrible death",
+   "system.componentes": "At the GM's discretion (maximum 10; up to three with maximum 15); At the GM's discretion",
+   "system.fuente": "Cultos Innombrables, p. 217"
+  }
+ },
+ "6b402343842fe14e": {
+  "name": "Necronomicon (printed English fragment)",
+  "fields": {
+   "system.description": "<p>A fragment about Cthulhu, his followers, his rites and how to ask for his favour.</p><ul><li><b>Complexity:</b> 17</li><li><b>Occultism:</b> 7</li><li><b>Arcane skills:</b> Innsmouth mark 4, Read the stars 4</li><li><b>Greater powers:</b> None</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "It is much more than leather, paper and ink; Contains translation errors; Its words carry the primordial call of the ocean; That is not dead which can eternal lie",
+   "system.componentes": "Innsmouth mark 4, Read the stars 4; None",
+   "system.fuente": "Cultos Innombrables, p. 217"
+  }
+ },
+ "bece1c17cb1eb8ba": {
+  "name": "Necronomicon (printed Latin fragment)",
+  "fields": {
+   "system.description": "<p>A fragment about immortality and the ways of cheating or causing death.</p><ul><li><b>Complexity:</b> 17</li><li><b>Occultism:</b> 7</li><li><b>Arcane skills:</b> Caress of Shub-Niggurath 8, Touch of Azathoth 6</li><li><b>Greater powers:</b> @UUID[Compendium.hitos.hitos-cultos-magia.Item.26b43795329dadc1]{Change of vessel}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.769eeb4776367cba]{Blood curse}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.dd492c377b16b56b]{Seed in the blood}</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "Written in Latin; It is much more than leather, paper and ink; Contains translation errors; The immortality its pages promise comes at a price",
+   "system.componentes": "Caress of Shub-Niggurath 8, Touch of Azathoth 6; Change of vessel, Blood curse, Seed in the blood",
+   "system.fuente": "Cultos Innombrables, p. 217"
+  }
+ },
+ "94563233470aca63": {
+  "name": "Necronomicon (handwritten Latin fragment)",
+  "fields": {
+   "system.description": "<p>A description of the Dreamlands, the rituals to travel to them and their dangers.</p><ul><li><b>Complexity:</b> 17</li><li><b>Occultism:</b> 8</li><li><b>Arcane skills:</b> Dream journey 9, Dreamer 4, Sign of Voor 4, Send nightmares 6</li><li><b>Greater powers:</b> @UUID[Compendium.hitos.hitos-cultos-magia.Item.56c9d65eba4d2482]{Dream Gate}</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "It is much more than leather, paper and ink; Contains translation errors; Its words echo in the dreams of whoever reads them; Reading its lines brings on a strange drowsiness",
+   "system.componentes": "Dream journey 9, Dreamer 4, Sign of Voor 4, Send nightmares 6; Dream Gate",
+   "system.fuente": "Cultos Innombrables, p. 217"
+  }
+ },
+ "d2452624048628af": {
+  "name": "Necronomicon (complete Greek manuscript)",
+  "fields": {
+   "system.description": "<p>Believed lost; whoever finds it may hold the most powerful tome of the present day.</p><ul><li><b>Complexity:</b> 16</li><li><b>Occultism:</b> 15</li><li><b>Arcane skills:</b> At the GM's discretion (maximum 8; up to three with maximum 12)</li><li><b>Greater powers:</b> At the GM's discretion</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "Priceless; Written in medieval Greek; Only a true initiate can try to understand it; Some of its fragments are pure madness; It is much more than leather, paper and ink",
+   "system.componentes": "At the GM's discretion (maximum 8; up to three with maximum 12); At the GM's discretion",
+   "system.fuente": "Cultos Innombrables, p. 217"
+  }
+ },
+ "6a0c1a710aa19f3a": {
+  "name": "Necronomicon (complete Latin manuscript)",
+  "fields": {
+   "system.description": "<p>Extremely rare and jealously guarded; each copy differs because not everything was copied correctly.</p><ul><li><b>Complexity:</b> 16</li><li><b>Occultism:</b> 12</li><li><b>Arcane skills:</b> One at the GM's discretion with maximum 12, up to three with maximum 8 and as many as desired with maximum 4</li><li><b>Greater powers:</b> Up to five that work, depending on the copy</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "It is the most coveted tome; Written in Latin; Some of its fragments are pure madness; It is much more than leather, paper and ink; Contains fragments distorted by successive translations or copies",
+   "system.componentes": "One at the GM's discretion with maximum 12, up to three with maximum 8 and as many as desired with maximum 4; Up to five that work, depending on the copy",
+   "system.fuente": "Cultos Innombrables, p. 217"
+  }
+ },
+ "4438e9bb5236df9b": {
+  "name": "Eye of Azathoth",
+  "fields": {
+   "system.description": "<p>A reptilian eye of nearly unbreakable crystal. Whoever places it in the socket of one of their eyes can cause death and decay with their gaze.</p><p><b>Arcane skill:</b> Gaze of entropy 6.</p><p>The object uses its own score in the stated arcane skill; the user rolls their Willpower + that score and suffers the usual Mental Stability losses.</p>",
+   "system.componentes": "Gaze of entropy 6",
+   "system.fuente": "Cultos Innombrables, p. 208"
+  }
+ },
+ "0993a570f5f03ee8": {
+  "fields": {
+   "system.description": "<p>A scanned document of about a hundred pages that has circulated online since 2010; its margin notes are the key.</p><ul><li><b>Complexity:</b> 15</li><li><b>Occultism:</b> 6</li><li><b>Arcane skills:</b> Read the web of chaos 8, Read the stars 3</li><li><b>Greater powers:</b> @UUID[Compendium.hitos.hitos-cultos-magia.Item.eca228847f071ce0]{Summon Azathoth (en esta versión: seis sacrificios humanos dentro de un acelerador de partículas en funcionamiento con partículas de Piedra Primigenia)}</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "The margins contain the keys; It combines science and arcane knowledge",
+   "system.componentes": "Read the web of chaos 8, Read the stars 3; Summon Azathoth (in this version: six human sacrifices inside a working particle accelerator with particles of Primordial Stone)",
+   "system.fuente": "Cultos Innombrables, p. 219"
+  }
+ },
+ "01fe9c5b62bcf78e": {
+  "name": "Stone of the Dead",
+  "fields": {
+   "system.description": "<p>A flat, oval, sharp stone, perhaps extraterrestrial. It is driven into a corpse's skull down to the brain while the user holds the other end, cutting their hand, and speaks the magic words to question the dead.</p><p><b>Arcane skill:</b> Question the dead 4.</p><p>The object uses its own score in the stated arcane skill; the user rolls their Willpower + that score and suffers the usual Mental Stability losses.</p>",
+   "system.componentes": "Question the dead 4",
+   "system.fuente": "Cultos Innombrables, p. 208"
+  }
+ },
+ "5be7152a56c2989b": {
+  "name": "Primordial Stone",
+  "fields": {
+   "system.description": "<p>Blocks similar to granite but much harder and more resistant to time; powerful magical channels essential to many greater powers. Almost impossible to engrave without a Magic Needle.</p><p><b>Arcane skill:</b> None.</p>",
+   "system.componentes": "None",
+   "system.fuente": "Cultos Innombrables, p. 208"
+  }
+ },
+ "6ca664e613c306af": {
+  "name": "Dust of Ibn Ghazi (reproducible)",
+  "fields": {
+   "system.description": "<p>An alchemical powder that reveals the hidden, even what is magically invisible; each use consumes a pinch. Its magic can betray the user's position and nature to supernatural creatures.</p><p><b>Arcane skill:</b> Sign of Voor (1-10 depending on its quality).</p>",
+   "system.componentes": "Sign of Voor (1-10 depending on its quality)",
+   "system.fuente": "Cultos Innombrables, p. 209"
+  }
+ },
+ "60654a5d088db4d8": {
+  "name": "Project Maker",
+  "fields": {
+   "system.description": "<p>More than four thousand pages of experiments to unite modern technology and arcane powers, with references to the mi-go.</p><ul><li><b>Complexity:</b> 17</li><li><b>Occultism:</b> 8</li><li><b>Arcane skills:</b> Mi-go intuition 4, Voices in the void 8</li><li><b>Greater powers:</b> @UUID[Compendium.hitos.hitos-cultos-magia.Item.3e9a5d60d44bc054]{Generate intelligent computer entity}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.2e286c70be2a189a]{Build mi-go ray gun}</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "Combines technical knowledge with complex arcane rituals; Rationalises the arcane through technology; Part of its content is encrypted; Demented annotations in the margins",
+   "system.componentes": "Mi-go intuition 4, Voices in the void 8; Generate intelligent computer entity, Build mi-go ray gun",
+   "system.fuente": "Cultos Innombrables, p. 220"
+  }
+ },
+ "a377241a00e6901c": {
+  "fields": {
+   "system.description": "<p>Joseph Glanvill's posthumous work (1681) on witchcraft, supernatural events and how to protect oneself from black magic.</p><ul><li><b>Complexity:</b> 14</li><li><b>Occultism:</b> 3</li><li><b>Arcane skills:</b> Ward against the arcane 2</li><li><b>Greater powers:</b> None</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "Written in Latin; Some truths mixed with many witchcraft superstitions",
+   "system.componentes": "Ward against the arcane 2; None",
+   "system.fuente": "Cultos Innombrables, p. 220"
+  }
+ },
+ "8b76489bf4a3f265": {
+  "name": "Mi-go brain cylinder tuner",
+  "fields": {
+   "system.description": "<p>A device that connects to the mi-go cylinders in which extracted brains are kept and stimulates their senses to communicate with them and extract their information.</p><p><b>Arcane skill:</b> Extract information from the brain 4.</p><p>The object uses its own score in the stated arcane skill; the user rolls their Willpower + that score and suffers the usual Mental Stability losses.</p>",
+   "system.componentes": "Extract information from the brain 4",
+   "system.fuente": "Cultos Innombrables, p. 209"
+  }
+ },
+ "f3274be4d90fb7c7": {
+  "name": "Cursed smartphone",
+  "fields": {
+   "system.description": "<p>A phone transformed by magical forces. Its calls carry whispers that reveal the other person's secrets, lies and fears; its photos and videos show the hidden.</p><p><b>Arcane skill:</b> Photograph the hidden 2.</p><p>The object uses its own score in the stated arcane skill; the user rolls their Willpower + that score and suffers the usual Mental Stability losses.</p>",
+   "system.componentes": "Photograph the hidden 2",
+   "system.fuente": "Cultos Innombrables, p. 209"
+  }
+ },
+ "708e94df224bf2de": {
+  "name": "The Seven Cryptical Books of Earth (modern English translation)",
+  "fields": {
+   "system.description": "<p>A relatively affordable English edition; it can be found in second-hand bookshops.</p><ul><li><b>Complexity:</b> 18</li><li><b>Occultism:</b> 4</li><li><b>Arcane skills:</b> None (the translation has corrupted the spells)</li><li><b>Greater powers:</b> @UUID[Compendium.hitos.hitos-cultos-magia.Item.8c7789ad7fc93833]{Cursed mist}</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "Its content is a riddle to be solved; Translation problems make it very hard to interpret correctly; Utterly maddening wisdom",
+   "system.componentes": "None (the translation has corrupted the spells); Cursed mist",
+   "system.fuente": "Cultos Innombrables, p. 212"
+  }
+ },
+ "57acfd40c301da8b": {
+  "name": "Triptych of horrors (triptych)",
+  "fields": {
+   "system.description": "<p>Considered Van Weyden's masterpiece; he split the panels among his three disciples.</p><ul><li><b>Complexity:</b> 21</li><li><b>Occultism:</b> 2/4/8</li><li><b>Arcane skills:</b> Dream journey 3/5/8, Succubus tentacles 1/3/6, Aura drinker 1/2/4 (depending on owning one, two or all three panels)</li><li><b>Greater powers:</b> Uno por panel: Puerta Onírica, @UUID[Compendium.hitos.hitos-cultos-magia.Item.c02abcaac6ea7b57]{Create crystal of Yog-Sothoth}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.26b43795329dadc1]{Change of vessel}</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "It is part of Van Weyden's plan to achieve immortality; Looking at it for a long time alters perception and causes unease; It hides Van Weyden's greatest secrets",
+   "system.componentes": "Dream journey 3/5/8, Succubus tentacles 1/3/6, Aura drinker 1/2/4 (depending on owning one, two or all three panels); One per panel: Dream Gate, Create crystal of Yog-Sothoth, Change of vessel",
+   "system.fuente": "Cultos Innombrables, p. 220"
+  }
+ },
+ "5c7934a0a789a841": {
+  "name": "Shining Trapezohedron",
+  "fields": {
+   "system.description": "<p>A trapezohedron of black crystal veined with red and lit from within, brought to Earth perhaps by Nyarlathotep. Gazing into it shows alien places and times, though it is hard to impose one's will on it. Complications: it tends to show random images; it draws the attention of the Haunter of the Dark, who may manifest if the object is left in darkness; looking at it hypnotises.</p><p><b>Arcane skill:</b> Contemplate distant places and times 8.</p><p>The object uses its own score in the stated arcane skill; the user rolls their Willpower + that score and suffers the usual Mental Stability losses.</p>",
+   "system.componentes": "Contemplate distant places and times 8",
+   "system.fuente": "Cultos Innombrables, p. 209"
+  }
+ },
+ "890336c1e2f7111e": {
+  "fields": {
+   "system.description": "<p>Von Junzt's black book (Düsseldorf, 1839), original German edition: the hardest to obtain and the most reliable.</p><ul><li><b>Complexity:</b> 11</li><li><b>Occultism:</b> 10</li><li><b>Arcane skills:</b> Sign of Koth 8, Sign of Voor 8, Red sign of Shude’Mell 8, Dream journey 6</li><li><b>Greater powers:</b> @UUID[Compendium.hitos.hitos-cultos-magia.Item.953ddc278d00bdd2]{Create amulet of protection}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.833be322dafbcd35]{Forge Magic Needle}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.28b0114da49245e7]{Greater rune of Koth}, @UUID[Compendium.hitos.hitos-cultos-magia.Item.9de6fb0718198eeb]{Make dust of Ibn Ghazi}</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "The greatest encyclopaedia of arcane cults in existence; Key data appears under pseudonyms or in code",
+   "system.componentes": "Sign of Koth 8, Sign of Voor 8, Red sign of Shude’Mell 8, Dream journey 6; Create amulet of protection, Forge Magic Needle, Greater rune of Koth, Make dust of Ibn Ghazi",
+   "system.fuente": "Cultos Innombrables, p. 220"
+  }
+ },
+ "0202b3a68c2af6f0": {
+  "name": "Video documentary The Legend of Innsmouth",
+  "fields": {
+   "system.description": "<p>A 2005 amateur documentary by Miskatonic students about Innsmouth; its makers disappeared shortly afterwards.</p><ul><li><b>Complexity:</b> 7</li><li><b>Occultism:</b> 3</li><li><b>Arcane skills:</b> None</li><li><b>Greater powers:</b> None</li></ul><p><b>Using the tome:</b> consulting it takes hours of reading and an Intellect + Occultism test (or another suitable skill) at a difficulty equal to its Complexity; on a success its Occultism value can be used instead of one's own (on a critical, the maximum). Studying an arcane skill requires Complexity × score hours and the same test; afterwards it can be performed with the tome at hand. Each reading or study costs m Mental Stability. Greater powers are performed by following their instructions.</p>",
+   "system.aspectos": "Contains a lot of irrelevant or wrong information; Shows an altar to Dagon with authentic petroglyphs",
+   "system.componentes": "None; None",
+   "system.fuente": "Cultos Innombrables, p. 221"
+  }
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "7eb9fb8a06a4b2d2": {
+  "fields": {
+   "system.description": "<p>A winged people with keen sight. They fly, have retractable claws (m slashing damage) and hollow bones that break easily against crushing damage.</p><ul><li><b>Attribute bonus:</b> +1 Strength</li><li><b>Traits:</b> Aspect: Eagle eyes. Talent: Winged. Weapon: Retractable claws (m, slashing)</li><li><b>Flaws:</b> Sequel: Hollow bones</li><li><b>Playable era:</b> Present</li></ul><p><i>Racial aspects show in brackets the attributes they can be tied to. The more racial traits a race has, the less room it leaves to customise the character.</i></p>",
+   "system.rasgos": "Aspect: Eagle eyes. Talent: Winged. Weapon: Retractable claws (m, slashing)",
+   "system.taras": "Sequel: Hollow bones",
+   "system.caracteristica": "+1 Strength",
+   "system.ejemplos": "Era: Present",
+   "system.fuente": "Taura, p. 35"
+  },
+  "effects": {
+   "8802303a8f4be8c0": {
+    "name": "+1 Strength"
+   }
+  }
+ },
+ "883cd389de1165e0": {
+  "name": "Automatons",
+  "fields": {
+   "system.description": "<p>Animated artificial bodies. Their physique depends on the frame they occupy and they can add or remove parts at will.</p><ul><li><b>Attribute bonus:</b> +1 of your choice</li><li><b>Traits:</b> Aspect: Artificial body. Talent: Mouldable body</li><li><b>Playable era:</b> Present</li></ul><p><i>Racial aspects show in brackets the attributes they can be tied to. The more racial traits a race has, the less room it leaves to customise the character.</i></p>",
+   "system.rasgos": "Aspect: Artificial body. Talent: Mouldable body",
+   "system.caracteristica": "+1 of your choice",
+   "system.ejemplos": "Era: Present",
+   "system.fuente": "Taura, p. 35"
+  }
+ },
+ "3574945667d8a892": {
+  "fields": {
+   "system.description": "<p>A bulky amphibious race, famous for its nose for business. They breathe underwater and usually carry the aspects «Obese» and «Born trader».</p><ul><li><b>Attribute bonus:</b> +1 Willpower</li><li><b>Traits:</b> Aspects: Obese; Born trader. Talent: Water breathing</li><li><b>Playable era:</b> Dark Age and Present</li></ul><p><i>Racial aspects show in brackets the attributes they can be tied to. The more racial traits a race has, the less room it leaves to customise the character.</i></p>",
+   "system.rasgos": "Aspects: Obese; Born trader. Talent: Water breathing",
+   "system.caracteristica": "+1 Willpower",
+   "system.ejemplos": "Era: Dark Age and Present",
+   "system.fuente": "Taura, p. 35"
+  },
+  "effects": {
+   "902a0e26f25ab363": {
+    "name": "+1 Willpower"
+   }
+  }
+ },
+ "1dadd6856aebc4c4": {
+  "fields": {
+   "system.description": "<p>An underground people united by a hive mind. They communicate mentally for free with other nearby daourush and, by spending a drama point, with the darka of their city. Sunlight burns them to death, so on the surface they wear protective suits.</p><ul><li><b>Attribute bonus:</b> +1 Reflexes</li><li><b>Traits:</b> Talent: Hive mind</li><li><b>Flaws:</b> Sequel: Photosensitive (sunlight burns you)</li><li><b>Playable era:</b> Present</li></ul><p><i>Racial aspects show in brackets the attributes they can be tied to. The more racial traits a race has, the less room it leaves to customise the character.</i></p>",
+   "system.rasgos": "Talent: Hive mind",
+   "system.taras": "Sequel: Photosensitive (sunlight burns you)",
+   "system.caracteristica": "+1 Reflexes",
+   "system.ejemplos": "Era: Present",
+   "system.fuente": "Taura, p. 35"
+  },
+  "effects": {
+   "9aa4a792b2f7152e": {
+    "name": "+1 Reflexes"
+   }
+  }
+ },
+ "cc1f2d7a1ed7fb6c": {
+  "name": "Homunculi",
+  "fields": {
+   "system.description": "<p>Artificially created, soulless beings: they cannot channel any supernatural power. In exchange, they have two mandatory superhuman abilities, and they bear a physical or mental blight.</p><ul><li><b>Attribute bonus:</b> +1 of your choice</li><li><b>Traits:</b> Talent: two mandatory superhuman abilities</li><li><b>Flaws:</b> Aspect: Soulless. Sequel: a physical or mental blight</li><li><b>Playable era:</b> Present</li></ul><p><i>Racial aspects show in brackets the attributes they can be tied to. The more racial traits a race has, the less room it leaves to customise the character.</i></p>",
+   "system.rasgos": "Talent: two mandatory superhuman abilities",
+   "system.taras": "Aspect: Soulless. Sequel: a physical or mental blight",
+   "system.caracteristica": "+1 of your choice",
+   "system.ejemplos": "Era: Present",
+   "system.fuente": "Taura, p. 35"
+  }
+ },
+ "f386574e95110dc5": {
+  "name": "Humans",
+  "fields": {
+   "system.description": "<p>The dominant race of Këllon. No special traits, but free access to metamagic, every fighting style and the technology of their era: they are the most customisable characters.</p><ul><li><b>Attribute bonus:</b> None</li><li><b>Traits:</b> Free access to metamagic, fighting styles and technology</li><li><b>Playable era:</b> Any era</li></ul><p><i>Racial aspects show in brackets the attributes they can be tied to. The more racial traits a race has, the less room it leaves to customise the character.</i></p>",
+   "system.rasgos": "Free access to metamagic, fighting styles and technology",
+   "system.caracteristica": "None",
+   "system.ejemplos": "Era: Any era",
+   "system.fuente": "Taura, p. 35"
+  }
+ },
+ "5a8900130acdbd8e": {
+  "fields": {
+   "system.description": "<p>Humans born with psychic gifts. They carry a milestone that defines their place in the world (integrated among humans or in the Brotherhood that takes them in) and a mandatory psionic discipline.</p><ul><li><b>Attribute bonus:</b> None</li><li><b>Traits:</b> Milestone: integrated in human society or in the Brotherhood; talent: a mandatory psionic discipline</li><li><b>Playable era:</b> Dark Age and Present</li></ul><p><i>Racial aspects show in brackets the attributes they can be tied to. The more racial traits a race has, the less room it leaves to customise the character.</i></p>",
+   "system.rasgos": "Milestone: integrated in human society or in the Brotherhood; talent: a mandatory psionic discipline",
+   "system.caracteristica": "None",
+   "system.ejemplos": "Era: Dark Age and Present",
+   "system.fuente": "Taura, p. 35"
+  }
+ },
+ "b5da9e47ccc46fa3": {
+  "name": "Northerner (Trezenir)",
+  "fields": {
+   "system.description": "<p>Northern highlanders used to the cold; their red eyes perceive the infrared spectrum.</p><p><b>Lineage aspects:</b> Withstands the cold; Mountain-hardened; Red eyes.</p>",
+   "system.rasgos": "Withstands the cold; Mountain-hardened; Red eyes",
+   "system.fuente": "Taura, p. 37"
+  }
+ },
+ "0fe5d6f773cd37c3": {
+  "name": "Westerner (Lnoinur)",
+  "fields": {
+   "system.description": "<p>People of the western lands: they find their way easily, survive anywhere and see at night like cats.</p><p><b>Lineage aspects:</b> Good sense of direction; Survivor; Cat's eyes.</p>",
+   "system.rasgos": "Good sense of direction; Survivor; Cat's eyes",
+   "system.fuente": "Taura, p. 37"
+  }
+ },
+ "c460bec26fca2cc1": {
+  "name": "Easterner (Luentar)",
+  "fields": {
+   "system.description": "<p>Peoples of the eastern jungles: flexible, at ease in the thicket and with a sixth sense for danger.</p><p><b>Lineage aspects:</b> Supple; The jungle is home; Sense of danger.</p>",
+   "system.rasgos": "Supple; The jungle is home; Sense of danger",
+   "system.fuente": "Taura, p. 37"
+  }
+ },
+ "87669cfcc93990c3": {
+  "name": "Chimeras",
+  "fields": {
+   "system.description": "<p>Creatures made from animals. Their instincts shape their character and tics; they have a mandatory animal ability and the natural weapons of the animals that compose them.</p><ul><li><b>Attribute bonus:</b> +1 of your choice</li><li><b>Traits:</b> Aspect: Animal instinct. Talent: an animal ability. Natural weapons</li><li><b>Playable era:</b> Present</li></ul><p><i>Racial aspects show in brackets the attributes they can be tied to. The more racial traits a race has, the less room it leaves to customise the character.</i></p>",
+   "system.rasgos": "Aspect: Animal instinct. Talent: an animal ability. Natural weapons",
+   "system.caracteristica": "+1 of your choice",
+   "system.ejemplos": "Era: Present",
+   "system.fuente": "Taura, p. 35"
+  }
+ },
+ "ecbaa433fdf895b4": {
+  "fields": {
+   "system.description": "<p>Monstrous-looking creatures with claws, a tail and a venomous bite. They perceive the electric fields of living beings, a sixth sense that is hard to fool.</p><ul><li><b>Attribute bonus:</b> +1 Intellect</li><li><b>Traits:</b> Aspect: Monstrous appearance. Talents: Venomous bite; Sixth sense. Weapons: Claws (m, L); Tail (m, A)</li><li><b>Playable era:</b> Present</li></ul><p><i>Racial aspects show in brackets the attributes they can be tied to. The more racial traits a race has, the less room it leaves to customise the character.</i></p>",
+   "system.rasgos": "Aspect: Monstrous appearance. Talents: Venomous bite; Sixth sense. Weapons: Claws (m, L); Tail (m, A)",
+   "system.caracteristica": "+1 Intellect",
+   "system.ejemplos": "Era: Present",
+   "system.fuente": "Taura, p. 35"
+  },
+  "effects": {
+   "528a06b2561a0125": {
+    "name": "+1 Intellect"
+   }
+  }
+ },
+ "dc9c760982023876": {
+  "name": "Southerner (Wernether)",
+  "fields": {
+   "system.description": "<p>Inhabitants of the southern deserts: they withstand heat, know the sand routes and digest almost anything.</p><p><b>Lineage aspects:</b> Withstands the heat; Desert pilgrim; Iron stomach.</p>",
+   "system.rasgos": "Withstands the heat; Desert pilgrim; Iron stomach",
+   "system.fuente": "Taura, p. 37"
+  }
+ }
+}

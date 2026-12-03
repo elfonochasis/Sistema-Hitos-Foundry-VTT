@@ -1,0 +1,140 @@
+{
+ "9eff820351db3731": {
+  "name": "Divine aura",
+  "fields": {
+   "system.description": "<p>The priest becomes a beacon that draws every gaze. Those affected neglect everything else: a penalty to their Perception rolls about anything else and a bonus to the priest's social rolls with them. It lasts as many rounds as the margin of success, or a whole scene if the context helps (for example, during a service). Affecting more targets makes the roll harder: +1 for one extra target, +3 for two to four, +5 for a small gathering and +10 for an entire congregation (the group's highest Willpower is used).</p><p><b>Submission:</b> the roll is Willpower + the Submission skill (whose name must be specific, such as «Piercing voice»). The target must be perceived. Against another character, the difficulty is 10 + their Willpower + modifiers: wants to be affected −5; asleep or relaxed −2; actively resists +2; wounded −2; incapacitated or dying −5; order in line with their beliefs −2, against them +2, dangerous +4; non-human +2 to +4; from another culture +1; without higher intelligence −2. For mental attacks: pain only −2; each extra damage category +2.</p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 183"
+  }
+ },
+ "5279e0ca1f9a0373": {
+  "name": "Divine punishment",
+  "fields": {
+   "system.description": "<p>A mental attack that wounds the target with m damage. For each +2 the priest voluntarily adds to the difficulty, the damage rises one category (C, M, m+C…), at the risk of not reaching the number and causing nothing.</p><p><b>Submission:</b> the roll is Willpower + the Submission skill (whose name must be specific, such as «Piercing voice»). The target must be perceived. Against another character, the difficulty is 10 + their Willpower + modifiers: wants to be affected −5; asleep or relaxed −2; actively resists +2; wounded −2; incapacitated or dying −5; order in line with their beliefs −2, against them +2, dangerous +4; non-human +2 to +4; from another culture +1; without higher intelligence −2. For mental attacks: pain only −2; each extra damage category +2.</p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 183"
+  }
+ },
+ "3824d759a610d168": {
+  "name": "Communion with nature",
+  "fields": {
+   "system.description": "<p>Awakened healers commune with nature to know and use the healing resources around them. With Willpower + the appropriate skill they find out what useful plants, animals or minerals there are in an area; with Intellect + skill they prepare and apply the remedies.</p><h3>Usual effects of remedies</h3><ul><li>Heal C Resistance points.</li><li>Stabilise a dying person (as an Endurance test at difficulty 10).</li><li>Ignore wound penalties for an hour.</li><li>Recover m + C Resistance points by spending a drama point.</li><li>Prepare a talisman that grants its bearer +1 temporary drama point.</li></ul>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 180"
+  }
+ },
+ "3d5a71b1a2dd3023": {
+  "name": "Communion",
+  "fields": {
+   "system.description": "<p>An empathic reading of the target's mood, even if they pretend. It works as a lie detector and can grant a bonus to later interactions. It is an easy roll (8–12) that does not depend on the target's Willpower.</p><p><b>Submission:</b> the roll is Willpower + the Submission skill (whose name must be specific, such as «Piercing voice»). The target must be perceived. Against another character, the difficulty is 10 + their Willpower + modifiers: wants to be affected −5; asleep or relaxed −2; actively resists +2; wounded −2; incapacitated or dying −5; order in line with their beliefs −2, against them +2, dangerous +4; non-human +2 to +4; from another culture +1; without higher intelligence −2. For mental attacks: pain only −2; each extra damage category +2.</p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 183"
+  }
+ },
+ "a7508105d7d60608": {
+  "name": "Connection",
+  "fields": {
+   "system.description": "<p>Powers a machine with a living being's vital energy. While the ritual lasts, the device runs by consuming 1 Resistance point of the donor per turn. If the roll fails, the donor loses C points at once; on a fumble, M.</p><ul><li><b>Difficulty:</b> 14</li><li><b>Ritual duration:</b> 20–40 min</li></ul><p><b>Activation:</b> the roll is Willpower + the appropriate Ancestral Memory skill. Small uses (forces) cost a drama point and leave the technoshaman with the aspect «Drained». Rituals cost a drama point, require the stated time and leave the aspect «Exhausted» when finished. If a ritual is used to harm, the basic damage is m and each +2 to the difficulty raises it one category.</p>",
+   "system.coste": "1 drama point",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 177"
+  }
+ },
+ "e123fd118b0e00df": {
+  "name": "Confusion of the sinner",
+  "fields": {
+   "system.description": "<p>Stuns without wounding: the target suffers −1 to their actions, and the priest can raise the punishment up to −5 by adding one point to the difficulty for each extra point. It lasts as many rounds as the margin of success, and the penalty also applies to rolls to resist other Submission effects.</p><p><b>Submission:</b> the roll is Willpower + the Submission skill (whose name must be specific, such as «Piercing voice»). The target must be perceived. Against another character, the difficulty is 10 + their Willpower + modifiers: wants to be affected −5; asleep or relaxed −2; actively resists +2; wounded −2; incapacitated or dying −5; order in line with their beliefs −2, against them +2, dangerous +4; non-human +2 to +4; from another culture +1; without higher intelligence −2. For mental attacks: pain only −2; each extra damage category +2.</p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 183"
+  }
+ },
+ "194a5f67234eaaee": {
+  "name": "Knowledge",
+  "fields": {
+   "system.description": "<p>Diagnoses a machine: what it does, what is wrong with it and what would be needed to repair it. If a «Mechacommunion» has been performed with the device beforehand, a single success is enough and the difficulty drops by 2.</p><ul><li><b>Difficulty:</b> 14 (two successes)</li><li><b>Ritual duration:</b> 60 min</li></ul><p><b>Activation:</b> the roll is Willpower + the appropriate Ancestral Memory skill. Small uses (forces) cost a drama point and leave the technoshaman with the aspect «Drained». Rituals cost a drama point, require the stated time and leave the aspect «Exhausted» when finished. If a ritual is used to harm, the basic damage is m and each +2 to the difficulty raises it one category.</p>",
+   "system.dificultad": "14 (two rolls)",
+   "system.coste": "1 drama point",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 177"
+  }
+ },
+ "5fab120b8b82fbe5": {
+  "name": "Sacred body",
+  "fields": {
+   "system.description": "<p>Conscious control of one's own body: know one's temperature, pulse or the presence of a poison or disease; raise or lower one's temperature a few degrees, relax or speed up, slow a poison, fake sleep or slow down ageing. At difficulty 15 it can reduce the wound penalty by 2 and add +4 to Willpower to resist torture for a scene.</p><p><b>Submission:</b> the roll is Willpower + the Submission skill (whose name must be specific, such as «Piercing voice»). The target must be perceived. Against another character, the difficulty is 10 + their Willpower + modifiers: wants to be affected −5; asleep or relaxed −2; actively resists +2; wounded −2; incapacitated or dying −5; order in line with their beliefs −2, against them +2, dangerous +4; non-human +2 to +4; from another culture +1; without higher intelligence −2. For mental attacks: pain only −2; each extra damage category +2.</p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 183"
+  }
+ },
+ "e385c354d90999d2": {
+  "name": "Etheric dialogue",
+  "fields": {
+   "system.description": "<p>Allows talking with the machine-spirit of a device to ask about its condition, its history or what it has «seen».</p><ul><li><b>Difficulty:</b> 12</li><li><b>Ritual duration:</b> 10 min</li></ul><p><b>Activation:</b> the roll is Willpower + the appropriate Ancestral Memory skill. Small uses (forces) cost a drama point and leave the technoshaman with the aspect «Drained». Rituals cost a drama point, require the stated time and leave the aspect «Exhausted» when finished. If a ritual is used to harm, the basic damage is m and each +2 to the difficulty raises it one category.</p>",
+   "system.coste": "1 drama point",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 177"
+  }
+ },
+ "b197d115e84b4bc5": {
+  "name": "Supreme fusion",
+  "fields": {
+   "system.description": "<p>The guild's great ritual: grafts a mechanical implant onto a living body following the implant rules. A character cannot carry more implants than half their Willpower. A fumble deals M damage to the patient.</p><ul><li><b>Difficulty:</b> 18 (three successes)</li><li><b>Ritual duration:</b> 120 min</li></ul><p><b>Activation:</b> the roll is Willpower + the appropriate Ancestral Memory skill. Small uses (forces) cost a drama point and leave the technoshaman with the aspect «Drained». Rituals cost a drama point, require the stated time and leave the aspect «Exhausted» when finished. If a ritual is used to harm, the basic damage is m and each +2 to the difficulty raises it one category.</p>",
+   "system.dificultad": "18 (three rolls)",
+   "system.coste": "1 drama point",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 177"
+  }
+ },
+ "27351d0baad5b438": {
+  "name": "Mechacommunion",
+  "fields": {
+   "system.description": "<p>The technoshaman joins their mind with the machine's and feels its workings as if it were part of their own body; it makes later rituals on the same device easier.</p><ul><li><b>Difficulty:</b> 13</li><li><b>Ritual duration:</b> 40 min</li></ul><p><b>Activation:</b> the roll is Willpower + the appropriate Ancestral Memory skill. Small uses (forces) cost a drama point and leave the technoshaman with the aspect «Drained». Rituals cost a drama point, require the stated time and leave the aspect «Exhausted» when finished. If a ritual is used to harm, the basic damage is m and each +2 to the difficulty raises it one category.</p>",
+   "system.coste": "1 drama point",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 177"
+  }
+ },
+ "25d58a58b81073d4": {
+  "name": "Omniscience",
+  "fields": {
+   "system.description": "<p>A fleeting mind reading: a flash of ideas, images or brief memories about what the player wants to find out. A success gives a useful fragment; every 2 points of margin, the information is broader or clearer.</p><p><b>Submission:</b> the roll is Willpower + the Submission skill (whose name must be specific, such as «Piercing voice»). The target must be perceived. Against another character, the difficulty is 10 + their Willpower + modifiers: wants to be affected −5; asleep or relaxed −2; actively resists +2; wounded −2; incapacitated or dying −5; order in line with their beliefs −2, against them +2, dangerous +4; non-human +2 to +4; from another culture +1; without higher intelligence −2. For mental attacks: pain only −2; each extra damage category +2.</p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 183"
+  }
+ },
+ "a1e8ec80fb07bfef": {
+  "name": "Word of God",
+  "fields": {
+   "system.description": "<p>Implants an intense emotion in the target (fear, anxiety or calm, rage, sorrow or joy, trust or distrust), usually suggesting whom to direct it at. The more extreme the emotion, the higher the difficulty (+1 to +5). It is resolved as an opposed test.</p><p><b>Submission:</b> the roll is Willpower + the Submission skill (whose name must be specific, such as «Piercing voice»). The target must be perceived. Against another character, the difficulty is 10 + their Willpower + modifiers: wants to be affected −5; asleep or relaxed −2; actively resists +2; wounded −2; incapacitated or dying −5; order in line with their beliefs −2, against them +2, dangerous +4; non-human +2 to +4; from another culture +1; without higher intelligence −2. For mental attacks: pain only −2; each extra damage category +2.</p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 183"
+  }
+ },
+ "128b99a653c923fe": {
+  "name": "Repair",
+  "fields": {
+   "system.description": "<p>Brings a broken machine back to life. It needs three helpers chanting the ritual; for each one missing, the difficulty rises by 2.</p><ul><li><b>Difficulty:</b> 15 (three successes)</li><li><b>Ritual duration:</b> 70 min</li></ul><p><b>Activation:</b> the roll is Willpower + the appropriate Ancestral Memory skill. Small uses (forces) cost a drama point and leave the technoshaman with the aspect «Drained». Rituals cost a drama point, require the stated time and leave the aspect «Exhausted» when finished. If a ritual is used to harm, the basic damage is m and each +2 to the difficulty raises it one category.</p>",
+   "system.dificultad": "15 (three rolls)",
+   "system.coste": "1 drama point",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 177"
+  }
+ },
+ "38568a925f2e64c5": {
+  "name": "Resurrection of the flesh",
+  "fields": {
+   "system.description": "<p>Accelerated healing of the priest themselves through rest or meditation. Wounded: recovers all Resistance after 8 hours with an easy roll. Incapacitated: each day, at difficulty 15, recovers C points. Dying: stabilises by beating difficulty 15, without needing a critical or an aspect.</p><p><b>Submission:</b> the roll is Willpower + the Submission skill (whose name must be specific, such as «Piercing voice»). The target must be perceived. Against another character, the difficulty is 10 + their Willpower + modifiers: wants to be affected −5; asleep or relaxed −2; actively resists +2; wounded −2; incapacitated or dying −5; order in line with their beliefs −2, against them +2, dangerous +4; non-human +2 to +4; from another culture +1; without higher intelligence −2. For mental attacks: pain only −2; each extra damage category +2.</p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 183"
+  }
+ },
+ "298fd9862c8af94e": {
+  "name": "Mystic trance",
+  "fields": {
+   "system.description": "<p>Sacred hypnosis: with signs and verbal commands, a willing subject (or one guided little by little without noticing) is left at the priest's mercy, who can put them to sleep or make them obey outlandish but harmless orders. Any attempt to harm them breaks the trance. It lasts from a round to a scene.</p><p><b>Submission:</b> the roll is Willpower + the Submission skill (whose name must be specific, such as «Piercing voice»). The target must be perceived. Against another character, the difficulty is 10 + their Willpower + modifiers: wants to be affected −5; asleep or relaxed −2; actively resists +2; wounded −2; incapacitated or dying −5; order in line with their beliefs −2, against them +2, dangerous +4; non-human +2 to +4; from another culture +1; without higher intelligence −2. For mental attacks: pain only −2; each extra damage category +2.</p>",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 183"
+  }
+ },
+ "dea1b55c997ab5b5": {
+  "name": "Transference",
+  "fields": {
+   "system.description": "<p>Moves the machine-spirit from one device to another, keeping its «personality» and quirks.</p><ul><li><b>Difficulty:</b> 18 (three successes)</li><li><b>Ritual duration:</b> 3 days</li></ul><p><b>Activation:</b> the roll is Willpower + the appropriate Ancestral Memory skill. Small uses (forces) cost a drama point and leave the technoshaman with the aspect «Drained». Rituals cost a drama point, require the stated time and leave the aspect «Exhausted» when finished. If a ritual is used to harm, the basic damage is m and each +2 to the difficulty raises it one category.</p>",
+   "system.dificultad": "18 (three rolls)",
+   "system.coste": "1 drama point",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 177"
+  }
+ },
+ "6061a949c30c1b46": {
+  "name": "Sacred union",
+  "fields": {
+   "system.description": "<p>Harmonises an implant with the body that carries it and removes a physical sequel caused by the graft. On a fumble, the patient suffers C damage.</p><ul><li><b>Difficulty:</b> 13</li><li><b>Ritual duration:</b> 40 min</li></ul><p><b>Activation:</b> the roll is Willpower + the appropriate Ancestral Memory skill. Small uses (forces) cost a drama point and leave the technoshaman with the aspect «Drained». Rituals cost a drama point, require the stated time and leave the aspect «Exhausted» when finished. If a ritual is used to harm, the basic damage is m and each +2 to the difficulty raises it one category.</p>",
+   "system.coste": "1 drama point",
+   "system.fuente": "Postapocalyptica: Mundo roto, p. 177"
+  }
+ }
+}

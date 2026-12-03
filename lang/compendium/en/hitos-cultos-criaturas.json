@@ -1,0 +1,421 @@
+{
+ "b831940a1afdca5a": {
+  "name": "Elder Thing",
+  "fields": {
+   "system.especial": "<h3>Special abilities</h3><ul><li><b>They possess the Truth:</b> They hoard knowledge forbidden to humanity, including the secrets of their most obscene creation, the shoggoths: with this ability they can communicate with them, command them and even dominate them, though not without effort.</li></ul><p><i>Source: Cultos Innombrables, p. 128.</i></p>",
+   "system.concepto": "Member of an extinct civilisation",
+   "system.fuente": "Cultos Innombrables, p. 128"
+  },
+  "items": {
+   "57f7ccf6ca9776b5": {
+    "name": "Tentacle",
+    "system.description": "<p>Stat block attack: +11 (C+4).</p>"
+   },
+   "ada44e5e227c0da2": {
+    "name": "Energy weapon",
+    "system.description": "<p>Stat block attack: +12 (mM+1).</p>"
+   },
+   "39ad463198d9c645": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "36c15778d383c52e": {
+  "name": "Spider of Leng",
+  "fields": {
+   "system.concepto": "Giant arachnid",
+   "system.fuente": "Cultos Innombrables, p. 129"
+  },
+  "items": {
+   "5434f5edc51a7113": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "593b192701d20a71": {
+  "name": "Moon-beast",
+  "fields": {
+   "system.especial": "<h3>Special abilities</h3><ul><li><b>Lunar body:</b> With an easy test it changes size: it shifts as many points as the low die between Strength and Reflexes (either way).</li></ul><p><i>Source: Cultos Innombrables, p. 130.</i></p>",
+   "system.concepto": "Interplanetary slaver",
+   "system.fuente": "Cultos Innombrables, p. 130"
+  },
+  "items": {
+   "5eb71c36ea0b4905": {
+    "name": "Spear",
+    "system.description": "<p>Stat block attack: +7 (M+2).</p>"
+   }
+  }
+ },
+ "2dd44c3ef1b97184": {
+  "fields": {
+   "system.concepto": "Messenger of Hastur",
+   "system.fuente": "Cultos Innombrables, p. 131"
+  },
+  "items": {
+   "112fab4b0a19dce7": {
+    "name": "Beak",
+    "system.description": "<p>Stat block attack: +9 (C+2).</p>"
+   },
+   "80644a5752981ead": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "b43bcc8d13b6fca7": {
+  "name": "Alien hungry for knowledge",
+  "fields": {
+   "system.especial": "<h3>Special abilities</h3><ul><li><b>Advanced technology:</b> Their science is indistinguishable from magic: with materials, a laboratory and time they can reproduce the effect of any arcane skill the GM sees fit.</li><li><b>Space flight:</b> They travel through space at near-light speeds once outside the atmosphere.</li></ul><p><i>Source: Cultos Innombrables, p. 147.</i></p>",
+   "system.concepto": "Alien hungry for knowledge",
+   "system.fuente": "Cultos Innombrables, p. 147"
+  },
+  "items": {
+   "9f3ae03cf4106830": {
+    "name": "Pincer",
+    "system.description": "<p>Stat block attack: +7 (C+1).</p>"
+   },
+   "6c144a538cd9fbff": {
+    "name": "Alien weapon",
+    "system.description": "<p>Stat block attack: +7 (CM).</p>"
+   }
+  }
+ },
+ "5171a8f3e2582fb3": {
+  "name": "Cat from Saturn",
+  "fields": {
+   "system.concepto": "Enigmatic feline",
+   "system.fuente": "Cultos Innombrables, p. 133"
+  },
+  "items": {
+   "2b827a3da6a99db7": {
+    "name": "Claw swipe",
+    "system.description": "<p>Stat block attack: +9 (M+2).</p>"
+   },
+   "ec13009eb7401256": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "6ef116e6f61a410b": {
+  "fields": {
+   "system.especial": "<h3>Special abilities</h3><ul><li><b>Summon blizzard:</b> Lowers the temperature of an area and raises gusts of icy wind that work as an offensive spell. It is immune to cold.</li></ul><p><i>Source: Cultos Innombrables, p. 134.</i></p>",
+   "system.concepto": "Tundra dweller",
+   "system.fuente": "Cultos Innombrables, p. 134"
+  },
+  "items": {
+   "38d69724feda41fb": {
+    "name": "Goring",
+    "system.description": "<p>Stat block attack: +10 (M+4).</p>"
+   },
+   "a595768c8947d6f9": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "79907c36afc3bbf0": {
+  "name": "Great Race of Yith",
+  "fields": {
+   "system.especial": "<h3>Special abilities</h3><ul><li><b>Enter the mind:</b> Swaps bodies with another being (like the power «Change of vessel») and reads minds it considers inferior.</li><li><b>Time travel:</b> Projects its consciousness to any era to swap bodies with a suitable being; if it finds none, it can only observe.</li></ul><p><i>Source: Cultos Innombrables, p. 136.</i></p>",
+   "system.concepto": "Traveller of space-time",
+   "system.fuente": "Cultos Innombrables, p. 136"
+  },
+  "items": {
+   "6f2ff18148e0e904": {
+    "name": "Pincers",
+    "system.description": "<p>Stat block attack: +8 (C+5).</p>"
+   },
+   "86505c48551b9984": {
+    "name": "Ray weapon",
+    "system.description": "<p>Stat block attack: +8 (mCM+1).</p>"
+   },
+   "e748cacabe7a4f5b": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "496942506237ad44": {
+  "name": "GHOUL",
+  "fields": {
+   "system.especial": "<h3>Special abilities</h3><ul><li><b>Welcome new members:</b> Anyone who lives too long among ghouls makes a weekly Mental Stability test opposed by this ability (which gains +1 per extra week); each failure adds a point of Degeneration on the path to becoming a ghoul.</li><li><b>Creature of the crypt:</b> By eating corpses it recovers 1 Resistance point per turn, up to the deceased's Strength if the body is fresh, or half if it has been dead a while.</li></ul><p><i>Source: Cultos Innombrables, p. 138.</i></p>",
+   "system.concepto": "Grotesque corpse-eater",
+   "system.fuente": "Cultos Innombrables, p. 138"
+  },
+  "items": {
+   "b726d07230348de9": {
+    "name": "Claws",
+    "system.description": "<p>Stat block attack: +9 (C+2).</p>"
+   }
+  }
+ },
+ "7c944f38d5a1177b": {
+  "name": "Hemophore",
+  "fields": {
+   "system.especial": "<h3>Special abilities</h3><ul><li><b>Drink blood:</b> Recovers 1 Resistance point for each point of damage dealt with its bite, up to 3 per turn.</li></ul><p><i>Source: Cultos Innombrables, p. 139.</i></p>",
+   "system.concepto": "Hungry leech",
+   "system.fuente": "Cultos Innombrables, p. 139"
+  },
+  "items": {
+   "03e3cdc375e5c663": {
+    "name": "Bite",
+    "system.description": "<p>Stat block attack: +11 (m+1).</p>"
+   }
+  }
+ },
+ "0096e21853f930c4": {
+  "name": "Man of Leng",
+  "fields": {
+   "system.concepto": "Soldier of the moon-beasts",
+   "system.fuente": "Cultos Innombrables, p. 140"
+  },
+  "items": {
+   "08defe962ccd9609": {
+    "name": "Spear",
+    "system.description": "<p>Stat block attack: +8 (M+2).</p>"
+   },
+   "8e6865bedc6d5ed4": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "8dd1e0f007995926": {
+  "name": "Serpent Man",
+  "fields": {
+   "system.concepto": "Servant of the moon-beasts",
+   "system.fuente": "Cultos Innombrables, p. 141"
+  },
+  "items": {
+   "4644a6b01e127dcd": {
+    "name": "Unarmed",
+    "system.description": "<p>Stat block attack: +5 (m+1).</p>"
+   }
+  }
+ },
+ "e7ed45ce211530f0": {
+  "name": "Hunting Horror",
+  "fields": {
+   "system.concepto": "Light-sensitive predator",
+   "system.fuente": "Cultos Innombrables, p. 144"
+  },
+  "items": {
+   "357dd443f946eb19": {
+    "name": "Bite",
+    "system.description": "<p>Stat block attack: +11 (mM+4).</p>"
+   },
+   "2c68b8a055bf9a5b": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "9ea9fb6722e78a97": {
+  "fields": {
+   "system.concepto": "Invisible stalker",
+   "system.fuente": "Cultos Innombrables, p. 146"
+  },
+  "items": {
+   "5e1b560c9af86428": {
+    "name": "Claws",
+    "system.description": "<p>Stat block attack: +6 (M+5).</p>"
+   },
+   "d0db96ec6b6c5543": {
+    "name": "Energy vortex",
+    "system.description": "<p>Stat block attack: +8 (CM+1).</p>"
+   },
+   "8e01bd697226338f": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "bb691e8e303f74bb": {
+  "name": "Nightgaunt",
+  "fields": {
+   "system.especial": "<h3>Special abilities</h3><ul><li><b>One with the darkness:</b> Away from direct light it becomes almost imperceptible to all senses: it makes no sound and gives off no smell, and appears or disappears at will (witnesses lose Stability as with a minor use of an arcane skill).</li></ul><p><i>Source: Cultos Innombrables, p. 127.</i></p>",
+   "system.concepto": "Winged horror",
+   "system.fuente": "Cultos Innombrables, p. 127"
+  },
+  "items": {
+   "2e6ca28c07625374": {
+    "name": "Barbed tail",
+    "system.description": "<p>Stat block attack: +13 (M+3).</p>"
+   },
+   "36bf03fa72257967": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "aa1a3e1e6dc582fd": {
+  "name": "Giant Albino Penguin",
+  "fields": {
+   "system.concepto": "Penguin mutated by the Mythos",
+   "system.fuente": "Cultos Innombrables, p. 148"
+  },
+  "items": {
+   "2c77553618926510": {
+    "name": "Peck",
+    "system.description": "<p>Stat block attack: +5 (C+1).</p>"
+   },
+   "2d1560dca3e2cfca": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "b6acc0fad7503f0c": {
+  "name": "Deep One",
+  "fields": {
+   "system.concepto": "Human-fish hybrid",
+   "system.fuente": "Cultos Innombrables, p. 150"
+  },
+  "items": {
+   "cb423479d330815d": {
+    "name": "Claws",
+    "system.description": "<p>Stat block attack: +7 (C+2).</p>"
+   },
+   "8d3ee48e06f7c9ef": {
+    "name": "Trident",
+    "system.description": "<p>Stat block attack: +7 (M+2).</p>"
+   },
+   "97831546c5b2844c": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "455045f044041cf4": {
+  "name": "Crawler",
+  "fields": {
+   "system.concepto": "Crawler",
+   "system.fuente": "Cultos Innombrables, p. 151"
+  },
+  "items": {
+   "8dcca9139f0b28d3": {
+    "name": "Unarmed",
+    "system.description": "<p>Stat block attack: +5 (m+1).</p>"
+   }
+  }
+ },
+ "93c6cc7bff982cbd": {
+  "name": "Degenerate reptilian",
+  "fields": {
+   "system.especial": "<h3>Special abilities</h3><ul><li><b>Obfuscation of Yig:</b> Its human form is a mask it can remove or swap for another; it imitates human voices, gestures and customs perfectly.</li></ul><p><i>Source: Cultos Innombrables, p. 142.</i></p>",
+   "system.concepto": "Degenerate reptilian",
+   "system.fuente": "Cultos Innombrables, p. 142"
+  },
+  "items": {
+   "4c3cfee98bb8ba9c": {
+    "name": "Pistol",
+    "system.description": "<p>Stat block attack: +7 (mM).</p>"
+   },
+   "888500aa33bf4dfa": {
+    "name": "Spit venom",
+    "system.description": "<p>Stat block attack: +7 (0 and venom: difficulty 15, m/mM).</p>"
+   },
+   "adec65341df4d255": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "dc4097193c5ba928": {
+  "name": "Dreaming reptilian",
+  "fields": {
+   "system.concepto": "Dreaming reptilian",
+   "system.fuente": "Cultos Innombrables, p. 143"
+  },
+  "items": {
+   "2017ca90f85418fa": {
+    "name": "Spit venom",
+    "system.description": "<p>Stat block attack: +9 (0 and venom: difficulty 15, m/mM).</p>"
+   },
+   "b0afce44ea197e5b": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "ed2ce9e156cc212a": {
+  "name": "Dreaming reptilian",
+  "fields": {
+   "system.especial": "<h3>Special abilities</h3><ul><li><b>Dream:</b> Moves easily through the dream world: reads other people's dreams, sends unsettling messages and travels great distances through the places where dreams touch the physical world.</li><li><b>Send nightmares:</b> Arcane attack against a sleeping victim (damages their Mental Stability) or one present in the Dreamlands (damages their Resistance).</li></ul><p><i>Source: Cultos Innombrables, p. 143.</i></p>",
+   "system.concepto": "Dreaming reptilian",
+   "system.fuente": "Cultos Innombrables, p. 143"
+  },
+  "items": {
+   "2017ca90f85418fa": {
+    "name": "Spit venom",
+    "system.description": "<p>Stat block attack: +8 (0 and venom: difficulty 15, m/mM).</p>"
+   },
+   "b0afce44ea197e5b": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "cb3ac423cd491db3": {
+  "name": "Dark Young",
+  "fields": {
+   "system.concepto": "Guardian of the Mother",
+   "system.fuente": "Cultos Innombrables, p. 152"
+  },
+  "items": {
+   "5ca37418b580cda3": {
+    "name": "Crush",
+    "system.description": "<p>Stat block attack: +9 (CM+5).</p>"
+   },
+   "a2183721612b3124": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "793bdc24a9c3209d": {
+  "name": "Priest of the moon-beasts",
+  "fields": {
+   "system.especial": "<h3>Special abilities</h3><ul><li><b>Call moon-beast:</b> Summons the moon-beasts, communicates with them and keeps them at bay so they do not attack, though it cannot command them.</li><li><b>Curse of Leng:</b> Magic that deforms the victim's body with sores and lacerations (moon-beasts are immune); it also allows forging daggers of Leng and performing dangerous summonings, including that of the spiders of Leng.</li></ul><p><i>Source: Cultos Innombrables, p. 141.</i></p>",
+   "system.concepto": "Priest of the moon-beasts",
+   "system.fuente": "Cultos Innombrables, p. 141"
+  },
+  "items": {
+   "2396c1a2ea35572e": {
+    "name": "Unarmed",
+    "system.description": "<p>Stat block attack: +5 (m+1).</p>"
+   }
+  }
+ },
+ "3394387f42c3fd79": {
+  "fields": {
+   "system.especial": "<h3>Special abilities</h3><ul><li><b>Navigate by the stars:</b> Always knows how to carry its master to the desired destination without directions, and survives in the void.</li></ul><p><i>Source: Cultos Innombrables, p. 153.</i></p>",
+   "system.concepto": "Raptor in the service of Nyarlathotep",
+   "system.fuente": "Cultos Innombrables, p. 153"
+  },
+  "items": {
+   "bd093da196dd727f": {
+    "name": "Bite",
+    "system.description": "<p>Stat block attack: +7 (M+4).</p>"
+   },
+   "d69a91027b887862": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "018e867249138612": {
+  "fields": {
+   "system.concepto": "Monstrosity that has broken its chains",
+   "system.fuente": "Cultos Innombrables, p. 155"
+  },
+  "items": {
+   "589ff25ed91cdc53": {
+    "name": "Crushing",
+    "system.description": "<p>Stat block attack: +5 (mCM+8).</p>"
+   },
+   "9cc34f5f24a863da": {
+    "name": "Natural protection"
+   }
+  }
+ },
+ "e821d3332b7870cc": {
+  "fields": {
+   "system.especial": "<h3>Special abilities</h3><ul><li><b>Dream lore:</b> They know the Dreamlands and their inhabitants: they find useful items for their friends or traps for those they dislike.</li></ul><p><i>Source: Cultos Innombrables, p. 155.</i></p>",
+   "system.concepto": "Rodent of the Enchanted Wood",
+   "system.fuente": "Cultos Innombrables, p. 155"
+  },
+  "items": {
+   "fc8679caa5904852": {
+    "name": "Bite",
+    "system.description": "<p>Stat block attack: +10 (m+1).</p>"
+   }
+  }
+ }
+}

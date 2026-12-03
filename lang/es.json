@@ -456,5 +456,8 @@
   "Hitos.Vehiculo.Deteriorado": "Deteriorado",
   "Hitos.Vehiculo.Siniestro": "Siniestro total",
   "Hitos.Vehiculo.DanioContra": "contra vehículos",
-  "Hitos.Vehiculo.Hint": "Aguante = Estructura + Tamaño; Resistencia = Aguante × 3. Daño ≥ Aguante: prueba de Aguante a 12 o pierde toda la Resistencia. Las armas hacen un nivel de daño menos contra vehículos."
+  "Hitos.Vehiculo.Hint": "Aguante = Estructura + Tamaño; Resistencia = Aguante × 3. Daño ≥ Aguante: prueba de Aguante a 12 o pierde toda la Resistencia. Las armas hacen un nivel de daño menos contra vehículos.",
+  "Hitos.Settings.CompendiumLanguage.Name": "Idioma de los compendios",
+  "Hitos.Settings.CompendiumLanguage.Hint": "Los compendios están escritos en español; elige otro idioma para ver su traducción (nombres propios y algunos términos de juego se mantienen en el original).",
+  "Hitos.Settings.CompendiumLanguage.Auto": "Según el idioma de Foundry"
 }

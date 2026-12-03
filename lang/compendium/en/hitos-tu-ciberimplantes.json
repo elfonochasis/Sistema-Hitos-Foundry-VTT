@@ -1,0 +1,289 @@
+{
+ "52cd43d49d91ad2c": {
+  "name": "Subdermal armour",
+  "fields": {
+   "system.description": "<p>Plates under the skin that cushion cuts and impacts: DR 2.</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Skin</li><li><b>Benefit:</b> DR 2</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "DR 2",
+   "system.zona": "Skin",
+   "system.fuente": "Trauma Unit, p. 13"
+  }
+ },
+ "dfbb8080dcd217b3": {
+  "name": "Extendable joints",
+  "fields": {
+   "system.description": "<p>The hand and forearm extend telescopically to reach distant objects.</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Hand</li><li><b>Benefit:</b> Reach objects at a distance</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "Reach objects at a distance",
+   "system.zona": "Hand",
+   "system.fuente": "Trauma Unit, p. 13"
+  }
+ },
+ "efe875d56b864a72": {
+  "name": "Visuospatial orientation chip",
+  "fields": {
+   "system.description": "<p>A processor wired to the cortex that calculates distances, trajectories and positions instantly.</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Brain</li><li><b>Benefit:</b> +1 to Reflexes and +2 to Perception</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "+1 to Reflexes and +2 to Perception",
+   "system.zona": "Brain",
+   "system.fuente": "Trauma Unit, p. 13"
+  },
+  "effects": {
+   "f35d1709bfc9d177": {
+    "name": "Visuospatial orientation chip"
+   }
+  }
+ },
+ "b5289c1c19567f9a": {
+  "fields": {
+   "system.description": "<p>The implant every citizen carries: a permanent network connection, identification and payments. It costs no Drama.</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Brain</li><li><b>Benefit:</b> Network connection (no Drama cost)</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "Network connection (no Drama cost)",
+   "system.zona": "Brain",
+   "system.fuente": "Trauma Unit, p. 13"
+  }
+ },
+ "3699a2d1690fd75d": {
+  "name": "Quadruple vocal cords",
+  "fields": {
+   "system.description": "<p>A larynx with extra cords that can unleash screams dealing m damage to anyone nearby.</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Larynx</li><li><b>Benefit:</b> Screams dealing m damage</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "Screams dealing m damage",
+   "system.zona": "Larynx",
+   "system.fuente": "Trauma Unit, p. 13"
+  }
+ },
+ "fd3ff763edd8d94e": {
+  "name": "Extra fingers",
+  "fields": {
+   "system.description": "<p>Additional synthetic fingers: +1 to Reflexes and +2 to delicate manual tasks.</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Hand</li><li><b>Benefit:</b> +1 to Reflexes and +2 to manual tasks</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "+1 to Reflexes and +2 to manual tasks",
+   "system.zona": "Hand",
+   "system.fuente": "Trauma Unit, p. 13"
+  },
+  "effects": {
+   "eacd503c3b155542": {
+    "name": "Extra fingers"
+   }
+  }
+ },
+ "cbb2ff6976ce75e2": {
+  "name": "Metal teeth",
+  "fields": {
+   "system.description": "<p>Alloy-reinforced teeth that turn a bite into an attack dealing C damage.</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Jaw</li><li><b>Benefit:</b> Bites dealing C damage</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "Bites dealing C damage",
+   "system.zona": "Jaw",
+   "system.fuente": "Trauma Unit, p. 13"
+  }
+ },
+ "893c87eca080637d": {
+  "name": "Flexible polymer bones",
+  "fields": {
+   "system.description": "<p>Polymer vertebrae and ribs that allow extreme contortions; activated as an aspect.</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Spine</li><li><b>Benefit:</b> Extreme flexibility (aspect)</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "Extreme flexibility (aspect)",
+   "system.zona": "Spine",
+   "system.fuente": "Trauma Unit, p. 13"
+  }
+ },
+ "19ab17e40a0efe49": {
+  "name": "Cybernetic frontal lobe",
+  "fields": {
+   "system.description": "<p>A neural coprocessor that expands the bearer's working memory and computing capacity.</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Brain</li><li><b>Benefit:</b> +2 to Intellect</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "+2 to Intellect",
+   "system.zona": "Brain",
+   "system.fuente": "Trauma Unit, p. 13"
+  },
+  "effects": {
+   "d0c66bf082961bc3": {
+    "name": "Cybernetic frontal lobe"
+   }
+  }
+ },
+ "792f64c6caa5dbe8": {
+  "name": "Tongue with venom injector",
+  "fields": {
+   "system.description": "<p>A micro-injector hidden in the tongue that injects a toxin dealing C damage.</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Mouth</li><li><b>Benefit:</b> Venom dealing C damage</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "Venom dealing C damage",
+   "system.zona": "Mouth",
+   "system.fuente": "Trauma Unit, p. 13"
+  }
+ },
+ "25c7971b7f5786d1": {
+  "name": "Voice modulator",
+  "fields": {
+   "system.description": "<p>Changes timbre, pitch and accent at will: +2 to Interaction and Subterfuge when the voice matters.</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Larynx</li><li><b>Benefit:</b> +2 to Interaction and Subterfuge with the voice</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "+2 to Interaction and Subterfuge with the voice",
+   "system.zona": "Larynx",
+   "system.fuente": "Trauma Unit, p. 13"
+  },
+  "effects": {
+   "bca28b19e929b00c": {
+    "name": "Voice modulator"
+   }
+  }
+ },
+ "6ddd5daa015849e9": {
+  "name": "Drone control node",
+  "fields": {
+   "system.description": "<p>A brain interface that lets the bearer pilot drones mentally; each extra drone controlled raises Transhumanism by half a point.</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Brain</li><li><b>Benefit:</b> Control a drone (+½ Transhumanism per drone)</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "Control a drone (+½ Transhumanism per drone)",
+   "system.zona": "Brain",
+   "system.fuente": "Trauma Unit, p. 13"
+  }
+ },
+ "8147d9d5b85ed079": {
+  "name": "Repair nanobots",
+  "fields": {
+   "system.description": "<p>A microscopic swarm that filters the blood and repairs tissue: +2 to Endurance tests.</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Kidneys and liver</li><li><b>Benefit:</b> +2 to Endurance tests</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "+2 to Endurance tests",
+   "system.zona": "Kidneys and liver",
+   "system.fuente": "Trauma Unit, p. 13"
+  },
+  "effects": {
+   "71c81540482f392e": {
+    "name": "Repair nanobots"
+   }
+  }
+ },
+ "f5c709d62dcf34ef": {
+  "name": "Compound eye",
+  "fields": {
+   "system.description": "<p>A faceted eye, like an insect's, that catches movement and detail from almost any angle.</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Eye</li><li><b>Benefit:</b> +4 to Perception</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "+4 to Perception",
+   "system.zona": "Eye",
+   "system.fuente": "Trauma Unit, p. 13"
+  },
+  "effects": {
+   "a65abf9359c9d314": {
+    "name": "Compound eye"
+   }
+  }
+ },
+ "8103f6cebb679cc5": {
+  "name": "Enhanced taste buds",
+  "fields": {
+   "system.description": "<p>Chemical sensors on the tongue that identify the composition of whatever is tasted and reveal poisons.</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Mouth</li><li><b>Benefit:</b> Analyse substances and detect poisons</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "Analyse substances and detect poisons",
+   "system.zona": "Mouth",
+   "system.fuente": "Trauma Unit, p. 13"
+  }
+ },
+ "6e39e315b3d99d1f": {
+  "name": "Venomous synthetic skin",
+  "fields": {
+   "system.description": "<p>Artificial skin soaked in toxins: contact deals C damage.</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Skin</li><li><b>Benefit:</b> Contact deals C damage</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "Contact deals C damage",
+   "system.zona": "Skin",
+   "system.fuente": "Trauma Unit, p. 13"
+  }
+ },
+ "7de396b6236e8232": {
+  "name": "Cyber-enhanced legs",
+  "fields": {
+   "system.description": "<p>Legs reinforced with fibres and actuators: +4 to Fitness.</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Leg</li><li><b>Benefit:</b> +4 to Fitness</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "+4 to Fitness",
+   "system.zona": "Leg",
+   "system.fuente": "Trauma Unit, p. 13"
+  },
+  "effects": {
+   "65f37537765afd52": {
+    "name": "Cyber-enhanced legs"
+   }
+  }
+ },
+ "21db64acf5c72a95": {
+  "name": "Chest plate",
+  "fields": {
+   "system.description": "<p>Armour fixed to the ribcage that protects vital organs: DR 4.</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Ribcage</li><li><b>Benefit:</b> DR 4</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "DR 4",
+   "system.zona": "Ribcage",
+   "system.fuente": "Trauma Unit, p. 13"
+  }
+ },
+ "b23cb0a7c93eb868": {
+  "name": "Cybernetic pupil",
+  "fields": {
+   "system.description": "<p>An artificial eye with interchangeable filters; the buyer chooses at installation whether it sees in infrared or the thermal spectrum.</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Eye</li><li><b>Benefit:</b> Infrared or thermal vision</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "Infrared or thermal vision",
+   "system.zona": "Eye",
+   "system.fuente": "Trauma Unit, p. 13"
+  }
+ },
+ "983c175464f3e8f9": {
+  "name": "Internal oxygen reserve",
+  "fields": {
+   "system.description": "<p>A pressurised tank that keeps the blood oxygenated: the bearer does not need to breathe for long periods.</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Respiratory system</li><li><b>Benefit:</b> Does not need to breathe</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "Does not need to breathe",
+   "system.zona": "Respiratory system",
+   "system.fuente": "Trauma Unit, p. 13"
+  }
+ },
+ "84cfca074434e25f": {
+  "name": "Muscle springs",
+  "fields": {
+   "system.description": "<p>Springs in the legs that allow leaps of several metres; activated as an aspect.</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Leg</li><li><b>Benefit:</b> Jump great distances (aspect)</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "Jump great distances (aspect)",
+   "system.zona": "Leg",
+   "system.fuente": "Trauma Unit, p. 13"
+  }
+ },
+ "f3622b9fb93c2175": {
+  "name": "Underwater breather",
+  "fields": {
+   "system.description": "<p>An implanted filter that allows breathing underwater.</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Respiratory system</li><li><b>Benefit:</b> Breathes underwater</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "Breathes underwater",
+   "system.zona": "Respiratory system",
+   "system.fuente": "Trauma Unit, p. 13"
+  }
+ },
+ "cbfe4f41ed9ee10d": {
+  "name": "Artificial duplicate organs",
+  "fields": {
+   "system.description": "<p>Synthetic backup organs; spending a drama point cancels a physical complication just suffered.</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Kidneys and liver</li><li><b>Benefit:</b> A drama point removes a newly acquired physical complication</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "A drama point removes a newly acquired physical complication",
+   "system.zona": "Kidneys and liver",
+   "system.fuente": "Trauma Unit, p. 13"
+  }
+ },
+ "00166242b7f17344": {
+  "name": "Sonar",
+  "fields": {
+   "system.description": "<p>The bearer emits pulses and navigates by their echo, perceiving the surroundings even in darkness or blindfolded.</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Ear</li><li><b>Benefit:</b> Sonar</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "Sonar",
+   "system.zona": "Ear",
+   "system.fuente": "Trauma Unit, p. 13"
+  }
+ },
+ "55b0aba3f45c6d88": {
+  "name": "Servomotors",
+  "fields": {
+   "system.description": "<p>Motors in the arm joints that speed up every movement: +2 to Reflexes.</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Arm</li><li><b>Benefit:</b> +2 to Reflexes</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "+2 to Reflexes",
+   "system.zona": "Arm",
+   "system.fuente": "Trauma Unit, p. 13"
+  },
+  "effects": {
+   "03b24fd540b12c2d": {
+    "name": "Servomotors"
+   }
+  }
+ },
+ "a6e3c39a8d8c53fd": {
+  "name": "Graphene eardrum",
+  "fields": {
+   "system.description": "<p>A synthetic membrane that tunes into frequencies the human ear cannot perceive (ultrasound, infrasound, faint radio emissions).</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Ear</li><li><b>Benefit:</b> Hears imperceptible frequencies</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "Hears imperceptible frequencies",
+   "system.zona": "Ear",
+   "system.fuente": "Trauma Unit, p. 13"
+  }
+ },
+ "86876c19525579e1": {
+  "name": "Cybernetic tentacles",
+  "fields": {
+   "system.description": "<p>Prehensile mechanical appendages: +2 to Fitness and Combat, and an extra action by spending a drama point.</p><ul><li><b>Type:</b> Cyberimplant</li><li><b>Location:</b> Arm</li><li><b>Benefit:</b> +2 to Fitness and Combat; extra action with a drama point</li></ul><p><b>Transhumanism:</b> each cyberimplant adds its value to the character's Transhumanism score (those that deal damage add one extra point). The higher it is, the closer they are to suffering cyberpsychosis. The cost is paid in Drama as in the general implant rules.</p>",
+   "system.beneficio": "+2 to Fitness and Combat; extra action with a drama point",
+   "system.zona": "Arm",
+   "system.fuente": "Trauma Unit, p. 13"
+  },
+  "effects": {
+   "6432d754e2cda2d2": {
+    "name": "Cybernetic tentacles"
+   }
+  }
+ }
+}
