@@ -106,7 +106,28 @@
   color: var(--h-ink);
   padding: 0;
 }
-.application.hitos-dialog .window-content { padding: .75rem; }
+.application.hitos-dialog .window-content { padding: .75rem; overflow-y: auto; }
+
+/* La cabecera y las pestañas quedan fijas; solo se desplaza el contenido de la pestaña (#62).
+   Sin esto, el contenido que no cabe se corta y, al enfocar un campo, el navegador desplaza
+   el contenedor oculto y corta también la parte de arriba. */
+.application.hitos.sheet .window-content {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-height: 0;
+}
+.application.hitos.sheet .window-content > .hitos-header,
+.application.hitos.sheet .window-content > .hitos-tabs { flex: 0 0 auto; }
+.application.hitos.sheet .window-content > .hitos-tab,
+.application.hitos.sheet .window-content > .hitos-item-body,
+.application.hitos.sheet .window-content > .hitos-statblock {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+}
 .application.hitos.sheet .window-header,
 .application.hitos-dialog .window-header {
   background: var(--h-head-bg);
@@ -287,7 +308,7 @@
 /* ---------- Habilidades ---------- */
 .hitos-skills { display: grid; grid-template-columns: 1fr 1fr; gap: .3rem .8rem; }
 .hitos-skill { display: grid; grid-template-columns: 22px 6.2rem 2.6rem 1fr; gap: .3rem; align-items: center; }
-.hitos-skills--extra .hitos-skill { grid-template-columns: 6.8rem 1.2rem 2.6rem 1fr 1rem; }
+.hitos-skills--extra .hitos-skill { grid-template-columns: 6.8rem 1.2rem 2.6rem 4.2rem 1fr 1rem; }
 .hitos-skill__icon { width: 22px; height: 22px; border: none; filter: var(--h-icon-filter, none); }
 .hitos-theme-cultos .hitos-skill__icon, .hitos-theme-traumaunit .hitos-skill__icon, .hitos-theme-unrealms .hitos-skill__icon { filter: invert(1) brightness(1.4); }
 .hitos-skill__label { font-size: .88rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -669,8 +690,9 @@ body.hitos-theme-mundoroto #pause figcaption { font-family: "Black Ops One", san
 .hitos .hitos-item__uses.empty { color: #b3261e; font-weight: 700; }
 .hitos .hitos-field--uses .hitos-uses { display: inline-flex; align-items: center; gap: .2rem; }
 .hitos .hitos-field--uses .hitos-uses input, .hitos .hitos-field--short input { width: 4rem; }
-.hitos .hitos-skill__type { width: 2.2rem; min-width: 2.2rem; font-size: .75rem; height: 1.6rem; padding: 0; }
-.hitos .hitos-skill__mark { opacity: .75; margin: 0 .15rem; }
+.hitos .hitos-skill__typewrap { display: flex; align-items: center; gap: .2rem; min-width: 0; }
+.hitos .hitos-skill__type { flex: 1; min-width: 0; font-size: .75rem; height: 1.6rem; padding: 0 .1rem; }
+.hitos .hitos-skill__mark { flex: 0 0 auto; opacity: .8; }
 .hitos .hitos-crew { display: flex; align-items: center; justify-content: space-between; gap: .5rem; margin: .5rem 0; padding: .4rem .5rem; border: 1px dashed var(--h-border, rgba(0, 0, 0, .25)); border-radius: 4px; }
 .hitos .hitos-crew__pilot { display: flex; align-items: center; gap: .4rem; min-width: 0; }
 .hitos .hitos-crew__label { font-weight: 700; text-transform: uppercase; font-size: .75rem; letter-spacing: .04em; }
