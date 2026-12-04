@@ -179,8 +179,15 @@
   pointer-events: none;
 }
 .hitos-header > * { position: relative; z-index: 1; }
+/* El retrato se muestra entero (#64): el marco se ajusta a la proporción de la imagen
+   dentro de un máximo, en lugar de recortarla a un cuadrado. */
+.hitos-header__portrait { display: flex; align-items: flex-start; justify-content: center; width: 110px; }
 .hitos-header__portrait img {
-  width: 110px; height: 110px; object-fit: cover;
+  display: block;
+  width: auto; height: auto;
+  max-width: 110px; max-height: 140px;
+  min-width: 40px; min-height: 40px;
+  object-fit: contain;
   border: 2px solid var(--h-accent);
   border-radius: var(--h-radius);
   background: rgba(0, 0, 0, .2);
@@ -422,7 +429,8 @@
 
 /* ---------- Objetos ---------- */
 .hitos-header--item { grid-template-columns: 80px 1fr; }
-.hitos-header--item .hitos-header__portrait img { width: 80px; height: 80px; }
+.hitos-header--item .hitos-header__portrait { width: 80px; }
+.hitos-header--item .hitos-header__portrait img { max-width: 80px; max-height: 80px; }
 .hitos-header--item::after { right: 10px; }
 .hitos-item-body { padding: .6rem .75rem; }
 .hitos-item-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .4rem .7rem; margin-bottom: .6rem; align-items: end; }
@@ -565,7 +573,8 @@ body.hitos-chat-themed .hitos-card__buttons button:hover { border-color: var(--h
 @container (max-width: 560px) {
   .hitos-tabs .item { font-size: .72rem; letter-spacing: 0; padding: .45rem .15rem; }
   .hitos-header:not(.hitos-header--item) { grid-template-columns: 80px 1fr auto; }
-  .hitos-header:not(.hitos-header--item) .hitos-header__portrait img { width: 80px; height: 80px; }
+  .hitos-header:not(.hitos-header--item) .hitos-header__portrait { width: 80px; }
+  .hitos-header:not(.hitos-header--item) .hitos-header__portrait img { max-width: 80px; max-height: 110px; }
 }
 @container (max-width: 620px) {
   .hitos-attributes, .hitos-skills, .hitos-hitos-grid, .hitos-columns { grid-template-columns: 1fr; }
