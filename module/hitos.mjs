@@ -23,6 +23,9 @@ import { registerTests } from "./tests.mjs";
 import { registerHandlebars } from "./helpers/handlebars.mjs";
 import { loadCompendiumTranslations, applyCompendiumTranslations } from "./compendium-i18n.mjs";
 import { runMigrations } from "./migration.mjs";
+import { registrarSoporte } from "./soporte.mjs";
+
+registrarSoporte({ id: "hitos", tipo: "system", titulo: "Hitos", repo: "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT" });
 
 Hooks.once("init", () => {
   console.log("Hitos | Inicializando el sistema Hitos");

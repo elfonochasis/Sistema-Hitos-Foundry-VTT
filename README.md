@@ -30,8 +30,9 @@ Implementación del **sistema Hitos** de la editorial Nosolorol para Foundry VTT
 14. [Ajustes del sistema](#ajustes-del-sistema)
 15. [Módulos compatibles](#módulos-compatibles)
 16. [Idiomas](#idiomas)
-17. [Desarrollo y publicación de versiones](#desarrollo-y-publicación-de-versiones)
-18. [Créditos y licencias](#créditos-y-licencias)
+17. [Soporte y otros sistemas](#soporte-y-otros-sistemas)
+18. [Desarrollo y publicación de versiones](#desarrollo-y-publicación-de-versiones)
+19. [Créditos y licencias](#créditos-y-licencias)
 
 ---
 
@@ -377,6 +378,14 @@ Todos son opcionales; la integración se activa sola si el módulo está instala
 
 - Interfaz: castellano, inglés, catalán (gracias a [pixatintes](https://github.com/pixatintes)) y francés (gracias a [tissema](https://github.com/tissema)). Los textos añadidos en la versión 2 están traducidos en los cuatro idiomas.
 - Compendios: castellano e inglés (los nombres propios y las técnicas de esgrima se mantienen en el original).
+
+## Soporte y otros sistemas
+
+¿Has encontrado un problema o tienes una sugerencia? Dentro de Foundry, en **Configurar ajustes → Hitos → Soporte y otros sistemas** o con los botones de la sección **Soporte y comunidad** de la pestaña de ajustes, puedes:
+
+- **Abrir una incidencia** en [GitHub](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/issues) con las versiones ya rellenadas.
+- **Escribir un correo** a [elfonochasis@gmail.com](mailto:elfonochasis@gmail.com) si no tienes cuenta de GitHub.
+- **Descubrir el resto de sistemas y módulos** del autor en el [recopilatorio](https://github.com/elfonochasis/recopilatorio_foundryvtt).
 
 ## Desarrollo y publicación de versiones
 
