@@ -2,7 +2,7 @@
   "id": "hitos",
   "title": "Hitos",
   "description": "Sistema Hitos de Nosolorol para Foundry VTT. Incluye un selector para jugar a Hitos: Guía Genérica, Cultos Innombrables, 2084, Postapocalíptica: Mundo roto, Trauma Unit, Unrealms, Taura y Las Corrientes del Tiempo, con hojas y compendios adaptados a cada juego.",
-  "version": "2.2.3",
+  "version": "2.2.4",
   "compatibility": {
     "minimum": "13",
     "verified": "14"
@@ -704,7 +704,7 @@
   },
   "url": "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT",
   "manifest": "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest/download/system.json",
-  "download": "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/download/v2.2.3/hitos.zip",
+  "download": "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/download/v2.2.4/hitos.zip",
   "readme": "README.md",
   "socket": true,
   "relationships": {
