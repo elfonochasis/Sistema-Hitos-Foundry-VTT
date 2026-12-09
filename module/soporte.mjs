@@ -162,10 +162,12 @@ export function registrarSoporte({ id, tipo, titulo, repo }) {
   Hooks.on("renderSettings", (_app, html) => {
     const raiz = html instanceof HTMLElement ? html : html?.[0];
     if (!raiz) return;
+    const doc = raiz.ownerDocument ?? document; // v14: la barra lateral puede estar en otra ventana
+    insertarEstilos(doc);
 
     let seccion = raiz.querySelector(`section.${SECCION}`);
     if (!seccion) {
-      seccion = document.createElement("section");
+      seccion = doc.createElement("section");
       seccion.className = `${SECCION} flexcol`;
       seccion.innerHTML = `<h4 class="divider">${escapar(t("seccion"))}</h4>`;
       const documentacion = raiz.querySelector("section.documentation");
@@ -174,7 +176,7 @@ export function registrarSoporte({ id, tipo, titulo, repo }) {
     }
 
     if (!seccion.querySelector(`[data-paquete="${id}"]`)) {
-      const boton = document.createElement("button");
+      const boton = doc.createElement("button");
       boton.type = "button";
       boton.dataset.paquete = id;
       boton.innerHTML = `<i class="fa-solid fa-bug"></i> ${escapar(t("informar"))}: ${escapar(titulo)}`;
@@ -185,7 +187,7 @@ export function registrarSoporte({ id, tipo, titulo, repo }) {
     }
 
     if (!seccion.querySelector("[data-recopilatorio]")) {
-      const boton = document.createElement("button");
+      const boton = doc.createElement("button");
       boton.type = "button";
       boton.dataset.recopilatorio = "";
       boton.innerHTML = `<i class="fa-solid fa-dice-d20"></i> ${escapar(t("otrosTitulo"))}`;
@@ -195,9 +197,9 @@ export function registrarSoporte({ id, tipo, titulo, repo }) {
   });
 }
 
-function insertarEstilos() {
-  if (document.getElementById(`${SECCION}-estilos`)) return;
-  const estilo = document.createElement("style");
+function insertarEstilos(doc = document) {
+  if (doc.getElementById(`${SECCION}-estilos`)) return;
+  const estilo = doc.createElement("style");
   estilo.id = `${SECCION}-estilos`;
   estilo.textContent = `
     .${SECCION} .window-content { display: flex; flex-direction: column; gap: 0.75rem; }
@@ -208,5 +210,5 @@ function insertarEstilos() {
     .${SECCION}__pie { font-size: var(--font-size-12, 0.8rem); opacity: 0.7; text-align: right; }
     section.${SECCION} { gap: 0.25rem; }
   `;
-  document.head.append(estilo);
+  doc.head.append(estilo);
 }
