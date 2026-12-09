@@ -178,7 +178,7 @@ export function registrarSoporte({ id, tipo, titulo, repo }) {
       boton.type = "button";
       boton.dataset.paquete = id;
       boton.innerHTML = `<i class="fa-solid fa-bug"></i> ${escapar(t("informar"))}: ${escapar(titulo)}`;
-      boton.addEventListener("click", () => new SoporteApp().render(true));
+      boton.addEventListener("click", () => new SoporteApp().render({ force: true }));
       const otros = seccion.querySelector("[data-recopilatorio]");
       if (otros) otros.before(boton);
       else seccion.append(boton);
