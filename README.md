@@ -1,8 +1,8 @@
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/B0B83H7BQ)
+
 ![Portada de la Guía Genérica][screen1]
 
 # Sistema Hitos para Foundry VTT
-
-[![Versión](https://img.shields.io/github/v/release/elfonochasis/Sistema-Hitos-Foundry-VTT?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2FSistema-Hitos-Foundry-VTT%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/Sistema-Hitos-Foundry-VTT/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases) [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/B0B83H7BQ)
 
 [![Última versión](https://img.shields.io/github/v/release/elfonochasis/Sistema-Hitos-Foundry-VTT?label=versi%C3%B3n)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest)
 ![Foundry v13–v14](https://img.shields.io/badge/Foundry-v13%20%E2%80%93%20v14-orange)
