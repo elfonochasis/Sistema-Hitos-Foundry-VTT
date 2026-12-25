@@ -38,19 +38,21 @@ const TEXTOS = {
     instalada: "versión instalada",
     nueva: "Hay una versión nueva: {v}. Actualízala desde la pantalla de configuración de Foundry.",
     alDia: "Tienes la última versión.",
-    errorTitulo: "Informar de un error",
-    errorTexto: "Cuenta qué hacías, qué esperabas que pasara y qué pasó. Si puedes, añade una captura. El diagnóstico (versiones, módulos activos y últimos errores de la consola) se añade solo.",
-    errorAntes: "Antes de abrir una incidencia, mira si ya está en la lista de incidencias abiertas.",
+    errorTexto: "Cuenta qué hacías, qué esperabas que pasara y qué pasó. El diagnóstico se añade solo.",
+    queSeEnvia: "Qué se envía",
+    copiadoCorto: "Copiado",
     issue: "Abrir una incidencia en GitHub",
     verIssues: "Ver incidencias abiertas",
     correo: "Enviar por correo",
     copiar: "Copiar diagnóstico",
-    copiado: "Diagnóstico copiado al portapapeles.",
     errorAyuda: "La incidencia necesita una cuenta de GitHub y permite seguir su estado. Si no tienes cuenta, escribe a",
     erroresRecientes: "Errores recientes en la consola: {n}",
     sinErrores: "No se han registrado errores en la consola en esta sesión.",
     otrosTitulo: "Más sistemas y módulos",
-    otrosTexto: "Sistemas de juego y módulos para Foundry VTT en español del mismo autor. Para instalar uno, copia su manifiesto y pégalo en Configuración → Instalar sistema (o módulo).",
+    otrosCorto: "Más sistemas",
+    apoyoCorto: "Apoyar",
+    errorCorto: "Informar",
+    otrosTexto: "Para instalar uno, copia su manifiesto y pégalo en Configuración → Instalar sistema (o módulo).",
     cargando: "Cargando el catálogo…",
     sinCatalogo: "No se ha podido cargar el catálogo. Puedes verlo en el recopilatorio.",
     verRecopilatorio: "Ver el recopilatorio completo",
@@ -61,10 +63,8 @@ const TEXTOS = {
     herramienta: "Herramienta",
     ultima: "Última versión {v}",
     copiarManifiesto: "Copiar manifiesto",
-    manifiestoCopiado: "Manifiesto de {t} copiado. Pégalo en «Instalar sistema» o «Instalar módulo».",
     ver: "Ver",
     descargar: "Descargar",
-    apoyoTitulo: "Apoya el proyecto",
     apoyoTexto: "Todo esto se hace en ratos libres y es gratis. Si te resulta útil y quieres invitarme a un café, puedes hacerlo en Ko-fi.",
     kofi: "Invítame a un café en Ko-fi",
     repo: "Repositorio",
@@ -83,19 +83,21 @@ const TEXTOS = {
     instalada: "installed version",
     nueva: "A new version is available: {v}. Update it from Foundry's setup screen.",
     alDia: "You have the latest version.",
-    errorTitulo: "Report a bug",
-    errorTexto: "Say what you were doing, what you expected and what happened. Add a screenshot if you can. A diagnostic (versions, active modules and recent console errors) is added automatically.",
-    errorAntes: "Before opening an issue, check whether it is already in the list of open issues.",
+    errorTexto: "Say what you were doing, what you expected and what happened. The diagnostic is added automatically.",
+    queSeEnvia: "What is sent",
+    copiadoCorto: "Copied",
     issue: "Open an issue on GitHub",
     verIssues: "See open issues",
     correo: "Send by email",
     copiar: "Copy diagnostic",
-    copiado: "Diagnostic copied to the clipboard.",
     errorAyuda: "Issues require a GitHub account and let you follow their progress. If you don't have one, write to",
     erroresRecientes: "Recent console errors: {n}",
     sinErrores: "No console errors have been recorded in this session.",
     otrosTitulo: "More systems and modules",
-    otrosTexto: "Spanish-language game systems and modules for Foundry VTT by the same author. To install one, copy its manifest and paste it in Setup → Install System (or Module).",
+    otrosCorto: "More systems",
+    apoyoCorto: "Support",
+    errorCorto: "Report",
+    otrosTexto: "To install one, copy its manifest and paste it in Setup → Install System (or Module).",
     cargando: "Loading the catalogue…",
     sinCatalogo: "The catalogue could not be loaded. You can see it in the collection.",
     verRecopilatorio: "See the full collection",
@@ -106,10 +108,8 @@ const TEXTOS = {
     herramienta: "Tool",
     ultima: "Latest version {v}",
     copiarManifiesto: "Copy manifest",
-    manifiestoCopiado: "{t} manifest copied. Paste it in “Install System” or “Install Module”.",
     ver: "View",
     descargar: "Download",
-    apoyoTitulo: "Support the project",
     apoyoTexto: "All of this is made in spare time and is free. If you find it useful and want to buy me a coffee, you can do so on Ko-fi.",
     kofi: "Buy me a coffee on Ko-fi",
     repo: "Repository",
@@ -144,9 +144,20 @@ const esMasNueva = (a, b) => {
   }
 };
 
-async function copiar(texto) {
-  if (game.clipboard?.copyPlainText) return game.clipboard.copyPlainText(texto);
-  return navigator.clipboard?.writeText(texto);
+async function copiar(texto, boton) {
+  if (game.clipboard?.copyPlainText) await game.clipboard.copyPlainText(texto);
+  else await navigator.clipboard?.writeText(texto);
+  if (!boton || boton.dataset.copiado) return;
+  // El aviso aparece en el propio botón, que conserva su ancho para no mover a sus vecinos.
+  const original = boton.innerHTML;
+  boton.style.minWidth = `${boton.offsetWidth}px`;
+  boton.dataset.copiado = "1";
+  boton.innerHTML = `<i class="fa-solid fa-check"></i> ${escapar(t("copiadoCorto"))}`;
+  setTimeout(() => {
+    boton.innerHTML = original;
+    delete boton.dataset.copiado;
+    boton.style.minWidth = "";
+  }, 1500);
 }
 
 // Registro compartido de errores de la consola (uno para todos los paquetes del autor).
@@ -162,10 +173,12 @@ function registroErrores() {
     if (lista.length > MAX_ERRORES) lista.shift();
   };
   const ruta = texto => String(texto ?? "").replace(/^.*?\/(systems|modules)\//, "$1/");
-  window.addEventListener("error", ev => {
+  const w = globalThis.window;
+  if (!w?.addEventListener) return lista; // fuera del navegador (pruebas)
+  w.addEventListener("error", ev => {
     guardar(ev.message ?? ev.error?.message, ev.filename ? `${ruta(ev.filename)}:${ev.lineno}` : "");
   });
-  window.addEventListener("unhandledrejection", ev => {
+  w.addEventListener("unhandledrejection", ev => {
     const r = ev.reason;
     const pila = typeof r?.stack === "string" ? r.stack.split("\n").find(l => /\/(systems|modules)\//.test(l)) : "";
     guardar(r?.message ?? r, pila ? ruta(pila.trim()) : "");
@@ -266,22 +279,20 @@ export function registrarSoporte({ id, tipo, titulo, repo }) {
   class SoporteApp extends foundry.applications.api.ApplicationV2 {
     constructor(options = {}) {
       super(options);
-      this.seccionInicial = options.seccionInicial ?? null;
+      this.pestana = options.pestana ?? "error";
     }
 
     static DEFAULT_OPTIONS = {
       classes: [SECCION],
       tag: "div",
       window: { title: "Soporte", icon: "fa-solid fa-life-ring", resizable: true },
-      position: { width: 560, height: "auto" },
+      position: { width: 520, height: "auto" },
       actions: {
         issue: () => abrir(urlIssue()),
         verIssues: () => abrir(`${repo}/issues`),
         correo: () => abrir(urlCorreo()),
-        copiar: async () => {
-          await copiar(`${titulo} v${version()}\n${diagnostico()}`);
-          ui.notifications?.info(t("copiado"));
-        },
+        copiar: (_ev, boton) => copiar(`${titulo} v${version()}\n${diagnostico()}`, boton),
+        pestana: function (_ev, boton) { this.mostrar(boton.dataset.pestana); },
         recopilatorio: () => abrir(RECOPILATORIO),
         kofi: () => abrir(KOFI),
         enlace: (_ev, boton) => {
@@ -291,8 +302,7 @@ export function registrarSoporte({ id, tipo, titulo, repo }) {
         manifiesto: async (_ev, boton) => {
           const url = urlSegura(boton.dataset.url);
           if (!url) return;
-          await copiar(url);
-          ui.notifications?.info(t("manifiestoCopiado", { t: boton.dataset.titulo }));
+          await copiar(url, boton);
         }
       }
     };
@@ -303,34 +313,38 @@ export function registrarSoporte({ id, tipo, titulo, repo }) {
 
     async _renderHTML() {
       const errores = registroErrores();
+      const pestana = (clave, icono, texto) =>
+        `<button type="button" role="tab" data-action="pestana" data-pestana="${clave}"><i class="fa-solid ${icono}"></i> ${escapar(texto)}</button>`;
       return `
         <header class="${SECCION}__estado">
           <span><strong>${escapar(titulo)}</strong> · ${escapar(t("instalada"))} v${escapar(version())}</span>
           <span class="${SECCION}__aviso" data-aviso></span>
         </header>
-        <section class="${SECCION}__bloque" data-seccion="error">
-          <h3><i class="fa-solid fa-bug"></i> ${escapar(t("errorTitulo"))}</h3>
+        <nav class="${SECCION}__pestanas" role="tablist">
+          ${pestana("error", "fa-bug", t("errorCorto"))}
+          ${pestana("otros", "fa-dice-d20", t("otrosCorto"))}
+          ${pestana("apoyo", "fa-mug-hot", t("apoyoCorto"))}
+        </nav>
+        <section class="${SECCION}__bloque" role="tabpanel" data-seccion="error">
           <p>${escapar(t("errorTexto"))}</p>
-          <p class="${SECCION}__ayuda">${escapar(t("errorAntes"))}</p>
+          <button type="button" class="${SECCION}__principal" data-action="issue"><i class="fa-brands fa-github"></i> ${escapar(t("issue"))}</button>
           <div class="${SECCION}__botones">
-            <button type="button" data-action="issue"><i class="fa-brands fa-github"></i> ${escapar(t("issue"))}</button>
             <button type="button" data-action="verIssues"><i class="fa-solid fa-list"></i> ${escapar(t("verIssues"))}</button>
-          </div>
-          <div class="${SECCION}__botones">
-            <button type="button" data-action="correo"><i class="fa-solid fa-envelope"></i> ${escapar(t("correo"))}</button>
             <button type="button" data-action="copiar"><i class="fa-solid fa-clipboard"></i> ${escapar(t("copiar"))}</button>
+            <button type="button" data-action="correo"><i class="fa-solid fa-envelope"></i> ${escapar(t("correo"))}</button>
           </div>
+          <details class="${SECCION}__detalle">
+            <summary>${escapar(t("queSeEnvia"))} · ${escapar(errores.length ? t("erroresRecientes", { n: errores.length }) : t("sinErrores"))}</summary>
+            <pre>${escapar(diagnostico())}</pre>
+          </details>
           <p class="${SECCION}__ayuda">${escapar(t("errorAyuda"))} <a href="mailto:${CORREO}">${CORREO}</a>.</p>
-          <p class="${SECCION}__ayuda">${escapar(errores.length ? t("erroresRecientes", { n: errores.length }) : t("sinErrores"))}</p>
         </section>
-        <section class="${SECCION}__bloque" data-seccion="otros">
-          <h3><i class="fa-solid fa-dice-d20"></i> ${escapar(t("otrosTitulo"))}</h3>
-          <p>${escapar(t("otrosTexto"))}</p>
+        <section class="${SECCION}__bloque" role="tabpanel" data-seccion="otros">
+          <p class="${SECCION}__ayuda">${escapar(t("otrosTexto"))}</p>
           <ul class="${SECCION}__catalogo" data-catalogo><li class="${SECCION}__ayuda">${escapar(t("cargando"))}</li></ul>
           <button type="button" data-action="recopilatorio"><i class="fa-solid fa-book-open"></i> ${escapar(t("verRecopilatorio"))}</button>
         </section>
-        <section class="${SECCION}__bloque" data-seccion="apoyo">
-          <h3><i class="fa-solid fa-heart"></i> ${escapar(t("apoyoTitulo"))}</h3>
+        <section class="${SECCION}__bloque" role="tabpanel" data-seccion="apoyo">
           <p>${escapar(t("apoyoTexto"))}</p>
           <button type="button" class="${SECCION}__kofi" data-action="kofi"><i class="fa-solid fa-mug-hot"></i> ${escapar(t("kofi"))}</button>
         </section>
@@ -340,6 +354,14 @@ export function registrarSoporte({ id, tipo, titulo, repo }) {
         </footer>`;
     }
 
+    mostrar(clave) {
+      this.pestana = clave;
+      for (const el of this.element.querySelectorAll("[data-pestana]")) {
+        el.setAttribute("aria-selected", String(el.dataset.pestana === clave));
+      }
+      for (const el of this.element.querySelectorAll("[data-seccion]")) el.hidden = el.dataset.seccion !== clave;
+    }
+
     _replaceHTML(resultado, contenido) {
       contenido.innerHTML = resultado;
     }
@@ -347,10 +369,7 @@ export function registrarSoporte({ id, tipo, titulo, repo }) {
     async _onRender(context, options) {
       await super._onRender?.(context, options);
       const raiz = this.element;
-      if (this.seccionInicial) {
-        raiz.querySelector(`[data-seccion="${this.seccionInicial}"]`)?.scrollIntoView({ block: "start" });
-        this.seccionInicial = null;
-      }
+      this.mostrar(this.pestana);
       const lista = raiz.querySelector("[data-catalogo]");
       const datos = await leerCatalogo();
       if (!lista?.isConnected) return;
@@ -365,12 +384,12 @@ export function registrarSoporte({ id, tipo, titulo, repo }) {
         aviso.textContent = nueva ? t("nueva", { v: propio.version }) : t("alDia");
         aviso.classList.toggle(`${SECCION}__aviso--nueva`, nueva);
       }
-      const orden = p => (p.id === id ? 0 : p.tipo === "system" ? 1 : p.tipo === "module" ? 2 : 3);
-      lista.innerHTML = [...datos.paquetes].sort((a, b) => orden(a) - orden(b)).map(tarjeta).join("");
+      const orden = p => (p.tipo === "module" ? 1 : 0);
+      lista.innerHTML = datos.paquetes.filter(p => p.id !== id).sort((a, b) => orden(a) - orden(b)).map(tarjeta).join("");
     }
   }
 
-  const abrirVentana = seccionInicial => new SoporteApp({ seccionInicial }).render({ force: true });
+  const abrirVentana = pestana => new SoporteApp({ pestana }).render({ force: true });
 
   Hooks.once("init", () => {
     insertarEstilos();
@@ -391,7 +410,7 @@ export function registrarSoporte({ id, tipo, titulo, repo }) {
   Hooks.on("renderSettings", (_app, html) => {
     const raiz = html instanceof HTMLElement ? html : html?.[0];
     if (!raiz) return;
-    const doc = raiz.ownerDocument ?? document; // v14: la barra lateral puede estar en otra ventana
+    const doc = raiz.ownerDocument ?? globalThis.document; // v14: la barra lateral puede estar en otra ventana
     insertarEstilos(doc);
 
     let seccion = raiz.querySelector(`section.${SECCION}`);
@@ -440,13 +459,19 @@ export function registrarSoporte({ id, tipo, titulo, repo }) {
   });
 }
 
-function insertarEstilos(doc = document) {
-  if (doc.getElementById(`${SECCION}-estilos`)) return;
+function insertarEstilos(doc = globalThis.document) {
+  if (!doc?.head || doc.getElementById(`${SECCION}-estilos`)) return;
   const estilo = doc.createElement("style");
   estilo.id = `${SECCION}-estilos`;
   estilo.textContent = `
     .${SECCION} .window-content { display: flex; flex-direction: column; gap: 0.75rem; max-height: 80vh; overflow-y: auto; }
     .${SECCION}__estado { display: flex; flex-direction: column; gap: 0.2rem; padding: 0.4rem 0.6rem; border-radius: 4px; background: rgba(127, 127, 127, 0.12); }
+    .${SECCION}__pestanas { display: flex; gap: 0.25rem; border-bottom: 1px solid var(--color-border, rgba(127, 127, 127, 0.4)); }
+    .${SECCION}__pestanas > button { flex: 1; border: none; border-bottom: 2px solid transparent; border-radius: 0; background: none; box-shadow: none; opacity: 0.7; }
+    .${SECCION}__pestanas > button[aria-selected="true"] { opacity: 1; border-bottom-color: var(--color-border-highlight, #ff6400); }
+    .${SECCION}__principal { font-weight: bold; }
+    .${SECCION}__detalle summary { cursor: pointer; font-size: var(--font-size-12, 0.8rem); opacity: 0.8; }
+    .${SECCION}__detalle pre { margin: 0.3rem 0 0; max-height: 10rem; overflow: auto; white-space: pre-wrap; word-break: break-word; font-size: var(--font-size-11, 0.7rem); }
     .${SECCION}__aviso:empty { display: none; }
     .${SECCION}__aviso { font-size: var(--font-size-12, 0.8rem); opacity: 0.85; }
     .${SECCION}__aviso--nueva { opacity: 1; font-weight: bold; color: var(--color-level-warning, #d98c00); }
@@ -454,7 +479,7 @@ function insertarEstilos(doc = document) {
     .${SECCION}__bloque h3 { margin: 0; border-bottom: 1px solid var(--color-border, currentColor); padding-bottom: 0.2rem; }
     .${SECCION}__bloque p { margin: 0; }
     .${SECCION}__botones { display: flex; gap: 0.4rem; flex-wrap: wrap; }
-    .${SECCION}__botones > button { flex: 1 1 12rem; }
+    .${SECCION}__botones > button { flex: 1 1 8rem; white-space: nowrap; }
     .${SECCION}__ayuda { font-size: var(--font-size-12, 0.8rem); opacity: 0.8; }
     .${SECCION}__catalogo { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.5rem; }
     .${SECCION}__tarjeta { display: flex; flex-direction: column; gap: 0.3rem; padding: 0.5rem 0.6rem; border: 1px solid var(--color-border, rgba(127, 127, 127, 0.4)); border-radius: 4px; }
