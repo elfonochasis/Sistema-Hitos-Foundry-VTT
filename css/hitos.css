@@ -202,7 +202,7 @@
   color: var(--h-accent);
   filter: brightness(1.4);
 }
-.hitos input.hitos-header__name, .hitos .hitos-header__name {
+.hitos :is(input, textarea).hitos-header__name, .hitos .hitos-header__name {
   font-family: var(--h-font-head);
   font-size: 1.7rem;
   height: auto;
@@ -214,7 +214,7 @@
 }
 .hitos-header__fields { display: flex; flex-wrap: wrap; gap: .35rem .6rem; }
 .hitos-header .hitos-field span { color: color-mix(in srgb, var(--h-head-ink) 70%, transparent); }
-.hitos-header .hitos-field input { background: rgba(0, 0, 0, .25); color: var(--h-head-ink); border-color: color-mix(in srgb, var(--h-head-ink) 25%, transparent); }
+.hitos-header .hitos-field :is(input, textarea) { background: rgba(0, 0, 0, .25); color: var(--h-head-ink); border-color: color-mix(in srgb, var(--h-head-ink) 25%, transparent); }
 .hitos-header__drama {
   display: flex; flex-direction: column; align-items: center; gap: .2rem;
   padding: .4rem .6rem;
@@ -301,7 +301,7 @@
   font-family: var(--h-font-head);
 }
 .hitos-hito textarea { font-size: .85rem; padding-left: .9rem; }
-.hitos .spent textarea, .hitos .spent > input, .hitos input.spent, .hitos .hitos-aspect.spent {
+.hitos .spent textarea, .hitos .spent > input, .hitos .spent > textarea.hitos-grow, .hitos input.spent, .hitos .hitos-aspect.spent {
   text-decoration: line-through;
   opacity: .55;
 }

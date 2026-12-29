@@ -1,6 +1,6 @@
 <li class="hitos-item draggable {{#if treta}}is-treta{{/if}} {{#if system.equipped}}equipped{{/if}}" data-item-id="{{id}}" draggable="true">
   <img class="hitos-item__img" src="{{img}}" alt="" {{#if rollable}}data-action="rollItem"{{else}}data-action="itemPost"{{/if}}/>
-  <a class="hitos-item__name rollable" {{#if rollable}}data-action="rollItem"{{else}}data-action="itemPost" data-tooltip="Hitos.MostrarChat"{{/if}}>{{name}}</a>
+  <a class="hitos-item__name rollable" {{#if rollable}}data-action="rollItem" title="{{name}}"{{else}}data-action="itemPost" data-tooltip="Hitos.MostrarChat"{{/if}}>{{name}}</a>
   <span class="hitos-item__summary">{{summary}}</span>
   <span class="hitos-item__controls">
     {{#if uses}}

@@ -4,7 +4,7 @@
     <div class="hitos-statblock__attr">
       <a class="rollable" data-action="rollAttribute" data-key="{{key}}">{{short}}</a>
       <input type="number" name="system.atributos.{{key}}.value" value="{{value}}"/>
-      <input class="hitos-aspect" type="text" name="system.atributos.{{key}}.concept" value="{{concept}}" placeholder="{{localize 'Hitos.Rasgo'}}"/>
+      <textarea class="hitos-grow hitos-aspect" name="system.atributos.{{key}}.concept" placeholder="{{localize 'Hitos.Rasgo'}}" rows="1">{{concept}}</textarea>
     </div>
     {{/each}}
   </div>

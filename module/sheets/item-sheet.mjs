@@ -1,4 +1,5 @@
 import { currentGame } from "../config/games.mjs";
+import { bindGrowFields } from "./grow.mjs";
 
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ItemSheetV2 } = foundry.applications.sheets;
@@ -57,6 +58,12 @@ export class HitosItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
     const g = currentGame();
     options.classes.push(`hitos-theme-${g.theme}`, `hitos-engine-${g.engine}`, `hitos-item-${options.document?.type ?? "item"}`);
     return options;
+  }
+
+  /** @override */
+  async _onRender(context, options) {
+    await super._onRender(context, options);
+    bindGrowFields(this.element);
   }
 
   /** @override */

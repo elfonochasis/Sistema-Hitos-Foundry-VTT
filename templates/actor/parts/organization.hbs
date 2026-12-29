@@ -6,15 +6,15 @@
       <div class="hitos-attribute {{#if spent}}spent{{/if}}">
         <a class="hitos-attribute__label rollable" data-action="rollAttribute" data-key="{{key}}">{{label}}</a>
         <input class="hitos-attribute__value" type="number" name="system.atributos.{{key}}.value" value="{{value}}"/>
-        <input class="hitos-aspect {{#if spent}}spent{{/if}}" type="text" name="system.atributos.{{key}}.concept" value="{{concept}}"
-          placeholder="{{localize 'Hitos.Rasgo'}}" data-spent-path="system.atributos.{{key}}.spent"/>
+        <textarea class="hitos-grow hitos-aspect {{#if spent}}spent{{/if}}" name="system.atributos.{{key}}.concept"
+          placeholder="{{localize 'Hitos.Rasgo'}}" data-spent-path="system.atributos.{{key}}.spent" rows="1">{{concept}}</textarea>
       </div>
       {{/each}}
     </div>
   </section>
   <section class="hitos-panel">
     <h3 class="hitos-panel__title">{{localize "Hitos.Org.Titulo"}}</h3>
-    <label class="hitos-field hitos-field--wide"><span>{{localize "Hitos.Org.Motivacion"}}</span><input type="text" name="system.motivacion" value="{{system.motivacion}}"/></label>
+    <label class="hitos-field hitos-field--wide"><span>{{localize "Hitos.Org.Motivacion"}}</span><textarea class="hitos-grow" name="system.motivacion" rows="1">{{system.motivacion}}</textarea></label>
     <div class="hitos-org-points {{#if org.over}}over{{/if}}">
       <label class="hitos-field"><span>{{localize "Hitos.Org.Puntos"}}</span>
         <select name="system.puntosCreacion" data-dtype="Number">{{selectOptions org.sizes selected=system.puntosCreacion}}</select></label>
@@ -26,7 +26,7 @@
       <li class="hitos-item" data-index="{{index}}">
         <img class="hitos-item__img" src="{{img}}" alt="" data-action="memberOpen" data-uuid="{{uuid}}"/>
         <a class="hitos-item__name" data-action="memberOpen" data-uuid="{{uuid}}">{{name}}</a>
-        <input class="hitos-item__rank" type="text" name="system.miembros.{{index}}.rango" value="{{rango}}" placeholder="{{localize 'Hitos.Org.Rango'}}"/>
+        <textarea class="hitos-grow hitos-item__rank" name="system.miembros.{{index}}.rango" placeholder="{{localize 'Hitos.Org.Rango'}}" rows="1">{{rango}}</textarea>
         {{#if ../editable}}<span class="hitos-item__controls"><a data-action="memberRemove" data-index="{{index}}" title="{{localize 'Hitos.Borrar'}}"><i class="fa-solid fa-trash"></i></a></span>{{/if}}
       </li>
       {{else}}

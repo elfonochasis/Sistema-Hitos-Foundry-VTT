@@ -6,8 +6,8 @@
       <div class="hitos-attribute {{#if spent}}spent{{/if}}">
         <a class="hitos-attribute__label rollable" data-action="rollAttribute" data-key="{{key}}">{{label}}</a>
         <input class="hitos-attribute__value" type="number" name="system.atributos.{{key}}.value" value="{{value}}"/>
-        <input class="hitos-aspect {{#if spent}}spent{{/if}}" type="text" name="system.atributos.{{key}}.concept" value="{{concept}}"
-          placeholder="{{localize 'Hitos.Rasgo'}}" data-spent-path="system.atributos.{{key}}.spent"/>
+        <textarea class="hitos-grow hitos-aspect {{#if spent}}spent{{/if}}" name="system.atributos.{{key}}.concept"
+          placeholder="{{localize 'Hitos.Rasgo'}}" data-spent-path="system.atributos.{{key}}.spent" rows="1">{{concept}}</textarea>
       </div>
       {{/each}}
     </div>
@@ -72,7 +72,7 @@
       <li class="hitos-empty">{{localize "Hitos.Vehiculo.ArmasHint"}}</li>
       {{/each}}
     </ol>
-    <label class="hitos-field hitos-field--wide"><span>{{localize "Hitos.Tripulantes"}}</span><input type="text" name="system.tripulantes" value="{{system.tripulantes}}"/></label>
+    <label class="hitos-field hitos-field--wide"><span>{{localize "Hitos.Tripulantes"}}</span><textarea class="hitos-grow" name="system.tripulantes" rows="1">{{system.tripulantes}}</textarea></label>
     <label class="hitos-field hitos-field--wide"><span>{{localize "Hitos.Especial"}}</span><textarea name="system.especial" rows="3">{{system.especial}}</textarea></label>
   </section>
   {{> "hitos.hitos-block"}}
