@@ -48,11 +48,24 @@ const NUCLEO = `
 .application { position: relative; display: flex; flex-direction: column; background: #1b1d24; border: 1px solid #000; border-radius: 6px; box-shadow: 0 0 20px #000a; overflow: hidden; max-height: none; color: var(--color-text-primary); }
 .application > .window-header { display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 10px; background: #0b0a13cc; border-bottom: 1px solid #000; flex: none; }
 .application > .window-header .window-title { flex: 1; margin: 0; font-size: 14px; font-weight: normal; border: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.application > .window-header .header-control { background: none; border: none; color: inherit; width: 24px; height: 24px; padding: 0; }
+.application > .window-header .header-control { background: none; border: none; color: inherit; width: 24px; height: 24px; min-height: 0; padding: 0; font-family: "Font Awesome 6 Free"; font-weight: 900; font-size: 14px; box-shadow: none; }
+.application .window-header .header-control { background: none !important; border: none !important; box-shadow: none !important; outline: none !important; font-family: "Font Awesome 6 Free" !important; font-weight: 900 !important; }
 .application > .window-content { flex: 1; display: flex; flex-direction: column; padding: 16px; overflow: hidden; min-height: 0; }
-button { font: inherit; } input, select, textarea { font: inherit; }
+button { font: inherit; } input, select, textarea { font: inherit; } select { min-width: 0; }
 .tab:not(.active)[data-tab] { display: none; } nav .item, nav a[data-tab] { cursor: pointer; }
 img { max-width: 100%; }
+.application.dialog > .window-content { padding: 12px 16px; }
+.dialog-form { display: flex; flex-direction: column; gap: 12px; margin: 0; } .dialog-content { display: flex; flex-direction: column; gap: 8px; }
+.form-footer { display: flex; gap: 8px; margin: 0; } .form-footer > button { flex: 1; }
+button { min-height: 30px; padding: 0 10px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; background: #ffffff14; border: 1px solid #6b6a67; border-radius: 4px; color: inherit; }
+input[type=text], input[type=number], input:not([type]), select { height: 28px; padding: 0 6px; background: #0000004d; border: 1px solid #6b6a67; border-radius: 4px; color: inherit; }
+.form-group { display: flex; align-items: center; gap: 8px; margin: 0; } .form-group > label { flex: 2; } .form-group > .form-fields, .form-group > input, .form-group > select { flex: 3; }
+#chat { padding: 8px; background: #0b0a13e6; border: 1px solid #000; border-radius: 6px; box-shadow: 0 0 20px #000a; }
+.chat-log { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.chat-message { padding: 6px 8px 8px; background: #26252b; border: 1px solid #000; border-radius: 6px; color: var(--color-text-primary); }
+.chat-message .message-header { display: flex; align-items: baseline; gap: 6px; margin-bottom: 4px; font-size: 12px; color: var(--color-text-secondary); }
+.chat-message .message-sender { flex: 1; margin: 0; font-size: 13px; font-weight: bold; color: var(--color-text-primary); }
+.dice-roll .dice-formula, .dice-roll .dice-total { text-align: center; padding: 2px; margin: 4px 0; background: #0003; border: 1px solid #0006; border-radius: 4px; } .dice-roll .dice-total { font-size: 20px; font-weight: bold; } .dice-tooltip { display: none; }
 `;
 
 // Lo que el sistema haya puesto en el documento (tema del juego, variables CSS, estilos inyectados) pasa a la página.
