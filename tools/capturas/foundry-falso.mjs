@@ -167,6 +167,7 @@ class Collection extends Map {
   get invalidDocumentIds() { return new Set(); }
 }
 const registro = new Map();
+const coleccionDelMundo = n => ({ Actor: game.actors, Item: game.items, JournalEntry: game.journal, Scene: game.scenes, RollTable: game.tables, Macro: game.macros, Folder: game.folders, Playlist: game.playlists, Combat: game.combats, User: game.users })[n] ?? null;
 const tipoDe = clase => { for (let c = clase; c; c = Object.getPrototypeOf(c)) if (c.documentName) return c.documentName; return null; };
 
 class Document {
@@ -175,8 +176,10 @@ class Document {
   static get implementation() { return CONFIG[this.documentName]?.documentClass ?? this; }
   static get metadata() { return { name: this.documentName, collection: `${this.documentName?.toLowerCase()}s`, embedded: {} }; }
   static get TYPES() { return Object.keys(CONFIG[this.documentName]?.dataModels ?? game.system?.documentTypes?.[this.documentName] ?? {}); }
-  static async create(datos, op = {}) { const d = new (this.implementation)(Array.isArray(datos) ? datos[0] : datos, op); return d; }
-  static async createDocuments(l = [], op = {}) { return l.map(d => new (this.implementation)(d, op)); }
+  // Lo que se crea sin padre ni compendio entra en la colección del mundo (game.actors, game.journal…).
+  static _alMundo(d, op) { if (!op.parent && !op.pack) { const c = coleccionDelMundo(this.documentName); c?.set(d.id, d); Hooks.callAll(`create${this.documentName}`, d, op, game.userId); } return d; }
+  static async create(datos, op = {}) { if (Array.isArray(datos)) return this.createDocuments(datos, op); const d = new (this.implementation)(datos, op); return this._alMundo(d, op); }
+  static async createDocuments(l = [], op = {}) { return l.map(x => this._alMundo(new (this.implementation)(x, op), op)); }
   static defaultName() { return this.documentName; }
   static getDefaultArtwork() { return { img: "icons/svg/mystery-man.svg" }; }
   constructor(datos = {}, { parent = null, pack = null } = {}) {
@@ -197,6 +200,7 @@ class Document {
     const Item = CONFIG.Item?.documentClass, AE = CONFIG.ActiveEffect?.documentClass;
     if (this.documentName === "Actor" && Item) for (const i of this._source.items ?? []) { const d = new Item(i, { parent: this }); this.items.set(d.id, d); }
     if (AE) for (const e of this._source.effects ?? []) { const d = new AE(e, { parent: this }); this.effects.set(d.id, d); }
+    if (this.documentName === "RollTable") { this.results = new Collection(); const TR = doc("TableResult"); for (const r of this._source.results ?? []) { const d = new TR(r, { parent: this }); this.results.set(d.id, d); } }
     if (this.documentName === "JournalEntry") { this.pages = new Collection(); const P = CONFIG.JournalEntryPage?.documentClass; if (P) for (const p of this._source.pages ?? []) { const d = new P(p, { parent: this }); this.pages.set(d.id, d); } }
   }
   get id() { return this._id; }
@@ -236,11 +240,14 @@ class Document {
   clone(c = {}) { return new this.constructor(mergeObject(this.toObject(), c, { inplace: false }), { parent: this.parent }); }
   updateSource(c) { mergeObject(this._source, c, { performDeletions: true }); this.prepareData(); return c; }
   async update(c = {}) { mergeObject(this._source, c, { performDeletions: true }); this.prepareData(); return this; }
-  async delete() { this.parent?.items?.delete(this.id); return this; }
-  getEmbeddedCollection(n) { return n === "Item" ? this.items : n === "ActiveEffect" ? this.effects : new Collection(); }
+  async delete() { this.parent?.items?.delete(this.id); if (!this.parent) coleccionDelMundo(this.documentName)?.delete(this.id); return this; }
+  get hasPlayerOwner() { return this._source.hasPlayerOwner ?? Object.entries(this.ownership ?? {}).some(([u, l]) => u !== "default" && u !== game.user?.id && l >= 3); }
+  get playersOwned() { return this.hasPlayerOwner; }
+  getEmbeddedCollection(n) { return n === "Item" ? this.items : n === "ActiveEffect" ? this.effects : n === "JournalEntryPage" ? (this.pages ??= new Collection()) : n === "TableResult" ? (this.results ??= new Collection()) : (this._otros ??= {})[n] ??= new Collection(); }
   getEmbeddedDocument(n, id) { return this.getEmbeddedCollection(n).get(id); }
-  async createEmbeddedDocuments(n, l = []) { const C = CONFIG[n]?.documentClass; return l.map(d => { const x = new C(d, { parent: this }); this.getEmbeddedCollection(n).set(x.id, x); return x; }); }
-  async updateEmbeddedDocuments() { return []; } async deleteEmbeddedDocuments() { return []; }
+  async createEmbeddedDocuments(n, l = []) { const C = CONFIG[n]?.documentClass ?? globalThis[n] ?? doc(n); return l.map(d => { const x = new C(d, { parent: this }); this.getEmbeddedCollection(n).set(x.id, x); Hooks.callAll(`create${n}`, x, {}, game.userId); return x; }); }
+  async updateEmbeddedDocuments(n, l = []) { return Promise.all(l.map(c => this.getEmbeddedDocument(n, c._id)?.update(c))); }
+  async deleteEmbeddedDocuments(n, ids = []) { for (const id of ids) this.getEmbeddedCollection(n).delete(id); return []; }
   *allApplicableEffects() { yield* this.effects; for (const i of this.items ?? []) yield* i.effects ?? []; }
   get appliedEffects() { return [...this.allApplicableEffects()].filter(e => !e.disabled); }
   get temporaryEffects() { return []; }
@@ -256,7 +263,37 @@ const doc = nombre => ({ [nombre]: class extends Document { static get documentN
 const Actor = doc("Actor"), Item = doc("Item"), ActiveEffect = doc("ActiveEffect"), ChatMessage = doc("ChatMessage"), JournalEntry = doc("JournalEntry"),
   JournalEntryPage = doc("JournalEntryPage"), Combat = doc("Combat"), Combatant = doc("Combatant"), User = doc("User"), Folder = doc("Folder"), Scene = doc("Scene"),
   TokenDocument = doc("Token"), Macro = doc("Macro"), RollTable = doc("RollTable"), Playlist = doc("Playlist"), Cards = doc("Cards"), Adventure = doc("Adventure"), Setting = doc("Setting");
-ChatMessage.getSpeaker = () => ({ alias: "Director" });
+ChatMessage.getSpeaker = ({ actor, alias } = {}) => ({ alias: alias ?? actor?.name ?? "Director", actor: actor?.id ?? null });
+ChatMessage.getSpeakerActor = s => (s?.actor ? game.actors.get(s.actor) : null) ?? null;
+ChatMessage.create = async function (datos = {}, op = {}) {
+  const l = await Promise.all((Array.isArray(datos) ? datos : [datos]).map(async d => {
+    const m = new (CONFIG.ChatMessage.documentClass ?? ChatMessage)({ ...d, rolls: (d.rolls ?? []).map(r => (r instanceof Roll ? r.toJSON() : r)) });
+    m._rolls = (d.rolls ?? []).map(r => (r instanceof Roll ? r : Roll.fromData(r)));
+    Hooks.call("preCreateChatMessage", m, m._source, op, game.userId);
+    capturas.mensajes.push(m); game.messages.set(m.id, m); Hooks.callAll("createChatMessage", m, op, game.userId); return m;
+  }));
+  return Array.isArray(datos) ? l : l[0];
+};
+Object.defineProperties(ChatMessage.prototype, {
+  content: { get() { return this._source.content ?? ""; }, set(v) { this._source.content = v; } },
+  speaker: { get() { return this._source.speaker ?? {}; } },
+  rolls: { get() { return this._rolls ?? []; } },
+  isRoll: { get() { return !!this._rolls?.length; } },
+  alias: { get() { return this.speaker?.alias ?? "Director"; } },
+  author: { get() { return game.user; } }, user: { get() { return game.user; } },
+  isAuthor: { get() { return true; } }, isContentVisible: { get() { return true; } }, whisper: { get() { return this._source.whisper ?? []; } },
+  blind: { get() { return !!this._source.blind; } }, timestamp: { get() { return Date.now(); } }, style: { get() { return this._source.style ?? 0; } }
+});
+ChatMessage.prototype.getRollData = function () { return {}; };
+ChatMessage.prototype.renderHTML = async function () {
+  const li = document.createElement("li");
+  li.className = `chat-message message flexcol${this.isRoll ? " roll" : ""}${this.whisper.length ? " whisper" : ""}`; li.dataset.messageId = this.id;
+  let contenido = this.content; if (!contenido && this.isRoll) contenido = (await Promise.all(this.rolls.map(r => r.render()))).join("");
+  li.innerHTML = `<header class="message-header flexrow"><h4 class="message-sender noborder">${escapeHTML(this.alias)}</h4><span class="message-metadata"><time class="message-timestamp">ahora</time></span></header><div class="message-content">${contenido}</div>`;
+  Hooks.callAll("renderChatMessageHTML", this, li, { message: this, user: game.user, canDelete: true, canClose: false, author: game.user, alias: this.alias, isWhisper: false, whisperTo: "" });
+  return li;
+};
+ChatMessage.prototype.getHTML = async function () { return this.renderHTML(); };
 ChatMessage.applyRollMode = d => d;
 ChatMessage.getWhisperRecipients = () => [];
 Object.defineProperty(ActiveEffect.prototype, "disabled", { get() { return !!this._source.disabled; } });
@@ -309,7 +346,7 @@ class ApplicationV2 {
     const ventana = document.createElement(this.options.tag === "form" ? "form" : "div");
     ventana.id = this.id;
     ventana.className = ["application", ...(this.options.classes ?? [])].join(" ");
-    ventana.innerHTML = `<header class="window-header"><i class="window-icon ${this.options.window?.icon ?? ""}"></i><h1 class="window-title">${escapeHTML(this.title)}</h1><button type="button" class="header-control icon fa-solid fa-xmark"></button></header><section class="window-content"></section>`;
+    ventana.innerHTML = `<header class="window-header"><i class="window-icon ${this.options.window?.icon ?? ""}"></i><h1 class="window-title">${escapeHTML(this.title)}</h1><button type="button" class="header-control icon" data-action="toggleControls"><i class="fa-solid fa-ellipsis-vertical"></i></button><button type="button" class="header-control icon" data-action="close"><i class="fa-solid fa-xmark"></i></button></header><section class="window-content"></section>`;
     this.element = ventana;
     this._replaceHTML(resultado, ventana.querySelector(".window-content"), opciones);
     document.body.append(ventana);
@@ -362,8 +399,52 @@ class DocumentSheetV2 extends ApplicationV2 {
 }
 class ActorSheetV2 extends DocumentSheetV2 { get actor() { return this.document; } }
 class ItemSheetV2 extends DocumentSheetV2 { get item() { return this.document; } get actor() { return this.document?.parent ?? null; } }
+// Diálogos: se pintan como en Foundry, se guardan en capturas.dialogos y se pulsa el botón por defecto (o lo que diga responder()).
+const capturas = { dialogos: [], mensajes: [], respuesta: null };
 class DialogV2 extends ApplicationV2 {
-  static async wait() { return null; } static async confirm() { return true; } static async prompt() { return null; } static async input() { return null; }
+  static DEFAULT_OPTIONS = { classes: ["dialog"], tag: "dialog", window: { frame: true, positioned: true, minimizable: false }, buttons: [], content: "", modal: false };
+  async _renderHTML() {
+    const botones = (this.options.buttons ?? []).map(b => `<button type="${b.type ?? "submit"}" data-action="${b.action}" class="${[b.class, b.default ? "default" : ""].filter(Boolean).join(" ")}" ${b.disabled ? "disabled" : ""}>${b.icon ? `<i class="${b.icon}"></i>` : ""}<span>${escapeHTML(game.i18n.localize(b.label ?? ""))}</span></button>`).join("");
+    const contenido = this.options.content instanceof dom.window.Node ? this.options.content.outerHTML : (this.options.content ?? "");
+    return `<form class="dialog-form standard-form" autocomplete="off"><div class="dialog-content standard-form">${contenido}</div><footer class="form-footer">${botones}</footer></form>`;
+  }
+  async render(op) { await super.render(op); this.element.classList.add("dialog"); if (this.options.position?.width) this.element.style.width = `${this.options.position.width}px`; return this; }
+  static async _capturar(opciones, porDefecto) {
+    const d = new this(opciones);
+    await d.render({ force: true });
+    let r;
+    if (capturas.respuesta) r = await capturas.respuesta(d, opciones);
+    // Se guarda después de responder, para que la captura muestre lo elegido.
+    for (const el of d.element.querySelectorAll("input")) { if (el.type === "checkbox" || el.type === "radio") el.toggleAttribute("checked", el.checked); else el.setAttribute("value", el.value); }
+    for (const el of d.element.querySelectorAll("select")) for (const o of el.options) o.toggleAttribute("selected", o.selected);
+    capturas.dialogos.push({ titulo: d.title, html: d.element.outerHTML });
+    if (r === undefined) {
+      const lista = opciones.buttons ?? [];
+      const b = lista.find(x => x.default) ?? lista[0];
+      const boton = b ? d.element.querySelector(`button[data-action="${b.action}"]`) : null;
+      try { r = b?.callback ? await b.callback(new dom.window.Event("submit"), boton, d) : (b ? b.action : porDefecto); } catch (e) { avisos.push(`diálogo ${d.title}: ${e.message}`); r = null; }
+      if (r === undefined) r = b?.action ?? porDefecto;
+    }
+    d.element.remove();
+    return r;
+  }
+  static async wait(o = {}) { return this._capturar(o, null); }
+  static async prompt(o = {}) { return this._capturar({ ...o, buttons: [{ action: "ok", label: "OK", icon: "fa-solid fa-check", default: true, ...(o.ok ?? {}) }] }, "ok"); }
+  static async confirm(o = {}) { const r = await this._capturar({ ...o, buttons: [{ action: "yes", label: "Sí", icon: "fa-solid fa-check", default: true, callback: () => true, ...(o.yes ?? {}) }, { action: "no", label: "No", icon: "fa-solid fa-xmark", callback: () => false, ...(o.no ?? {}) }] }, true); return r; }
+  static async input(o = {}) { return this._capturar({ ...o, buttons: [{ action: "ok", label: "OK", default: true, callback: (e, b) => new FormDataExtended(b.form).object, ...(o.ok ?? {}) }] }, null); }
+}
+// Lee un formulario como FormDataExtended (números, casillas y radios incluidos).
+class FormDataExtended {
+  constructor(form) {
+    this.object = {};
+    for (const el of form?.elements ?? []) {
+      if (!el.name || el.disabled) continue;
+      if (el.type === "checkbox") { this.object[el.name] = el.checked; continue; }
+      if (el.type === "radio") { if (el.checked) this.object[el.name] = el.value; else this.object[el.name] ??= null; continue; }
+      if (el.tagName === "SELECT" && el.multiple) { this.object[el.name] = [...el.selectedOptions].map(o => o.value); continue; }
+      const v = el.value; this.object[el.name] = ["number", "range"].includes(el.type) || el.dataset.dtype === "Number" ? (v === "" ? null : Number(v)) : v;
+    }
+  }
 }
 
 const hojas = { Actor: [], Item: [], JournalEntryPage: [] };
@@ -453,7 +534,13 @@ for (const [k, f] of Object.entries(ayudantes)) Handlebars.registerHelper(k, f);
 const avisos = [];
 process.on("unhandledRejection", e => avisos.push(`promesa: ${e?.message ?? e}`));
 const ajustes = new Map(), valoresAjustes = new Map();
-let traducciones = {};
+// Textos del núcleo de Foundry que usan los paquetes (en español).
+let traducciones = {
+  DOCUMENT: { Actor: "Actor", Actors: "Actores", Item: "Objeto", Items: "Objetos", JournalEntry: "Diario", JournalEntries: "Diarios", Scene: "Escena", Scenes: "Escenas", RollTable: "Tabla", RollTables: "Tablas", Macro: "Macro", Macros: "Macros", ChatMessage: "Mensaje", Playlist: "Lista", Cards: "Cartas", Folder: "Carpeta" },
+  Close: "Cerrar", Cancel: "Cancelar", Confirm: "Confirmar", Yes: "Sí", No: "No", Save: "Guardar", Delete: "Borrar", Edit: "Editar", Roll: "Tirar", Submit: "Aceptar", Name: "Nombre", None: "Ninguno",
+  COMMON: { Close: "Cerrar", Cancel: "Cancelar", Confirm: "Confirmar", Yes: "Sí", No: "No", Save: "Guardar", Delete: "Borrar", Edit: "Editar", Name: "Nombre", None: "Ninguno", Roll: "Tirar" },
+  CHAT: { RollPublic: "Tirada pública", RollPrivate: "Tirada privada del DJ", RollBlind: "Tirada a ciegas", RollSelf: "Solo para mí" }
+};
 const traducir = k => { if (typeof k !== "string") return k ?? ""; const v = getProperty(traducciones, k) ?? traducciones[k]; return typeof v === "string" ? v : k; };
 class Hooks {
   static _ev = {};
@@ -463,14 +550,75 @@ class Hooks {
   static callAll(n, ...a) { for (const h of [...(this._ev[n] ?? [])]) { try { h.f(...a); } catch (e) { avisos.push(`hook ${n}: ${e.message}`); } if (h.una) this._ev[n] = this._ev[n].filter(x => x !== h); } return true; }
   static call(n, ...a) { for (const h of [...(this._ev[n] ?? [])]) { let r; try { r = h.f(...a); } catch (e) { avisos.push(`hook ${n}: ${e.message}`); } if (h.una) this._ev[n] = this._ev[n].filter(x => x !== h); if (r === false) return false; } return true; }
 }
+// Tiradas: los dados salen de una cola fijada por la configuración (fijarDados) y, si se acaba, de un generador con semilla.
+const colaDados = []; let semilla = 7;
+const siguienteDado = caras => { if (colaDados.length) { const v = colaDados.shift(); return Math.min(caras, Math.max(1, v)); } semilla = (semilla * 16807) % 2147483647; return 1 + (semilla % caras); };
+class RollTerm { constructor(o = {}) { this.options = o.options ?? {}; this._evaluated = false; } get total() { return 0; } get expression() { return ""; } get formula() { return this.expression; } get isDeterministic() { return true; } }
+class NumericTerm extends RollTerm { constructor({ number = 0, options } = {}) { super({ options }); this.number = Number(number); } get total() { return this.number; } get expression() { return String(this.number); } }
+class OperatorTerm extends RollTerm { constructor({ operator = "+", options } = {}) { super({ options }); this.operator = operator; } get expression() { return ` ${this.operator} `; } }
+class DiceTerm extends RollTerm {
+  constructor({ number = 1, faces = 6, modifiers = [], results = [], options } = {}) { super({ options }); this.number = number; this.faces = faces; this.modifiers = modifiers; this.results = results; }
+  get denomination() { return "d"; } get expression() { return `${this.number}d${this.faces}${this.modifiers.join("")}`; } get isDeterministic() { return false; }
+  get values() { return this.results.filter(r => r.active).map(r => r.result); }
+  get total() { return this.values.reduce((a, b) => a + b, 0); }
+  async evaluate() { return this.evaluateSync(); }
+  evaluateSync() {
+    if (!this._evaluated) {
+      this.results = Array.from({ length: this.number }, () => ({ result: siguienteDado(this.faces), active: true }));
+      for (const m of this.modifiers) { const k = /^(kh|kl|k|dh|dl)(\d*)$/.exec(m); if (!k) continue; const n = Number(k[2] || 1); const orden = [...this.results].sort((a, b) => a.result - b.result);
+        const quitar = k[1] === "kh" || k[1] === "k" ? orden.slice(0, orden.length - n) : k[1] === "kl" ? orden.slice(n) : k[1] === "dh" ? orden.slice(-n) : orden.slice(0, n);
+        for (const r of quitar) { r.active = false; r.discarded = true; } }
+      this._evaluated = true;
+    }
+    return this;
+  }
+  roll() { const r = { result: siguienteDado(this.faces), active: true }; this.results.push(r); return r; }
+  getResultLabel(r) { return String(r.result); } getResultCSS(r) { return ["die", `d${this.faces}`, r.result === this.faces ? "max" : r.result === 1 ? "min" : ""]; }
+  static fromParseNode() { return new this(); }
+}
+class Die extends DiceTerm {}
 class Roll {
-  constructor(formula = "0", datos = {}) { this.formula = String(formula); this.data = datos; this.terms = []; this.dice = []; this._evaluated = false; this.total = 0; this.options = {}; }
-  async evaluate() { this._evaluated = true; this.total = Number(this.formula.match(/\d+/)?.[0] ?? 0); return this; }
-  evaluateSync() { return this.evaluate() && this; } async roll() { return this.evaluate(); }
-  async render() { return `<div class="dice-roll"><div class="dice-formula">${escapeHTML(this.formula)}</div><h4 class="dice-total">${this.total}</h4></div>`; }
-  async toMessage() { return null; } get result() { return String(this.total); } toJSON() { return { formula: this.formula, total: this.total }; }
-  static validate() { return true; } static fromData(d) { const r = new Roll(d.formula); r.total = d.total; return r; } static replaceFormulaData(f) { return f; }
-  static async create(f, d) { return new Roll(f, d); } static get defaultImplementation() { return Roll; }
+  constructor(formula = "0", datos = {}, opciones = {}) {
+    this.data = datos; this.options = opciones; this._evaluated = false; this._total = 0;
+    this._formula = Roll.replaceFormulaData(String(formula), datos);
+    this.terms = Roll.parse(this._formula);
+  }
+  static replaceFormulaData(f, d = {}) { return String(f).replace(/@([\w.]+)/g, (_, k) => { const v = getProperty(d, k); return v === undefined || v === null || typeof v === "object" ? "0" : String(v); }); }
+  static parse(f) {
+    const terms = [];
+    for (const [, op, dados, num] of String(f).replace(/\s+/g, "").matchAll(/([+\-*/])|(\d*d\d+(?:(?:kh|kl|dh|dl|k)\d*)*)|(\d+(?:\.\d+)?)/gi)) {
+      if (op) terms.push(new OperatorTerm({ operator: op }));
+      else if (dados) { const m = /^(\d*)d(\d+)(.*)$/i.exec(dados); terms.push(new Die({ number: Number(m[1] || 1), faces: Number(m[2]), modifiers: m[3] ? m[3].match(/(kh|kl|dh|dl|k)\d*/g) : [] })); }
+      else terms.push(new NumericTerm({ number: num }));
+    }
+    return terms.length ? terms : [new NumericTerm({ number: 0 })];
+  }
+  get dice() { return this.terms.filter(t => t instanceof DiceTerm); }
+  get formula() { return this.terms.map(t => t.expression).join("").trim(); }
+  get total() { return this._total; } set total(v) { this._total = v; }
+  get result() { return this.terms.map(t => t instanceof OperatorTerm ? t.operator : t.total).join(" "); }
+  get isDeterministic() { return this.terms.every(t => t.isDeterministic); }
+  async evaluate() { return this.evaluateSync(); }
+  evaluateSync() {
+    for (const t of this.terms) t.evaluateSync?.();
+    let expr = this.terms.map(t => t instanceof OperatorTerm ? t.operator : t.total).join("");
+    try { this._total = Number(Function(`"use strict";return (${expr || 0})`)()); } catch { this._total = 0; }
+    this._evaluated = true; return this;
+  }
+  async roll() { return this.evaluate(); }
+  async render() {
+    const partes = this.dice.map(d => `<section class="tooltip-part"><div class="dice"><header class="part-header flexrow"><span class="part-formula">${d.expression}</span><span class="part-total">${d.total}</span></header><ol class="dice-rolls">${d.results.map(r => `<li class="roll ${d.getResultCSS(r).join(" ")}${r.discarded ? " discarded" : ""}">${r.result}</li>`).join("")}</ol></div></section>`).join("");
+    return `<div class="dice-roll"><div class="dice-result"><div class="dice-formula">${escapeHTML(this.formula)}</div><div class="dice-tooltip">${partes}</div><h4 class="dice-total">${this.total}</h4></div></div>`;
+  }
+  async getTooltip() { return ""; }
+  async toMessage(datos = {}) { return ChatMessage.create({ ...datos, rolls: [this], content: datos.content ?? (await this.render()) }); }
+  toJSON() { return { class: "Roll", formula: this.formula, total: this.total, terms: this.terms.map(t => ({ class: t.constructor.name, number: t.number, faces: t.faces, results: t.results, operator: t.operator })) }; }
+  clone() { return new this.constructor(this._formula, this.data, this.options); }
+  static validate(f) { return /^[\d\sd+\-*/().@\w]*$/i.test(String(f)); }
+  static fromData(d) { const r = new Roll(d.formula); r.evaluateSync(); return r; }
+  static async create(f, d, o) { return new Roll(f, d, o); } static get defaultImplementation() { return Roll; }
+  static safeEval(e) { try { return Number(Function(`"use strict";return (${e})`)()); } catch { return 0; } }
+  static fromTerms(terms) { const r = new Roll("0"); r.terms = terms; return r; }
 }
 
 function instalarGlobales({ raiz, sistema, idioma = "es" }) {
@@ -494,12 +642,12 @@ function instalarGlobales({ raiz, sistema, idioma = "es" }) {
   globalThis.foundry = {
     appv1: { sheets: { ActorSheet: ActorSheetV2, ItemSheet: ItemSheetV2, JournalSheet: ItemSheetV2 }, api: { Application: ApplicationV2, FormApplication: ApplicationV2, Dialog: DialogV2 } },
     utils, abstract: { DataModel, TypeDataModel, Document }, data: { fields: campos, validators: {}, ShapeData: DataModel, PrototypeToken: DataModel },
-    documents: documentos, dice: { Roll, terms: { Die: class {}, NumericTerm: class {}, OperatorTerm: class {} }, MersenneTwister: class { random() { return 0.5; } } },
+    documents: documentos, dice: { Roll, terms: { RollTerm, DiceTerm, Die, NumericTerm, OperatorTerm }, MersenneTwister: class { random() { return 0.5; } } },
     applications: { api: { ApplicationV2, HandlebarsApplicationMixin, DialogV2, DocumentSheetV2 }, sheets: { ActorSheetV2, ItemSheetV2, journal: { JournalEntryPageHandlebarsSheet: ItemSheetV2 } },
-      apps, ux: { TextEditor, DragDrop: Object.assign(class DragDrop { constructor(o) { this.options = o; } bind() { return this; } }, {}), FormDataExtended: class { constructor(f) { this.object = {}; } } }, handlebars: { renderTemplate, loadTemplates, getTemplate }, elements: {}, instances: new Map(), ui: {}, sidebar: { tabs: {} }, hud: {}, fields: { createFormGroup: () => document.createElement("div"), createSelectInput: () => document.createElement("select") } },
+      apps, ux: { TextEditor, DragDrop: Object.assign(class DragDrop { constructor(o) { this.options = o; } bind() { return this; } }, {}), FormDataExtended }, handlebars: { renderTemplate, loadTemplates, getTemplate }, elements: {}, instances: new Map(), ui: {}, sidebar: { tabs: {} }, hud: {}, fields: { createFormGroup: () => document.createElement("div"), createSelectInput: () => document.createElement("select") } },
     canvas: { placeables: {}, layers: {} }, helpers: { media: { ImageHelper: { createThumbnail: async () => ({}) } }, interaction: { KeyboardManager: { MODIFIER_KEYS: {} } } }, audio: { AudioHelper: { play() {} } }, CONST: {}
   };
-  Object.assign(globalThis, documentos, { Hooks, Roll, Handlebars, renderTemplate, loadTemplates, getTemplate, TextEditor, DocumentSheetConfig, Collection, fromUuidSync: u => registro.get(u) ?? null, fromUuid: async u => registro.get(u) ?? null,
+  Object.assign(globalThis, documentos, { Hooks, Roll, Die, DiceTerm, NumericTerm, OperatorTerm, RollTerm, FormDataExtended, Handlebars, renderTemplate, loadTemplates, getTemplate, TextEditor, DocumentSheetConfig, Collection, fromUuidSync: u => registro.get(u) ?? null, fromUuid: async u => registro.get(u) ?? null,
     mergeObject, getProperty, setProperty, duplicate: utils.duplicate, randomID, isNewerVersion, Dialog: DialogV2, FormApplication: ApplicationV2, Application: ApplicationV2, Actors: documentos.collections.Actors, Items: documentos.collections.Items, ActorSheet: ActorSheetV2, ItemSheet: ItemSheetV2,
     AudioHelper: foundry.audio.AudioHelper, FilePicker: apps.FilePicker, Token: class {}, canvas: { ready: false, tokens: { placeables: [], controlled: [] }, scene: null, grid: { size: 100 } } });
   globalThis.CONST = { DOCUMENT_OWNERSHIP_LEVELS: { NONE: 0, LIMITED: 1, OBSERVER: 2, OWNER: 3, INHERIT: -1 }, CHAT_MESSAGE_STYLES: { OTHER: 0, OOC: 1, IC: 2, EMOTE: 3 }, CHAT_MESSAGE_TYPES: { OTHER: 0 }, DICE_ROLL_MODES: { PUBLIC: "publicroll", PRIVATE: "gmroll", BLIND: "blindroll", SELF: "selfroll" },
@@ -511,13 +659,13 @@ function instalarGlobales({ raiz, sistema, idioma = "es" }) {
     Actor: { dataModels: {}, documentClass: Actor, typeLabels: {}, trackableAttributes: {}, sheetClasses: {} }, Item: { dataModels: {}, documentClass: Item, typeLabels: {}, sheetClasses: {} },
     ActiveEffect: { documentClass: ActiveEffect, legacyTransferral: false, dataModels: {} }, ChatMessage: { documentClass: ChatMessage, template: "", dataModels: {} }, JournalEntryPage: { documentClass: JournalEntryPage, dataModels: {} }, JournalEntry: { documentClass: JournalEntry },
     Combat: { documentClass: Combat, initiative: { formula: "1d20" } }, Combatant: { documentClass: Combatant }, Token: { documentClass: TokenDocument, hudClass: class {}, objectClass: class {}, rulerClass: class {} }, Scene: { documentClass: Scene }, User: { documentClass: User }, Macro: { documentClass: Macro }, RollTable: { documentClass: RollTable },
-    Dice: { rollModes: { publicroll: "Tirada pública", gmroll: "Privada del DJ", blindroll: "A ciegas", selfroll: "Solo para mí" }, terms: {}, rolls: [Roll], fulfillment: { methods: {} }, randomUniform: () => 0.5 },
+    Dice: { rollModes: { publicroll: "Tirada pública", gmroll: "Privada del DJ", blindroll: "A ciegas", selfroll: "Solo para mí" }, terms: { d: Die }, rolls: [Roll], fulfillment: { methods: {} }, randomUniform: () => 0.5 },
     statusEffects: [], specialStatusEffects: {}, fontDefinitions: {}, sounds: { dice: "" }, ui: {}, Canvas: { layers: {} }, queries: {}, time: {}, TextEditor: { enrichers: [] }, controlIcons: {}, MeasuredTemplate: { defaults: {}, documentClass: doc("MeasuredTemplate") }, Region: { documentClass: doc("Region") }, Wall: {}, Tile: {}
   };
   const usuario = new User({ _id: "director", name: "Director", role: 4 });
   Object.assign(usuario, { isGM: true, active: true, role: 4, character: null, targets: new Set(), color: { css: "#ff6400" }, can: () => true, hasRole: () => true, hasPermission: () => true });
   globalThis.game = {
-    system: { id: manifiesto.id, title: manifiesto.title, version: manifiesto.version, documentTypes: manifiesto.documentTypes ?? {}, ...manifiesto },
+    system: tipo === "system" ? { id: manifiesto.id, title: manifiesto.title, version: manifiesto.version, documentTypes: manifiesto.documentTypes ?? {}, ...manifiesto } : { id: "generico", title: "Sistema genérico", version: "1.0.0", documentTypes: {}, flags: {} },
     modules: new Collection(), packs: new Collection(), actors: new Collection(), items: new Collection(), journal: new Collection(), scenes: new Collection(), tables: new Collection(), macros: new Collection(), messages: new Collection(), folders: new Collection(), playlists: new Collection(),
     combats: new Collection(), combat: null, user: usuario, users: new Collection([[usuario.id, usuario]]), userId: usuario.id, ready: false, release: { generation: 13, version: "13.351" }, version: "13.351", world: { id: "capturas", title: "Capturas" },
     i18n: { lang: idioma, translations: traducciones, localize: traducir, has: k => getProperty(traducciones, k) !== undefined, format: (k, d = {}) => traducir(k).replace(/\{(\w+)\}/g, (_, x) => d[x] ?? ""), sortObjects: (o, a) => o.sort((x, y) => String(getProperty(x, a)).localeCompare(String(getProperty(y, a)))), getListFormatter: () => ({ format: l => l.join(", ") }) },
@@ -530,9 +678,31 @@ function instalarGlobales({ raiz, sistema, idioma = "es" }) {
     audio: { play() {} }, tooltip: { activate() {}, deactivate() {} }, clipboard: { copyPlainText() {} }, issues: {}, video: {}, view: "game",
     canvas: globalThis.canvas, togglePause() {}, getPackageScopes: () => []
   };
+  if (tipo === "module") game.modules.set(manifiesto.id, { ...manifiesto, active: true, api: undefined });
   globalThis.ui = { notifications: { info() {}, warn() {}, error() {}, notify() {} }, chat: { scrollBottom() {} }, sidebar: {}, windows: {}, combat: null, controls: { controls: [] }, hotbar: {}, players: {}, nav: {}, activeWindow: null };
   Object.assign(foundry.ui ??= {}, globalThis.ui);
   return { manifiesto, tipo };
+}
+
+// Compendios del manifiesto, leídos de su carpeta de origen (packs-src/<nombre>, packs/_source/<nombre>, src/packs/<nombre>…).
+function cargarCompendios(raiz, manifiesto) {
+  for (const m of manifiesto.packs ?? []) {
+    const candidatas = [`packs-src/${m.name}`, `packs/_source/${m.name}`, `packs/src/${m.name}`, `src/packs/${m.name}`, `packs-source/${m.name}`, `${m.path ?? ""}/_source`, `${m.path ?? ""}-src`].map(c => path.join(raiz, c));
+    const dir = candidatas.find(c => fs.existsSync(c) && fs.statSync(c).isDirectory());
+    const docs = []; const recorrer = x => { for (const f of fs.readdirSync(x, { withFileTypes: true })) { if (f.isDirectory()) recorrer(path.join(x, f.name)); else if (/\.(json|ya?ml)$/.test(f.name) && f.name.endsWith(".json")) try { docs.push(JSON.parse(fs.readFileSync(path.join(x, f.name), "utf8"))); } catch { /* */ } } };
+    if (dir) recorrer(dir);
+    const coleccion = `${manifiesto.id}.${m.name}`, tipoDoc = m.type ?? m.entity;
+    const metadata = { ...m, id: coleccion, packageName: manifiesto.id, packageType: fs.existsSync(path.join(raiz, "system.json")) ? "system" : "module", type: tipoDoc, label: traducir(m.label ?? m.name) };
+    const pack = {
+      metadata, collection: coleccion, documentName: tipoDoc, title: metadata.label, locked: true, visible: true, folders: new Collection(), _docs: docs,
+      index: new Collection(docs.map(d => [d._id, { ...d, uuid: `Compendium.${coleccion}.${tipoDoc}.${d._id}` }])),
+      async getIndex() { return this.index; },
+      async getDocuments(q = {}) { return docs.filter(d => Object.entries(q).every(([k, v]) => getProperty(d, k) === v)).map(d => new (CONFIG[tipoDoc]?.documentClass ?? globalThis[tipoDoc])(deepClone(d), { pack: coleccion })); },
+      async getDocument(id) { const d = docs.find(x => x._id === id); return d ? new (CONFIG[tipoDoc]?.documentClass ?? globalThis[tipoDoc])(deepClone(d), { pack: coleccion }) : null; },
+      get contents() { return docs; }, getUuid: id => `Compendium.${coleccion}.${tipoDoc}.${id}`, configure() {}, render() {}, apps: []
+    };
+    game.packs.set(coleccion, pack);
+  }
 }
 
 /**
@@ -544,6 +714,14 @@ export async function cargarPaquete({ raiz, idioma = "es", ajustesIniciales = {}
   await antes?.();
   // Los ajustes se fijan antes de init: algunos sistemas eligen juego o tema al registrar.
   for (const [k, v] of Object.entries(ajustesIniciales)) valoresAjustes.set(k.includes(".") ? k : `${manifiesto.id}.${k}`, v);
+  cargarCompendios(raiz, manifiesto);
+  // fetch de archivos del propio paquete (traducciones extra, datos JSON…) se lee del disco.
+  const fetchOriginal = globalThis.fetch;
+  globalThis.fetch = async (url, op) => {
+    const u = String(url?.url ?? url).replace(/^\//, "");
+    if (u.startsWith(PREFIJO) || !/^[a-z]+:/i.test(u)) { const f = resolverRuta(u.split("?")[0]); return fs.existsSync(f) ? new Response(fs.readFileSync(f), { status: 200 }) : new Response("", { status: 404 }); }
+    return fetchOriginal ? fetchOriginal(url, op) : new Response("", { status: 404 });
+  };
   for (const e of manifiesto.esmodules ?? []) await import(path.join(raiz, e));
   Hooks.callAll("init");
   Hooks.callAll("i18nInit"); Hooks.callAll("setup");
@@ -577,7 +755,7 @@ export async function cargarPaquete({ raiz, idioma = "es", ajustesIniciales = {}
       const html = h.element.outerHTML; h.element.remove(); return html;
     },
     /** Pinta una aplicación cualquiera (diálogos, paneles…). */
-    async pintarApp(app, { ancho } = {}) { await app.render({ force: true }); if (ancho ?? app.options.position?.width) app.element.style.width = `${ancho ?? app.options.position.width}px`; const html = app.element.outerHTML; app.element.remove(); return html; },
+    async pintarApp(app, { ancho, alto } = {}) { await app.render({ force: true }); if (ancho ?? app.options.position?.width) app.element.style.width = `${ancho ?? app.options.position.width}px`; const altura = alto ?? app.position?.height ?? app.options.position?.height; if (typeof altura === "number") app.element.style.height = `${altura}px`; const html = app.element.outerHTML; app.element.remove(); return html; },
     /** Lee los JSON de una carpeta de compendio de origen. */
     leerCarpeta: carpeta => { const d = path.join(raiz, carpeta); const r = []; const recorrer = x => { for (const f of fs.readdirSync(x, { withFileTypes: true })) { if (f.isDirectory()) recorrer(path.join(x, f.name)); else if (f.name.endsWith(".json")) try { r.push(JSON.parse(fs.readFileSync(path.join(x, f.name), "utf8"))); } catch { /* */ } } }; if (fs.existsSync(d)) recorrer(d); return r; },
     /**
@@ -599,6 +777,22 @@ export async function cargarPaquete({ raiz, idioma = "es", ajustesIniciales = {}
       fs.rmSync(salida, { recursive: true, force: true });
       return r;
     },
-    prefijo: PREFIJO
+    prefijo: PREFIJO,
+    /** Diálogos y mensajes de chat que ha creado el paquete (se vacían con limpiar()). */
+    capturas,
+    limpiar() { capturas.dialogos.length = 0; capturas.mensajes.length = 0; capturas.respuesta = null; },
+    /** Resultados que darán los próximos dados, en orden. */
+    fijarDados: (...v) => { colaDados.push(...v.flat()); },
+    /** Qué responder a los diálogos: fn(dialogo, opciones) → valor (undefined = botón por defecto). */
+    responder: fn => { capturas.respuesta = fn; },
+    /** Marca un actor como objetivo del usuario. */
+    apuntar(...actores) { game.user.targets = new Set(actores.map(a => ({ id: a.id, actor: a, document: { actor: a, uuid: a.uuid, name: a.name, texture: { src: a.img } }, name: a.name }))); game.user.targets.first = function () { return [...this][0]; }; },
+    /** Pinta una columna de chat con los mensajes indicados (todos los capturados si no se pasan). */
+    async pintarChat(mensajes = capturas.mensajes, { ancho = 320, clases = "" } = {}) {
+      const ol = document.createElement("ol"); ol.className = "chat-log plain";
+      for (const m of mensajes) ol.append(await m.renderHTML());
+      const html = `<section id="chat" class="tab sidebar-tab chat-sidebar active ${clases}" style="width:${ancho}px"><div id="chat-log-wrap">${ol.outerHTML}</div></section>`;
+      return html;
+    }
   };
 }
