@@ -4,7 +4,7 @@
   <ul class="hitos-list hitos-estados">
     {{#each estados}}
     <li class="hitos-talent {{#if spent}}spent{{/if}}">
-      <input class="hitos-aspect {{#if spent}}spent{{/if}}" type="text" name="system.estados.{{index}}.nombre" value="{{nombre}}" placeholder="{{localize 'Hitos.Estados.Ejemplo'}}" data-spent-path="system.estados.{{index}}.spent"/>
+      <textarea class="hitos-grow hitos-aspect {{#if spent}}spent{{/if}}" name="system.estados.{{index}}.nombre" placeholder="{{localize 'Hitos.Estados.Ejemplo'}}" data-spent-path="system.estados.{{index}}.spent" rows="1">{{nombre}}</textarea>
       <a data-action="estadoDelete" data-index="{{index}}" title="{{localize 'Hitos.Borrar'}}"><i class="fa-solid fa-trash"></i></a>
     </li>
     {{else}}

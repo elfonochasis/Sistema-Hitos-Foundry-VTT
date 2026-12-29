@@ -3,6 +3,7 @@ import { toInt } from "../data/fields.mjs";
 import * as Dice from "../dice/dice.mjs";
 import { forceAspect, restActor, citizenshipDialog } from "../drama.mjs";
 import { openCreationWizard, openEvolution } from "../apps/creation.mjs";
+import { bindGrowFields } from "./grow.mjs";
 
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ActorSheetV2 } = foundry.applications.sheets;
@@ -153,6 +154,17 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   }
 
   /** @override */
+  /** Datos del aspecto temático: sello de la cabecera y puntos de drama dibujados. */
+  #prepareSkin(g, system) {
+    const key = `Hitos.Skin.Sello.${g.theme}`;
+    const max = Math.max(0, Math.min(10, Number(system.drama?.max) || 0));
+    const value = Number(system.drama?.value) || 0;
+    return {
+      stamp: game.i18n.has(key) ? game.i18n.localize(key) : "",
+      dramaPips: Array.from({ length: max }, (_, i) => i < value)
+    };
+  }
+
   async _prepareContext(options) {
     const context = await super._prepareContext(options);
     const actor = this.actor;
@@ -175,7 +187,8 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       editable: this.isEditable,
       config: CONFIG.HITOS,
       fields: system.schema.fields,
-      tabs: this._prepareTabs("primary")
+      tabs: this._prepareTabs("primary"),
+      skin: this.#prepareSkin(g, system)
     });
     context.attributes = this.#prepareAttributes();
     context.skills = this.#prepareSkills();
@@ -343,6 +356,7 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   /** @override */
   async _onRender(context, options) {
     await super._onRender(context, options);
+    bindGrowFields(this.element);
     // Clic derecho sobre un aspecto: marcarlo como usado.
     this.element.querySelectorAll("[data-spent-path]").forEach(el => {
       el.addEventListener("contextmenu", ev => {

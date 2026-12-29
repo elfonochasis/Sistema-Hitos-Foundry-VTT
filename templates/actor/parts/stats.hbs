@@ -9,8 +9,8 @@
       <div class="hitos-attribute {{#if spent}}spent{{/if}}">
         <a class="hitos-attribute__label rollable" data-action="rollAttribute" data-key="{{key}}" title="{{localize 'Hitos.Roll.Tirar'}}">{{label}}</a>
         <input class="hitos-attribute__value" type="number" name="system.atributos.{{key}}.value" value="{{value}}"/>
-        <input class="hitos-aspect {{#if spent}}spent{{/if}}" type="text" name="system.atributos.{{key}}.concept" value="{{concept}}"
-          placeholder="{{localize 'Hitos.Rasgo'}}" data-spent-path="system.atributos.{{key}}.spent" title="{{localize 'Hitos.Aspecto.ClicDerecho'}}"/>
+        <textarea class="hitos-grow hitos-aspect {{#if spent}}spent{{/if}}" name="system.atributos.{{key}}.concept"
+          placeholder="{{localize 'Hitos.Rasgo'}}" data-spent-path="system.atributos.{{key}}.spent" title="{{localize 'Hitos.Aspecto.ClicDerecho'}}" rows="1">{{concept}}</textarea>
       </div>
       {{/each}}
     </div>
@@ -37,7 +37,7 @@
     <ul class="hitos-list hitos-talents">
       {{#each system.talentos}}
       <li class="hitos-talent">
-        <input type="text" name="system.talentos.{{@index}}" value="{{this}}" placeholder="{{localize 'Hitos.TalentoEjemplo'}}"/>
+        <textarea class="hitos-grow" name="system.talentos.{{@index}}" placeholder="{{localize 'Hitos.TalentoEjemplo'}}" rows="1">{{this}}</textarea>
         <a data-action="talentDelete" data-index="{{@index}}" title="{{localize 'Hitos.Borrar'}}"><i class="fa-solid fa-trash"></i></a>
       </li>
       {{else}}
@@ -53,14 +53,14 @@
       <div class="hitos-skill {{#if spent}}spent{{/if}}">
         <img class="hitos-skill__icon" src="{{icon}}" alt=""/>
         {{#if custom}}
-        <input class="hitos-skill__custom" type="text" name="system.habilidades.{{key}}.label" value="{{label}}" placeholder="{{localize 'Hitos.Categoria'}}"/>
+        <textarea class="hitos-grow hitos-skill__custom" name="system.habilidades.{{key}}.label" placeholder="{{localize 'Hitos.Categoria'}}" rows="1">{{label}}</textarea>
         <a class="hitos-skill__roll rollable" data-action="rollSkill" data-key="{{key}}" title="{{localize 'Hitos.Roll.Tirar'}}"><i class="fa-solid fa-dice-d10"></i></a>
         {{else}}
         <a class="hitos-skill__label rollable" data-action="rollSkill" data-key="{{key}}" title="{{localize 'Hitos.Roll.Tirar'}}">{{label}}</a>
         {{/if}}
         <input class="hitos-skill__value" type="number" name="system.habilidades.{{key}}.value" value="{{value}}"/>
-        <input class="hitos-aspect {{#if spent}}spent{{/if}}" type="text" name="system.habilidades.{{key}}.concept" value="{{concept}}"
-          placeholder="{{localize 'Hitos.NombreHabilidad'}}" data-spent-path="system.habilidades.{{key}}.spent" title="{{localize 'Hitos.Aspecto.ClicDerecho'}}"/>
+        <textarea class="hitos-grow hitos-aspect {{#if spent}}spent{{/if}}" name="system.habilidades.{{key}}.concept"
+          placeholder="{{localize 'Hitos.NombreHabilidad'}}" data-spent-path="system.habilidades.{{key}}.spent" title="{{localize 'Hitos.Aspecto.ClicDerecho'}}" rows="1">{{concept}}</textarea>
       </div>
       {{/each}}
     </div>
@@ -82,7 +82,7 @@
             {{selectOptions ../skillTypes selected=tipo}}
           </select>
         </span>
-        <input class="hitos-aspect" type="text" name="system.habilidadesExtra.{{index}}.nombre" value="{{nombre}}" placeholder="{{localize 'Hitos.NombreHabilidad'}}"/>
+        <textarea class="hitos-grow hitos-aspect" name="system.habilidadesExtra.{{index}}.nombre" placeholder="{{localize 'Hitos.NombreHabilidad'}}" rows="1">{{nombre}}</textarea>
         <a class="hitos-skill__delete" data-action="extraDelete" data-index="{{index}}" title="{{localize 'Hitos.Borrar'}}"><i class="fa-solid fa-trash"></i></a>
       </div>
       {{else}}
@@ -136,9 +136,9 @@
       <label class="hitos-check"><input type="checkbox" name="system.secuaz" {{checked system.secuaz}}/> {{localize "Hitos.PNJ.Secuaz"}}</label>
       <label class="hitos-check"><input type="checkbox" name="system.manual" {{checked system.manual}}/> {{localize "Hitos.PNJ.Manual"}}</label>
     </div>
-    <label class="hitos-field hitos-field--wide"><span>{{localize "Hitos.PNJ.Ataques"}}</span><input type="text" name="system.ataques" value="{{system.ataques}}"/></label>
-    {{#if mental}}<label class="hitos-field hitos-field--wide"><span>{{localize "Hitos.PNJ.Terror"}}</span><input type="text" name="system.terror" value="{{system.terror}}"/></label>{{/if}}
-    <label class="hitos-field hitos-field--wide"><span>{{localize "Hitos.Fuente"}}</span><input type="text" name="system.fuente" value="{{system.fuente}}"/></label>
+    <label class="hitos-field hitos-field--wide"><span>{{localize "Hitos.PNJ.Ataques"}}</span><textarea class="hitos-grow" name="system.ataques" rows="1">{{system.ataques}}</textarea></label>
+    {{#if mental}}<label class="hitos-field hitos-field--wide"><span>{{localize "Hitos.PNJ.Terror"}}</span><textarea class="hitos-grow" name="system.terror" rows="1">{{system.terror}}</textarea></label>{{/if}}
+    <label class="hitos-field hitos-field--wide"><span>{{localize "Hitos.Fuente"}}</span><textarea class="hitos-grow" name="system.fuente" rows="1">{{system.fuente}}</textarea></label>
   </section>
   {{/if}}
 </section>

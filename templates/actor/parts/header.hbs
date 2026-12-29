@@ -1,35 +1,38 @@
 <header class="hitos-header">
+  <span class="hitos-skin-deco" aria-hidden="true"></span>
+  {{#if skin.stamp}}<span class="hitos-skin-stamp" aria-hidden="true">{{skin.stamp}}</span>{{/if}}
   <div class="hitos-header__portrait">
     <img src="{{actor.img}}" alt="{{actor.name}}" data-action="editImage" data-edit="img" title="{{actor.name}}"/>
+    <span class="hitos-header__caption" aria-hidden="true">{{actor.name}}</span>
   </div>
   <div class="hitos-header__main">
     <div class="hitos-header__game" title="{{gameName}}">{{gameShort}}</div>
-    <input class="hitos-header__name" name="name" type="text" value="{{actor.name}}" placeholder="{{localize 'Hitos.Nombre'}}" {{#unless editable}}disabled{{/unless}}/>
+    <textarea class="hitos-grow hitos-header__name" name="name" placeholder="{{localize 'Hitos.Nombre'}}" {{#unless editable}}disabled{{/unless}} rows="1">{{actor.name}}</textarea>
     <div class="hitos-header__fields">
       <label class="hitos-field hitos-field--wide">
         <span>{{localize "Hitos.Concepto"}}</span>
-        <input type="text" name="system.concepto" value="{{system.concepto}}" placeholder="{{localize 'Hitos.ConceptoEjemplo'}}"/>
+        <textarea class="hitos-grow" name="system.concepto" placeholder="{{localize 'Hitos.ConceptoEjemplo'}}" rows="1">{{system.concepto}}</textarea>
       </label>
       {{#if (hitosEq actor.type "organization")}}
       <label class="hitos-field hitos-field--wide">
         <span>{{localize "Hitos.Motivacion"}}</span>
-        <input type="text" name="system.motivacion" value="{{system.motivacion}}"/>
+        <textarea class="hitos-grow" name="system.motivacion" rows="1">{{system.motivacion}}</textarea>
       </label>
       {{else}}
       <label class="hitos-field hitos-field--wide">
         <span>{{localize "Hitos.Cita"}}</span>
-        <input type="text" name="system.cita" value="{{system.cita}}" placeholder="{{localize 'Hitos.CitaEjemplo'}}"/>
+        <textarea class="hitos-grow" name="system.cita" placeholder="{{localize 'Hitos.CitaEjemplo'}}" rows="1">{{system.cita}}</textarea>
       </label>
       {{/if}}
       {{#if (or gameConfig.races taura)}}{{#if system.atributos.for}}
       <label class="hitos-field">
         <span>{{localize "Hitos.Raza.raza"}}</span>
-        <input type="text" name="system.raza" value="{{system.raza}}"/>
+        <textarea class="hitos-grow" name="system.raza" rows="1">{{system.raza}}</textarea>
       </label>
       {{#if taura}}
       <label class="hitos-field">
         <span>{{localize "Hitos.Raza.linaje"}}</span>
-        <input type="text" name="system.linaje" value="{{system.linaje}}"/>
+        <textarea class="hitos-grow" name="system.linaje" rows="1">{{system.linaje}}</textarea>
       </label>
       {{/if}}
       {{/if}}{{/if}}
@@ -42,6 +45,7 @@
       <input class="hitos-drama__value" type="number" name="system.drama.value" value="{{system.drama.value}}" title="{{localize 'Hitos.PuntosDramaticos'}}"/>
       <a class="hitos-drama__btn" data-action="dramaStep" data-delta="1" title="{{localize 'Hitos.GanarPunto'}}"><i class="fa-solid fa-plus"></i></a>
     </div>
+    <div class="hitos-drama__pips" aria-hidden="true">{{#each skin.dramaPips}}<i class="{{#if this}}on{{/if}}"></i>{{/each}}</div>
     <label class="hitos-drama__max" title="{{localize 'Hitos.DramaPuntuacion'}}">
       <a data-action="resetDrama" title="{{localize 'Hitos.ReiniciarDrama'}}"><i class="fa-solid fa-rotate"></i></a>
       <input type="number" name="system.drama.max" value="{{system.drama.max}}"/>

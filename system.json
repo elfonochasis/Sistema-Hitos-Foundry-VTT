@@ -20,7 +20,8 @@
     "module/hitos.mjs"
   ],
   "styles": [
-    "css/hitos.css"
+    "css/hitos.css",
+    "css/skins.css"
   ],
   "languages": [
     {
