@@ -1,7 +1,7 @@
 {
   "id": "hitos",
   "title": "Hitos",
-  "description": "Sistema Hitos de Nosolorol para Foundry VTT. Incluye un selector para jugar a Hitos: Guía Genérica, Cultos Innombrables, 2084, Postapocalíptica: Mundo roto, Trauma Unit, Unrealms, Taura y Las Corrientes del Tiempo, con hojas y compendios adaptados a cada juego.",
+  "description": "El sistema Hitos de Nosolorol para sus ocho juegos (Guía Genérica, Cultos Innombrables, 2084, Trauma Unit, Unrealms…), con tema visual propio para cada uno. En español, inglés, francés y catalán.",
   "version": "2.2.9",
   "compatibility": {
     "minimum": "13",
@@ -726,5 +726,40 @@
         "reason": "Comercio y botín con el dinero de Hitos."
       }
     ]
-  }
+  },
+  "media": [
+    {
+      "type": "setup",
+      "url": "https://raw.githubusercontent.com/elfonochasis/Sistema-Hitos-Foundry-VTT/main/docs/img/gallery.webp"
+    },
+    {
+      "type": "cover",
+      "url": "https://raw.githubusercontent.com/elfonochasis/Sistema-Hitos-Foundry-VTT/main/docs/img/gallery.webp"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/Sistema-Hitos-Foundry-VTT/main/docs/img/gallery.webp",
+      "caption": "Las ocho ambientaciones con su propio tema"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/Sistema-Hitos-Foundry-VTT/main/docs/img/selector.webp",
+      "caption": "Selector de juego"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/Sistema-Hitos-Foundry-VTT/main/docs/img/welcome.webp",
+      "caption": "Pantalla de bienvenida"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/Sistema-Hitos-Foundry-VTT/main/docs/img/sheet-cultos.webp",
+      "caption": "Hoja de Cultos Innombrables"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/Sistema-Hitos-Foundry-VTT/main/docs/img/combat-cultos.webp",
+      "caption": "Salud y combate en Cultos Innombrables"
+    }
+  ]
 }

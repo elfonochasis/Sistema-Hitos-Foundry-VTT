@@ -423,6 +423,8 @@ npm run packs
 
 Para que un commit no publique versión, añade `[skip release]` al mensaje. También se puede lanzar a mano desde *Actions* indicando una versión. La acción *Comprobar* revisa la sintaxis de los módulos, los JSON y la compilación de los compendios en cada cambio.
 
+Las capturas de `docs/img` se generan sin Foundry, con las plantillas reales y los datos de los compendios: `npm install --no-save handlebars jsdom playwright` y `node tools/capturas/capturar.mjs` (Chrome o Chromium; ruta en `CHROME` si no se encuentra). Qué se captura está en `tools/capturas/capturas.config.mjs`. Después, `python3 tools/capturas/galeria.py` junta la galería de los ocho juegos.
+
 ## Créditos y licencias
 
 - Sistema Hitos de Manuel J. Sueiro, Jokin García y Pedro J. Ramos, publicado por Nosolorol como Open Content bajo la OGL. Los nombres de los juegos, sus ambientaciones y logotipos son propiedad de sus autores y de Nosolorol Ediciones. Este sistema no incluye el texto de los manuales: necesitarás tus libros para jugar.
