@@ -156,6 +156,6 @@ export async function openImporter() {
   const parsed = parseStatBlock(data.text);
   if (Object.keys(parsed.atributos).length < 3) return ui.notifications.error(game.i18n.localize("Hitos.Importar.Error"));
   const actor = await Actor.implementation.create(buildActorData(parsed, { name: data.name }));
-  actor?.sheet.render(true);
+  actor?.sheet.render({ force: true });
   return actor;
 }

@@ -36,11 +36,11 @@ export class HitosItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
       name: this.item.name, img: this.item.img, transfer: !consumable,
       duration: consumable ? { rounds: 10 } : {}
     }]);
-    effect?.sheet.render(true);
+    effect?.sheet.render({ force: true });
   }
 
   static #onEffectEdit(event, target) {
-    this.item.effects.get(target.closest("[data-effect-id]")?.dataset.effectId)?.sheet.render(true);
+    this.item.effects.get(target.closest("[data-effect-id]")?.dataset.effectId)?.sheet.render({ force: true });
   }
 
   static async #onEffectDelete(event, target) {

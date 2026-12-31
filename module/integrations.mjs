@@ -119,7 +119,7 @@ function registerTokenActionHud(coreModule) {
         const item = actor.items.get(id);
         if (item?.type === "weapon") return Dice.rollAttack(actor, item, { event });
         if (item?.type === "poder") return Dice.rollPower(actor, item, { event });
-        return item?.sheet.render(true);
+        return item?.sheet.render({ force: true });
       }
     }
   }

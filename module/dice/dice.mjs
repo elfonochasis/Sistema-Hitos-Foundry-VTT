@@ -1181,7 +1181,7 @@ export async function rollItemMacro(uuid) {
   let owned = item;
   const actor = defaultActor();
   if (actor && item.parent !== actor) owned = actor.items.find(i => i.name === item.name && i.type === item.type) ?? item;
-  if (!owned.parent) return owned.sheet.render(true);
+  if (!owned.parent) return owned.sheet.render({ force: true });
   if (owned.type === "weapon") return rollAttack(owned.parent, owned);
   if (owned.type === "poder" && owned.system.categoria !== "treta") return rollPower(owned.parent, owned);
   return owned.toChat();
