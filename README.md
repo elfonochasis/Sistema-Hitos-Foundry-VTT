@@ -4,6 +4,8 @@
 
 # Sistema Hitos para Foundry VTT
 
+> **No oficial.** Sistema hecho por un aficionado, sin relación con la editorial. *Hitos* y sus textos pertenecen a sus autores y editoriales; para jugar necesitas los manuales originales. El sistema lo recuerda al iniciar un mundo.
+
 [![Última versión](https://img.shields.io/github/v/release/elfonochasis/Sistema-Hitos-Foundry-VTT?label=versi%C3%B3n)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest)
 ![Foundry v13–v14](https://img.shields.io/badge/Foundry-v13%20%E2%80%93%20v14-orange)
 [![Descargas](https://img.shields.io/github/downloads/elfonochasis/Sistema-Hitos-Foundry-VTT/total?label=descargas)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases)
