@@ -75,7 +75,7 @@ const TEXTOS = {
     verRecopilatorio: "Ver el recopilatorio completo",
     enUso: "En uso",
     instalado: "Instalado",
-    autorizado: "Autorizado por la editorial",
+    autorizado: "Sistema oficial",
     sistema: "Sistema",
     modulo: "Módulo",
     herramienta: "Herramienta",
@@ -95,13 +95,13 @@ const TEXTOS = {
     navegador: "Navegador",
     avisoTitulo: "Antes de jugar",
     avisoNoOficial: "«{titulo}» es un sistema <strong>no oficial</strong>, hecho por un aficionado y sin relación con la editorial.",
-    avisoOficial: "«{titulo}» se publica con la <strong>autorización expresa de la editorial</strong>.",
+    avisoOficial: "«{titulo}» es un sistema <strong>oficial</strong>, publicado con la autorización expresa de la editorial.",
     avisoDerechos: "El juego, sus textos, nombres e ilustraciones pertenecen a sus autores y editoriales. Este sistema no sustituye a los manuales: <strong>para jugar necesitas adquirirlos</strong>.",
     avisoApoyo: "Comprar los manuales es la mejor forma de apoyar a quienes crearon el juego.",
     noMostrar: "No volver a mostrar",
     entendido: "Entendido",
     pieNoOficial: "Sistema no oficial · hacen falta los manuales",
-    pieOficial: "Con autorización de la editorial · hacen falta los manuales",
+    pieOficial: "Sistema oficial · hacen falta los manuales",
     verAviso: "Aviso legal"
   },
   en: {
@@ -147,7 +147,7 @@ const TEXTOS = {
     verRecopilatorio: "See the full collection",
     enUso: "In use",
     instalado: "Installed",
-    autorizado: "Authorised by the publisher",
+    autorizado: "Official system",
     sistema: "System",
     modulo: "Module",
     herramienta: "Tool",
@@ -167,13 +167,13 @@ const TEXTOS = {
     navegador: "Browser",
     avisoTitulo: "Before you play",
     avisoNoOficial: "“{titulo}” is an <strong>unofficial</strong> system, made by a fan and not affiliated with the publisher.",
-    avisoOficial: "“{titulo}” is published with the <strong>express permission of the publisher</strong>.",
+    avisoOficial: "“{titulo}” is an <strong>official</strong> system, published with the express permission of the publisher.",
     avisoDerechos: "The game, its texts, names and artwork belong to their authors and publishers. This system does not replace the books: <strong>you need to buy them to play</strong>.",
     avisoApoyo: "Buying the books is the best way to support the people who made the game.",
     noMostrar: "Don't show again",
     entendido: "Got it",
     pieNoOficial: "Unofficial system · the books are required",
-    pieOficial: "Authorised by the publisher · the books are required",
+    pieOficial: "Official system · the books are required",
     verAviso: "Legal notice"
   }
 };
@@ -276,7 +276,7 @@ function leerCatalogo() {
  * @param {"system"|"module"} config.tipo
  * @param {string} config.titulo     Nombre visible del paquete.
  * @param {string} config.repo       URL del repositorio en GitHub.
- * @param {boolean} [config.oficial] Publicado con la autorización expresa de la editorial.
+ * @param {boolean} [config.oficial] Sistema oficial, publicado con la autorización expresa de la editorial.
  */
 export function registrarSoporte({ id, tipo, titulo, repo, oficial = false }) {
   const paquete = () => (tipo === "module" ? game.modules.get(id) : game.system);
