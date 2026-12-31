@@ -107,6 +107,6 @@ export class HitosBrowser extends HandlebarsApplicationMixin(ApplicationV2) {
 
   static async #onOpen(event, target) {
     const doc = await fromUuid(target.closest("[data-uuid]").dataset.uuid);
-    doc?.sheet?.render(true);
+    doc?.sheet?.render({ force: true });
   }
 }

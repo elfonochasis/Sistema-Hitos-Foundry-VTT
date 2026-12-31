@@ -472,7 +472,7 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     if (!item) return;
     if (item.type === "weapon") return Dice.rollAttack(this.actor, item, { event });
     if (item.type === "poder") return Dice.rollPower(this.actor, item, { event });
-    return item.sheet.render(true);
+    return item.sheet.render({ force: true });
   }
 
   static async #onItemCreate(event, target) {
@@ -482,11 +482,11 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     if (target.dataset.kind) system.kind = target.dataset.kind;
     const label = game.i18n.localize(`TYPES.Item.${type}`);
     const [item] = await this.actor.createEmbeddedDocuments("Item", [{ name: game.i18n.format("Hitos.NuevoObjeto", { type: label }), type, system }]);
-    item?.sheet.render(true);
+    item?.sheet.render({ force: true });
   }
 
   static #onItemEdit(event, target) {
-    this.actor.items.get(target.closest("[data-item-id]")?.dataset.itemId)?.sheet.render(true);
+    this.actor.items.get(target.closest("[data-item-id]")?.dataset.itemId)?.sheet.render({ force: true });
   }
 
   static async #onItemDelete(event, target) {
@@ -617,7 +617,7 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   }
 
   static async #onPilotOpen() {
-    (await fromUuid(this.actor.system.piloto))?.sheet.render(true);
+    (await fromUuid(this.actor.system.piloto))?.sheet.render({ force: true });
   }
 
   static #onVehicleManeuver(event) {
@@ -650,7 +650,7 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     const [effect] = await this.actor.createEmbeddedDocuments("ActiveEffect", [{
       name: game.i18n.localize("Hitos.Efecto.Nuevo"), img: "icons/svg/aura.svg", origin: this.actor.uuid
     }]);
-    effect?.sheet.render(true);
+    effect?.sheet.render({ force: true });
   }
 
   static async #effectFrom(target) {
@@ -658,7 +658,7 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   }
 
   static async #onEffectEdit(event, target) {
-    (await HitosActorSheet.#effectFrom(target))?.sheet.render(true);
+    (await HitosActorSheet.#effectFrom(target))?.sheet.render({ force: true });
   }
 
   static async #onEffectDelete(event, target) {
@@ -769,7 +769,7 @@ export class HitosOrganizationSheet extends HitosVehicleSheet {
   }
 
   static async #onMemberOpen(event, target) {
-    (await fromUuid(target.dataset.uuid))?.sheet.render(true);
+    (await fromUuid(target.dataset.uuid))?.sheet.render({ force: true });
   }
 
   static #onMemberRemove(event, target) {

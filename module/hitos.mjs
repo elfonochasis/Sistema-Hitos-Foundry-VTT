@@ -35,7 +35,7 @@ Hooks.once("init", () => {
 
   game.hitos = {
     GAMES, Dice, Drama, GameSelector, HitosBrowser, currentGame, HitosActor, HitosItem,
-    openBrowser: () => new HitosBrowser().render(true),
+    openBrowser: () => new HitosBrowser().render({ force: true }),
     openImporter, showWelcome,
     rollItemMacro: Dice.rollItemMacro,
     roll: Dice.rollFromText,
@@ -124,7 +124,7 @@ Hooks.once("ready", async () => {
   document.body.classList.toggle("hitos-chat-themed", game.settings.get("hitos", "themeChat"));
   if (game.user.isGM) {
     await runMigrations();
-    if (!game.settings.get("hitos", "gameChosen")) return new GameSelector().render(true);
+    if (!game.settings.get("hitos", "gameChosen")) return new GameSelector().render({ force: true });
   }
   showWelcome();
 });
@@ -169,7 +169,7 @@ Hooks.on("renderSettings", (app, html) => {
     btn.addEventListener("click", fn);
     box.append(btn);
   };
-  if (game.user.isGM) add("fa-solid fa-book-open", game.i18n.localize(currentGame().label), () => new GameSelector().render(true));
+  if (game.user.isGM) add("fa-solid fa-book-open", game.i18n.localize(currentGame().label), () => new GameSelector().render({ force: true }));
   add("fa-solid fa-circle-info", game.i18n.localize("Hitos.Bienvenida.Boton"), () => showWelcome({ force: true }));
   section.after(box);
 });
@@ -203,7 +203,7 @@ function addDirectoryButtons(html, actors) {
     btn.addEventListener("click", ev => { ev.preventDefault(); fn(); });
     box.append(btn);
   };
-  add("fa-solid fa-magnifying-glass", game.i18n.localize("Hitos.Browser.Boton"), () => new HitosBrowser().render(true));
+  add("fa-solid fa-magnifying-glass", game.i18n.localize("Hitos.Browser.Boton"), () => new HitosBrowser().render({ force: true }));
   if (actors && game.user.isGM) {
     add("fa-solid fa-file-import", game.i18n.localize("Hitos.Importar.Boton"), openImporter);
     add("fa-solid fa-rotate", game.i18n.localize("Hitos.Sesion.Boton"), Drama.newSession);
