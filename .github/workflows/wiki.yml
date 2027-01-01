@@ -1,0 +1,32 @@
+# Copia docs/wiki a la pestaña Wiki del repositorio. La wiki de GitHub no existe hasta que se crea
+# su primera página a mano (pestaña Wiki → «Create the first page»); mientras tanto este flujo sólo avisa.
+name: Wiki
+on:
+  push:
+    branches: [main]
+    paths: ["docs/wiki/**", ".github/workflows/wiki.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publicar en la wiki
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if ! git clone "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.wiki.git" wiki; then
+            echo "::warning::La wiki aún no existe. Crea la primera página en la pestaña Wiki y vuelve a lanzar este flujo."
+            exit 0
+          fi
+          find wiki -maxdepth 1 -name '*.md' -delete
+          cp docs/wiki/*.md wiki/
+          # En la wiki los enlaces entre páginas van sin la extensión .md
+          sed -i -E 's/\]\(([^)#:\/]+)\.md(#[^)]*)?\)/](\1\2)/g' wiki/*.md
+          cd wiki
+          git add -A
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Wiki al día con ${GITHUB_SHA::7}"
+          git push

@@ -189,8 +189,10 @@ const idioma = () => {
   return TEXTOS[lang] ? lang : (lang === "ca" ? "es" : "en");
 };
 
-const t = (clave, datos = {}) => TEXTOS[idioma()][clave].replace(/\{(\w+)\}/g, (_, k) => datos[k] ?? "");
-const genero = clave => GENEROS[idioma()][clave] ?? clave;
+// Una traducción en cualquier lang/xx.json del paquete, bajo «elfonochasis-soporte», tiene prioridad sobre las de aquí.
+const propia = k => (game.i18n?.has?.(`${SECCION}.${k}`, false) ? game.i18n.localize(`${SECCION}.${k}`) : null);
+const t = (clave, datos = {}) => (propia(clave) ?? TEXTOS[idioma()][clave]).replace(/\{(\w+)\}/g, (_, k) => datos[k] ?? "");
+const genero = clave => propia(`generos.${clave}`) ?? GENEROS[idioma()][clave] ?? clave;
 
 const escapar = texto => String(texto ?? "").replace(/[&<>"']/g, c => (
   { "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[c]

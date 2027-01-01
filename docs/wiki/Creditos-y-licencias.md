@@ -1,0 +1,7 @@
+# Créditos y licencias
+
+- Sistema Hitos de Manuel J. Sueiro, Jokin García y Pedro J. Ramos, publicado por Nosolorol como Open Content bajo la OGL. Los nombres de los juegos, sus ambientaciones y logotipos son propiedad de sus autores y de Nosolorol Ediciones. Este sistema no incluye el texto de los manuales: necesitarás tus libros para jugar.
+- Iconos de [game-icons.net](https://game-icons.net/) (Lorc, Delapouite y Skoll), bajo licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Detalle en `assets/LICENSE-game-icons.md`.
+- Fuentes incluidas: Oswald, IM Fell English, Black Ops One, Orbitron, Cinzel, Almendra y Playfair Display (SIL OFL 1.1) y Special Elite (Apache 2.0). Ver `assets/fonts`.
+- Aspecto temático por juego (`css/skins.css`): Cultos como expediente, Guía Genérica como la hoja oficial, 2084 como carné del Protectorado, Mundo roto en cartón y cinta, Trauma Unit como HUD de casco, Unrealms como interfaz con glifos, Taura con retrato en hornacina y Las Corrientes del Tiempo como línea temporal. Los textos largos pasan a la línea siguiente en lugar de cortarse. Diseño en `DESIGN.md`; texturas y fuentes nuevas en `assets/skins/CREDITOS.md` (Courier Prime, Caveat, Barlow Condensed, Rajdhani, Exo 2 y Poiret One, OFL; Permanent Marker, Apache 2.0).
+- Consolidación de daño y listas de habilidades por ambientación de la versión 1: [statukuo](https://github.com/statukuo).
