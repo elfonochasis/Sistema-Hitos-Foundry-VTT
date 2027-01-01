@@ -53,6 +53,8 @@ El manifiesto apunta siempre a la última versión publicada, así que Foundry a
 - **Requisitos:** Foundry VTT v13 o superior (pensado para la v14).
 - **Actualizar desde la 1.x:** los mundos antiguos se migran automáticamente al abrirlos (los datos se conservan). Haz una copia de seguridad antes, como con cualquier actualización importante.
 
+La [wiki](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/wiki) explica cómo se usa el sistema en Foundry: la hoja, las tiradas, las herramientas del director y los ajustes.
+
 ## Primeros pasos
 
 1. **Crea un mundo** con el sistema Hitos y entra como director.
@@ -382,6 +384,10 @@ Todos son opcionales; la integración se activa sola si el módulo está instala
 
 - Interfaz: castellano, inglés, catalán (gracias a [pixatintes](https://github.com/pixatintes)) y francés (gracias a [tissema](https://github.com/tissema)). Los textos añadidos en la versión 2 están traducidos en los cuatro idiomas.
 - Compendios: castellano e inglés (los nombres propios y las técnicas de esgrima se mantienen en el original).
+
+## Traducir
+
+Todo el texto del sistema está en `lang/es.json`. Para traducirlo, copia ese archivo como `lang/xx.json` (con el código del idioma), traduce los textos sin tocar las claves ni lo que va entre llaves, como `{nombre}`, y añádelo a `languages` en `system.json`. Los pasos y detalles están en la [wiki](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/wiki/Traducir). Las traducciones son bienvenidas como *pull request*.
 
 ## Soporte y otros sistemas
 
