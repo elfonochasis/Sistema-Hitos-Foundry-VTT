@@ -26,7 +26,7 @@ export function registerHandlebars() {
   H.registerHelper("toLowerCase", s => String(s ?? "").toLowerCase());
   H.registerHelper("times", (n, block) => {
     let out = "";
-    for (let i = 0; i < n; i++) out += block.fn(i);
+    for (let i = 0; i < Math.min(200, n); i++) out += block.fn(i);
     return out;
   });
 

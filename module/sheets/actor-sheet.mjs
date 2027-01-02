@@ -161,7 +161,7 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     const value = Number(system.drama?.value) || 0;
     return {
       stamp: game.i18n.has(key) ? game.i18n.localize(key) : "",
-      dramaPips: Array.from({ length: max }, (_, i) => i < value)
+      dramaPips: Array.from({ length: Math.min(200, max) }, (_, i) => i < value)
     };
   }
 
@@ -289,7 +289,7 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       const cons = toInt(t.consolidated);
       const rows = [];
       per = Math.max(1, toInt(per));
-      for (let i = 0; i < max; i++) {
+      for (let i = 0; i < Math.min(200, max); i++) {
         const row = Math.floor(i / per);
         (rows[row] ??= []).push({ index: i, state: i < cons ? "consolidated" : i < value ? "damaged" : "empty" });
       }
@@ -311,7 +311,7 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     for (const key of g.counters) {
       if (["salud", "fatiga", "posicion", "cordura"].includes(key)) {
         const c = s.taura[key];
-        const boxes = Array.from({ length: Math.max(0, toInt(c.max)) }, (_, i) => ({ index: i, filled: i < toInt(c.value) }));
+        const boxes = Array.from({ length: Math.min(200, Math.max(0, toInt(c.max))) }, (_, i) => ({ index: i, filled: i < toInt(c.value) }));
         out.push({ key, kind: "boxes", path: `system.taura.${key}`, label: game.i18n.localize(`Hitos.Taura.${key.charAt(0).toUpperCase() + key.slice(1)}`), value: c.value, max: c.max, boxes, hint: game.i18n.localize(`Hitos.Taura.Hint.${key}`) });
       } else if (key === "humanidad") {
         out.push({ key, kind: "humanidad", humanidad: s.humanidad.value, transhumanismo: s.humanidad.transhumanismo, ajuste: s.humanidad._source?.ajuste ?? s.humanidad.ajuste, diferencia: s.humanidad.diferencia, warning: s.humanidad.estado !== "cuerdo", estado: game.i18n.localize(`Hitos.Ciberneurosis.${s.humanidad.estado ?? "cuerdo"}`), efecto: game.i18n.localize(`Hitos.Ciberneurosis.Efecto.${s.humanidad.estado ?? "cuerdo"}`) });
