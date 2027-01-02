@@ -88,8 +88,7 @@ Hooks.once("init", () => {
 
   // Hojas
   const { Actors, Items } = foundry.documents.collections;
-  if (foundry.appv1?.sheets?.ActorSheet) Actors.unregisterSheet("core", foundry.appv1.sheets.ActorSheet);
-  if (foundry.appv1?.sheets?.ItemSheet) Items.unregisterSheet("core", foundry.appv1.sheets.ItemSheet);
+  if (game.release.generation < 14) { const { ActorSheet, ItemSheet } = foundry.appv1.sheets; Actors.unregisterSheet("core", ActorSheet); Items.unregisterSheet("core", ItemSheet); } // v13: solo ella registra hojas propias del núcleo
   Actors.registerSheet("hitos", HitosActorSheet, { types: ["character", "npc"], makeDefault: true, label: "Hitos.Sheet.Actor" });
   Actors.registerSheet("hitos", HitosVehicleSheet, { types: ["vehicle"], makeDefault: true, label: "Hitos.Sheet.Vehicle" });
   Actors.registerSheet("hitos", HitosOrganizationSheet, { types: ["organization"], makeDefault: true, label: "Hitos.Sheet.Organization" });

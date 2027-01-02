@@ -95,7 +95,7 @@ export class HitosItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
       isGear: item.type === "item",
       effects: item.effects.map(e => ({
         id: e.id, name: e.name, img: e.img, disabled: e.disabled, transfer: e.transfer,
-        changes: e.changes.map(c => `${c.key.replace(/^system\./, "")} ${c.value}`).join(", ")
+        changes: (e.system?.changes ?? e.changes).map(c => `${c.key.replace(/^system\./, "")} ${c.value}`).join(", ") // v13: changes
       })),
       enrichedDescription: await TextEditor.enrichHTML(item.system.description, { relativeTo: item, secrets: item.isOwner })
     });

@@ -117,17 +117,17 @@ export function applyVisibility(data, mode = null) {
   const CM = foundry.documents.ChatMessage;
   mode ||= currentRollMode();
   if (typeof CM.applyMode === "function") return CM.applyMode(data, mode);
-  return CM.applyRollMode(data, mode);
+  return CM.applyRollMode(data, mode); // v13:
 }
 
 function currentRollMode() {
   try { return game.settings.get("core", "messageMode"); } catch (e) { /* v13 */ }
-  return game.settings.get("core", "rollMode");
+  return game.settings.get("core", "rollMode"); // v13:
 }
 
 /** Lista de modos de tirada con su etiqueta. */
 function rollModes() {
-  const modes = CONFIG.ChatMessage?.modes ?? CONFIG.Dice.rollModes ?? {};
+  const modes = CONFIG.ChatMessage?.modes ?? CONFIG.Dice.rollModes ?? {}; // v13:
   return Object.entries(modes).map(([key, v]) => ({ key, label: game.i18n.localize(typeof v === "string" ? v : v.label) }));
 }
 

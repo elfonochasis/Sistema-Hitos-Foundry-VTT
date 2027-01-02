@@ -333,7 +333,7 @@ export class HitosActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
         id: e.id, uuid: e.uuid, name: e.name, img: e.img, disabled: e.disabled, suppressed: e.isSuppressed,
         source: e.parent === this.actor ? "" : e.parent?.name ?? "",
         duration: e.duration?.label ?? "",
-        changes: e.changes.map(c => `${c.key.replace(/^system\./, "")} ${c.mode === 2 ? (Number(c.value) >= 0 ? "+" : "") : "="}${c.value}`).join(", ")
+        changes: (e.system?.changes ?? e.changes).map(c => `${c.key.replace(/^system\./, "")} ${(c.type ? c.type === "add" : c.mode === 2) ? (Number(c.value) >= 0 ? "+" : "") : "="}${c.value}`).join(", ") // v13: changes
       });
     }
     return out;
